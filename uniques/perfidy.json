@@ -1,0 +1,22 @@
+{
+  "id": "perfidy",
+  "name": "Perfidy",
+  "base": "knight-armour",
+  "base_name": "Knight Armour",
+  "item_class": "Body Armours",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(300 - 450) % increased Armour and Evasion",
+    "(10 - 30) % chance to Avoid Physical Damage from Hits",
+    "(10 - 30) % chance to Avoid Fire Damage from Hits",
+    "(10 - 30) % chance to Avoid Cold Damage from Hits",
+    "(10 - 30) % chance to Avoid Lightning Damage from Hits",
+    "(10 - 30) % chance to Avoid Chaos Damage from Hits",
+    "Enemies in your Presence are Intimidated"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Perfidy",
+  "patch": "0.5.2"
+}

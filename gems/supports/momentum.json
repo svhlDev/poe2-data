@@ -1,0 +1,17 @@
+{
+  "id": "momentum",
+  "name": "Momentum",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Momentum",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "After moving at least 2 metres during a single use of a Supported Skill, the rest of that use deals 40 % more Damage"
+  ],
+  "description": "Supports any damaging skill that you use yourself, causing it to deal more damage if you move a sufficient distance while using the skill. Teleportation does not count towards the distance travelled."
+}

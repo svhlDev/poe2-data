@@ -1,0 +1,18 @@
+{
+  "id": "innervate",
+  "name": "Innervate",
+  "tags": [
+    "Support",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Innervate",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gain 25 % of Damage as Lightning Damage for 5 seconds on killing a Shocked enemy with Supported Skills"
+  ],
+  "description": "Supports damaging skills you use yourself. Killing a Shocked enemy with supported skills imbues your damage with Lightning damage for a short time."
+}

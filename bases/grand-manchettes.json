@@ -1,0 +1,23 @@
+{
+  "id": "grand-manchettes",
+  "name": "Grand Manchettes",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 32,
+    "dex": 32,
+    "int": 32
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "60",
+    "Evasion Rating": "54",
+    "Energy Shield": "17"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Grand_Manchettes",
+  "patch": "0.5.2"
+}

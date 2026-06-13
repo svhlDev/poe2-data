@@ -1,0 +1,20 @@
+{
+  "id": "nazirs-judgement",
+  "name": "Nazir's Judgement",
+  "base": "steelpoint-quarterstaff",
+  "base_name": "Steelpoint Quarterstaff",
+  "item_class": "Quarterstaves",
+  "required_level": 28,
+  "implicit": [],
+  "explicit": [
+    "Adds (30 - 36) to (75 - 81) Physical Damage",
+    "+(50 - 100) to Accuracy Rating",
+    "(10 - 20) % increased Stun Duration",
+    "Dazes on Hit",
+    "(35 - 50) % increased Melee Damage against Heavy Stunned enemies"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Nazirs_Judgement",
+  "patch": "0.5.2"
+}

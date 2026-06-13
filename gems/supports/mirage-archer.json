@@ -1,0 +1,26 @@
+{
+  "id": "mirage-archer",
+  "name": "Mirage Archer",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Trigger",
+    "Duration",
+    "Meta"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Mirage_Archer",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Mirages deal 30 % less Damage",
+    "Socketed Skills cannot consume Charges",
+    "Mirage duration is (5.05 - 6) seconds"
+  ],
+  "description": "While active, dodge rolling will create a Mirage that uses socketed ranged Attacks for a short duration, then vanish.",
+  "quality_bonus": [
+    "(0 - 40) % increased Reservation Efficiency of Skills",
+    "(0 - 40) % increased Reservation Efficiency"
+  ]
+}

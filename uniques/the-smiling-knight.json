@@ -1,0 +1,19 @@
+{
+  "id": "the-smiling-knight",
+  "name": "The Smiling Knight",
+  "base": "cowled-helm",
+  "base_name": "Cowled Helm",
+  "item_class": "Ezomyte Helmets",
+  "required_level": 26,
+  "implicit": [],
+  "explicit": [
+    "+(50 - 100) to Accuracy Rating",
+    "(150 - 200) % increased Armour and Evasion",
+    "(15 - 25) % increased Critical Hit Chance",
+    "Aggravate Bleeding on targets you Critically Hit with Attacks"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Smiling_Knight",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "time-freeze",
+  "name": "Time Freeze",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Time_Freeze",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 20.0,
+    "text": "20 Mana"
+  },
+  "cast_time": 0.7,
+  "base_stats": {},
+  "stats": [
+    "Wave radius is 10 metres",
+    "Time Freeze duration is 3 seconds",
+    "Affected Enemies have Time Freeze duration halved for each time they've been Time Frozen in the past 30 seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Release a large wave that stops time for all affected enemies for a duration. Duration is lower the more times the enemy has had time stopped for them."
+}

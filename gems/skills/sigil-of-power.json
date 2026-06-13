@@ -1,0 +1,31 @@
+{
+  "id": "sigil-of-power",
+  "name": "Sigil of Power",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Duration",
+    "Staged"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Sigil_of_Power",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.6,
+  "base_stats": {},
+  "stats": [
+    "Minimum 1 second between gaining Stages",
+    "Sigil radius is 3 metres",
+    "Gains a Stage when you Spend a total of 50 % of your Maximum Mana while in Area",
+    "Maximum 4 Stages",
+    "Buff grants (10 - 14) % more Spell damage per Stage"
+  ],
+  "quality_bonus": [],
+  "description": "Place a Sigil on the ground, providing a powerful Spell Damage Buff to you and Allies while standing in it. The Buff becomes more powerful the more mana you spend while standing in the Sigil."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "heroic-armour",
+  "name": "Heroic Armour",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 67,
+    "dex": 67
+  },
+  "implicit": [
+    "+(60 - 80) to maximum Life"
+  ],
+  "base_stats": {
+    "Armour": "273",
+    "Evasion Rating": "248",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Heroic_Armour",
+  "patch": "0.5.2"
+}

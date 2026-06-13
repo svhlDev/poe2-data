@@ -1,0 +1,39 @@
+{
+  "id": "bitter-dead",
+  "name": "Bitter Dead",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Cold",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Bitter_Dead",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 11.0,
+    "amount_max": 59.0,
+    "text": "(11 - 59) Ward"
+  },
+  "cast_time": 0.75,
+  "base_stats": {},
+  "stats": [
+    "Transformation radius is 3.5 metres",
+    "Transforms up to (1 - 7) Corpse",
+    "Explosion radius is 2 metres",
+    "Deals (9 - 319) to (14 - 478) Cold damage",
+    "Chills enemies within 1.5 metre radius",
+    "Chills enemies as though dealing (26 - 888) to (39 - 1332) Cold damage",
+    "Modifiers to Spell Damage apply to Debuff 's Damage over Time",
+    "Rune radius is 1.5 metres",
+    "Rune duration is 10 seconds",
+    "Deals (6.5 - 221.4) Cold damage per second"
+  ],
+  "quality_bonus": [
+    "(0 - 10) % chance to not destroy Consumed Corpse"
+  ],
+  "description": "Spend Ward and target an area, transforming Corpses into bitter cores that seek out enemies and Chill enemies near them. The cores explode at the end of their duration, creating runes which deal additional Cold damage over time."
+}

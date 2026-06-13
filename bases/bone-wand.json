@@ -1,0 +1,19 @@
+{
+  "id": "bone-wand",
+  "name": "Bone Wand",
+  "item_class": "Wands",
+  "subtype": "",
+  "required_level": 2,
+  "requirements": {
+    "int": 7
+  },
+  "implicit": [
+    "Grants Skill: Bone Blast"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Wands"
+  ],
+  "source": "https://poe2db.tw/us/Bone_Wand",
+  "patch": "0.5.2"
+}

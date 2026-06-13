@@ -1,0 +1,17 @@
+{
+  "id": "rough-greaves",
+  "name": "Rough Greaves",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Armour": "22"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Rough_Greaves",
+  "patch": "0.5.2"
+}

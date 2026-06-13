@@ -1,0 +1,28 @@
+{
+  "id": "skeletal-storm-mage",
+  "name": "Skeletal Storm Mage",
+  "tags": [
+    "Minion",
+    "Persistent",
+    "Lightning"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Skeletal_Storm_Mage",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "11",
+    "Reservation": "(120 - 39) Spirit"
+  },
+  "stats": [
+    "Deals 10 to 59 Lightning Damage",
+    "Bolt explosion radius is 2 metres",
+    "Shocked Ground radius is 2 metres",
+    "Shocked Ground duration is 6 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % increased Minion Cast Speed"
+  ],
+  "description": "Activate to summon Reviving Skeletal Storm Mages that can call down a lightning strike on dead Skeletons on Command ."
+}

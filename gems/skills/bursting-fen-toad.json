@@ -1,0 +1,31 @@
+{
+  "id": "bursting-fen-toad",
+  "name": "Bursting Fen Toad",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Physical",
+    "Chaos"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Bursting_Fen_Toad",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "critical_chance": 5.0,
+  "base_stats": {},
+  "stats": [
+    "25 % chance to Trigger this Skill on Kill",
+    "Toad Explosion radius is 2.5 metres",
+    "100 % chance to Poison on Hit",
+    "(6 - 171) to (9 - 256) Base Physical Damage"
+  ],
+  "quality_bonus": [],
+  "description": "This skill creates a toad that jumps around briefly, then explodes the toad, dealing Attack damage in an area and inflicting Poison . Damage you deal with skill is not based on your Weapon"
+}

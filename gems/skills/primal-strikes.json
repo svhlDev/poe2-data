@@ -1,0 +1,46 @@
+{
+  "id": "primal-strikes",
+  "name": "Primal Strikes",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Lightning",
+    "Payoff"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Primal_Strikes",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 38.0,
+    "text": "(5 - 38) Mana"
+  },
+  "base_stats": {
+    "Tier": "9",
+    "Attack Speed": "80% of base"
+  },
+  "stats": [
+    "Converts 40 % of Physical damage to Lightning damage",
+    "+0.5 metres to Melee Strike Range",
+    "Converts 40 % of Physical damage to Lightning damage",
+    "+1.5 metres to Melee Strike Range",
+    "Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by 50 %",
+    "35 % less Attack Speed",
+    "Converts 60 % of Physical damage to Lightning damage",
+    "+0.5 metres to Melee Strike Range",
+    "Consume Shock on Hit",
+    "+(1 - 1.5) metres to Melee Strike Range",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Charge length is 8.6 metres",
+    "Charge width is 1.8 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Critical Hit Chance"
+  ],
+  "description": "Perform a Lightning -charged stab that can be chained into a combination of up to three attacks. The first two attacks conjure a charging Wildwood spirit if they Hit a Shocked enemy and refresh Shock duration. The third attack is a large swipe that inflicts Elemental Exposure , and can Consume Shock to conjure a stampede of spirits."
+}

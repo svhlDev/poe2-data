@@ -1,0 +1,44 @@
+{
+  "id": "siege-ballista",
+  "name": "Siege Ballista",
+  "tags": [
+    "Attack",
+    "Totem",
+    "AoE",
+    "Projectile",
+    "Sustained",
+    "Fire",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Siege_Ballista",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 18.0,
+    "amount_max": 121.0,
+    "text": "(18 - 121) Mana"
+  },
+  "base_stats": {
+    "Tier": "9"
+  },
+  "stats": [
+    "Totem duration is 8 seconds",
+    "Limit 1 Totems",
+    "Totem gains +(0 - 75) % to all Elemental Resistances",
+    "Totem gains + (0 - 35) % to Chaos Resistance",
+    "Converts 60 % of Physical damage to Fire damage",
+    "Fires 3 Projectiles",
+    "Bolt explosion radius is 0.5 metres",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Fires 3 Projectiles",
+    "Bolt explosion radius is 1.4 metres"
+  ],
+  "quality_bonus": [
+    "Limit (0 - 1) Totems"
+  ],
+  "description": "Deploy a Ballista Totem that fires bolts skyward, to explode a short time after landing."
+}

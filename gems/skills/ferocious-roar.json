@@ -1,0 +1,40 @@
+{
+  "id": "ferocious-roar",
+  "name": "Ferocious Roar",
+  "tags": [
+    "Warcry",
+    "Shapeshift",
+    "Bear",
+    "AoE",
+    "Nova",
+    "Meta"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ferocious_Roar",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 19.0,
+    "amount_max": 85.0,
+    "text": "(19 - 85) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "Empowers one Attack per 8 enemy Power in range, counting up to 64 Power",
+    "Warcry radius is 7 metres",
+    "Gain 2 Rage per enemy Power in range",
+    "Empowered Attacks Break (5 - 6147) Armour on Hit",
+    "Triggers Socketed Warcry instead of Ferocious Roar's effects",
+    "Socketed Skills have 50 % increased Area of Effect",
+    "Socketed Skills deal (30 - 58) % increased damage",
+    "Attacks Empowered by Socketed Skills deal (30 - 58) % increased damage"
+  ],
+  "quality_bonus": [
+    "Socketed Skills have (0 - 40) % increased Cooldown Recovery Rate"
+  ],
+  "description": "Shapeshift into a Bear and roar in defiance, immediately gaining Rage if there are enemies nearby and Empowering subsequent Attacks to Break Armour . Alternatively, socketing a human-form Warcry into this Skill triggers that Warcry instead, and augments its damage and area. This Skill's cooldown can be bypassed by expending an Endurance Charge ."
+}

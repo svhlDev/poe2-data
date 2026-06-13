@@ -1,0 +1,40 @@
+{
+  "id": "stampede",
+  "name": "Stampede",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Duration",
+    "Travel"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Stampede",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 65.0,
+    "text": "(9 - 65) Mana"
+  },
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Run speed is affected by movement speed modifiers instead of Attack speed modifiers",
+    "Jagged Ground duration is 6 seconds",
+    "Impact and Jagged Ground radius are 1.2 metres",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Impact radius is 3.2 metres",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Explodes Jagged Ground within 3.2 metre radius of Slam and each patch of Jagged Ground exploded"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Area of Effect"
+  ],
+  "description": "Charges forward, cracking the earth and leaving a patch of Jagged Ground with every footstep. At the end of your charge, a massive leaping Slam damages enemies and causes all nearby patches of Jagged Ground to explode, damaging enemies standing on them. Once you begin your charge, the use speed of this Skill is affected by movement speed instead of Attack speed."
+}

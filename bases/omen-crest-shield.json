@@ -1,0 +1,25 @@
+{
+  "id": "omen-crest-shield",
+  "name": "Omen Crest Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 36,
+  "requirements": {
+    "str": 30,
+    "int": 30
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "25%",
+    "Armour": "66",
+    "Energy Shield": "20",
+    "Base Movement Speed": "-0.015"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Omen_Crest_Shield",
+  "patch": "0.5.2"
+}

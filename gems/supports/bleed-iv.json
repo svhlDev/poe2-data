@@ -1,0 +1,19 @@
+{
+  "id": "bleed-iv",
+  "name": "Bleed IV",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Bleed_IV",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 30 % more Melee Physical Damage against Bleeding enemies",
+    "Hits from Supported Skills inflict Incision",
+    "Supported Attacks cannot cause Bleeding"
+  ],
+  "description": "Supports any skill that Hits enemies, causing it to deal more Melee Physical Damage to Bleeding Enemies, but be unable to inflict Bleeding itself. Supported Skills also inflict Incision on Hit ."
+}

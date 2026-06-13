@@ -1,0 +1,19 @@
+{
+  "id": "siphoning-wand",
+  "name": "Siphoning Wand",
+  "item_class": "Wands",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "int": 23
+  },
+  "implicit": [
+    "Grants Skill: Power Siphon"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Wands"
+  ],
+  "source": "https://poe2db.tw/us/Siphoning_Wand",
+  "patch": "0.5.2"
+}

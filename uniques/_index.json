@@ -1,0 +1,3586 @@
+[
+  {
+    "id": "ab-aeterno",
+    "name": "Ab Aeterno",
+    "slug": "ab-aeterno",
+    "base": "grand-cuisses",
+    "item_class": "Boots",
+    "path": "uniques/ab-aeterno.json"
+  },
+  {
+    "id": "adonias-ego",
+    "name": "Adonia's Ego",
+    "slug": "adonias-ego",
+    "base": "siphoning-wand",
+    "item_class": "Ezomyte Wands",
+    "path": "uniques/adonias-ego.json"
+  },
+  {
+    "id": "aerisvanes-wings",
+    "name": "Aerisvane's Wings",
+    "slug": "aerisvanes-wings",
+    "base": "burnished-gauntlets",
+    "item_class": "Gloves",
+    "path": "uniques/aerisvanes-wings.json"
+  },
+  {
+    "id": "against-the-darkness",
+    "name": "Against the Darkness",
+    "slug": "against-the-darkness",
+    "base": "time-lost-diamond",
+    "item_class": "Jewels",
+    "path": "uniques/against-the-darkness.json"
+  },
+  {
+    "id": "alkem-eira",
+    "name": "Alkem Eira",
+    "slug": "alkem-eira",
+    "base": "blazon-crest-shield",
+    "item_class": "Ezomyte Shields",
+    "path": "uniques/alkem-eira.json"
+  },
+  {
+    "id": "alphas-howl",
+    "name": "Alpha's Howl",
+    "slug": "alphas-howl",
+    "base": "armoured-cap",
+    "item_class": "Helmets",
+    "path": "uniques/alphas-howl.json"
+  },
+  {
+    "id": "amor-mandragora",
+    "name": "Amor Mandragora",
+    "slug": "amor-mandragora",
+    "base": "changeling-talisman",
+    "item_class": "Ezomyte Talismans",
+    "path": "uniques/amor-mandragora.json"
+  },
+  {
+    "id": "andvarius",
+    "name": "Andvarius",
+    "slug": "andvarius",
+    "base": "gold-ring",
+    "item_class": "Rings",
+    "path": "uniques/andvarius.json"
+  },
+  {
+    "id": "apeps-supremacy",
+    "name": "Apep's Supremacy",
+    "slug": "apeps-supremacy",
+    "base": "voodoo-focus",
+    "item_class": "Vaal Foci",
+    "path": "uniques/apeps-supremacy.json"
+  },
+  {
+    "id": "apron-of-emiran",
+    "name": "Apron of Emiran",
+    "slug": "apron-of-emiran",
+    "base": "hermit-garb",
+    "item_class": "Body Armours",
+    "path": "uniques/apron-of-emiran.json"
+  },
+  {
+    "id": "arakaalis-gift",
+    "name": "Arakaali's Gift",
+    "slug": "arakaalis-gift",
+    "base": "antidote-charm",
+    "item_class": "Vaal Charms",
+    "path": "uniques/arakaalis-gift.json"
+  },
+  {
+    "id": "arvils-wheel",
+    "name": "Arvil's Wheel",
+    "slug": "arvils-wheel",
+    "base": "hardwood-targe",
+    "item_class": "Shields",
+    "path": "uniques/arvils-wheel.json"
+  },
+  {
+    "id": "ashrend",
+    "name": "Ashrend",
+    "slug": "ashrend",
+    "base": "pathfinder-coat",
+    "item_class": "Ezomyte Body Armours",
+    "path": "uniques/ashrend.json"
+  },
+  {
+    "id": "asphyxias-wrath",
+    "name": "Asphyxia's Wrath",
+    "slug": "asphyxias-wrath",
+    "base": "broadhead-quiver",
+    "item_class": "Quivers",
+    "path": "uniques/asphyxias-wrath.json"
+  },
+  {
+    "id": "assailum",
+    "name": "Assailum",
+    "slug": "assailum",
+    "base": "closed-helm",
+    "item_class": "Helmets",
+    "path": "uniques/assailum.json"
+  },
+  {
+    "id": "astramentis",
+    "name": "Astramentis",
+    "slug": "astramentis",
+    "base": "stellar-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/astramentis.json"
+  },
+  {
+    "id": "atsaks-sight",
+    "name": "Atsak's Sight",
+    "slug": "atsaks-sight",
+    "base": "veiled-mask",
+    "item_class": "Helmets",
+    "path": "uniques/atsaks-sight.json"
+  },
+  {
+    "id": "atziris-acuity",
+    "name": "Atziri's Acuity",
+    "slug": "atziris-acuity",
+    "base": "moulded-mitts",
+    "item_class": "Vaal Gloves",
+    "path": "uniques/atziris-acuity.json"
+  },
+  {
+    "id": "atziris-contempt",
+    "name": "Atziri's Contempt",
+    "slug": "atziris-contempt",
+    "base": "pronged-spear",
+    "item_class": "Vaal Spears",
+    "path": "uniques/atziris-contempt.json"
+  },
+  {
+    "id": "atziris-disdain",
+    "name": "Atziri's Disdain",
+    "slug": "atziris-disdain",
+    "base": "gold-circlet",
+    "item_class": "Vaal Helmets",
+    "path": "uniques/atziris-disdain.json"
+  },
+  {
+    "id": "atziris-rule",
+    "name": "Atziri's Rule",
+    "slug": "atziris-rule",
+    "base": "reflecting-staff",
+    "item_class": "Vaal Staves",
+    "path": "uniques/atziris-rule.json"
+  },
+  {
+    "id": "atziris-splendour",
+    "name": "Atziri's Splendour",
+    "slug": "atziris-splendour",
+    "base": "sacrificial-regalia",
+    "item_class": "Vaal Body Armours",
+    "path": "uniques/atziris-splendour.json"
+  },
+  {
+    "id": "atziris-step",
+    "name": "Atziri's Step",
+    "slug": "atziris-step",
+    "base": "cinched-boots",
+    "item_class": "Vaal Boots",
+    "path": "uniques/atziris-step.json"
+  },
+  {
+    "id": "aurseize",
+    "name": "Aurseize",
+    "slug": "aurseize",
+    "base": "layered-gauntlets",
+    "item_class": "Gloves",
+    "path": "uniques/aurseize.json"
+  },
+  {
+    "id": "beacon-of-azis",
+    "name": "Beacon of Azis",
+    "slug": "beacon-of-azis",
+    "base": "solar-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/beacon-of-azis.json"
+  },
+  {
+    "id": "beetlebite",
+    "name": "Beetlebite",
+    "slug": "beetlebite",
+    "base": "velour-shoes",
+    "item_class": "Boots",
+    "path": "uniques/beetlebite.json"
+  },
+  {
+    "id": "beiras-anguish",
+    "name": "Beira's Anguish",
+    "slug": "beiras-anguish",
+    "base": "dousing-charm",
+    "item_class": "Ezomyte Charms",
+    "path": "uniques/beiras-anguish.json"
+  },
+  {
+    "id": "belly-of-the-beast",
+    "name": "Belly of the Beast",
+    "slug": "belly-of-the-beast",
+    "base": "explorer-armour",
+    "item_class": "Body Armours",
+    "path": "uniques/belly-of-the-beast.json"
+  },
+  {
+    "id": "bereks-grip",
+    "name": "Berek's Grip",
+    "slug": "bereks-grip",
+    "base": "two-stone-ring",
+    "item_class": "Rings",
+    "path": "uniques/bereks-grip.json"
+  },
+  {
+    "id": "bereks-pass",
+    "name": "Berek's Pass",
+    "slug": "bereks-pass",
+    "base": "two-stone-ring",
+    "item_class": "Rings",
+    "path": "uniques/bereks-pass.json"
+  },
+  {
+    "id": "bereks-respite",
+    "name": "Berek's Respite",
+    "slug": "bereks-respite",
+    "base": "two-stone-ring",
+    "item_class": "Rings",
+    "path": "uniques/bereks-respite.json"
+  },
+  {
+    "id": "beyond-reach",
+    "name": "Beyond Reach",
+    "slug": "beyond-reach",
+    "base": "visceral-quiver",
+    "item_class": "Quivers",
+    "path": "uniques/beyond-reach.json"
+  },
+  {
+    "id": "bijouborne",
+    "name": "Bijouborne",
+    "slug": "bijouborne",
+    "base": "double-belt",
+    "item_class": "Belts",
+    "path": "uniques/bijouborne.json"
+  },
+  {
+    "id": "birth-of-fury",
+    "name": "Birth of Fury",
+    "slug": "birth-of-fury",
+    "base": "stone-greaves",
+    "item_class": "Boots",
+    "path": "uniques/birth-of-fury.json"
+  },
+  {
+    "id": "birthright-buckle",
+    "name": "Birthright Buckle",
+    "slug": "birthright-buckle",
+    "base": "wide-belt",
+    "item_class": "Belts",
+    "path": "uniques/birthright-buckle.json"
+  },
+  {
+    "id": "bitterbloom",
+    "name": "Bitterbloom",
+    "slug": "bitterbloom",
+    "base": "feathered-robe",
+    "item_class": "Body Armours",
+    "path": "uniques/bitterbloom.json"
+  },
+  {
+    "id": "black-sun-crest",
+    "name": "Black Sun Crest",
+    "slug": "black-sun-crest",
+    "base": "wrapped-greathelm",
+    "item_class": "Helmets",
+    "path": "uniques/black-sun-crest.json"
+  },
+  {
+    "id": "blackbraid",
+    "name": "Blackbraid",
+    "slug": "blackbraid",
+    "base": "fur-plate",
+    "item_class": "Ezomyte Body Armours",
+    "path": "uniques/blackbraid.json"
+  },
+  {
+    "id": "blackflame",
+    "name": "Blackflame",
+    "slug": "blackflame",
+    "base": "amethyst-ring",
+    "item_class": "Rings",
+    "path": "uniques/blackflame.json"
+  },
+  {
+    "id": "blackgleam",
+    "name": "Blackgleam",
+    "slug": "blackgleam",
+    "base": "fire-quiver",
+    "item_class": "Quivers",
+    "path": "uniques/blackgleam.json"
+  },
+  {
+    "id": "blackheart",
+    "name": "Blackheart",
+    "slug": "blackheart",
+    "base": "iron-ring",
+    "item_class": "Rings",
+    "path": "uniques/blackheart.json"
+  },
+  {
+    "id": "blessed-bonds",
+    "name": "Blessed Bonds",
+    "slug": "blessed-bonds",
+    "base": "linen-wraps",
+    "item_class": "Gloves",
+    "path": "uniques/blessed-bonds.json"
+  },
+  {
+    "id": "blistering-bond",
+    "name": "Blistering Bond",
+    "slug": "blistering-bond",
+    "base": "ruby-ring",
+    "item_class": "Rings",
+    "path": "uniques/blistering-bond.json"
+  },
+  {
+    "id": "blood-of-the-warrior",
+    "name": "Blood of the Warrior",
+    "slug": "blood-of-the-warrior",
+    "base": "gargantuan-life-flask",
+    "item_class": "Life Flasks",
+    "path": "uniques/blood-of-the-warrior.json"
+  },
+  {
+    "id": "blood-price",
+    "name": "Blood Price",
+    "slug": "blood-price",
+    "base": "fierce-greathelm",
+    "item_class": "Helmets",
+    "path": "uniques/blood-price.json"
+  },
+  {
+    "id": "bloodbarrier",
+    "name": "Bloodbarrier",
+    "slug": "bloodbarrier",
+    "base": "iron-buckler",
+    "item_class": "Bucklers",
+    "path": "uniques/bloodbarrier.json"
+  },
+  {
+    "id": "blueflame-bracers",
+    "name": "Blueflame Bracers",
+    "slug": "blueflame-bracers",
+    "base": "goldcast-cuffs",
+    "item_class": "Gloves",
+    "path": "uniques/blueflame-bracers.json"
+  },
+  {
+    "id": "bones-of-ullr",
+    "name": "Bones of Ullr",
+    "slug": "bones-of-ullr",
+    "base": "lattice-sandals",
+    "item_class": "Boots",
+    "path": "uniques/bones-of-ullr.json"
+  },
+  {
+    "id": "brain-rattler",
+    "name": "Brain Rattler",
+    "slug": "brain-rattler",
+    "base": "studded-greatclub",
+    "item_class": "Ezomyte Two Hand Maces",
+    "path": "uniques/brain-rattler.json"
+  },
+  {
+    "id": "bramblejack",
+    "name": "Bramblejack",
+    "slug": "bramblejack",
+    "base": "rusted-cuirass",
+    "item_class": "Ezomyte Body Armours",
+    "path": "uniques/bramblejack.json"
+  },
+  {
+    "id": "breath-of-the-mountains",
+    "name": "Breath of the Mountains",
+    "slug": "breath-of-the-mountains",
+    "base": "sapphire-charm",
+    "item_class": "Charms",
+    "path": "uniques/breath-of-the-mountains.json"
+  },
+  {
+    "id": "briarpatch",
+    "name": "Briarpatch",
+    "slug": "briarpatch",
+    "base": "laced-boots",
+    "item_class": "Ezomyte Boots",
+    "path": "uniques/briarpatch.json"
+  },
+  {
+    "id": "briskwrap",
+    "name": "Briskwrap",
+    "slug": "briskwrap",
+    "base": "rhoahide-coat",
+    "item_class": "Ezomyte Body Armours",
+    "path": "uniques/briskwrap.json"
+  },
+  {
+    "id": "bristleboar",
+    "name": "Bristleboar",
+    "slug": "bristleboar",
+    "base": "leather-vest",
+    "item_class": "Ezomyte Body Armours",
+    "path": "uniques/bristleboar.json"
+  },
+  {
+    "id": "bronzebeard",
+    "name": "Bronzebeard",
+    "slug": "bronzebeard",
+    "base": "horned-crown",
+    "item_class": "Helmets",
+    "path": "uniques/bronzebeard.json"
+  },
+  {
+    "id": "brutus-lead-sprinkler",
+    "name": "Brutus' Lead Sprinkler",
+    "slug": "brutus-lead-sprinkler",
+    "base": "morning-star",
+    "item_class": "One Hand Maces",
+    "path": "uniques/brutus-lead-sprinkler.json"
+  },
+  {
+    "id": "brynhands-mark",
+    "name": "Brynhand's Mark",
+    "slug": "brynhands-mark",
+    "base": "wooden-club",
+    "item_class": "Ezomyte One Hand Maces",
+    "path": "uniques/brynhands-mark.json"
+  },
+  {
+    "id": "bursting-decay",
+    "name": "Bursting Decay",
+    "slug": "bursting-decay",
+    "base": "unset-ring",
+    "item_class": "Rings",
+    "path": "uniques/bursting-decay.json"
+  },
+  {
+    "id": "bushwhack",
+    "name": "Bushwhack",
+    "slug": "bushwhack",
+    "base": "lizardscale-boots",
+    "item_class": "Ezomyte Boots",
+    "path": "uniques/bushwhack.json"
+  },
+  {
+    "id": "byrnabas",
+    "name": "Byrnabas",
+    "slug": "byrnabas",
+    "base": "wide-belt",
+    "item_class": "Belts",
+    "path": "uniques/byrnabas.json"
+  },
+  {
+    "id": "cadiros-gambit",
+    "name": "Cadiro's Gambit",
+    "slug": "cadiros-gambit",
+    "base": "primed-quiver",
+    "item_class": "Quivers",
+    "path": "uniques/cadiros-gambit.json"
+  },
+  {
+    "id": "calgyras-arc",
+    "name": "Calgyra's Arc",
+    "slug": "calgyras-arc",
+    "base": "ornate-buckler",
+    "item_class": "Bucklers",
+    "path": "uniques/calgyras-arc.json"
+  },
+  {
+    "id": "call-of-the-brotherhood",
+    "name": "Call of the Brotherhood",
+    "slug": "call-of-the-brotherhood",
+    "base": "topaz-ring",
+    "item_class": "Rings",
+    "path": "uniques/call-of-the-brotherhood.json"
+  },
+  {
+    "id": "candlemaker",
+    "name": "Candlemaker",
+    "slug": "candlemaker",
+    "base": "sombre-gloves",
+    "item_class": "Ezomyte Gloves",
+    "path": "uniques/candlemaker.json"
+  },
+  {
+    "id": "carnage-heart",
+    "name": "Carnage Heart",
+    "slug": "carnage-heart",
+    "base": "amber-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/carnage-heart.json"
+  },
+  {
+    "id": "carrion-call",
+    "name": "Carrion Call",
+    "slug": "carrion-call",
+    "base": "engraved-focus",
+    "item_class": "Foci",
+    "path": "uniques/carrion-call.json"
+  },
+  {
+    "id": "cat-o-nine-tails",
+    "name": "Cat O' Nine Tails",
+    "slug": "cat-o-nine-tails",
+    "base": "utility-belt",
+    "item_class": "Belts",
+    "path": "uniques/cat-o-nine-tails.json"
+  },
+  {
+    "id": "chainsting",
+    "name": "Chainsting",
+    "slug": "chainsting",
+    "base": "hunting-spear",
+    "item_class": "Spears",
+    "path": "uniques/chainsting.json"
+  },
+  {
+    "id": "chernobogs-pillar",
+    "name": "Chernobog's Pillar",
+    "slug": "chernobogs-pillar",
+    "base": "blacksteel-tower-shield",
+    "item_class": "Ezomyte Shields",
+    "path": "uniques/chernobogs-pillar.json"
+  },
+  {
+    "id": "chober-chaber",
+    "name": "Chober Chaber",
+    "slug": "chober-chaber",
+    "base": "leaden-greathammer",
+    "item_class": "Two Hand Maces",
+    "path": "uniques/chober-chaber.json"
+  },
+  {
+    "id": "choir-of-the-storm",
+    "name": "Choir of the Storm",
+    "slug": "choir-of-the-storm",
+    "base": "jade-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/choir-of-the-storm.json"
+  },
+  {
+    "id": "clear-skies",
+    "name": "Clear Skies",
+    "slug": "clear-skies",
+    "base": "delirium-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/clear-skies.json"
+  },
+  {
+    "id": "cloak-of-defiance",
+    "name": "Cloak of Defiance",
+    "slug": "cloak-of-defiance",
+    "base": "havoc-raiment",
+    "item_class": "Body Armours",
+    "path": "uniques/cloak-of-defiance.json"
+  },
+  {
+    "id": "cloak-of-flame",
+    "name": "Cloak of Flame",
+    "slug": "cloak-of-flame",
+    "base": "silk-robe",
+    "item_class": "Body Armours",
+    "path": "uniques/cloak-of-flame.json"
+  },
+  {
+    "id": "coat-of-red",
+    "name": "Coat of Red",
+    "slug": "coat-of-red",
+    "base": "chain-mail",
+    "item_class": "Body Armours",
+    "path": "uniques/coat-of-red.json"
+  },
+  {
+    "id": "collapsing-horizon",
+    "name": "Collapsing Horizon",
+    "slug": "collapsing-horizon",
+    "base": "wyrm-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "uniques/collapsing-horizon.json"
+  },
+  {
+    "id": "constricting-command",
+    "name": "Constricting Command",
+    "slug": "constricting-command",
+    "base": "viper-cap",
+    "item_class": "Vaal Helmets",
+    "path": "uniques/constricting-command.json"
+  },
+  {
+    "id": "controlled-metamorphosis",
+    "name": "Controlled Metamorphosis",
+    "slug": "controlled-metamorphosis",
+    "base": "diamond",
+    "item_class": "Jewels",
+    "path": "uniques/controlled-metamorphosis.json"
+  },
+  {
+    "id": "cornathaum",
+    "name": "Cornathaum",
+    "slug": "cornathaum",
+    "base": "heavy-crown",
+    "item_class": "Helmets",
+    "path": "uniques/cornathaum.json"
+  },
+  {
+    "id": "corona-of-the-red-sun",
+    "name": "Corona of the Red Sun",
+    "slug": "corona-of-the-red-sun",
+    "base": "warrior-greathelm",
+    "item_class": "Vaal Helmets",
+    "path": "uniques/corona-of-the-red-sun.json"
+  },
+  {
+    "id": "corpsewade",
+    "name": "Corpsewade",
+    "slug": "corpsewade",
+    "base": "iron-greaves",
+    "item_class": "Boots",
+    "path": "uniques/corpsewade.json"
+  },
+  {
+    "id": "cospris-will",
+    "name": "Cospri's Will",
+    "slug": "cospris-will",
+    "base": "assassin-garb",
+    "item_class": "Body Armours",
+    "path": "uniques/cospris-will.json"
+  },
+  {
+    "id": "couture-of-crimson",
+    "name": "Couture of Crimson",
+    "slug": "couture-of-crimson",
+    "base": "gilded-vestments",
+    "item_class": "Body Armours",
+    "path": "uniques/couture-of-crimson.json"
+  },
+  {
+    "id": "cowards-legacy",
+    "name": "Coward's Legacy",
+    "slug": "cowards-legacy",
+    "base": "mail-belt",
+    "item_class": "Vaal Belts",
+    "path": "uniques/cowards-legacy.json"
+  },
+  {
+    "id": "cracklecreep",
+    "name": "Cracklecreep",
+    "slug": "cracklecreep",
+    "base": "ruby-ring",
+    "item_class": "Rings",
+    "path": "uniques/cracklecreep.json"
+  },
+  {
+    "id": "crest-of-ardura",
+    "name": "Crest of Ardura",
+    "slug": "crest-of-ardura",
+    "base": "jingling-crest-shield",
+    "item_class": "Shields",
+    "path": "uniques/crest-of-ardura.json"
+  },
+  {
+    "id": "crown-of-eyes",
+    "name": "Crown of Eyes",
+    "slug": "crown-of-eyes",
+    "base": "vermeil-circlet",
+    "item_class": "Helmets",
+    "path": "uniques/crown-of-eyes.json"
+  },
+  {
+    "id": "crown-of-the-pale-king",
+    "name": "Crown of the Pale King",
+    "slug": "crown-of-the-pale-king",
+    "base": "cultist-crown",
+    "item_class": "Helmets",
+    "path": "uniques/crown-of-the-pale-king.json"
+  },
+  {
+    "id": "crown-of-the-victor",
+    "name": "Crown of the Victor",
+    "slug": "crown-of-the-victor",
+    "base": "iron-crown",
+    "item_class": "Helmets",
+    "path": "uniques/crown-of-the-victor.json"
+  },
+  {
+    "id": "crown-of-thorns",
+    "name": "Crown of Thorns",
+    "slug": "crown-of-thorns",
+    "base": "twig-circlet",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/crown-of-thorns.json"
+  },
+  {
+    "id": "cruel-hegemony",
+    "name": "Cruel Hegemony",
+    "slug": "cruel-hegemony",
+    "base": "overseer-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/cruel-hegemony.json"
+  },
+  {
+    "id": "cursecarver",
+    "name": "Cursecarver",
+    "slug": "cursecarver",
+    "base": "acrid-wand",
+    "item_class": "Ezomyte Wands",
+    "path": "uniques/cursecarver.json"
+  },
+  {
+    "id": "daevatas-wind",
+    "name": "Daevata's Wind",
+    "slug": "daevatas-wind",
+    "base": "war-spear",
+    "item_class": "Spears",
+    "path": "uniques/daevatas-wind.json"
+  },
+  {
+    "id": "darkness-enthroned",
+    "name": "Darkness Enthroned",
+    "slug": "darkness-enthroned",
+    "base": "fine-belt",
+    "item_class": "Belts",
+    "path": "uniques/darkness-enthroned.json"
+  },
+  {
+    "id": "darkray-vectors",
+    "name": "Darkray Vectors",
+    "slug": "darkray-vectors",
+    "base": "braced-sabatons",
+    "item_class": "Boots",
+    "path": "uniques/darkray-vectors.json"
+  },
+  {
+    "id": "death-articulated",
+    "name": "Death Articulated",
+    "slug": "death-articulated",
+    "base": "ornate-gauntlets",
+    "item_class": "Gloves",
+    "path": "uniques/death-articulated.json"
+  },
+  {
+    "id": "death-rush",
+    "name": "Death Rush",
+    "slug": "death-rush",
+    "base": "emerald-ring",
+    "item_class": "Rings",
+    "path": "uniques/death-rush.json"
+  },
+  {
+    "id": "deathblow",
+    "name": "Deathblow",
+    "slug": "deathblow",
+    "base": "doubled-gauntlets",
+    "item_class": "Ezomyte Gloves",
+    "path": "uniques/deathblow.json"
+  },
+  {
+    "id": "deathrattle",
+    "name": "Deathrattle",
+    "slug": "deathrattle",
+    "base": "twig-focus",
+    "item_class": "Foci",
+    "path": "uniques/deathrattle.json"
+  },
+  {
+    "id": "deaths-harp",
+    "name": "Death's Harp",
+    "slug": "deaths-harp",
+    "base": "dualstring-bow",
+    "item_class": "Bows",
+    "path": "uniques/deaths-harp.json"
+  },
+  {
+    "id": "decree-of-acuity",
+    "name": "Decree of Acuity",
+    "slug": "decree-of-acuity",
+    "base": "ancient-visor",
+    "item_class": "Helmets",
+    "path": "uniques/decree-of-acuity.json"
+  },
+  {
+    "id": "decree-of-flight",
+    "name": "Decree of Flight",
+    "slug": "decree-of-flight",
+    "base": "ancient-leggings",
+    "item_class": "Boots",
+    "path": "uniques/decree-of-flight.json"
+  },
+  {
+    "id": "decree-of-loyalty",
+    "name": "Decree of Loyalty",
+    "slug": "decree-of-loyalty",
+    "base": "ancient-mail",
+    "item_class": "Body Armours",
+    "path": "uniques/decree-of-loyalty.json"
+  },
+  {
+    "id": "defiance-of-destiny",
+    "name": "Defiance of Destiny",
+    "slug": "defiance-of-destiny",
+    "base": "jade-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/defiance-of-destiny.json"
+  },
+  {
+    "id": "deidbell",
+    "name": "Deidbell",
+    "slug": "deidbell",
+    "base": "elite-greathelm",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/deidbell.json"
+  },
+  {
+    "id": "demigods-virtue",
+    "name": "Demigod's Virtue",
+    "slug": "demigods-virtue",
+    "base": "golden-visage",
+    "item_class": "Helmets",
+    "path": "uniques/demigods-virtue.json"
+  },
+  {
+    "id": "demon-stitcher",
+    "name": "Demon Stitcher",
+    "slug": "demon-stitcher",
+    "base": "intricate-gloves",
+    "item_class": "Vaal Gloves",
+    "path": "uniques/demon-stitcher.json"
+  },
+  {
+    "id": "dionadair",
+    "name": "Dionadair",
+    "slug": "dionadair",
+    "base": "splintered-tower-shield",
+    "item_class": "Ezomyte Shields",
+    "path": "uniques/dionadair.json"
+  },
+  {
+    "id": "doedres-damning",
+    "name": "Doedre's Damning",
+    "slug": "doedres-damning",
+    "base": "lazuli-ring",
+    "item_class": "Rings",
+    "path": "uniques/doedres-damning.json"
+  },
+  {
+    "id": "doedres-tenure",
+    "name": "Doedre's Tenure",
+    "slug": "doedres-tenure",
+    "base": "stitched-gloves",
+    "item_class": "Gloves",
+    "path": "uniques/doedres-tenure.json"
+  },
+  {
+    "id": "doomfletch",
+    "name": "Doomfletch",
+    "slug": "doomfletch",
+    "base": "composite-bow",
+    "item_class": "Bows",
+    "path": "uniques/doomfletch.json"
+  },
+  {
+    "id": "doomgate",
+    "name": "Doomgate",
+    "slug": "doomgate",
+    "base": "braced-tower-shield",
+    "item_class": "Shields",
+    "path": "uniques/doomgate.json"
+  },
+  {
+    "id": "doryanis-prototype",
+    "name": "Doryani's Prototype",
+    "slug": "doryanis-prototype",
+    "base": "scale-mail",
+    "item_class": "Vaal Body Armours",
+    "path": "uniques/doryanis-prototype.json"
+  },
+  {
+    "id": "double-vision",
+    "name": "Double Vision",
+    "slug": "double-vision",
+    "base": "dyad-crossbow",
+    "item_class": "Crossbows",
+    "path": "uniques/double-vision.json"
+  },
+  {
+    "id": "dreadfist",
+    "name": "Dreadfist",
+    "slug": "dreadfist",
+    "base": "bolstered-mitts",
+    "item_class": "Gloves",
+    "path": "uniques/dreadfist.json"
+  },
+  {
+    "id": "dream-fragments",
+    "name": "Dream Fragments",
+    "slug": "dream-fragments",
+    "base": "sapphire-ring",
+    "item_class": "Vaal Rings",
+    "path": "uniques/dream-fragments.json"
+  },
+  {
+    "id": "drillneck",
+    "name": "Drillneck",
+    "slug": "drillneck",
+    "base": "penetrating-quiver",
+    "item_class": "Vaal Quivers",
+    "path": "uniques/drillneck.json"
+  },
+  {
+    "id": "duality",
+    "name": "Duality",
+    "slug": "duality",
+    "base": "warding-quarterstaff",
+    "item_class": "Kalguuran Quarterstaves",
+    "path": "uniques/duality.json"
+  },
+  {
+    "id": "dunkelhalt",
+    "name": "Dunkelhalt",
+    "slug": "dunkelhalt",
+    "base": "leather-buckler",
+    "item_class": "Ezomyte Bucklers",
+    "path": "uniques/dunkelhalt.json"
+  },
+  {
+    "id": "dusk-vigil",
+    "name": "Dusk Vigil",
+    "slug": "dusk-vigil",
+    "base": "ashen-staff",
+    "item_class": "Ezomyte Staves",
+    "path": "uniques/dusk-vigil.json"
+  },
+  {
+    "id": "dustbloom",
+    "name": "Dustbloom",
+    "slug": "dustbloom",
+    "base": "studded-vest",
+    "item_class": "Body Armours",
+    "path": "uniques/dustbloom.json"
+  },
+  {
+    "id": "earthbound",
+    "name": "Earthbound",
+    "slug": "earthbound",
+    "base": "voltaic-staff",
+    "item_class": "Staves",
+    "path": "uniques/earthbound.json"
+  },
+  {
+    "id": "edyrns-tusks",
+    "name": "Edyrn's Tusks",
+    "slug": "edyrns-tusks",
+    "base": "iron-cuirass",
+    "item_class": "Ezomyte Body Armours",
+    "path": "uniques/edyrns-tusks.json"
+  },
+  {
+    "id": "effigy-of-cruelty",
+    "name": "Effigy of Cruelty",
+    "slug": "effigy-of-cruelty",
+    "base": "antler-focus",
+    "item_class": "Foci",
+    "path": "uniques/effigy-of-cruelty.json"
+  },
+  {
+    "id": "elevore",
+    "name": "Elevore",
+    "slug": "elevore",
+    "base": "hunter-hood",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/elevore.json"
+  },
+  {
+    "id": "empires-grasp",
+    "name": "Empire's Grasp",
+    "slug": "empires-grasp",
+    "base": "titan-mitts",
+    "item_class": "Gloves",
+    "path": "uniques/empires-grasp.json"
+  },
+  {
+    "id": "enezuns-charge",
+    "name": "Enezun's Charge",
+    "slug": "enezuns-charge",
+    "base": "volatile-wand",
+    "item_class": "Wands",
+    "path": "uniques/enezuns-charge.json"
+  },
+  {
+    "id": "enfolding-dawn",
+    "name": "Enfolding Dawn",
+    "slug": "enfolding-dawn",
+    "base": "pilgrim-vestments",
+    "item_class": "Body Armours",
+    "path": "uniques/enfolding-dawn.json"
+  },
+  {
+    "id": "erians-cobble",
+    "name": "Erian's Cobble",
+    "slug": "erians-cobble",
+    "base": "guarded-helm",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/erians-cobble.json"
+  },
+  {
+    "id": "eshteras-path",
+    "name": "Eshtera's Path",
+    "slug": "eshteras-path",
+    "base": "ring",
+    "item_class": "Rings",
+    "path": "uniques/eshteras-path.json"
+  },
+  {
+    "id": "essentia-sanguis",
+    "name": "Essentia Sanguis",
+    "slug": "essentia-sanguis",
+    "base": "furtive-wraps",
+    "item_class": "Gloves",
+    "path": "uniques/essentia-sanguis.json"
+  },
+  {
+    "id": "eventide-petals",
+    "name": "Eventide Petals",
+    "slug": "eventide-petals",
+    "base": "veridical-chain",
+    "item_class": "Kalguuran Amulets",
+    "path": "uniques/eventide-petals.json"
+  },
+  {
+    "id": "evergrasping-ring",
+    "name": "Evergrasping Ring",
+    "slug": "evergrasping-ring",
+    "base": "pearl-ring",
+    "item_class": "Rings",
+    "path": "uniques/evergrasping-ring.json"
+  },
+  {
+    "id": "eye-of-chayula",
+    "name": "Eye of Chayula",
+    "slug": "eye-of-chayula",
+    "base": "gold-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/eye-of-chayula.json"
+  },
+  {
+    "id": "eyes-of-the-runefather",
+    "name": "Eyes of the Runefather",
+    "slug": "eyes-of-the-runefather",
+    "base": "venerable-defender",
+    "item_class": "Kalguuran Shields",
+    "path": "uniques/eyes-of-the-runefather.json"
+  },
+  {
+    "id": "ezomyte-peak",
+    "name": "Ezomyte Peak",
+    "slug": "ezomyte-peak",
+    "base": "soldier-greathelm",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/ezomyte-peak.json"
+  },
+  {
+    "id": "facebreaker",
+    "name": "Facebreaker",
+    "slug": "facebreaker",
+    "base": "stocky-mitts",
+    "item_class": "Ezomyte Gloves",
+    "path": "uniques/facebreaker.json"
+  },
+  {
+    "id": "fairgraves-curse",
+    "name": "Fairgraves' Curse",
+    "slug": "fairgraves-curse",
+    "base": "artillery-bow",
+    "item_class": "Bows",
+    "path": "uniques/fairgraves-curse.json"
+  },
+  {
+    "id": "feathered-fortress",
+    "name": "Feathered Fortress",
+    "slug": "feathered-fortress",
+    "base": "crescent-targe",
+    "item_class": "Shields",
+    "path": "uniques/feathered-fortress.json"
+  },
+  {
+    "id": "fireflower",
+    "name": "Fireflower",
+    "slug": "fireflower",
+    "base": "solar-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/fireflower.json"
+  },
+  {
+    "id": "fixation-of-yix",
+    "name": "Fixation of Yix",
+    "slug": "fixation-of-yix",
+    "base": "stellar-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/fixation-of-yix.json"
+  },
+  {
+    "id": "flesh-crucible",
+    "name": "Flesh Crucible",
+    "slug": "flesh-crucible",
+    "base": "diamond",
+    "item_class": "Vaal Jewels",
+    "path": "uniques/flesh-crucible.json"
+  },
+  {
+    "id": "font-of-power",
+    "name": "Font of Power",
+    "slug": "font-of-power",
+    "base": "omen-sceptre",
+    "item_class": "Sceptres",
+    "path": "uniques/font-of-power.json"
+  },
+  {
+    "id": "for-utopia",
+    "name": "For Utopia",
+    "slug": "for-utopia",
+    "base": "stone-charm",
+    "item_class": "Charms",
+    "path": "uniques/for-utopia.json"
+  },
+  {
+    "id": "forgotten-by-time",
+    "name": "Forgotten By Time",
+    "slug": "forgotten-by-time",
+    "base": "expedition-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/forgotten-by-time.json"
+  },
+  {
+    "id": "forgotten-warden",
+    "name": "Forgotten Warden",
+    "slug": "forgotten-warden",
+    "base": "primal-markings",
+    "item_class": "Body Armours",
+    "path": "uniques/forgotten-warden.json"
+  },
+  {
+    "id": "forsaken-bangle",
+    "name": "Forsaken Bangle",
+    "slug": "forsaken-bangle",
+    "base": "amethyst-charm",
+    "item_class": "Charms",
+    "path": "uniques/forsaken-bangle.json"
+  },
+  {
+    "id": "foxshade",
+    "name": "Foxshade",
+    "slug": "foxshade",
+    "base": "quilted-vest",
+    "item_class": "Ezomyte Body Armours",
+    "path": "uniques/foxshade.json"
+  },
+  {
+    "id": "freedom-of-faith",
+    "name": "Freedom of Faith",
+    "slug": "freedom-of-faith",
+    "base": "ritual-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/freedom-of-faith.json"
+  },
+  {
+    "id": "from-nothing",
+    "name": "From Nothing",
+    "slug": "from-nothing",
+    "base": "diamond",
+    "item_class": "Jewels",
+    "path": "uniques/from-nothing.json"
+  },
+  {
+    "id": "frostbreath",
+    "name": "Frostbreath",
+    "slug": "frostbreath",
+    "base": "slim-mace",
+    "item_class": "One Hand Maces",
+    "path": "uniques/frostbreath.json"
+  },
+  {
+    "id": "fury-of-the-king",
+    "name": "Fury of the King",
+    "slug": "fury-of-the-king",
+    "base": "ashbark-talisman",
+    "item_class": "Talismans",
+    "path": "uniques/fury-of-the-king.json"
+  },
+  {
+    "id": "gamblesprint",
+    "name": "Gamblesprint",
+    "slug": "gamblesprint",
+    "base": "embossed-boots",
+    "item_class": "Boots",
+    "path": "uniques/gamblesprint.json"
+  },
+  {
+    "id": "geofris-sanctuary",
+    "name": "Geofri's Sanctuary",
+    "slug": "geofris-sanctuary",
+    "base": "revered-vestments",
+    "item_class": "Body Armours",
+    "path": "uniques/geofris-sanctuary.json"
+  },
+  {
+    "id": "ghostmarch",
+    "name": "Ghostmarch",
+    "slug": "ghostmarch",
+    "base": "threaded-shoes",
+    "item_class": "Boots",
+    "path": "uniques/ghostmarch.json"
+  },
+  {
+    "id": "ghostwrithe",
+    "name": "Ghostwrithe",
+    "slug": "ghostwrithe",
+    "base": "tattered-robe",
+    "item_class": "Body Armours",
+    "path": "uniques/ghostwrithe.json"
+  },
+  {
+    "id": "gifts-from-above",
+    "name": "Gifts from Above",
+    "slug": "gifts-from-above",
+    "base": "prismatic-ring",
+    "item_class": "Rings",
+    "path": "uniques/gifts-from-above.json"
+  },
+  {
+    "id": "glimpse-of-chaos",
+    "name": "Glimpse of Chaos",
+    "slug": "glimpse-of-chaos",
+    "base": "tribal-mask",
+    "item_class": "Vaal Helmets",
+    "path": "uniques/glimpse-of-chaos.json"
+  },
+  {
+    "id": "gloamgown",
+    "name": "Gloamgown",
+    "slug": "gloamgown",
+    "base": "elementalist-robe",
+    "item_class": "Body Armours",
+    "path": "uniques/gloamgown.json"
+  },
+  {
+    "id": "gloomform",
+    "name": "Gloomform",
+    "slug": "gloomform",
+    "base": "waxed-jacket",
+    "item_class": "Body Armours",
+    "path": "uniques/gloomform.json"
+  },
+  {
+    "id": "glowswarm",
+    "name": "Glowswarm",
+    "slug": "glowswarm",
+    "base": "lazuli-ring",
+    "item_class": "Rings",
+    "path": "uniques/glowswarm.json"
+  },
+  {
+    "id": "goldrim",
+    "name": "Goldrim",
+    "slug": "goldrim",
+    "base": "felt-cap",
+    "item_class": "Helmets",
+    "path": "uniques/goldrim.json"
+  },
+  {
+    "id": "goregirdle",
+    "name": "Goregirdle",
+    "slug": "goregirdle",
+    "base": "plate-belt",
+    "item_class": "Ezomyte Belts",
+    "path": "uniques/goregirdle.json"
+  },
+  {
+    "id": "grand-spectrum",
+    "name": "Grand Spectrum",
+    "slug": "grand-spectrum",
+    "base": "ruby",
+    "item_class": "Jewels",
+    "path": "uniques/grand-spectrum.json"
+  },
+  {
+    "id": "gravebind",
+    "name": "Gravebind",
+    "slug": "gravebind",
+    "base": "rope-cuffs",
+    "item_class": "Gloves",
+    "path": "uniques/gravebind.json"
+  },
+  {
+    "id": "greeds-embrace",
+    "name": "Greed's Embrace",
+    "slug": "greeds-embrace",
+    "base": "vaal-cuirass",
+    "item_class": "Vaal Body Armours",
+    "path": "uniques/greeds-embrace.json"
+  },
+  {
+    "id": "greymake",
+    "name": "Greymake",
+    "slug": "greymake",
+    "base": "brimmed-helm",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/greymake.json"
+  },
+  {
+    "id": "grip-of-kulemak",
+    "name": "Grip of Kulemak",
+    "slug": "grip-of-kulemak",
+    "base": "abyssal-signet",
+    "item_class": "Rings",
+    "path": "uniques/grip-of-kulemak.json"
+  },
+  {
+    "id": "grip-of-winter",
+    "name": "Grip of Winter",
+    "slug": "grip-of-winter",
+    "base": "firm-bracers",
+    "item_class": "Gloves",
+    "path": "uniques/grip-of-winter.json"
+  },
+  {
+    "id": "guiding-palm-of-the-eye",
+    "name": "Guiding Palm of the Eye",
+    "slug": "guiding-palm-of-the-eye",
+    "base": "shrine-sceptre",
+    "item_class": "Sceptres",
+    "path": "uniques/guiding-palm-of-the-eye.json"
+  },
+  {
+    "id": "guiding-palm-of-the-heart",
+    "name": "Guiding Palm of the Heart",
+    "slug": "guiding-palm-of-the-heart",
+    "base": "shrine-sceptre",
+    "item_class": "Sceptres",
+    "path": "uniques/guiding-palm-of-the-heart.json"
+  },
+  {
+    "id": "guiding-palm-of-the-mind",
+    "name": "Guiding Palm of the Mind",
+    "slug": "guiding-palm-of-the-mind",
+    "base": "shrine-sceptre",
+    "item_class": "Sceptres",
+    "path": "uniques/guiding-palm-of-the-mind.json"
+  },
+  {
+    "id": "hand-of-wisdom-and-action",
+    "name": "Hand of Wisdom and Action",
+    "slug": "hand-of-wisdom-and-action",
+    "base": "spiral-wraps",
+    "item_class": "Gloves",
+    "path": "uniques/hand-of-wisdom-and-action.json"
+  },
+  {
+    "id": "hateforge",
+    "name": "Hateforge",
+    "slug": "hateforge",
+    "base": "moulded-mitts",
+    "item_class": "Vaal Gloves",
+    "path": "uniques/hateforge.json"
+  },
+  {
+    "id": "headhunter",
+    "name": "Headhunter",
+    "slug": "headhunter",
+    "base": "heavy-belt",
+    "item_class": "Belts",
+    "path": "uniques/headhunter.json"
+  },
+  {
+    "id": "heart-of-the-well",
+    "name": "Heart of the Well",
+    "slug": "heart-of-the-well",
+    "base": "diamond",
+    "item_class": "Jewels",
+    "path": "uniques/heart-of-the-well.json"
+  },
+  {
+    "id": "heartbound-loop",
+    "name": "Heartbound Loop",
+    "slug": "heartbound-loop",
+    "base": "pearl-ring",
+    "item_class": "Rings",
+    "path": "uniques/heartbound-loop.json"
+  },
+  {
+    "id": "heatshiver",
+    "name": "Heatshiver",
+    "slug": "heatshiver",
+    "base": "velvet-cap",
+    "item_class": "Helmets",
+    "path": "uniques/heatshiver.json"
+  },
+  {
+    "id": "heroic-tragedy",
+    "name": "Heroic Tragedy",
+    "slug": "heroic-tragedy",
+    "base": "timeless-jewel",
+    "item_class": "Kalguuran Jewels",
+    "path": "uniques/heroic-tragedy.json"
+  },
+  {
+    "id": "hinekoras-sight",
+    "name": "Hinekora's Sight",
+    "slug": "hinekoras-sight",
+    "base": "stellar-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/hinekoras-sight.json"
+  },
+  {
+    "id": "hoghunt",
+    "name": "Hoghunt",
+    "slug": "hoghunt",
+    "base": "felled-greatclub",
+    "item_class": "Ezomyte Two Hand Maces",
+    "path": "uniques/hoghunt.json"
+  },
+  {
+    "id": "horns-of-bynden",
+    "name": "Horns of Bynden",
+    "slug": "horns-of-bynden",
+    "base": "rusted-greathelm",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/horns-of-bynden.json"
+  },
+  {
+    "id": "horrors-flight",
+    "name": "Horror's Flight",
+    "slug": "horrors-flight",
+    "base": "engraved-bracers",
+    "item_class": "Gloves",
+    "path": "uniques/horrors-flight.json"
+  },
+  {
+    "id": "hrimnors-hymn",
+    "name": "Hrimnor's Hymn",
+    "slug": "hrimnors-hymn",
+    "base": "oak-greathammer",
+    "item_class": "Ezomyte Two Hand Maces",
+    "path": "uniques/hrimnors-hymn.json"
+  },
+  {
+    "id": "hyrris-ire",
+    "name": "Hyrri's Ire",
+    "slug": "hyrris-ire",
+    "base": "armoured-vest",
+    "item_class": "Body Armours",
+    "path": "uniques/hyrris-ire.json"
+  },
+  {
+    "id": "hyssegs-claw",
+    "name": "Hysseg's Claw",
+    "slug": "hyssegs-claw",
+    "base": "familial-talisman",
+    "item_class": "Talismans",
+    "path": "uniques/hyssegs-claw.json"
+  },
+  {
+    "id": "icefang-orbit",
+    "name": "Icefang Orbit",
+    "slug": "icefang-orbit",
+    "base": "iron-ring",
+    "item_class": "Rings",
+    "path": "uniques/icefang-orbit.json"
+  },
+  {
+    "id": "icetomb",
+    "name": "Icetomb",
+    "slug": "icetomb",
+    "base": "mail-vestments",
+    "item_class": "Body Armours",
+    "path": "uniques/icetomb.json"
+  },
+  {
+    "id": "idle-hands",
+    "name": "Idle Hands",
+    "slug": "idle-hands",
+    "base": "sectioned-bracers",
+    "item_class": "Vaal Gloves",
+    "path": "uniques/idle-hands.json"
+  },
+  {
+    "id": "idol-of-uldurn",
+    "name": "Idol of Uldurn",
+    "slug": "idol-of-uldurn",
+    "base": "crimson-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/idol-of-uldurn.json"
+  },
+  {
+    "id": "igniferis",
+    "name": "Igniferis",
+    "slug": "igniferis",
+    "base": "crimson-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/igniferis.json"
+  },
+  {
+    "id": "immaculate-adherence",
+    "name": "Immaculate Adherence",
+    "slug": "immaculate-adherence",
+    "base": "solar-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/immaculate-adherence.json"
+  },
+  {
+    "id": "indigon",
+    "name": "Indigon",
+    "slug": "indigon",
+    "base": "magus-tiara",
+    "item_class": "Helmets",
+    "path": "uniques/indigon.json"
+  },
+  {
+    "id": "ingenuity",
+    "name": "Ingenuity",
+    "slug": "ingenuity",
+    "base": "utility-belt",
+    "item_class": "Belts",
+    "path": "uniques/ingenuity.json"
+  },
+  {
+    "id": "innsmouth",
+    "name": "Innsmouth",
+    "slug": "innsmouth",
+    "base": "shabby-hood",
+    "item_class": "Helmets",
+    "path": "uniques/innsmouth.json"
+  },
+  {
+    "id": "ironbound",
+    "name": "Ironbound",
+    "slug": "ironbound",
+    "base": "warden-bow",
+    "item_class": "Ezomyte Bows",
+    "path": "uniques/ironbound.json"
+  },
+  {
+    "id": "irongrasp",
+    "name": "Irongrasp",
+    "slug": "irongrasp",
+    "base": "vagabond-armour",
+    "item_class": "Body Armours",
+    "path": "uniques/irongrasp.json"
+  },
+  {
+    "id": "ironride",
+    "name": "Ironride",
+    "slug": "ironride",
+    "base": "visored-helm",
+    "item_class": "Helmets",
+    "path": "uniques/ironride.json"
+  },
+  {
+    "id": "jarngreipr",
+    "name": "Jarngreipr",
+    "slug": "jarngreipr",
+    "base": "ringmail-gauntlets",
+    "item_class": "Gloves",
+    "path": "uniques/jarngreipr.json"
+  },
+  {
+    "id": "kalandras-touch",
+    "name": "Kalandra's Touch",
+    "slug": "kalandras-touch",
+    "base": "ring",
+    "item_class": "Rings",
+    "path": "uniques/kalandras-touch.json"
+  },
+  {
+    "id": "kaltenhalt",
+    "name": "Kaltenhalt",
+    "slug": "kaltenhalt",
+    "base": "ridged-buckler",
+    "item_class": "Bucklers",
+    "path": "uniques/kaltenhalt.json"
+  },
+  {
+    "id": "kaoms-heart",
+    "name": "Kaom's Heart",
+    "slug": "kaoms-heart",
+    "base": "conqueror-plate",
+    "item_class": "Body Armours",
+    "path": "uniques/kaoms-heart.json"
+  },
+  {
+    "id": "keelhaul",
+    "name": "Keelhaul",
+    "slug": "keelhaul",
+    "base": "linen-belt",
+    "item_class": "Belts",
+    "path": "uniques/keelhaul.json"
+  },
+  {
+    "id": "keeper-of-the-arc",
+    "name": "Keeper of the Arc",
+    "slug": "keeper-of-the-arc",
+    "base": "spiritbone-crown",
+    "item_class": "Kalguuran Helmets",
+    "path": "uniques/keeper-of-the-arc.json"
+  },
+  {
+    "id": "killjoy",
+    "name": "Killjoy",
+    "slug": "killjoy",
+    "base": "linen-wraps",
+    "item_class": "Gloves",
+    "path": "uniques/killjoy.json"
+  },
+  {
+    "id": "kingsguard",
+    "name": "Kingsguard",
+    "slug": "kingsguard",
+    "base": "full-plate",
+    "item_class": "Ezomyte Body Armours",
+    "path": "uniques/kingsguard.json"
+  },
+  {
+    "id": "kitokos-current",
+    "name": "Kitoko's Current",
+    "slug": "kitokos-current",
+    "base": "jewelled-gloves",
+    "item_class": "Gloves",
+    "path": "uniques/kitokos-current.json"
+  },
+  {
+    "id": "laviangas-spirits",
+    "name": "Lavianga's Spirits",
+    "slug": "laviangas-spirits",
+    "base": "gargantuan-mana-flask",
+    "item_class": "Mana Flasks",
+    "path": "uniques/laviangas-spirits.json"
+  },
+  {
+    "id": "leer-cast",
+    "name": "Leer Cast",
+    "slug": "leer-cast",
+    "base": "hooded-mask",
+    "item_class": "Helmets",
+    "path": "uniques/leer-cast.json"
+  },
+  {
+    "id": "legionstride",
+    "name": "Legionstride",
+    "slug": "legionstride",
+    "base": "rough-greaves",
+    "item_class": "Ezomyte Boots",
+    "path": "uniques/legionstride.json"
+  },
+  {
+    "id": "leopolds-applause",
+    "name": "Leopold's Applause",
+    "slug": "leopolds-applause",
+    "base": "embroidered-gloves",
+    "item_class": "Gloves",
+    "path": "uniques/leopolds-applause.json"
+  },
+  {
+    "id": "levinstone",
+    "name": "Levinstone",
+    "slug": "levinstone",
+    "base": "topaz-ring",
+    "item_class": "Rings",
+    "path": "uniques/levinstone.json"
+  },
+  {
+    "id": "lifesprig",
+    "name": "Lifesprig",
+    "slug": "lifesprig",
+    "base": "attuned-wand",
+    "item_class": "Ezomyte Wands",
+    "path": "uniques/lifesprig.json"
+  },
+  {
+    "id": "lightning-coil",
+    "name": "Lightning Coil",
+    "slug": "lightning-coil",
+    "base": "ancestral-mail",
+    "item_class": "Body Armours",
+    "path": "uniques/lightning-coil.json"
+  },
+  {
+    "id": "ligurium-talisman",
+    "name": "Ligurium Talisman",
+    "slug": "ligurium-talisman",
+    "base": "lapis-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/ligurium-talisman.json"
+  },
+  {
+    "id": "liminal-coil",
+    "name": "Liminal Coil",
+    "slug": "liminal-coil",
+    "base": "twisted-wand",
+    "item_class": "Wands",
+    "path": "uniques/liminal-coil.json"
+  },
+  {
+    "id": "lioneyes-glare",
+    "name": "Lioneye's Glare",
+    "slug": "lioneyes-glare",
+    "base": "heavy-bow",
+    "item_class": "Bows",
+    "path": "uniques/lioneyes-glare.json"
+  },
+  {
+    "id": "lochtonial-caress",
+    "name": "Lochtonial Caress",
+    "slug": "lochtonial-caress",
+    "base": "tempered-mitts",
+    "item_class": "Gloves",
+    "path": "uniques/lochtonial-caress.json"
+  },
+  {
+    "id": "loreweave",
+    "name": "Loreweave",
+    "slug": "loreweave",
+    "base": "ornate-ringmail",
+    "item_class": "Body Armours",
+    "path": "uniques/loreweave.json"
+  },
+  {
+    "id": "luminous-pace",
+    "name": "Luminous Pace",
+    "slug": "luminous-pace",
+    "base": "straw-sandals",
+    "item_class": "Boots",
+    "path": "uniques/luminous-pace.json"
+  },
+  {
+    "id": "lycosidae",
+    "name": "Lycosidae",
+    "slug": "lycosidae",
+    "base": "rampart-tower-shield",
+    "item_class": "Shields",
+    "path": "uniques/lycosidae.json"
+  },
+  {
+    "id": "mageblood",
+    "name": "Mageblood",
+    "slug": "mageblood",
+    "base": "utility-belt",
+    "item_class": "Belts",
+    "path": "uniques/mageblood.json"
+  },
+  {
+    "id": "mahuxotls-machination",
+    "name": "Mahuxotl's Machination",
+    "slug": "mahuxotls-machination",
+    "base": "omen-crest-shield",
+    "item_class": "Vaal Shields",
+    "path": "uniques/mahuxotls-machination.json"
+  },
+  {
+    "id": "maligaros-virtuosity",
+    "name": "Maligaro's Virtuosity",
+    "slug": "maligaros-virtuosity",
+    "base": "fine-bracers",
+    "item_class": "Gloves",
+    "path": "uniques/maligaros-virtuosity.json"
+  },
+  {
+    "id": "marohi-erqi",
+    "name": "Marohi Erqi",
+    "slug": "marohi-erqi",
+    "base": "totemic-greatclub",
+    "item_class": "Two Hand Maces",
+    "path": "uniques/marohi-erqi.json"
+  },
+  {
+    "id": "mask-of-the-sanguimancer",
+    "name": "Mask of the Sanguimancer",
+    "slug": "mask-of-the-sanguimancer",
+    "base": "face-mask",
+    "item_class": "Helmets",
+    "path": "uniques/mask-of-the-sanguimancer.json"
+  },
+  {
+    "id": "mask-of-the-stitched-demon",
+    "name": "Mask of the Stitched Demon",
+    "slug": "mask-of-the-stitched-demon",
+    "base": "feathered-tiara",
+    "item_class": "Vaal Helmets",
+    "path": "uniques/mask-of-the-stitched-demon.json"
+  },
+  {
+    "id": "mastered-domain",
+    "name": "Mastered Domain",
+    "slug": "mastered-domain",
+    "base": "irradiated-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/mastered-domain.json"
+  },
+  {
+    "id": "matsya",
+    "name": "Matsya",
+    "slug": "matsya",
+    "base": "crescent-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "uniques/matsya.json"
+  },
+  {
+    "id": "megalomaniac",
+    "name": "Megalomaniac",
+    "slug": "megalomaniac",
+    "base": "diamond",
+    "item_class": "Jewels",
+    "path": "uniques/megalomaniac.json"
+  },
+  {
+    "id": "meginords-girdle",
+    "name": "Meginord's Girdle",
+    "slug": "meginords-girdle",
+    "base": "rawhide-belt",
+    "item_class": "Belts",
+    "path": "uniques/meginords-girdle.json"
+  },
+  {
+    "id": "melting-maelstrom",
+    "name": "Melting Maelstrom",
+    "slug": "melting-maelstrom",
+    "base": "ultimate-mana-flask",
+    "item_class": "Mana Flasks",
+    "path": "uniques/melting-maelstrom.json"
+  },
+  {
+    "id": "midnight-braid",
+    "name": "Midnight Braid",
+    "slug": "midnight-braid",
+    "base": "rawhide-belt",
+    "item_class": "Ezomyte Belts",
+    "path": "uniques/midnight-braid.json"
+  },
+  {
+    "id": "mind-of-the-council",
+    "name": "Mind of the Council",
+    "slug": "mind-of-the-council",
+    "base": "death-mask",
+    "item_class": "Helmets",
+    "path": "uniques/mind-of-the-council.json"
+  },
+  {
+    "id": "mings-heart",
+    "name": "Ming's Heart",
+    "slug": "mings-heart",
+    "base": "amethyst-ring",
+    "item_class": "Rings",
+    "path": "uniques/mings-heart.json"
+  },
+  {
+    "id": "mist-whisper",
+    "name": "Mist Whisper",
+    "slug": "mist-whisper",
+    "base": "makeshift-crossbow",
+    "item_class": "Crossbows",
+    "path": "uniques/mist-whisper.json"
+  },
+  {
+    "id": "mj-lner",
+    "name": "Mjölner",
+    "slug": "mj-lner",
+    "base": "torment-club",
+    "item_class": "Kalguuran One Hand Maces",
+    "path": "uniques/mj-lner.json"
+  },
+  {
+    "id": "morior-invictus",
+    "name": "Morior Invictus",
+    "slug": "morior-invictus",
+    "base": "grand-regalia",
+    "item_class": "Body Armours",
+    "path": "uniques/morior-invictus.json"
+  },
+  {
+    "id": "murkshaft",
+    "name": "Murkshaft",
+    "slug": "murkshaft",
+    "base": "toxic-quiver",
+    "item_class": "Quivers",
+    "path": "uniques/murkshaft.json"
+  },
+  {
+    "id": "myris-uxor",
+    "name": "Myris Uxor",
+    "slug": "myris-uxor",
+    "base": "covert-hood",
+    "item_class": "Helmets",
+    "path": "uniques/myris-uxor.json"
+  },
+  {
+    "id": "nascent-hope",
+    "name": "Nascent Hope",
+    "slug": "nascent-hope",
+    "base": "thawing-charm",
+    "item_class": "Charms",
+    "path": "uniques/nascent-hope.json"
+  },
+  {
+    "id": "nazirs-judgement",
+    "name": "Nazir's Judgement",
+    "slug": "nazirs-judgement",
+    "base": "steelpoint-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "uniques/nazirs-judgement.json"
+  },
+  {
+    "id": "nebuloch",
+    "name": "Nebuloch",
+    "slug": "nebuloch",
+    "base": "execratus-hammer",
+    "item_class": "One Hand Maces",
+    "path": "uniques/nebuloch.json"
+  },
+  {
+    "id": "necromantle",
+    "name": "Necromantle",
+    "slug": "necromantle",
+    "base": "bone-raiment",
+    "item_class": "Body Armours",
+    "path": "uniques/necromantle.json"
+  },
+  {
+    "id": "ngamahus-chosen",
+    "name": "Ngamahu's Chosen",
+    "slug": "ngamahus-chosen",
+    "base": "ruby-charm",
+    "item_class": "Charms",
+    "path": "uniques/ngamahus-chosen.json"
+  },
+  {
+    "id": "nightfall",
+    "name": "Nightfall",
+    "slug": "nightfall",
+    "base": "fortress-tower-shield",
+    "item_class": "Shields",
+    "path": "uniques/nightfall.json"
+  },
+  {
+    "id": "nightscale",
+    "name": "Nightscale",
+    "slug": "nightscale",
+    "base": "pauascale-gloves",
+    "item_class": "Gloves",
+    "path": "uniques/nightscale.json"
+  },
+  {
+    "id": "nocturne",
+    "name": "Nocturne",
+    "slug": "nocturne",
+    "base": "wooden-buckler",
+    "item_class": "Bucklers",
+    "path": "uniques/nocturne.json"
+  },
+  {
+    "id": "northpaw",
+    "name": "Northpaw",
+    "slug": "northpaw",
+    "base": "suede-bracers",
+    "item_class": "Ezomyte Gloves",
+    "path": "uniques/northpaw.json"
+  },
+  {
+    "id": "oaksworn",
+    "name": "Oaksworn",
+    "slug": "oaksworn",
+    "base": "sigil-crest-shield",
+    "item_class": "Ezomyte Shields",
+    "path": "uniques/oaksworn.json"
+  },
+  {
+    "id": "oberns-bastion",
+    "name": "Obern's Bastion",
+    "slug": "oberns-bastion",
+    "base": "stacked-sabatons",
+    "item_class": "Ezomyte Boots",
+    "path": "uniques/oberns-bastion.json"
+  },
+  {
+    "id": "olroths-resolve",
+    "name": "Olroth's Resolve",
+    "slug": "olroths-resolve",
+    "base": "ultimate-life-flask",
+    "item_class": "Kalguuran Life Flasks",
+    "path": "uniques/olroths-resolve.json"
+  },
+  {
+    "id": "olrovasara",
+    "name": "Olrovasara",
+    "slug": "olrovasara",
+    "base": "torment-club",
+    "item_class": "Kalguuran One Hand Maces",
+    "path": "uniques/olrovasara.json"
+  },
+  {
+    "id": "opportunity",
+    "name": "Opportunity",
+    "slug": "opportunity",
+    "base": "ultimate-life-flask",
+    "item_class": "Life Flasks",
+    "path": "uniques/opportunity.json"
+  },
+  {
+    "id": "original-sin",
+    "name": "Original Sin",
+    "slug": "original-sin",
+    "base": "amethyst-ring",
+    "item_class": "Rings",
+    "path": "uniques/original-sin.json"
+  },
+  {
+    "id": "painters-servant",
+    "name": "Painter's Servant",
+    "slug": "painters-servant",
+    "base": "torn-gloves",
+    "item_class": "Gloves",
+    "path": "uniques/painters-servant.json"
+  },
+  {
+    "id": "palm-of-the-dreamer",
+    "name": "Palm of the Dreamer",
+    "slug": "palm-of-the-dreamer",
+    "base": "shrine-sceptre",
+    "item_class": "Sceptres",
+    "path": "uniques/palm-of-the-dreamer.json"
+  },
+  {
+    "id": "pariahs-embrace",
+    "name": "Pariah's Embrace",
+    "slug": "pariahs-embrace",
+    "base": "cloaked-mail",
+    "item_class": "Body Armours",
+    "path": "uniques/pariahs-embrace.json"
+  },
+  {
+    "id": "perandus-seal",
+    "name": "Perandus Seal",
+    "slug": "perandus-seal",
+    "base": "gold-ring",
+    "item_class": "Rings",
+    "path": "uniques/perandus-seal.json"
+  },
+  {
+    "id": "perfidy",
+    "name": "Perfidy",
+    "slug": "perfidy",
+    "base": "knight-armour",
+    "item_class": "Body Armours",
+    "path": "uniques/perfidy.json"
+  },
+  {
+    "id": "periphery",
+    "name": "Periphery",
+    "slug": "periphery",
+    "base": "heartwood-shortbow",
+    "item_class": "Bows",
+    "path": "uniques/periphery.json"
+  },
+  {
+    "id": "pillar-of-the-caged-god",
+    "name": "Pillar of the Caged God",
+    "slug": "pillar-of-the-caged-god",
+    "base": "long-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "uniques/pillar-of-the-caged-god.json"
+  },
+  {
+    "id": "plaguefinger",
+    "name": "Plaguefinger",
+    "slug": "plaguefinger",
+    "base": "gauze-wraps",
+    "item_class": "Gloves",
+    "path": "uniques/plaguefinger.json"
+  },
+  {
+    "id": "polcirkeln",
+    "name": "Polcirkeln",
+    "slug": "polcirkeln",
+    "base": "sapphire-ring",
+    "item_class": "Rings",
+    "path": "uniques/polcirkeln.json"
+  },
+  {
+    "id": "powertread",
+    "name": "Powertread",
+    "slug": "powertread",
+    "base": "hunting-shoes",
+    "item_class": "Vaal Boots",
+    "path": "uniques/powertread.json"
+  },
+  {
+    "id": "pragmatism",
+    "name": "Pragmatism",
+    "slug": "pragmatism",
+    "base": "explorer-armour",
+    "item_class": "Body Armours",
+    "path": "uniques/pragmatism.json"
+  },
+  {
+    "id": "prayers-for-rain",
+    "name": "Prayers for Rain",
+    "slug": "prayers-for-rain",
+    "base": "keth-raiment",
+    "item_class": "Body Armours",
+    "path": "uniques/prayers-for-rain.json"
+  },
+  {
+    "id": "prism-guardian",
+    "name": "Prism Guardian",
+    "slug": "prism-guardian",
+    "base": "intricate-crest-shield",
+    "item_class": "Shields",
+    "path": "uniques/prism-guardian.json"
+  },
+  {
+    "id": "prism-of-belief",
+    "name": "Prism of Belief",
+    "slug": "prism-of-belief",
+    "base": "diamond",
+    "item_class": "Jewels",
+    "path": "uniques/prism-of-belief.json"
+  },
+  {
+    "id": "prized-pain",
+    "name": "Prized Pain",
+    "slug": "prized-pain",
+    "base": "iron-ring",
+    "item_class": "Rings",
+    "path": "uniques/prized-pain.json"
+  },
+  {
+    "id": "quatls-molt",
+    "name": "Quatl's Molt",
+    "slug": "quatls-molt",
+    "base": "serpentscale-coat",
+    "item_class": "Vaal Body Armours",
+    "path": "uniques/quatls-molt.json"
+  },
+  {
+    "id": "quecholli",
+    "name": "Quecholli",
+    "slug": "quecholli",
+    "base": "crumbling-maul",
+    "item_class": "Vaal Two Hand Maces",
+    "path": "uniques/quecholli.json"
+  },
+  {
+    "id": "queen-of-the-forest",
+    "name": "Queen of the Forest",
+    "slug": "queen-of-the-forest",
+    "base": "smuggler-coat",
+    "item_class": "Body Armours",
+    "path": "uniques/queen-of-the-forest.json"
+  },
+  {
+    "id": "quill-rain",
+    "name": "Quill Rain",
+    "slug": "quill-rain",
+    "base": "shortbow",
+    "item_class": "Ezomyte Bows",
+    "path": "uniques/quill-rain.json"
+  },
+  {
+    "id": "radiant-grief",
+    "name": "Radiant Grief",
+    "slug": "radiant-grief",
+    "base": "lace-hood",
+    "item_class": "Helmets",
+    "path": "uniques/radiant-grief.json"
+  },
+  {
+    "id": "rampart-raptor",
+    "name": "Rampart Raptor",
+    "slug": "rampart-raptor",
+    "base": "tense-crossbow",
+    "item_class": "Crossbows",
+    "path": "uniques/rampart-raptor.json"
+  },
+  {
+    "id": "rathpith-globe",
+    "name": "Rathpith Globe",
+    "slug": "rathpith-globe",
+    "base": "sacred-focus",
+    "item_class": "Vaal Foci",
+    "path": "uniques/rathpith-globe.json"
+  },
+  {
+    "id": "rearguard",
+    "name": "Rearguard",
+    "slug": "rearguard",
+    "base": "blunt-quiver",
+    "item_class": "Vaal Quivers",
+    "path": "uniques/rearguard.json"
+  },
+  {
+    "id": "redblade-banner",
+    "name": "Redblade Banner",
+    "slug": "redblade-banner",
+    "base": "heraldric-tower-shield",
+    "item_class": "Shields",
+    "path": "uniques/redblade-banner.json"
+  },
+  {
+    "id": "redemption",
+    "name": "Redemption",
+    "slug": "redemption",
+    "base": "trarthan-cannon",
+    "item_class": "Crossbows",
+    "path": "uniques/redemption.json"
+  },
+  {
+    "id": "redflare-conduit",
+    "name": "Redflare Conduit",
+    "slug": "redflare-conduit",
+    "base": "anchorite-garb",
+    "item_class": "Vaal Body Armours",
+    "path": "uniques/redflare-conduit.json"
+  },
+  {
+    "id": "revered-resin",
+    "name": "Revered Resin",
+    "slug": "revered-resin",
+    "base": "amber-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/revered-resin.json"
+  },
+  {
+    "id": "reverie",
+    "name": "Reverie",
+    "slug": "reverie",
+    "base": "shaman-mantle",
+    "item_class": "Body Armours",
+    "path": "uniques/reverie.json"
+  },
+  {
+    "id": "rise-of-the-phoenix",
+    "name": "Rise of the Phoenix",
+    "slug": "rise-of-the-phoenix",
+    "base": "omen-crest-shield",
+    "item_class": "Vaal Shields",
+    "path": "uniques/rise-of-the-phoenix.json"
+  },
+  {
+    "id": "rite-of-passage",
+    "name": "Rite of Passage",
+    "slug": "rite-of-passage",
+    "base": "golden-charm",
+    "item_class": "Charms",
+    "path": "uniques/rite-of-passage.json"
+  },
+  {
+    "id": "rondel-de-ezo",
+    "name": "Rondel de Ezo",
+    "slug": "rondel-de-ezo",
+    "base": "plated-buckler",
+    "item_class": "Ezomyte Bucklers",
+    "path": "uniques/rondel-de-ezo.json"
+  },
+  {
+    "id": "rondel-of-fragility",
+    "name": "Rondel of Fragility",
+    "slug": "rondel-of-fragility",
+    "base": "lunar-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/rondel-of-fragility.json"
+  },
+  {
+    "id": "runeseekers-call",
+    "name": "Runeseeker's Call",
+    "slug": "runeseekers-call",
+    "base": "runic-fork",
+    "item_class": "Ezomyte Wands",
+    "path": "uniques/runeseekers-call.json"
+  },
+  {
+    "id": "ryslathas-coil",
+    "name": "Ryslatha's Coil",
+    "slug": "ryslathas-coil",
+    "base": "ornate-belt",
+    "item_class": "Belts",
+    "path": "uniques/ryslathas-coil.json"
+  },
+  {
+    "id": "sacred-flame",
+    "name": "Sacred Flame",
+    "slug": "sacred-flame",
+    "base": "shrine-sceptre",
+    "item_class": "Sceptres",
+    "path": "uniques/sacred-flame.json"
+  },
+  {
+    "id": "sacrosanctum",
+    "name": "Sacrosanctum",
+    "slug": "sacrosanctum",
+    "base": "corvus-mantle",
+    "item_class": "Body Armours",
+    "path": "uniques/sacrosanctum.json"
+  },
+  {
+    "id": "sadists-mercy",
+    "name": "Sadist's Mercy",
+    "slug": "sadists-mercy",
+    "base": "flanged-mace",
+    "item_class": "One Hand Maces",
+    "path": "uniques/sadists-mercy.json"
+  },
+  {
+    "id": "saffells-frame",
+    "name": "Saffell's Frame",
+    "slug": "saffells-frame",
+    "base": "emblem-crest-shield",
+    "item_class": "Shields",
+    "path": "uniques/saffells-frame.json"
+  },
+  {
+    "id": "safrins-resolve",
+    "name": "Safrin's Resolve",
+    "slug": "safrins-resolve",
+    "base": "ring",
+    "item_class": "Rings",
+    "path": "uniques/safrins-resolve.json"
+  },
+  {
+    "id": "saithas-spear",
+    "name": "Saitha's Spear",
+    "slug": "saithas-spear",
+    "base": "barbed-spear",
+    "item_class": "Vaal Spears",
+    "path": "uniques/saithas-spear.json"
+  },
+  {
+    "id": "sands-of-silk",
+    "name": "Sands of Silk",
+    "slug": "sands-of-silk",
+    "base": "shrouded-vest",
+    "item_class": "Body Armours",
+    "path": "uniques/sands-of-silk.json"
+  },
+  {
+    "id": "sandstorm-visage",
+    "name": "Sandstorm Visage",
+    "slug": "sandstorm-visage",
+    "base": "chain-tiara",
+    "item_class": "Helmets",
+    "path": "uniques/sandstorm-visage.json"
+  },
+  {
+    "id": "sanguine-diviner",
+    "name": "Sanguine Diviner",
+    "slug": "sanguine-diviner",
+    "base": "bone-wand",
+    "item_class": "Wands",
+    "path": "uniques/sanguine-diviner.json"
+  },
+  {
+    "id": "sanguis-heroum",
+    "name": "Sanguis Heroum",
+    "slug": "sanguis-heroum",
+    "base": "staunching-charm",
+    "item_class": "Charms",
+    "path": "uniques/sanguis-heroum.json"
+  },
+  {
+    "id": "scolds-bridle",
+    "name": "Scold's Bridle",
+    "slug": "scolds-bridle",
+    "base": "jade-tiara",
+    "item_class": "Helmets",
+    "path": "uniques/scolds-bridle.json"
+  },
+  {
+    "id": "sculpted-suffering",
+    "name": "Sculpted Suffering",
+    "slug": "sculpted-suffering",
+    "base": "warpick",
+    "item_class": "One Hand Maces",
+    "path": "uniques/sculpted-suffering.json"
+  },
+  {
+    "id": "season-of-the-hunt",
+    "name": "Season of the Hunt",
+    "slug": "season-of-the-hunt",
+    "base": "overseer-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/season-of-the-hunt.json"
+  },
+  {
+    "id": "seed-of-cataclysm",
+    "name": "Seed of Cataclysm",
+    "slug": "seed-of-cataclysm",
+    "base": "lazuli-ring",
+    "item_class": "Rings",
+    "path": "uniques/seed-of-cataclysm.json"
+  },
+  {
+    "id": "seeing-stars",
+    "name": "Seeing Stars",
+    "slug": "seeing-stars",
+    "base": "marching-mace",
+    "item_class": "One Hand Maces",
+    "path": "uniques/seeing-stars.json"
+  },
+  {
+    "id": "serles-grit",
+    "name": "Serle's Grit",
+    "slug": "serles-grit",
+    "base": "kalguuran-forgehammer",
+    "item_class": "Kalguuran One Hand Maces",
+    "path": "uniques/serles-grit.json"
+  },
+  {
+    "id": "serpents-egg",
+    "name": "Serpent's Egg",
+    "slug": "serpents-egg",
+    "base": "gold-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/serpents-egg.json"
+  },
+  {
+    "id": "serpents-lesson",
+    "name": "Serpent's Lesson",
+    "slug": "serpents-lesson",
+    "base": "tonal-focus",
+    "item_class": "Foci",
+    "path": "uniques/serpents-lesson.json"
+  },
+  {
+    "id": "shackles-of-the-wretched",
+    "name": "Shackles of the Wretched",
+    "slug": "shackles-of-the-wretched",
+    "base": "aged-cuffs",
+    "item_class": "Gloves",
+    "path": "uniques/shackles-of-the-wretched.json"
+  },
+  {
+    "id": "shankgonne",
+    "name": "Shankgonne",
+    "slug": "shankgonne",
+    "base": "covered-sabatons",
+    "item_class": "Boots",
+    "path": "uniques/shankgonne.json"
+  },
+  {
+    "id": "shavronnes-satchel",
+    "name": "Shavronne's Satchel",
+    "slug": "shavronnes-satchel",
+    "base": "fine-belt",
+    "item_class": "Belts",
+    "path": "uniques/shavronnes-satchel.json"
+  },
+  {
+    "id": "shyaba",
+    "name": "Shyaba",
+    "slug": "shyaba",
+    "base": "temple-maul",
+    "item_class": "Two Hand Maces",
+    "path": "uniques/shyaba.json"
+  },
+  {
+    "id": "sierran-inheritance",
+    "name": "Sierran Inheritance",
+    "slug": "sierran-inheritance",
+    "base": "marabout-garb",
+    "item_class": "Body Armours",
+    "path": "uniques/sierran-inheritance.json"
+  },
+  {
+    "id": "silks-of-veneration",
+    "name": "Silks of Veneration",
+    "slug": "silks-of-veneration",
+    "base": "enlightened-robe",
+    "item_class": "Body Armours",
+    "path": "uniques/silks-of-veneration.json"
+  },
+  {
+    "id": "silverthorne",
+    "name": "Silverthorne",
+    "slug": "silverthorne",
+    "base": "spiked-buckler",
+    "item_class": "Bucklers",
+    "path": "uniques/silverthorne.json"
+  },
+  {
+    "id": "sine-aequo",
+    "name": "Sine Aequo",
+    "slug": "sine-aequo",
+    "base": "grand-manchettes",
+    "item_class": "Gloves",
+    "path": "uniques/sine-aequo.json"
+  },
+  {
+    "id": "sire-of-shards",
+    "name": "Sire of Shards",
+    "slug": "sire-of-shards",
+    "base": "chiming-staff",
+    "item_class": "Staves",
+    "path": "uniques/sire-of-shards.json"
+  },
+  {
+    "id": "skin-of-the-loyal",
+    "name": "Skin of the Loyal",
+    "slug": "skin-of-the-loyal",
+    "base": "garment",
+    "item_class": "Body Armours",
+    "path": "uniques/skin-of-the-loyal.json"
+  },
+  {
+    "id": "skysliver",
+    "name": "Skysliver",
+    "slug": "skysliver",
+    "base": "winged-spear",
+    "item_class": "Spears",
+    "path": "uniques/skysliver.json"
+  },
+  {
+    "id": "slivertongue",
+    "name": "Slivertongue",
+    "slug": "slivertongue",
+    "base": "zealot-bow",
+    "item_class": "Bows",
+    "path": "uniques/slivertongue.json"
+  },
+  {
+    "id": "snakebite",
+    "name": "Snakebite",
+    "slug": "snakebite",
+    "base": "spined-bracers",
+    "item_class": "Vaal Gloves",
+    "path": "uniques/snakebite.json"
+  },
+  {
+    "id": "snakepit",
+    "name": "Snakepit",
+    "slug": "snakepit",
+    "base": "pearl-ring",
+    "item_class": "Vaal Rings",
+    "path": "uniques/snakepit.json"
+  },
+  {
+    "id": "solus-ipse",
+    "name": "Solus Ipse",
+    "slug": "solus-ipse",
+    "base": "grand-visage",
+    "item_class": "Helmets",
+    "path": "uniques/solus-ipse.json"
+  },
+  {
+    "id": "soul-mantle",
+    "name": "Soul Mantle",
+    "slug": "soul-mantle",
+    "base": "sacrificial-mantle",
+    "item_class": "Vaal Body Armours",
+    "path": "uniques/soul-mantle.json"
+  },
+  {
+    "id": "soul-tether",
+    "name": "Soul Tether",
+    "slug": "soul-tether",
+    "base": "long-belt",
+    "item_class": "Vaal Belts",
+    "path": "uniques/soul-tether.json"
+  },
+  {
+    "id": "spire-of-ire",
+    "name": "Spire of Ire",
+    "slug": "spire-of-ire",
+    "base": "helix-spear",
+    "item_class": "Spears",
+    "path": "uniques/spire-of-ire.json"
+  },
+  {
+    "id": "spiteful-floret",
+    "name": "Spiteful Floret",
+    "slug": "spiteful-floret",
+    "base": "nettle-talisman",
+    "item_class": "Ezomyte Talismans",
+    "path": "uniques/spiteful-floret.json"
+  },
+  {
+    "id": "splinter-of-lorrata",
+    "name": "Splinter of Lorrata",
+    "slug": "splinter-of-lorrata",
+    "base": "hardwood-spear",
+    "item_class": "Spears",
+    "path": "uniques/splinter-of-lorrata.json"
+  },
+  {
+    "id": "splinterheart",
+    "name": "Splinterheart",
+    "slug": "splinterheart",
+    "base": "recurve-bow",
+    "item_class": "Bows",
+    "path": "uniques/splinterheart.json"
+  },
+  {
+    "id": "split-personality",
+    "name": "Split Personality",
+    "slug": "split-personality",
+    "base": "ruby",
+    "item_class": "Jewels",
+    "path": "uniques/split-personality.json"
+  },
+  {
+    "id": "starkonjas-head",
+    "name": "Starkonja's Head",
+    "slug": "starkonjas-head",
+    "base": "leatherbound-hood",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/starkonjas-head.json"
+  },
+  {
+    "id": "stone-of-lazhwar",
+    "name": "Stone of Lazhwar",
+    "slug": "stone-of-lazhwar",
+    "base": "lapis-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/stone-of-lazhwar.json"
+  },
+  {
+    "id": "strugglescream",
+    "name": "Strugglescream",
+    "slug": "strugglescream",
+    "base": "stellar-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/strugglescream.json"
+  },
+  {
+    "id": "sunsplinter",
+    "name": "Sunsplinter",
+    "slug": "sunsplinter",
+    "base": "array-buckler",
+    "item_class": "Bucklers",
+    "path": "uniques/sunsplinter.json"
+  },
+  {
+    "id": "surefooted-sigil",
+    "name": "Surefooted Sigil",
+    "slug": "surefooted-sigil",
+    "base": "jade-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/surefooted-sigil.json"
+  },
+  {
+    "id": "surge-of-the-tide",
+    "name": "Surge of the Tide",
+    "slug": "surge-of-the-tide",
+    "base": "lumbering-talisman",
+    "item_class": "Talismans",
+    "path": "uniques/surge-of-the-tide.json"
+  },
+  {
+    "id": "svalinn",
+    "name": "Svalinn",
+    "slug": "svalinn",
+    "base": "crucible-tower-shield",
+    "item_class": "Kalguuran Shields",
+    "path": "uniques/svalinn.json"
+  },
+  {
+    "id": "sylvans-effigy",
+    "name": "Sylvan's Effigy",
+    "slug": "sylvans-effigy",
+    "base": "stoic-sceptre",
+    "item_class": "Sceptres",
+    "path": "uniques/sylvans-effigy.json"
+  },
+  {
+    "id": "tabula-rasa",
+    "name": "Tabula Rasa",
+    "slug": "tabula-rasa",
+    "base": "garment",
+    "item_class": "Body Armours",
+    "path": "uniques/tabula-rasa.json"
+  },
+  {
+    "id": "tangletongue",
+    "name": "Tangletongue",
+    "slug": "tangletongue",
+    "base": "forked-spear",
+    "item_class": "Spears",
+    "path": "uniques/tangletongue.json"
+  },
+  {
+    "id": "taryns-shiver",
+    "name": "Taryn's Shiver",
+    "slug": "taryns-shiver",
+    "base": "gelid-staff",
+    "item_class": "Staves",
+    "path": "uniques/taryns-shiver.json"
+  },
+  {
+    "id": "temporalis",
+    "name": "Temporalis",
+    "slug": "temporalis",
+    "base": "silk-robe",
+    "item_class": "Body Armours",
+    "path": "uniques/temporalis.json"
+  },
+  {
+    "id": "tetzlapokals-desire",
+    "name": "Tetzlapokal's Desire",
+    "slug": "tetzlapokals-desire",
+    "base": "votive-raiment",
+    "item_class": "Vaal Body Armours",
+    "path": "uniques/tetzlapokals-desire.json"
+  },
+  {
+    "id": "the-adorned",
+    "name": "The Adorned",
+    "slug": "the-adorned",
+    "base": "diamond",
+    "item_class": "Vaal Jewels",
+    "path": "uniques/the-adorned.json"
+  },
+  {
+    "id": "the-anvil",
+    "name": "The Anvil",
+    "slug": "the-anvil",
+    "base": "bloodstone-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/the-anvil.json"
+  },
+  {
+    "id": "the-auspex",
+    "name": "The Auspex",
+    "slug": "the-auspex",
+    "base": "exquisite-vest",
+    "item_class": "Body Armours",
+    "path": "uniques/the-auspex.json"
+  },
+  {
+    "id": "the-barrow-dweller",
+    "name": "The Barrow Dweller",
+    "slug": "the-barrow-dweller",
+    "base": "rogue-armour",
+    "item_class": "Body Armours",
+    "path": "uniques/the-barrow-dweller.json"
+  },
+  {
+    "id": "the-black-cat",
+    "name": "The Black Cat",
+    "slug": "the-black-cat",
+    "base": "grounding-charm",
+    "item_class": "Charms",
+    "path": "uniques/the-black-cat.json"
+  },
+  {
+    "id": "the-black-doubt",
+    "name": "The Black Doubt",
+    "slug": "the-black-doubt",
+    "base": "hexers-robe",
+    "item_class": "Body Armours",
+    "path": "uniques/the-black-doubt.json"
+  },
+  {
+    "id": "the-black-insignia",
+    "name": "The Black Insignia",
+    "slug": "the-black-insignia",
+    "base": "corsair-cap",
+    "item_class": "Helmets",
+    "path": "uniques/the-black-insignia.json"
+  },
+  {
+    "id": "the-blood-thorn",
+    "name": "The Blood Thorn",
+    "slug": "the-blood-thorn",
+    "base": "wrapped-quarterstaff",
+    "item_class": "Ezomyte Quarterstaves",
+    "path": "uniques/the-blood-thorn.json"
+  },
+  {
+    "id": "the-brass-dome",
+    "name": "The Brass Dome",
+    "slug": "the-brass-dome",
+    "base": "champion-cuirass",
+    "item_class": "Body Armours",
+    "path": "uniques/the-brass-dome.json"
+  },
+  {
+    "id": "the-bringer-of-rain",
+    "name": "The Bringer of Rain",
+    "slug": "the-bringer-of-rain",
+    "base": "decorated-helm",
+    "item_class": "Helmets",
+    "path": "uniques/the-bringer-of-rain.json"
+  },
+  {
+    "id": "the-burden-of-leadership",
+    "name": "The Burden of Leadership",
+    "slug": "the-burden-of-leadership",
+    "base": "tapestry-relic",
+    "item_class": "Relics",
+    "path": "uniques/the-burden-of-leadership.json"
+  },
+  {
+    "id": "the-burden-of-shadows",
+    "name": "The Burden of Shadows",
+    "slug": "the-burden-of-shadows",
+    "base": "chiming-staff",
+    "item_class": "Staves",
+    "path": "uniques/the-burden-of-shadows.json"
+  },
+  {
+    "id": "the-burrower",
+    "name": "The Burrower",
+    "slug": "the-burrower",
+    "base": "topaz-ring",
+    "item_class": "Rings",
+    "path": "uniques/the-burrower.json"
+  },
+  {
+    "id": "the-changing-seasons",
+    "name": "The Changing Seasons",
+    "slug": "the-changing-seasons",
+    "base": "seal-relic",
+    "item_class": "Relics",
+    "path": "uniques/the-changing-seasons.json"
+  },
+  {
+    "id": "the-coming-calamity",
+    "name": "The Coming Calamity",
+    "slug": "the-coming-calamity",
+    "base": "heroic-armour",
+    "item_class": "Body Armours",
+    "path": "uniques/the-coming-calamity.json"
+  },
+  {
+    "id": "the-covenant",
+    "name": "The Covenant",
+    "slug": "the-covenant",
+    "base": "altar-robe",
+    "item_class": "Vaal Body Armours",
+    "path": "uniques/the-covenant.json"
+  },
+  {
+    "id": "the-dancing-mirage",
+    "name": "The Dancing Mirage",
+    "slug": "the-dancing-mirage",
+    "base": "wayfarer-jacket",
+    "item_class": "Body Armours",
+    "path": "uniques/the-dancing-mirage.json"
+  },
+  {
+    "id": "the-dark-defiler",
+    "name": "The Dark Defiler",
+    "slug": "the-dark-defiler",
+    "base": "rattling-sceptre",
+    "item_class": "Sceptres",
+    "path": "uniques/the-dark-defiler.json"
+  },
+  {
+    "id": "the-desperate-alliance",
+    "name": "The Desperate Alliance",
+    "slug": "the-desperate-alliance",
+    "base": "vase-relic",
+    "item_class": "Relics",
+    "path": "uniques/the-desperate-alliance.json"
+  },
+  {
+    "id": "the-devouring-diadem",
+    "name": "The Devouring Diadem",
+    "slug": "the-devouring-diadem",
+    "base": "wicker-tiara",
+    "item_class": "Helmets",
+    "path": "uniques/the-devouring-diadem.json"
+  },
+  {
+    "id": "the-empty-roar",
+    "name": "The Empty Roar",
+    "slug": "the-empty-roar",
+    "base": "cultist-greathammer",
+    "item_class": "Two Hand Maces",
+    "path": "uniques/the-empty-roar.json"
+  },
+  {
+    "id": "the-eternal-spark",
+    "name": "The Eternal Spark",
+    "slug": "the-eternal-spark",
+    "base": "crystal-focus",
+    "item_class": "Foci",
+    "path": "uniques/the-eternal-spark.json"
+  },
+  {
+    "id": "the-everlasting-gaze",
+    "name": "The Everlasting Gaze",
+    "slug": "the-everlasting-gaze",
+    "base": "azure-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/the-everlasting-gaze.json"
+  },
+  {
+    "id": "the-fall-of-the-axe",
+    "name": "The Fall of the Axe",
+    "slug": "the-fall-of-the-axe",
+    "base": "silver-charm",
+    "item_class": "Ezomyte Charms",
+    "path": "uniques/the-fall-of-the-axe.json"
+  },
+  {
+    "id": "the-flesh-poppet",
+    "name": "The Flesh Poppet",
+    "slug": "the-flesh-poppet",
+    "base": "vicious-talisman",
+    "item_class": "Talismans",
+    "path": "uniques/the-flesh-poppet.json"
+  },
+  {
+    "id": "the-gnashing-sash",
+    "name": "The Gnashing Sash",
+    "slug": "the-gnashing-sash",
+    "base": "wide-belt",
+    "item_class": "Belts",
+    "path": "uniques/the-gnashing-sash.json"
+  },
+  {
+    "id": "the-grand-project",
+    "name": "The Grand Project",
+    "slug": "the-grand-project",
+    "base": "irradiated-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/the-grand-project.json"
+  },
+  {
+    "id": "the-hammer-of-faith",
+    "name": "The Hammer of Faith",
+    "slug": "the-hammer-of-faith",
+    "base": "giant-maul",
+    "item_class": "Two Hand Maces",
+    "path": "uniques/the-hammer-of-faith.json"
+  },
+  {
+    "id": "the-hollow-mask",
+    "name": "The Hollow Mask",
+    "slug": "the-hollow-mask",
+    "base": "hewn-mask",
+    "item_class": "Helmets",
+    "path": "uniques/the-hollow-mask.json"
+  },
+  {
+    "id": "the-infinite-pursuit",
+    "name": "The Infinite Pursuit",
+    "slug": "the-infinite-pursuit",
+    "base": "bronze-greaves",
+    "item_class": "Boots",
+    "path": "uniques/the-infinite-pursuit.json"
+  },
+  {
+    "id": "the-knight-errant",
+    "name": "The Knight-errant",
+    "slug": "the-knight-errant",
+    "base": "mail-sabatons",
+    "item_class": "Ezomyte Boots",
+    "path": "uniques/the-knight-errant.json"
+  },
+  {
+    "id": "the-last-flame",
+    "name": "The Last Flame",
+    "slug": "the-last-flame",
+    "base": "incense-relic",
+    "item_class": "Relics",
+    "path": "uniques/the-last-flame.json"
+  },
+  {
+    "id": "the-last-lament",
+    "name": "The Last Lament",
+    "slug": "the-last-lament",
+    "base": "desolate-crossbow",
+    "item_class": "Crossbows",
+    "path": "uniques/the-last-lament.json"
+  },
+  {
+    "id": "the-lethal-draw",
+    "name": "The Lethal Draw",
+    "slug": "the-lethal-draw",
+    "base": "sacral-quiver",
+    "item_class": "Quivers",
+    "path": "uniques/the-lethal-draw.json"
+  },
+  {
+    "id": "the-mutable-star",
+    "name": "The Mutable Star",
+    "slug": "the-mutable-star",
+    "base": "cleric-vestments",
+    "item_class": "Body Armours",
+    "path": "uniques/the-mutable-star.json"
+  },
+  {
+    "id": "the-ordained",
+    "name": "The Ordained",
+    "slug": "the-ordained",
+    "base": "grand-spear",
+    "item_class": "Spears",
+    "path": "uniques/the-ordained.json"
+  },
+  {
+    "id": "the-pandemonius",
+    "name": "The Pandemonius",
+    "slug": "the-pandemonius",
+    "base": "lapis-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/the-pandemonius.json"
+  },
+  {
+    "id": "the-peacemakers-draught",
+    "name": "The Peacemaker's Draught",
+    "slug": "the-peacemakers-draught",
+    "base": "amphora-relic",
+    "item_class": "Relics",
+    "path": "uniques/the-peacemakers-draught.json"
+  },
+  {
+    "id": "the-prisoners-manacles",
+    "name": "The Prisoner's Manacles",
+    "slug": "the-prisoners-manacles",
+    "base": "kalguuran-cuffs",
+    "item_class": "Gloves",
+    "path": "uniques/the-prisoners-manacles.json"
+  },
+  {
+    "id": "the-rat-cage",
+    "name": "The Rat Cage",
+    "slug": "the-rat-cage",
+    "base": "scouts-vest",
+    "item_class": "Body Armours",
+    "path": "uniques/the-rat-cage.json"
+  },
+  {
+    "id": "the-ravens-flock",
+    "name": "The Raven's Flock",
+    "slug": "the-ravens-flock",
+    "base": "perching-staff",
+    "item_class": "Staves",
+    "path": "uniques/the-ravens-flock.json"
+  },
+  {
+    "id": "the-road-warrior",
+    "name": "The Road Warrior",
+    "slug": "the-road-warrior",
+    "base": "raider-plate",
+    "item_class": "Body Armours",
+    "path": "uniques/the-road-warrior.json"
+  },
+  {
+    "id": "the-searing-touch",
+    "name": "The Searing Touch",
+    "slug": "the-searing-touch",
+    "base": "pyrophyte-staff",
+    "item_class": "Staves",
+    "path": "uniques/the-searing-touch.json"
+  },
+  {
+    "id": "the-sentry",
+    "name": "The Sentry",
+    "slug": "the-sentry",
+    "base": "gothic-quarterstaff",
+    "item_class": "Ezomyte Quarterstaves",
+    "path": "uniques/the-sentry.json"
+  },
+  {
+    "id": "the-smiling-knight",
+    "name": "The Smiling Knight",
+    "slug": "the-smiling-knight",
+    "base": "cowled-helm",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/the-smiling-knight.json"
+  },
+  {
+    "id": "the-sunken-vessel",
+    "name": "The Sunken Vessel",
+    "slug": "the-sunken-vessel",
+    "base": "knight-armour",
+    "item_class": "Body Armours",
+    "path": "uniques/the-sunken-vessel.json"
+  },
+  {
+    "id": "the-surrender",
+    "name": "The Surrender",
+    "slug": "the-surrender",
+    "base": "vaal-tower-shield",
+    "item_class": "Shields",
+    "path": "uniques/the-surrender.json"
+  },
+  {
+    "id": "the-taming",
+    "name": "The Taming",
+    "slug": "the-taming",
+    "base": "prismatic-ring",
+    "item_class": "Rings",
+    "path": "uniques/the-taming.json"
+  },
+  {
+    "id": "the-three-dragons",
+    "name": "The Three Dragons",
+    "slug": "the-three-dragons",
+    "base": "solid-mask",
+    "item_class": "Helmets",
+    "path": "uniques/the-three-dragons.json"
+  },
+  {
+    "id": "the-unborn-lich",
+    "name": "The Unborn Lich",
+    "slug": "the-unborn-lich",
+    "base": "ravenous-staff",
+    "item_class": "Staves",
+    "path": "uniques/the-unborn-lich.json"
+  },
+  {
+    "id": "the-unleashed",
+    "name": "The Unleashed",
+    "slug": "the-unleashed",
+    "base": "revered-vestments",
+    "item_class": "Kalguuran Body Armours",
+    "path": "uniques/the-unleashed.json"
+  },
+  {
+    "id": "the-vertex",
+    "name": "The Vertex",
+    "slug": "the-vertex",
+    "base": "tribal-mask",
+    "item_class": "Vaal Helmets",
+    "path": "uniques/the-vertex.json"
+  },
+  {
+    "id": "the-vile-knight",
+    "name": "The Vile Knight",
+    "slug": "the-vile-knight",
+    "base": "shielded-helm",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/the-vile-knight.json"
+  },
+  {
+    "id": "the-whispering-ice",
+    "name": "The Whispering Ice",
+    "slug": "the-whispering-ice",
+    "base": "permafrost-staff",
+    "item_class": "Staves",
+    "path": "uniques/the-whispering-ice.json"
+  },
+  {
+    "id": "the-wicked-quill",
+    "name": "The Wicked Quill",
+    "slug": "the-wicked-quill",
+    "base": "withered-wand",
+    "item_class": "Wands",
+    "path": "uniques/the-wicked-quill.json"
+  },
+  {
+    "id": "thiefs-torment",
+    "name": "Thief's Torment",
+    "slug": "thiefs-torment",
+    "base": "emerald-ring",
+    "item_class": "Rings",
+    "path": "uniques/thiefs-torment.json"
+  },
+  {
+    "id": "threaded-light",
+    "name": "Threaded Light",
+    "slug": "threaded-light",
+    "base": "woven-focus",
+    "item_class": "Foci",
+    "path": "uniques/threaded-light.json"
+  },
+  {
+    "id": "thrillsteel",
+    "name": "Thrillsteel",
+    "slug": "thrillsteel",
+    "base": "spired-greathelm",
+    "item_class": "Helmets",
+    "path": "uniques/thrillsteel.json"
+  },
+  {
+    "id": "thunderfist",
+    "name": "Thunderfist",
+    "slug": "thunderfist",
+    "base": "utility-wraps",
+    "item_class": "Gloves",
+    "path": "uniques/thunderfist.json"
+  },
+  {
+    "id": "tidebreaker",
+    "name": "Tidebreaker",
+    "slug": "tidebreaker",
+    "base": "pointed-maul",
+    "item_class": "Two Hand Maces",
+    "path": "uniques/tidebreaker.json"
+  },
+  {
+    "id": "titanrot-cataphract",
+    "name": "Titanrot Cataphract",
+    "slug": "titanrot-cataphract",
+    "base": "maraketh-cuirass",
+    "item_class": "Body Armours",
+    "path": "uniques/titanrot-cataphract.json"
+  },
+  {
+    "id": "trampletoe",
+    "name": "Trampletoe",
+    "slug": "trampletoe",
+    "base": "trimmed-greaves",
+    "item_class": "Ezomyte Boots",
+    "path": "uniques/trampletoe.json"
+  },
+  {
+    "id": "treefingers",
+    "name": "Treefingers",
+    "slug": "treefingers",
+    "base": "riveted-mitts",
+    "item_class": "Gloves",
+    "path": "uniques/treefingers.json"
+  },
+  {
+    "id": "trenchtimbre",
+    "name": "Trenchtimbre",
+    "slug": "trenchtimbre",
+    "base": "spiked-club",
+    "item_class": "Ezomyte One Hand Maces",
+    "path": "uniques/trenchtimbre.json"
+  },
+  {
+    "id": "trephina",
+    "name": "Trephina",
+    "slug": "trephina",
+    "base": "forge-maul",
+    "item_class": "Two Hand Maces",
+    "path": "uniques/trephina.json"
+  },
+  {
+    "id": "twisted-empyrean",
+    "name": "Twisted Empyrean",
+    "slug": "twisted-empyrean",
+    "base": "aberrant-sledge",
+    "item_class": "Kalguuran Two Hand Maces",
+    "path": "uniques/twisted-empyrean.json"
+  },
+  {
+    "id": "tyrannys-grip",
+    "name": "Tyranny's Grip",
+    "slug": "tyrannys-grip",
+    "base": "ironhead-spear",
+    "item_class": "Ezomyte Spears",
+    "path": "uniques/tyrannys-grip.json"
+  },
+  {
+    "id": "uhtreds-chalice",
+    "name": "Uhtred's Chalice",
+    "slug": "uhtreds-chalice",
+    "base": "transcendent-mana-flask",
+    "item_class": "Kalguuran Mana Flasks",
+    "path": "uniques/uhtreds-chalice.json"
+  },
+  {
+    "id": "umbilicus-immortalis",
+    "name": "Umbilicus Immortalis",
+    "slug": "umbilicus-immortalis",
+    "base": "linen-belt",
+    "item_class": "Belts",
+    "path": "uniques/umbilicus-immortalis.json"
+  },
+  {
+    "id": "undying-hate",
+    "name": "Undying Hate",
+    "slug": "undying-hate",
+    "base": "timeless-jewel",
+    "item_class": "Jewels",
+    "path": "uniques/undying-hate.json"
+  },
+  {
+    "id": "unforeseen-consequences",
+    "name": "Unforeseen Consequences",
+    "slug": "unforeseen-consequences",
+    "base": "abyss-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/unforeseen-consequences.json"
+  },
+  {
+    "id": "ungils-harmony",
+    "name": "Ungil's Harmony",
+    "slug": "ungils-harmony",
+    "base": "azure-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/ungils-harmony.json"
+  },
+  {
+    "id": "valakos-roar",
+    "name": "Valako's Roar",
+    "slug": "valakos-roar",
+    "base": "topaz-charm",
+    "item_class": "Charms",
+    "path": "uniques/valakos-roar.json"
+  },
+  {
+    "id": "valakos-vice",
+    "name": "Valako's Vice",
+    "slug": "valakos-vice",
+    "base": "plate-gauntlets",
+    "item_class": "Gloves",
+    "path": "uniques/valakos-vice.json"
+  },
+  {
+    "id": "veil-of-the-night",
+    "name": "Veil of the Night",
+    "slug": "veil-of-the-night",
+    "base": "martyr-crown",
+    "item_class": "Helmets",
+    "path": "uniques/veil-of-the-night.json"
+  },
+  {
+    "id": "veilpiercer",
+    "name": "Veilpiercer",
+    "slug": "veilpiercer",
+    "base": "amethyst-ring",
+    "item_class": "Rings",
+    "path": "uniques/veilpiercer.json"
+  },
+  {
+    "id": "venopuncture",
+    "name": "Venopuncture",
+    "slug": "venopuncture",
+    "base": "iron-ring",
+    "item_class": "Rings",
+    "path": "uniques/venopuncture.json"
+  },
+  {
+    "id": "ventors-gamble",
+    "name": "Ventor's Gamble",
+    "slug": "ventors-gamble",
+    "base": "gold-ring",
+    "item_class": "Rings",
+    "path": "uniques/ventors-gamble.json"
+  },
+  {
+    "id": "vestige-of-darkness",
+    "name": "Vestige of Darkness",
+    "slug": "vestige-of-darkness",
+    "base": "tenebrous-crown",
+    "item_class": "Helmets",
+    "path": "uniques/vestige-of-darkness.json"
+  },
+  {
+    "id": "vigilant-view",
+    "name": "Vigilant View",
+    "slug": "vigilant-view",
+    "base": "emerald-ring",
+    "item_class": "Rings",
+    "path": "uniques/vigilant-view.json"
+  },
+  {
+    "id": "vis-mortis",
+    "name": "Vis Mortis",
+    "slug": "vis-mortis",
+    "base": "plated-raiment",
+    "item_class": "Body Armours",
+    "path": "uniques/vis-mortis.json"
+  },
+  {
+    "id": "visage-of-ayah",
+    "name": "Visage of Ayah",
+    "slug": "visage-of-ayah",
+    "base": "beaded-circlet",
+    "item_class": "Helmets",
+    "path": "uniques/visage-of-ayah.json"
+  },
+  {
+    "id": "visions-of-paradise",
+    "name": "Visions of Paradise",
+    "slug": "visions-of-paradise",
+    "base": "irradiated-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/visions-of-paradise.json"
+  },
+  {
+    "id": "voices",
+    "name": "Voices",
+    "slug": "voices",
+    "base": "sapphire",
+    "item_class": "Jewels",
+    "path": "uniques/voices.json"
+  },
+  {
+    "id": "volls-protector",
+    "name": "Voll's Protector",
+    "slug": "volls-protector",
+    "base": "plated-vestments",
+    "item_class": "Body Armours",
+    "path": "uniques/volls-protector.json"
+  },
+  {
+    "id": "voltaxic-rift",
+    "name": "Voltaxic Rift",
+    "slug": "voltaxic-rift",
+    "base": "fanatic-bow",
+    "item_class": "Bows",
+    "path": "uniques/voltaxic-rift.json"
+  },
+  {
+    "id": "waistgate",
+    "name": "Waistgate",
+    "slug": "waistgate",
+    "base": "heavy-belt",
+    "item_class": "Kalguuran Belts",
+    "path": "uniques/waistgate.json"
+  },
+  {
+    "id": "wake-of-destruction",
+    "name": "Wake of Destruction",
+    "slug": "wake-of-destruction",
+    "base": "secured-leggings",
+    "item_class": "Boots",
+    "path": "uniques/wake-of-destruction.json"
+  },
+  {
+    "id": "wandering-reliquary",
+    "name": "Wandering Reliquary",
+    "slug": "wandering-reliquary",
+    "base": "steel-plate",
+    "item_class": "Body Armours",
+    "path": "uniques/wandering-reliquary.json"
+  },
+  {
+    "id": "wanderlust",
+    "name": "Wanderlust",
+    "slug": "wanderlust",
+    "base": "wrapped-sandals",
+    "item_class": "Ezomyte Boots",
+    "path": "uniques/wanderlust.json"
+  },
+  {
+    "id": "waveshaper",
+    "name": "Waveshaper",
+    "slug": "waveshaper",
+    "base": "tideseer-mantle",
+    "item_class": "Body Armours",
+    "path": "uniques/waveshaper.json"
+  },
+  {
+    "id": "whisper-of-the-brotherhood",
+    "name": "Whisper of the Brotherhood",
+    "slug": "whisper-of-the-brotherhood",
+    "base": "sapphire-ring",
+    "item_class": "Rings",
+    "path": "uniques/whisper-of-the-brotherhood.json"
+  },
+  {
+    "id": "widowhail",
+    "name": "Widowhail",
+    "slug": "widowhail",
+    "base": "crude-bow",
+    "item_class": "Bows",
+    "path": "uniques/widowhail.json"
+  },
+  {
+    "id": "widows-reign",
+    "name": "Widow's Reign",
+    "slug": "widows-reign",
+    "base": "knight-armour",
+    "item_class": "Body Armours",
+    "path": "uniques/widows-reign.json"
+  },
+  {
+    "id": "window-to-paradise",
+    "name": "Window to Paradise",
+    "slug": "window-to-paradise",
+    "base": "barricade-tower-shield",
+    "item_class": "Shields",
+    "path": "uniques/window-to-paradise.json"
+  },
+  {
+    "id": "windscream",
+    "name": "Windscream",
+    "slug": "windscream",
+    "base": "feathered-sandals",
+    "item_class": "Boots",
+    "path": "uniques/windscream.json"
+  },
+  {
+    "id": "wings-of-caelyn",
+    "name": "Wings of Caelyn",
+    "slug": "wings-of-caelyn",
+    "base": "rusted-greathelm",
+    "item_class": "Ezomyte Helmets",
+    "path": "uniques/wings-of-caelyn.json"
+  },
+  {
+    "id": "wondertrap",
+    "name": "Wondertrap",
+    "slug": "wondertrap",
+    "base": "silk-slippers",
+    "item_class": "Boots",
+    "path": "uniques/wondertrap.json"
+  },
+  {
+    "id": "wraeclast-besieged",
+    "name": "Wraeclast Besieged",
+    "slug": "wraeclast-besieged",
+    "base": "breach-tablet",
+    "item_class": "Tablet",
+    "path": "uniques/wraeclast-besieged.json"
+  },
+  {
+    "id": "wulfsbane",
+    "name": "Wulfsbane",
+    "slug": "wulfsbane",
+    "base": "painted-tower-shield",
+    "item_class": "Ezomyte Shields",
+    "path": "uniques/wulfsbane.json"
+  },
+  {
+    "id": "xophs-blood",
+    "name": "Xoph's Blood",
+    "slug": "xophs-blood",
+    "base": "amber-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/xophs-blood.json"
+  },
+  {
+    "id": "yoke-of-suffering",
+    "name": "Yoke of Suffering",
+    "slug": "yoke-of-suffering",
+    "base": "bloodstone-amulet",
+    "item_class": "Amulets",
+    "path": "uniques/yoke-of-suffering.json"
+  },
+  {
+    "id": "yriels-fostering",
+    "name": "Yriel's Fostering",
+    "slug": "yriels-fostering",
+    "base": "strider-vest",
+    "item_class": "Body Armours",
+    "path": "uniques/yriels-fostering.json"
+  },
+  {
+    "id": "zaidas-longevity",
+    "name": "Zaida's Longevity",
+    "slug": "zaidas-longevity",
+    "base": "ring",
+    "item_class": "Rings",
+    "path": "uniques/zaidas-longevity.json"
+  },
+  {
+    "id": "zerphis-genesis",
+    "name": "Zerphi's Genesis",
+    "slug": "zerphis-genesis",
+    "base": "heavy-belt",
+    "item_class": "Vaal Belts",
+    "path": "uniques/zerphis-genesis.json"
+  },
+  {
+    "id": "zerphis-serape",
+    "name": "Zerphi's Serape",
+    "slug": "zerphis-serape",
+    "base": "scalpers-jacket",
+    "item_class": "Vaal Body Armours",
+    "path": "uniques/zerphis-serape.json"
+  }
+]

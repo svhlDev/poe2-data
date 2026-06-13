@@ -1,0 +1,21 @@
+{
+  "id": "wondertrap",
+  "name": "Wondertrap",
+  "base": "silk-slippers",
+  "base_name": "Silk Slippers",
+  "item_class": "Boots",
+  "required_level": 27,
+  "implicit": [],
+  "explicit": [
+    "(10 - 20) % increased Movement Speed",
+    "+(30 - 50) to maximum Energy Shield",
+    "+(10 - 20) to Strength",
+    "+(10 - 20) to Dexterity",
+    "+(10 - 20) to Intelligence",
+    "50 % increased Rarity of Items found when on Low Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Wondertrap",
+  "patch": "0.5.2"
+}

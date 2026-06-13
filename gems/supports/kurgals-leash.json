@@ -1,0 +1,21 @@
+{
+  "id": "kurgals-leash",
+  "name": "Kurgal's Leash",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Minion",
+    "Chaos"
+  ],
+  "attribute": "none",
+  "required_level": 25,
+  "source": "https://poe2db.tw/us/Kurgal's_Leash",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Gain Unholy Might for 15 seconds on Commanding Minions from Supported Skills",
+    "Minions from Supported Skills gain Unholy Might for 15 seconds when Commanded"
+  ],
+  "description": "Supports Commandable Minions causing you and the Supported Minion to gain Unholy Might when you Command them."
+}

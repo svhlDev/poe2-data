@@ -1,0 +1,44 @@
+{
+  "id": "shockchain-arrow",
+  "name": "Shockchain Arrow",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Lightning",
+    "Chaining",
+    "Payoff",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Shockchain_Arrow",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 68.0,
+    "text": "(10 - 68) Mana"
+  },
+  "base_stats": {
+    "Tier": "11",
+    "Projectile Speed": "32.6 metres per Second",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Lightning damage",
+    "Cannot Shock",
+    "Projectile Chains 3 additional times on first hitting a Shocked or Electrocuted enemy, releasing a Shockwave on each Hit",
+    "Arrow duration is 20 seconds",
+    "Arrow disappears after being Chained to 8 times",
+    "Maximum 10 active Arrows",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Cannot Shock",
+    "Shockwave radius is 2.5 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Attack Speed"
+  ],
+  "description": "Fire a Lightning -charged arrow that homes in on enemies afflicted by Lightning Ailments . Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain , the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits , but not Electrocution ."
+}

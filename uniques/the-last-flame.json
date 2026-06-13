@@ -1,0 +1,20 @@
+{
+  "id": "the-last-flame",
+  "name": "The Last Flame",
+  "base": "incense-relic",
+  "base_name": "Incense Relic",
+  "item_class": "Relics",
+  "required_level": 65,
+  "implicit": [],
+  "explicit": [
+    "Zarokh, the Temporal drops Temporalis",
+    "Damage taken cannot be Absorbed",
+    "Maximum Honour is 1",
+    "Cannot be used with Trials below level 80",
+    "This item is destroyed when applied to a Trial"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Last_Flame",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "rathas-assault",
+  "name": "Ratha's Assault",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Ratha's_Assault",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Supported Crossbow Ammunition Skills cannot reload",
+    "Supported Skills have 10 % increased Attack Speed",
+    "Supported Skills load 4 bolts when you Dodge",
+    "Supported Skills load 3 additional bolts"
+  ],
+  "description": "Supports Crossbow Ammunition Skills, causing them to load multiple extra bolts and attack faster. Supported Skills cannot reload normally, instead loading bolts when you Dodge."
+}

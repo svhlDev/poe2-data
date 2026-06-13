@@ -1,0 +1,47 @@
+{
+  "id": "incendiary-shot",
+  "name": "Incendiary Shot",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Fire",
+    "Merging"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Incendiary_Shot",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 44.0,
+    "text": "(6 - 44) Mana"
+  },
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "+1 Bolt loaded per clip",
+    "Converts 80 % of Physical damage to Fire damage",
+    "Ignites you inflict with this skill deal Damage 200 % faster",
+    "Inflicts 300 % more Flammability Magnitude",
+    "Consumes 15 Heat if possible to gain 100 % more Ignite Magnitude",
+    "Bolts shatter on impact, dealing Damage in a 1.9 metre cone",
+    "Fires 10 fragments per shot",
+    "30 % increased Ignite duration for each Fragment in a single hit",
+    "Converts 80 % of Physical damage to Fire damage",
+    "Ignites you inflict with this skill deal Damage 200 % faster",
+    "Inflicts 300 % more Flammability Magnitude",
+    "Consumes 15 Heat if possible to gain 100 % more Ignite Magnitude",
+    "Bolts shatter on impact, dealing Damage in a 1.9 metre cone",
+    "Fires 10 fragments per shot",
+    "30 % increased Ignite duration for each Fragment in a single hit"
+  ],
+  "quality_bonus": [
+    "Fires (0 - 4) fragments per shot"
+  ],
+  "description": "Load your Crossbow with flaming bolts that fragment in flight, damaging and Igniting enemies on hit and in a small cone behind their final target. These fragments can Merge ."
+}

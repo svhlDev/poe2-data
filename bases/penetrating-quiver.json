@@ -1,0 +1,17 @@
+{
+  "id": "penetrating-quiver",
+  "name": "Penetrating Quiver",
+  "item_class": "Quivers",
+  "subtype": "",
+  "required_level": 55,
+  "requirements": {},
+  "implicit": [
+    "100 % chance to Pierce an Enemy"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Quivers"
+  ],
+  "source": "https://poe2db.tw/us/Penetrating_Quiver",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ornate-ringmail",
+  "name": "Ornate Ringmail",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 43,
+  "requirements": {
+    "str": 45,
+    "int": 45
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "749",
+    "Energy Shield": "220",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Ornate_Ringmail",
+  "patch": "0.5.2"
+}

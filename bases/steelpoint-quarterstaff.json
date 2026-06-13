@@ -1,0 +1,23 @@
+{
+  "id": "steelpoint-quarterstaff",
+  "name": "Steelpoint Quarterstaff",
+  "item_class": "Quarterstaves",
+  "subtype": "",
+  "required_level": 28,
+  "requirements": {
+    "dex": 41,
+    "int": 18
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "28-51",
+    "Critical Hit Chance": "10%",
+    "Attacks per Second": "1.4",
+    "Weapon Range": "1.4"
+  },
+  "tags": [
+    "Quarterstaves"
+  ],
+  "source": "https://poe2db.tw/us/Steelpoint_Quarterstaff",
+  "patch": "0.5.2"
+}

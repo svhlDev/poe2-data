@@ -1,0 +1,19 @@
+{
+  "id": "couture-of-crimson",
+  "name": "Couture of Crimson",
+  "base": "gilded-vestments",
+  "base_name": "Gilded Vestments",
+  "item_class": "Body Armours",
+  "required_level": 52,
+  "implicit": [],
+  "explicit": [
+    "(50 - 100) % increased Armour and Energy Shield",
+    "(10 - 15) % increased maximum Life",
+    "Life Leech can Overflow Maximum Life",
+    "(40 - 60) % reduced Duration of Bleeding on You"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Couture_of_Crimson",
+  "patch": "0.5.2"
+}

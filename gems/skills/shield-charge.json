@@ -1,0 +1,47 @@
+{
+  "id": "shield-charge",
+  "name": "Shield Charge",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Physical",
+    "Channelling",
+    "Travel"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Shield_Charge",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.2,
+    "amount_max": 48.68,
+    "text": "(7.2 - 48.68) Mana per second"
+  },
+  "cast_time": 0.6,
+  "critical_chance": 5.0,
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "(3 - 85) to (5 - 128) Base Off Hand Physical Damage",
+    "3 to 5 Added Physical Damage per 15 Armour on Shield",
+    "Deals up to an additional +100 % more Damage, based on the distance travelled",
+    "Run speed is affected by movement speed modifiers instead of Attack speed modifiers",
+    "Impact radius is 2.4 metres",
+    "80 % increased maximum travel distance",
+    "Knocks Back Enemies",
+    "50 % more Stun buildup",
+    "Deals up to an additional +100 % more Damage, based on the distance travelled",
+    "Run speed is affected by movement speed modifiers instead of Attack speed modifiers",
+    "Impact radius is 2.4 metres",
+    "80 % increased maximum travel distance",
+    "6 to 8 Added Physical Damage per 15 Armour on Shield"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % increased maximum travel distance"
+  ],
+  "description": "Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits."
+}

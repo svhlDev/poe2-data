@@ -1,0 +1,19 @@
+{
+  "id": "doedres-tenure",
+  "name": "Doedre's Tenure",
+  "base": "stitched-gloves",
+  "base_name": "Stitched Gloves",
+  "item_class": "Gloves",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "+(20 - 30) to maximum Energy Shield",
+    "100 % increased Spell Damage",
+    "(15 - 25) % reduced Cast Speed",
+    "+(10 - 15) to Intelligence"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Doedres_Tenure",
+  "patch": "0.5.2"
+}

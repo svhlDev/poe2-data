@@ -1,0 +1,17 @@
+{
+  "id": "stun-i",
+  "name": "Stun I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Stun_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Hits with Supported Skills cause 50 % more Stun buildup"
+  ],
+  "description": "Supports any skill that Hits Enemies, causing it to build up Stun more quickly."
+}

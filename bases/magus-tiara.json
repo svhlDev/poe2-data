@@ -1,0 +1,19 @@
+{
+  "id": "magus-tiara",
+  "name": "Magus Tiara",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "int": 91
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "90"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Magus_Tiara",
+  "patch": "0.5.2"
+}

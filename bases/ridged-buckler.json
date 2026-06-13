@@ -1,0 +1,22 @@
+{
+  "id": "ridged-buckler",
+  "name": "Ridged Buckler",
+  "item_class": "Bucklers",
+  "subtype": "",
+  "required_level": 22,
+  "requirements": {
+    "dex": 33
+  },
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "base_stats": {
+    "Block chance": "20%",
+    "Evasion Rating": "55"
+  },
+  "tags": [
+    "Bucklers"
+  ],
+  "source": "https://poe2db.tw/us/Ridged_Buckler",
+  "patch": "0.5.2"
+}

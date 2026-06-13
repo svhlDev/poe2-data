@@ -1,0 +1,38 @@
+{
+  "id": "essence-drain",
+  "name": "Essence Drain",
+  "tags": [
+    "Spell",
+    "Projectile",
+    "Chaos",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Essence_Drain",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 57.0,
+    "text": "(5 - 57) Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 7.0,
+  "base_stats": {
+    "Tier": "3",
+    "Projectile Speed": "11.25 metres per Second"
+  },
+  "stats": [
+    "Deals (5 - 138) to (9 - 257) Chaos Damage",
+    "Modifiers to Spell Damage apply to Debuff 's Damage over Time",
+    "Debuff duration is 4 seconds",
+    "Deals (9.2 - 443.5) Chaos damage per second"
+  ],
+  "quality_bonus": [
+    "Chains +(0 - 4) times"
+  ],
+  "description": "Fire a Projectile that applies a powerful Chaos damage over time debuff to enemies it hits."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dreadfist",
+  "name": "Dreadfist",
+  "base": "bolstered-mitts",
+  "base_name": "Bolstered Mitts",
+  "item_class": "Gloves",
+  "required_level": 27,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Armour",
+    "(20 - 30) % increased Critical Damage Bonus",
+    "Critical Hits inflict Impale",
+    "Critical Hits cannot Extract Impale",
+    "(20 - 31) to (32 - 49) Physical Thorns damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Dreadfist",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "molten-shower",
+  "name": "Molten Shower",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Trigger",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Molten_Shower",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "base_stats": {
+    "Projectile Speed": "4 metres per Second"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Fire damage",
+    "Fires 4 Projectiles",
+    "Explosion radius is 1 metre",
+    "This Attack is Triggered by Brutus' Lead Sprinkler"
+  ],
+  "quality_bonus": [],
+  "description": "Fires molten Projectiles from the enemy hit, which will explode when they land nearby, dealing Attack damage in an area."
+}

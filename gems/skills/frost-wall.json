@@ -1,0 +1,47 @@
+{
+  "id": "frost-wall",
+  "name": "Frost Wall",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Frost_Wall",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 79.0,
+    "text": "(7 - 79) Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 11.0,
+  "base_stats": {
+    "Tier": "9"
+  },
+  "stats": [
+    "Deals (7 - 187) to (11 - 280) Cold Damage",
+    "50 % more Magnitude of Chill inflicted",
+    "50 % more Freeze Buildup",
+    "% more area of effect if Shattered",
+    "% more damage if Shattered",
+    "80 % less damage if destroyed within 0.5 seconds by something other than you",
+    "Explosion radius is 2 metres",
+    "Ice Crystal duration is 8 seconds",
+    "Ice Crystals have (36 - 12714) maximum Life",
+    "Wall is (2.8 - 5.6) metres long",
+    "50 % more Magnitude of Chill inflicted",
+    "% more area of effect if Shattered",
+    "% more damage if Shattered",
+    "Explosion radius is 2.8 metres",
+    "Deals (1 - 23) to (17 - 444) Lightning Damage"
+  ],
+  "quality_bonus": [
+    "(0 - 400) % increased Ice Crystal Life"
+  ],
+  "description": "Create a wall of Ice Crystals which holds back enemies. The Crystals explode if sufficiently damaged, or if pushed hard enough, damaging nearby enemies. Consumes a Lightning Infusion if possible to add another Lightning explosion if destroyed."
+}

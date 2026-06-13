@@ -1,0 +1,21 @@
+{
+  "id": "zarokhs-refrain",
+  "name": "Zarokh's Refrain",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Spell",
+    "AoE"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Zarokh's_Refrain",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Supported Spells Echo 3 times",
+    "Echoes from Supported Spells have 40 % increased Area of Effect"
+  ],
+  "description": "Supports Cascadable Spells you cast yourself. Supported Spells Echo thrice, but are given a Cooldown. Cannot support skills which already have a Cooldown."
+}

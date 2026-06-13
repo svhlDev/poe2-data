@@ -1,0 +1,20 @@
+{
+  "id": "andvarius",
+  "name": "Andvarius",
+  "base": "gold-ring",
+  "base_name": "Gold Ring",
+  "item_class": "Rings",
+  "required_level": 40,
+  "implicit": [
+    "(6 - 15) % increased Rarity of Items found"
+  ],
+  "explicit": [
+    "(50 - 70) % increased Rarity of Items found",
+    "+10 to Dexterity",
+    "-20 % to all Elemental Resistances"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Andvarius",
+  "patch": "0.5.2"
+}

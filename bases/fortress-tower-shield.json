@@ -1,0 +1,23 @@
+{
+  "id": "fortress-tower-shield",
+  "name": "Fortress Tower Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 70,
+  "requirements": {
+    "str": 99
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "26%",
+    "Armour": "223",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Fortress_Tower_Shield",
+  "patch": "0.5.2"
+}

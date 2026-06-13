@@ -1,0 +1,18 @@
+{
+  "id": "mastered-domain",
+  "name": "Mastered Domain",
+  "base": "irradiated-tablet",
+  "base_name": "Irradiated Tablet",
+  "item_class": "Tablet",
+  "required_level": 65,
+  "implicit": [
+    "Adds Irradiated to a Map 1 uses remaining"
+  ],
+  "explicit": [
+    "Map also counts as a Water Map"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Mastered_Domain",
+  "patch": "0.5.2"
+}

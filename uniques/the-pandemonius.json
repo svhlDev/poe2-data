@@ -1,0 +1,20 @@
+{
+  "id": "the-pandemonius",
+  "name": "The Pandemonius",
+  "base": "lapis-amulet",
+  "base_name": "Lapis Amulet",
+  "item_class": "Amulets",
+  "required_level": 52,
+  "implicit": [
+    "+(10 - 15) to Intelligence"
+  ],
+  "explicit": [
+    "+(50 - 100) % to Cold Resistance",
+    "Damage Penetrates 75 % Cold Resistance",
+    "Blind Chilled enemies on Hit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Pandemonius",
+  "patch": "0.5.2"
+}

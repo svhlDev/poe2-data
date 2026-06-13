@@ -1,0 +1,22 @@
+{
+  "id": "plated-vestments",
+  "name": "Plated Vestments",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 59,
+  "requirements": {
+    "str": 52,
+    "int": 52
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "249",
+    "Energy Shield": "70",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Plated_Vestments",
+  "patch": "0.5.2"
+}

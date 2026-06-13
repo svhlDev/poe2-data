@@ -1,0 +1,19 @@
+{
+  "id": "foxshade",
+  "name": "Foxshade",
+  "base": "quilted-vest",
+  "base_name": "Quilted Vest",
+  "item_class": "Ezomyte Body Armours",
+  "required_level": 4,
+  "implicit": [],
+  "explicit": [
+    "+(50 - 70) to Evasion Rating",
+    "+(20 - 30) to Dexterity",
+    "10 % increased Movement Speed when on Full Life",
+    "100 % increased Evasion Rating when on Full Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Foxshade",
+  "patch": "0.5.2"
+}

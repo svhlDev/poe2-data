@@ -1,0 +1,33 @@
+{
+  "id": "tame-beast",
+  "name": "Tame Beast",
+  "tags": [
+    "Minion",
+    "Companion",
+    "Persistent",
+    "Duration"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Tame_Beast",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 22.0,
+    "amount_max": 99.0,
+    "text": "(22 - 99) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "While this Gem is Socketed you can view Monster Categories on Enemies",
+    "Wisp duration is (8 - 11.8) seconds",
+    "Tamed Beast retains up to four monster modifiers when summoned"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % reduced Mana Cost"
+  ],
+  "description": "Conjure Azmeri wisps to engulf a Rare Beast for a duration, Hindering them. If you defeat the Beast while it is engulfed in wisps, it will be captured by this gem, transforming the gem to instead allow you to summon the Beast as a Reviving Companion ."
+}

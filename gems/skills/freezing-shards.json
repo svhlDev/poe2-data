@@ -1,0 +1,32 @@
+{
+  "id": "freezing-shards",
+  "name": "Freezing Shards",
+  "tags": [
+    "Spell",
+    "Projectile",
+    "Cold",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Freezing_Shards",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 1.2,
+  "critical_chance": 11.0,
+  "base_stats": {
+    "Projectile Speed": "16 metres per Second"
+  },
+  "stats": [
+    "Deals (2 - 64) to (3 - 96) Cold Damage",
+    "100 % more Freeze Buildup",
+    "Fires 5 Projectiles"
+  ],
+  "quality_bonus": [],
+  "description": "Launch icy Projectiles in a sweeping arc. Multiple Projectiles can hit the same enemy."
+}

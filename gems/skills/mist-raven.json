@@ -1,0 +1,23 @@
+{
+  "id": "mist-raven",
+  "name": "Mist Raven",
+  "tags": [
+    "Minion",
+    "Companion",
+    "Persistent",
+    "Physical",
+    "Chaos"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Mist_Raven",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Culling Strike",
+    "This Minion uses your Culling Strike threshold"
+  ],
+  "quality_bonus": [],
+  "description": "Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls ."
+}

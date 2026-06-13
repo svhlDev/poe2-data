@@ -1,0 +1,18 @@
+{
+  "id": "energy-retention",
+  "name": "Energy Retention",
+  "tags": [
+    "Support",
+    "Trigger"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Energy_Retention",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Skills Triggered by Supported Meta Skills have 35 % chance to refund half of their Energy cost"
+  ],
+  "description": "Supports Meta Skills. Supported Skills gain a chance to partially Refund a portion of Energy cost when Triggering or Invoking other Skills."
+}

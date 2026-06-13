@@ -1,0 +1,18 @@
+{
+  "id": "ammo-conservation-ii",
+  "name": "Ammo Conservation II",
+  "tags": [
+    "Support",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Ammo_Conservation_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Bolts fired by Supported Crossbow Attacks have 25 % chance to not expend Ammunition"
+  ],
+  "description": "Supports Crossbow Ammunition Skills, granting a chance to not consume a Bolt when firing."
+}

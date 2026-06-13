@@ -1,0 +1,24 @@
+{
+  "id": "spiraling-conspiracy",
+  "name": "Spiraling Conspiracy",
+  "tags": [
+    "Minion",
+    "Persistent",
+    "AoE",
+    "Physical",
+    "Chaos",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Spiraling_Conspiracy",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "A Raven joins the Flock every (1.05 - 2) seconds while a Rare or Unique enemy is in your Presence",
+    "A Raven joins the Flock for every 1 total Power of enemies slain by you or your Minions"
+  ],
+  "quality_bonus": [],
+  "description": "A flock of mist ravens circle you, dealing damage over time in an area. Their numbers are bolstered by slain foes, or in the Presence of dangerous enemies, but the flock as a whole is considered a single minion. You can Command some of them to take flight, leaving the flock to assail your enemies."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "armour-explosion",
+  "name": "Armour Explosion",
+  "tags": [
+    "Support",
+    "Attack",
+    "Warcry",
+    "AoE",
+    "Trigger",
+    "Fire",
+    "Payoff"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Armour_Explosion",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills trigger an Explosion when they Fully Break an enemy's Armour",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Attack Damage of this skill is 30 % of Default Attack Damage",
+    "Cannot Break Armour",
+    "Explosion radius is 1.4 metres"
+  ],
+  "description": "Supports Attacks and Warcries , causing them to trigger a Fiery explosion when they Fully Break an enemy's Armour ."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "warding-quarterstaff",
+  "name": "Warding Quarterstaff",
+  "item_class": "Quarterstaves",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "dex": 127,
+    "int": 50
+  },
+  "implicit": [
+    "+(30 - 50) to maximum Runic Ward"
+  ],
+  "base_stats": {
+    "Physical Damage": "51-85",
+    "Critical Hit Chance": "10%",
+    "Attacks per Second": "1.4",
+    "Weapon Range": "1.4"
+  },
+  "tags": [
+    "Quarterstaves"
+  ],
+  "source": "https://poe2db.tw/us/Warding_Quarterstaff",
+  "patch": "0.5.2"
+}

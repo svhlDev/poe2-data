@@ -1,0 +1,17 @@
+{
+  "id": "font-of-mana",
+  "name": "Font of Mana",
+  "tags": [
+    "Support",
+    "Totem"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Font_of_Mana",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Totems created by Supported Skills create a Mana Font with a radius of 4 metres Allies in Mana Fonts Leech Mana equal to 12 % of Physical Damage dealt by Supported Totem"
+  ],
+  "description": "Supports Skills which create Totems . Totems created by supported Skills generate a Font of Mana which will Leech Mana to Allies within it."
+}

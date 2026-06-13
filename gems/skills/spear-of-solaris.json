@@ -1,0 +1,43 @@
+{
+  "id": "spear-of-solaris",
+  "name": "Spear of Solaris",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Sustained",
+    "Fire",
+    "Conditional"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Spear_of_Solaris",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 13.0,
+    "amount_max": 91.0,
+    "text": "(13 - 91) Mana"
+  },
+  "base_stats": {
+    "Tier": "13"
+  },
+  "stats": [
+    "Converts 75 % of Physical damage to Fire damage",
+    "+1.4 seconds to Total Attack Time",
+    "Requires 20 Glory to use",
+    "Can't be Evaded",
+    "Impact radius is 2 metres",
+    "Ground spear pulses every 0.2 seconds, up to 20 times",
+    "Converts 75 % of Physical damage to Fire damage",
+    "Pulse radius is 2 metres",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Ignited Ground radius is 2 metres",
+    "Gains Radius over the Ground Spear's lifetime, up to 100 % more at the end of the Spear's lifetime"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more Fire Damage"
+  ],
+  "description": "Build Glory by inflicting Freeze , Shock or Ignite on enemies. When you have maximum Glory you may call forth the Azmeri goddess Solaris, jumping backwards and throwing your Spear in the air. On landing the spear deals heavy damage in an area, then calls a divine skybeam that pulses periodically and creates expanding Ignited Ground . Modifiers to number of Projectiles fired do not apply to this skill."
+}

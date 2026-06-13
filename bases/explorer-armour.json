@@ -1,0 +1,22 @@
+{
+  "id": "explorer-armour",
+  "name": "Explorer Armour",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 31,
+    "dex": 31
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "149",
+    "Evasion Rating": "132",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Explorer_Armour",
+  "patch": "0.5.2"
+}

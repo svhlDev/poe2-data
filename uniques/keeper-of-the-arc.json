@@ -1,0 +1,19 @@
+{
+  "id": "keeper-of-the-arc",
+  "name": "Keeper of the Arc",
+  "base": "spiritbone-crown",
+  "base_name": "Spiritbone Crown",
+  "item_class": "Kalguuran Helmets",
+  "required_level": 62,
+  "implicit": [],
+  "explicit": [
+    "(240 - 340) % increased Armour and Energy Shield",
+    "(15 - 25) Life Regeneration per second",
+    "(15 - 25) % increased Mana Regeneration Rate",
+    "Alternating every 5 seconds: Take 40 % less Damage from Hits Take 40 % less Damage over time"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Keeper_of_the_Arc",
+  "patch": "0.5.2"
+}

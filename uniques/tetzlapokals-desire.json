@@ -1,0 +1,20 @@
+{
+  "id": "tetzlapokals-desire",
+  "name": "Tetzlapokal's Desire",
+  "base": "votive-raiment",
+  "base_name": "Votive Raiment",
+  "item_class": "Vaal Body Armours",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(100 - 150) % increased Energy Shield",
+    "+(20 - 30) to Strength",
+    "+(20 - 30) to Intelligence",
+    "+(17 - 23) % to Chaos Resistance",
+    "Life Recharges"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Tetzlapokals_Desire",
+  "patch": "0.5.2"
+}

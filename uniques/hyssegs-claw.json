@@ -1,0 +1,23 @@
+{
+  "id": "hyssegs-claw",
+  "name": "Hysseg's Claw",
+  "base": "familial-talisman",
+  "base_name": "Familial Talisman",
+  "item_class": "Talismans",
+  "required_level": 16,
+  "implicit": [
+    "Grants Skill: Level 5 Cackling Companions",
+    "Minions deal (30 - 50) % increased Damage"
+  ],
+  "explicit": [
+    "(70 - 100) % increased Physical Damage",
+    "5 % increased Movement Speed",
+    "+(8 - 15) to Strength",
+    "+(8 - 15) to Intelligence",
+    "(5 - 8) % increased Damage per Minion"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Hyssegs_Claw",
+  "patch": "0.5.2"
+}

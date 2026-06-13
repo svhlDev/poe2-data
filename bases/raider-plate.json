@@ -1,0 +1,20 @@
+{
+  "id": "raider-plate",
+  "name": "Raider Plate",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 28
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "150",
+    "Base Movement Speed": "-0.05"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Raider_Plate",
+  "patch": "0.5.2"
+}

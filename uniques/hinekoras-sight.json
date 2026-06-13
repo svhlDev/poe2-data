@@ -1,0 +1,21 @@
+{
+  "id": "hinekoras-sight",
+  "name": "Hinekora's Sight",
+  "base": "stellar-amulet",
+  "base_name": "Stellar Amulet",
+  "item_class": "Amulets",
+  "required_level": 44,
+  "implicit": [
+    "Grants Skill: Level 11 Future-Past",
+    "+(5 - 7) to all Attributes"
+  ],
+  "explicit": [
+    "+(300 - 600) to Accuracy Rating",
+    "+(300 - 600) to Evasion Rating",
+    "Cannot be Blinded"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Hinekoras_Sight",
+  "patch": "0.5.2"
+}

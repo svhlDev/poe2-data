@@ -1,0 +1,20 @@
+{
+  "id": "heavy-swing",
+  "name": "Heavy Swing",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Heavy_Swing",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 35 % more Melee Physical Damage",
+    "Supported Skills have 10 % less Attack Speed"
+  ],
+  "description": "Supports Melee Attacks , boosting their Physical damage at the cost of Attack Speed."
+}

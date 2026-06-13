@@ -1,0 +1,19 @@
+{
+  "id": "riveted-mitts",
+  "name": "Riveted Mitts",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "str": 16
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "38"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Riveted_Mitts",
+  "patch": "0.5.2"
+}

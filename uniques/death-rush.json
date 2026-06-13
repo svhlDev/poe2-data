@@ -1,0 +1,21 @@
+{
+  "id": "death-rush",
+  "name": "Death Rush",
+  "base": "emerald-ring",
+  "base_name": "Emerald Ring",
+  "item_class": "Rings",
+  "required_level": 26,
+  "implicit": [
+    "+(120 - 160) to Accuracy Rating"
+  ],
+  "explicit": [
+    "+(75 - 125) to Accuracy Rating",
+    "+(75 - 125) to Evasion Rating",
+    "Leech 5 % of Physical Attack Damage as Life",
+    "You gain Onslaught for 4 seconds on Kill"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Death_Rush",
+  "patch": "0.5.2"
+}

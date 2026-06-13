@@ -1,0 +1,19 @@
+{
+  "id": "the-desperate-alliance",
+  "name": "The Desperate Alliance",
+  "base": "vase-relic",
+  "base_name": "Vase Relic",
+  "item_class": "Relics",
+  "required_level": 65,
+  "implicit": [],
+  "explicit": [
+    "Zarokh, the Temporal drops Against the Darkness",
+    "Zarokh, the Temporal deals 100 % more Damage",
+    "Zarokh, the Temporal takes 75 % less Damage",
+    "This item is destroyed when applied to a Trial"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Desperate_Alliance",
+  "patch": "0.5.2"
+}

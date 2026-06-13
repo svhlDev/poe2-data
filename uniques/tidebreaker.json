@@ -1,0 +1,20 @@
+{
+  "id": "tidebreaker",
+  "name": "Tidebreaker",
+  "base": "pointed-maul",
+  "base_name": "Pointed Maul",
+  "item_class": "Two Hand Maces",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(120 - 150) % increased Physical Damage",
+    "+(2 - 3) to Level of all Melee Skills",
+    "+(20 - 30) to Intelligence",
+    "Causes (150 - 200) % increased Stun Buildup",
+    "All Damage from Hits with this Weapon Contributes to Chill Magnitude"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Tidebreaker",
+  "patch": "0.5.2"
+}

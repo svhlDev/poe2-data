@@ -1,0 +1,18 @@
+{
+  "id": "electrocute",
+  "name": "Electrocute",
+  "tags": [
+    "Support",
+    "Lightning"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Electrocute",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Cannot inflict Shock",
+    "Lightning Damage from Supported Skills Contributes to Electrocution Buildup"
+  ],
+  "description": "Supports any Skill which can deal Damage. Lightning Damage from Supported Skills can inflict Electrocute , but Supported Skills cannot inflict Shock ."
+}

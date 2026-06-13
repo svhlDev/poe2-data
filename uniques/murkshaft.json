@@ -1,0 +1,24 @@
+{
+  "id": "murkshaft",
+  "name": "Murkshaft",
+  "base": "toxic-quiver",
+  "base_name": "Toxic Quiver",
+  "item_class": "Quivers",
+  "required_level": 39,
+  "implicit": [
+    "Grants Skill: Level 10 Bursting Fen Toad",
+    "(20 - 30) % chance to Poison on Hit with Attacks"
+  ],
+  "explicit": [
+    "Adds (6 - 10) to (13 - 17) Physical Damage to Attacks",
+    "Gain (10 - 15) Mana per enemy killed",
+    "(10 - 20) % increased Poison Duration",
+    "(20 - 30) % chance to Poison on Hit with Attacks",
+    "Blind Targets when you Poison them",
+    "local display triggers level x toad on kill [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Murkshaft",
+  "patch": "0.5.2"
+}

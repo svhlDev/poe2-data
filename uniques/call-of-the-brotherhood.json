@@ -1,0 +1,21 @@
+{
+  "id": "call-of-the-brotherhood",
+  "name": "Call of the Brotherhood",
+  "base": "topaz-ring",
+  "base_name": "Topaz Ring",
+  "item_class": "Rings",
+  "required_level": 32,
+  "implicit": [
+    "+(20 - 30) % to Lightning Resistance"
+  ],
+  "explicit": [
+    "+(10 - 20) to Intelligence",
+    "(25 - 35) % increased Mana Regeneration Rate",
+    "(20 - 30) % increased Freeze Buildup",
+    "100 % of Lightning Damage Converted to Cold Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Call_of_the_Brotherhood",
+  "patch": "0.5.2"
+}

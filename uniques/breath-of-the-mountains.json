@@ -1,0 +1,19 @@
+{
+  "id": "breath-of-the-mountains",
+  "name": "Breath of the Mountains",
+  "base": "sapphire-charm",
+  "base_name": "Sapphire Charm",
+  "item_class": "Charms",
+  "required_level": 5,
+  "implicit": [
+    "Used when you take Cold damage from a Hit"
+  ],
+  "explicit": [
+    "(10 - 15) % reduced Charges per use",
+    "Grants a Power Charge on use"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Breath_of_the_Mountains",
+  "patch": "0.5.2"
+}

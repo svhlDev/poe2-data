@@ -1,0 +1,25 @@
+{
+  "id": "feral-invocation",
+  "name": "Feral Invocation",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Invocation",
+    "Meta"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Feral_Invocation",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "(0 - 57) % increased Energy gained",
+    "Gains 1 Energy per 20 Mana spent",
+    "Maximum Energy is 500",
+    "Socketed Attacks consume 10 Energy per 0.1 seconds of Base Skill Attack Time to create a visage"
+  ],
+  "description": "While active, gains Energy when you spend Mana. Using the Invocation once sufficient Energy is gathered will consume the Energy to create visages which attack once with a socketed Shapeshifting Attack , creating multiple visages if it has enough Energy .",
+  "quality_bonus": [
+    "(0 - 40) % increased Reservation Efficiency"
+  ]
+}

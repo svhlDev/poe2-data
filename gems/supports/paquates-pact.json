@@ -1,0 +1,25 @@
+{
+  "id": "paquates-pact",
+  "name": "Paquate's Pact",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Warcry",
+    "Trigger",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Paquate's_Pact",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Cost 10 % of maximum Life for each time they have been used or Triggered Recently , up to a maximum of 30%",
+    "Supported Skills Trigger Twisted Pact for each enemy in range",
+    "Inflicts 5 Corrupted Blood Debuffs",
+    "Corrupted Blood deals (7 - 339.1) Physical damage per second",
+    "Corrupted Blood duration is 5 seconds"
+  ],
+  "description": "Supports Warcries , Triggering Twisted Pact to inflict Corrupted Blood on enemies in their area of effect., at the cost of your Life."
+}

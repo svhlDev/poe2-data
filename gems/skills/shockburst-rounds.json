@@ -1,0 +1,37 @@
+{
+  "id": "shockburst-rounds",
+  "name": "Shockburst Rounds",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Lightning",
+    "Payoff"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Shockburst_Rounds",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 100.0,
+    "text": "(14 - 100) Mana"
+  },
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "20 % less reload speed",
+    "(10 - 19) Bolts loaded per clip",
+    "Converts 40 % of Physical damage to Lightning damage",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Pulse radius is 1.8 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % more Area of Effect"
+  ],
+  "description": "Load your Crossbow with a clip of charged bolts which release damaging pulses upon Hitting an enemy affected by a Lightning Ailment . Using this Skill again reloads the clip."
+}

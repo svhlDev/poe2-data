@@ -1,0 +1,20 @@
+{
+  "id": "the-three-dragons",
+  "name": "The Three Dragons",
+  "base": "solid-mask",
+  "base_name": "Solid Mask",
+  "item_class": "Helmets",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(40 - 60) % increased Evasion and Energy Shield",
+    "+(10 - 20) % to all Elemental Resistances",
+    "Fire Damage from Hits Contributes to Shock Chance instead of Flammability and Ignite Magnitudes",
+    "Cold Damage from Hits Contributes to Flammability and Ignite Magnitudes instead of Chill Magnitude or Freeze Buildup",
+    "Lightning Damage from Hits Contributes to Freeze Buildup instead of Shock Chance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Three_Dragons",
+  "patch": "0.5.2"
+}

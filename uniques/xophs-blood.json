@@ -1,0 +1,20 @@
+{
+  "id": "xophs-blood",
+  "name": "Xoph's Blood",
+  "base": "amber-amulet",
+  "base_name": "Amber Amulet",
+  "item_class": "Amulets",
+  "required_level": 52,
+  "implicit": [
+    "+(10 - 15) to Strength"
+  ],
+  "explicit": [
+    "(10 - 20) % increased maximum Life",
+    "+(50 - 100) % to Fire Resistance",
+    "Enemies in your Presence have -25 % to Fire Resistance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Xophs_Blood",
+  "patch": "0.5.2"
+}

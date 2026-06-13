@@ -1,0 +1,19 @@
+{
+  "id": "clash",
+  "name": "Clash",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Clash",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 40 % more Melee Damage against Enemies with a higher percentage of their Life remaining than you, but deal 20 % less Melee Damage against Enemies with a lower percentage of their Life remaining than you"
+  ],
+  "description": "Supports Melee Attack Skills. Supported Skills deal more Damage while you have a lower percentage of your Life remaining than the target struck, but less Damage when the reverse is true."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rite-of-passage",
+  "name": "Rite of Passage",
+  "base": "golden-charm",
+  "base_name": "Golden Charm",
+  "item_class": "Charms",
+  "required_level": 50,
+  "implicit": [
+    "Used when you kill a Rare or Unique enemy"
+  ],
+  "explicit": [
+    "Possessed by Spirit Of The [Azmeri Spirit] for (10-20) seconds on use"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Rite_of_Passage",
+  "patch": "0.5.2"
+}

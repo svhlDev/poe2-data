@@ -1,0 +1,15 @@
+{
+  "id": "vase-relic",
+  "name": "Vase Relic",
+  "item_class": "Relics",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Relics"
+  ],
+  "source": "https://poe2db.tw/us/Vase_Relic",
+  "patch": "0.5.2"
+}

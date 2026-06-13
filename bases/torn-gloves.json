@@ -1,0 +1,17 @@
+{
+  "id": "torn-gloves",
+  "name": "Torn Gloves",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "9"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Torn_Gloves",
+  "patch": "0.5.2"
+}

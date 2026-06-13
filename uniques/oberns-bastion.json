@@ -1,0 +1,21 @@
+{
+  "id": "oberns-bastion",
+  "name": "Obern's Bastion",
+  "base": "stacked-sabatons",
+  "base_name": "Stacked Sabatons",
+  "item_class": "Ezomyte Boots",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(150 - 200) % increased Armour and Evasion",
+    "(20 - 25) Life Regeneration per second",
+    "200 % increased Stun Recovery",
+    "(30 - 50) % reduced Chill Duration on you",
+    "(30 - 50) % reduced Freeze Duration on you",
+    "(30 - 50) % reduced Shock duration on you"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Oberns_Bastion",
+  "patch": "0.5.2"
+}

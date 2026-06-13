@@ -1,0 +1,17 @@
+{
+  "id": "pearl-ring",
+  "name": "Pearl Ring",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": 32,
+  "requirements": {},
+  "implicit": [
+    "(7 - 10) % increased Cast Speed"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Pearl_Ring",
+  "patch": "0.5.2"
+}

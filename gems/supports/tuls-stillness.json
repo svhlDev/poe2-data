@@ -1,0 +1,21 @@
+{
+  "id": "tuls-stillness",
+  "name": "Tul's Stillness",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Cold",
+    "Chaos"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Tul's_Stillness",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Chaos Damage from Hits with Supported Skills also Contributes to Freeze Buildup",
+    "Supported Skills Gain 40 % of Cold Damage as Extra Chaos Damage"
+  ],
+  "description": "Supports Skills that can cause Damaging Hits , granting extra Chaos damage and causing Chaos damage to Contribute to Freeze Buildup ."
+}

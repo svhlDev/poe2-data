@@ -1,0 +1,23 @@
+{
+  "id": "guiding-palm-of-the-eye",
+  "name": "Guiding Palm of the Eye",
+  "base": "shrine-sceptre",
+  "base_name": "Shrine Sceptre",
+  "item_class": "Sceptres",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Purity of Ice"
+  ],
+  "explicit": [
+    "Gain 25 % of Damage as Extra Cold Damage",
+    "Allies in your Presence deal (15 - 23) to (28 - 35) added Attack Cold Damage",
+    "50 % of your Base Life Regeneration is granted to Allies in your Presence",
+    "+(20 - 30) to Intelligence",
+    "25 % increased Light Radius",
+    "Grants effect of Guided Freezing Shrine"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Guiding_Palm_of_the_Eye",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sombre-gloves",
+  "name": "Sombre Gloves",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 12,
+  "requirements": {
+    "int": 17
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "15"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Sombre_Gloves",
+  "patch": "0.5.2"
+}

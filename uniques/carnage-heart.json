@@ -1,0 +1,22 @@
+{
+  "id": "carnage-heart",
+  "name": "Carnage Heart",
+  "base": "amber-amulet",
+  "base_name": "Amber Amulet",
+  "item_class": "Amulets",
+  "required_level": 8,
+  "implicit": [
+    "+(10 - 15) to Strength"
+  ],
+  "explicit": [
+    "20 % reduced maximum Life",
+    "+(10 - 20) to all Attributes",
+    "+(10 - 20) % to all Elemental Resistances",
+    "(100 - 200) % increased amount of Life Leeched",
+    "(25 - 50) % increased Damage while Leeching"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Carnage_Heart",
+  "patch": "0.5.2"
+}

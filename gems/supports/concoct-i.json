@@ -1,0 +1,16 @@
+{
+  "id": "concoct-i",
+  "name": "Concoct I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Concoct_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills consume 20 % of your maximum Life Flask charges on use Supported Skills have 3 % more Magnitude of Bleeding they inflict per Life Flask charge consumed"
+  ],
+  "description": "Supports Skills you use yourself which Damage enemies with Hits . Supported Skills consume a percentage of your maximum Life Flask charges, inflicting more powerful Bleeding based on Life Flask charges consumed."
+}

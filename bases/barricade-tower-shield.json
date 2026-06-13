@@ -1,0 +1,23 @@
+{
+  "id": "barricade-tower-shield",
+  "name": "Barricade Tower Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 25
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "26%",
+    "Armour": "62",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Barricade_Tower_Shield",
+  "patch": "0.5.2"
+}

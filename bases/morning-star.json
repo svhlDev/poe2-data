@@ -1,0 +1,22 @@
+{
+  "id": "morning-star",
+  "name": "Morning Star",
+  "item_class": "One Hand Maces",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 80
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "33-49",
+    "Critical Hit Chance": "6.5%",
+    "Attacks per Second": "1.45",
+    "Weapon Range": "1.3"
+  },
+  "tags": [
+    "One Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Morning_Star",
+  "patch": "0.5.2"
+}

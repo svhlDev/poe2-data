@@ -1,0 +1,765 @@
+[
+  {
+    "id": "chance-to-pierce-an-enemy-armour",
+    "name": "#% chance to Pierce an Enemy",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "gain-life-per-enemy-killed-armour",
+    "name": "Gain # Life per enemy killed",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "gain-mana-per-enemy-killed-armour",
+    "name": "Gain # Mana per enemy killed",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "increased-critical-damage-bonus-armour",
+    "name": "#% increased Critical Damage Bonus",
+    "affix": "suffix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "increased-damage-armour",
+    "name": "#% increased Damage",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "increased-energy-shield-armour",
+    "name": "#% increased Energy Shield",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Focus"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "increased-skill-speed-armour",
+    "name": "#% increased Skill Speed",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "increased-spell-damage-armour",
+    "name": "#% increased Spell Damage",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Focus"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "projectiles-have-chance-to-chain-an-additional-time-from-terrain-armour",
+    "name": "Projectiles have #% chance to Chain an additional time from terrain",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "reduced-attribute-requirements-armour",
+    "name": "#% reduced Attribute Requirements",
+    "affix": "suffix",
+    "domain": "armour",
+    "applies_to": [
+      "Focus"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "to-accuracy-rating-armour",
+    "name": "+# to Accuracy Rating",
+    "affix": "suffix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "to-maximum-mana-armour",
+    "name": "+# to maximum Mana",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Focus",
+      "Quiver"
+    ],
+    "path": "mods/armour.json"
+  },
+  {
+    "id": "charms-gain-charges-per-second-jewellery",
+    "name": "Charms gain # charges per Second",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "increased-critical-damage-bonus-jewellery",
+    "name": "#% increased Critical Damage Bonus",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "increased-damage-jewellery",
+    "name": "#% increased Damage",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "increased-life-regeneration-rate-jewellery",
+    "name": "#% increased Life Regeneration rate",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "increased-mana-regeneration-rate-jewellery",
+    "name": "#% increased Mana Regeneration Rate",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "increased-rarity-of-items-found-jewellery",
+    "name": "#% increased Rarity of Items found",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "increased-skill-speed-jewellery",
+    "name": "#% increased Skill Speed",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "leech-of-physical-attack-damage-as-life-jewellery",
+    "name": "Leech #% of Physical Attack Damage as Life",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "leech-of-physical-attack-damage-as-mana-jewellery",
+    "name": "Leech #% of Physical Attack Damage as Mana",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "life-flasks-gain-charges-per-second-mana-flasks-gain-charges-per-second-charms-g",
+    "name": "Life Flasks gain # charges per Second # Mana Flasks gain # charges per Second # Charms gain # charges per Second",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "mana-flasks-gain-charges-per-second-charms-gain-charges-per-second-jewellery",
+    "name": "Mana Flasks gain # charges per Second # Charms gain # charges per Second",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "to-all-elemental-resistances-jewellery",
+    "name": "+#% to all Elemental Resistances",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "to-all-maximum-elemental-resistances-jewellery",
+    "name": "+#% to all Maximum Elemental Resistances",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "to-chaos-resistance-jewellery",
+    "name": "+#% to Chaos Resistance",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "to-dexterity-jewellery",
+    "name": "+# to Dexterity",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "to-intelligence-jewellery",
+    "name": "+# to Intelligence",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "to-level-of-all-skills-jewellery",
+    "name": "+# to Level of all Skills",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "to-maximum-mana-jewellery",
+    "name": "+# to maximum Mana",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "to-strength-jewellery",
+    "name": "+# to Strength",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "path": "mods/jewellery.json"
+  },
+  {
+    "id": "adds-to-chaos-damage-weapon",
+    "name": "Adds # to # Chaos damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "adds-to-cold-damage-weapon",
+    "name": "Adds # to # Cold Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "adds-to-fire-damage-weapon",
+    "name": "Adds # to # Fire Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "adds-to-lightning-damage-weapon",
+    "name": "Adds # to # Lightning Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "allies-in-your-presence-deal-increased-damage-weapon",
+    "name": "Allies in your Presence deal #% increased Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "allies-in-your-presence-have-increased-attack-speed-weapon",
+    "name": "Allies in your Presence have #% increased Attack Speed",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "allies-in-your-presence-have-increased-cast-speed-weapon",
+    "name": "Allies in your Presence have #% increased Cast Speed",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "allies-in-your-presence-have-increased-critical-damage-bonus-weapon",
+    "name": "Allies in your Presence have #% increased Critical Damage Bonus",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "bow-attacks-fire-additional-arrows-weapon",
+    "name": "Bow Attacks fire # additional Arrows",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Bow"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "causes-increased-stun-buildup-weapon",
+    "name": "Causes #% increased Stun Buildup",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "chance-to-blind-enemies-on-hit-weapon",
+    "name": "#% chance to Blind Enemies on hit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Bow",
+      "Crossbow"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "chance-to-cause-bleeding-on-hit-weapon",
+    "name": "#% chance to cause Bleeding on Hit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "chance-to-maim-on-hit-weapon",
+    "name": "#% chance to Maim on Hit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Bow",
+      "Crossbow"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "chance-to-poison-on-hit-with-this-weapon-weapon",
+    "name": "#% chance to Poison on Hit with this weapon",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "gain-life-per-enemy-killed-weapon",
+    "name": "Gain # Life per enemy killed",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "gain-mana-per-enemy-killed-weapon",
+    "name": "Gain # Mana per enemy killed",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "grants-rage-on-hit-weapon",
+    "name": "Grants # Rage on Hit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-attack-speed-weapon",
+    "name": "#% increased Attack Speed",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-cast-speed-weapon",
+    "name": "#% increased Cast Speed",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-chance-to-shock-weapon",
+    "name": "#% increased chance to Shock",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-critical-hit-chance-for-spells-weapon",
+    "name": "#% increased Critical Hit Chance for Spells",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-elemental-damage-with-attacks-weapon",
+    "name": "#% increased Elemental Damage with Attacks",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-flammability-magnitude-weapon",
+    "name": "#% increased Flammability Magnitude",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-freeze-buildup-weapon",
+    "name": "#% increased Freeze Buildup",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-melee-strike-range-with-this-weapon-weapon",
+    "name": "#% increased Melee Strike Range with this weapon",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-physical-damage-weapon",
+    "name": "#% increased Physical Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-spell-damage-weapon",
+    "name": "#% increased Spell Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "increased-spirit-weapon",
+    "name": "#% increased Spirit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "loads-an-additional-bolt-weapon",
+    "name": "Loads an additional bolt",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Crossbow"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "reduced-attribute-requirements-weapon",
+    "name": "#% reduced Attribute Requirements",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Wand",
+      "Sceptre",
+      "Staff",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "to-critical-damage-bonus-weapon",
+    "name": "+#% to Critical Damage Bonus",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "to-level-of-all-chaos-spell-skills-to-level-of-all-physical-spell-skills-weapon",
+    "name": "+# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "to-level-of-all-cold-spell-skills-to-level-of-all-lightning-spell-skills-to-leve",
+    "name": "+# to Level of all Cold Spell Skills # +# to Level of all Lightning Spell Skills # +# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "to-level-of-all-fire-spell-skills-to-level-of-all-cold-spell-skills-to-level-of-",
+    "name": "+# to Level of all Fire Spell Skills # +# to Level of all Cold Spell Skills # +# to Level of all Lightning Spell Skills # +# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "to-level-of-all-lightning-spell-skills-to-level-of-all-chaos-spell-skills-to-lev",
+    "name": "+# to Level of all Lightning Spell Skills # +# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  },
+  {
+    "id": "to-level-of-all-physical-spell-skills-weapon",
+    "name": "+# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "path": "mods/weapon.json"
+  }
+]

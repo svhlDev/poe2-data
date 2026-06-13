@@ -1,0 +1,17 @@
+{
+  "id": "rapid-casting-i",
+  "name": "Rapid Casting I",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rapid_Casting_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 15 % increased Cast Speed"
+  ],
+  "description": "Supports Spells , causing them to cast faster."
+}

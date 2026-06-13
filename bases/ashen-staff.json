@@ -1,0 +1,19 @@
+{
+  "id": "ashen-staff",
+  "name": "Ashen Staff",
+  "item_class": "Staves",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {
+    "int": 6
+  },
+  "implicit": [
+    "Grants Skill: Firebolt"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Staves"
+  ],
+  "source": "https://poe2db.tw/us/Ashen_Staff",
+  "patch": "0.5.2"
+}

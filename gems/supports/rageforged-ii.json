@@ -1,0 +1,17 @@
+{
+  "id": "rageforged-ii",
+  "name": "Rageforged II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rageforged_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 30 % chance to gain the benefits of this Support without spending additional Rage",
+    "Supported Skills spend 10 Rage if possible to deal 35 % more Damage"
+  ],
+  "description": "Supports any damaging skill that you use or Trigger yourself, causing it to spend Rage to deal more damage, with a chance to skip spending Rage while still benefitting as though it had. If you don't have enough Rage to spend, the damage bonus will not apply."
+}

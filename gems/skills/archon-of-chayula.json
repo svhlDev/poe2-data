@@ -1,0 +1,33 @@
+{
+  "id": "archon-of-chayula",
+  "name": "Archon of Chayula",
+  "tags": [
+    "Buff",
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Physical",
+    "Chaos",
+    "Duration",
+    "Conditional",
+    "Storm"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Archon_of_Chayula",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Requires 100 Glory to use",
+    "Generates 100 % of Monster Power as Glory for this Skill on dealing Chaos Hit damage to an enemy or inflicting a Chaos damage over time Debuff on an enemy",
+    "Grants 20 % more Physical and Chaos damage",
+    "Grants 25 % chance to Wither enemies for 4 seconds on Hit",
+    "Trigger Chayula's Will every 3 seconds",
+    "Converts 70 % of Physical damage to Chaos damage",
+    "Tornado radius is 2.8 metres",
+    "Tornado duration is 8 seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Build Glory by dealing Chaos damage to enemies. When you have maximum Glory , you can entreat the Dreamer to inhabit you, briefly becoming his Archon ."
+}

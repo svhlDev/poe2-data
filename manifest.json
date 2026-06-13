@@ -1,0 +1,61 @@
+{
+  "repo": "poe2-data",
+  "patch": "0.5.2",
+  "patch_name": "Return of the Ancients",
+  "schema_version": 1,
+  "updated": "2026-06-12",
+  "base_raw_url": "https://raw.githubusercontent.com/svhlDev/poe2-data/main/",
+  "slug_rule": "lowercase; drop apostrophes/quotes (' ’ `); replace each run of other spaces/punctuation with a single hyphen; trim leading/trailing hyphens. 'Orb of Storms' -> 'orb-of-storms'; \"The Catha's Balance\" -> 'the-cathas-balance'",
+  "datasets": {
+    "gems": {
+      "index": "gems/_index.json",
+      "skill_path": "gems/skills/{slug}.json",
+      "support_path": "gems/supports/{slug}.json",
+      "count": 944
+    },
+    "bases": {
+      "index": "bases/_index.json",
+      "path": "bases/{slug}.json",
+      "count": 362
+    },
+    "mods": {
+      "index": "mods/_index.json",
+      "domain_path": "mods/{domain}.json",
+      "domains": [
+        "weapon",
+        "armour",
+        "jewellery",
+        "flask",
+        "charm",
+        "jewel",
+        "waystone"
+      ],
+      "count": 67
+    },
+    "uniques": {
+      "index": "uniques/_index.json",
+      "path": "uniques/{slug}.json",
+      "count": 448
+    },
+    "socketables": {
+      "index": "socketables/_index.json",
+      "path": "socketables/{slug}.json",
+      "count": 95
+    },
+    "ascendancies": {
+      "index": "ascendancies/_index.json",
+      "path": "ascendancies/{slug}.json",
+      "count": 0
+    },
+    "passives": {
+      "tree": "passives/tree.json",
+      "source": "grindinggear/poe2-skilltree-export",
+      "pinned_commit": "39eafcff848e5dec994c2d7c7cb9694158e69370"
+    },
+    "league": {
+      "index": "league/_index.json",
+      "path": "league/{slug}.json",
+      "count": 4
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "controlled-hazard",
+  "name": "Controlled Hazard",
+  "tags": [
+    "Support",
+    "Hazard"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Controlled_Hazard",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Hazards cannot be triggered for 3 seconds after being created"
+  ],
+  "description": "Supports Skills which create Hazards , causing those Hazards to be unable to be triggered for 3 seconds after being created."
+}

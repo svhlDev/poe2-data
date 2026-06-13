@@ -1,0 +1,18 @@
+{
+  "id": "profanity-ii",
+  "name": "Profanity II",
+  "tags": [
+    "Support",
+    "Chaos"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Profanity_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills consume up to 10 Corpses within 5 metres on use, if possible",
+    "Supported Skills deal 5 % more Chaos Damage for each Corpse consumed this way"
+  ],
+  "description": "Supports Skills you use yourself. Supported Skills consume many Corpses on use, dealing more Chaos Damage per Corpse consumed."
+}

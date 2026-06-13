@@ -1,0 +1,19 @@
+{
+  "id": "ice-bite-ii",
+  "name": "Ice Bite II",
+  "tags": [
+    "Support",
+    "Warcry",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Ice_Bite_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gain 30 % of Damage as Cold Damage for 6 seconds on Freezing an enemy with Supported Skills"
+  ],
+  "description": "Supports damaging skills and Warcries you use yourself. Freezing an enemy with supported skills infuses your damage with Cold damage for a short time."
+}

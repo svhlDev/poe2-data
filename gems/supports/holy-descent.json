@@ -1,0 +1,19 @@
+{
+  "id": "holy-descent",
+  "name": "Holy Descent",
+  "tags": [
+    "Support",
+    "AoE",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Holy_Descent",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills create Consecrated Ground for 4 seconds on landing",
+    "Supported Skills create Consecrated Ground in an area of 2.2 metres"
+  ],
+  "description": "Supports Skills that leap into the air, causing them to create Consecrated Ground when you land."
+}

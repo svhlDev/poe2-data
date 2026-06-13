@@ -1,0 +1,21 @@
+{
+  "id": "tuls-avalanche",
+  "name": "Tul's Avalanche",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Spell",
+    "AoE"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Tul's_Avalanche",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have a maximum of 4 Seals",
+    "Supported Spells Echo 1 times per Seal broken",
+    "Supported Skills gain a Seal every 2 times you Block"
+  ],
+  "description": "Supports Cascadable Spells you cast yourself, Sealing them when you Block , The Seals are broken when used, each making the Spell Echo . Cannot support skills with a Cooldown or which already gain Seals."
+}

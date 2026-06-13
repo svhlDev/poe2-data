@@ -1,0 +1,40 @@
+{
+  "id": "fireball",
+  "name": "Fireball",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Projectile",
+    "Fire",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Fireball",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 104.0,
+    "text": "(10 - 104) Mana"
+  },
+  "cast_time": 1.2,
+  "critical_chance": 7.0,
+  "base_stats": {
+    "Tier": "3",
+    "Projectile Speed": "10.4 metres per Second"
+  },
+  "stats": [
+    "Deals (8 - 224) to (12 - 336) Fire Damage",
+    "Explosion radius is 1.7 metres",
+    "Number of Projectiles cannot be modified",
+    "Inflicts 100 % more Flammability Magnitude",
+    "Fires 12 Projectiles",
+    "Deals (8 - 224) to (12 - 336) Fire Damage"
+  ],
+  "quality_bonus": [
+    "+ (0 - 10) % chance to fire 8 additional Projectiles in a circle"
+  ],
+  "description": "Launch a large ball of Fire which explodes on impact. The explosion Consumes a Fire Infusion if possible to launch a ring of smaller firebolts."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "tideseer-mantle",
+  "name": "Tideseer Mantle",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 51,
+  "requirements": {
+    "str": 45,
+    "int": 45
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "218",
+    "Energy Shield": "63",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Tideseer_Mantle",
+  "patch": "0.5.2"
+}

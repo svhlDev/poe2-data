@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-jiquani",
+  "name": "Soul Core of Jiquani",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "Recover 2 % of maximum Life on Kill Body Armours : 3 % increased maximum Life"
+  },
+  "stats": [
+    "Recover 2 % of maximum Life on Kill Body Armours : 3 % increased maximum Life"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Jiquani",
+  "patch": "0.5.2"
+}

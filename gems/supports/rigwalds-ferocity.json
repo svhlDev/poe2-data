@@ -1,0 +1,21 @@
+{
+  "id": "rigwalds-ferocity",
+  "name": "Rigwald's Ferocity",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Attack"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Rigwald's_Ferocity",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 30 % increased Attack Speed if used in Weapon Set I",
+    "Supported Skills deal 15 % less Damage if used in Weapon Set I",
+    "Supported Skills have 10 % reduced Attack Speed if used in Weapon Set II",
+    "Supported Skills deal 30 % more Damage if used in Weapon Set II"
+  ],
+  "description": "Supports Attack skills, granting them Attack Speed at the cost of Damage or Damage at the cost of Attack Speed depending on Weapon Set they are used in. Does not modify skills used by Minions ."
+}

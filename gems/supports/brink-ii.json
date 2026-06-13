@@ -1,0 +1,19 @@
+{
+  "id": "brink-ii",
+  "name": "Brink II",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Brink_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Stun buildup caused by Supported Skills cannot reach 100%",
+    "Hits with Supported Skills cause 50 % more Stun buildup"
+  ],
+  "description": "Supports Melee Attack Skills. Supported Skills build up Stun more quickly, but cannot themselves Stun ."
+}

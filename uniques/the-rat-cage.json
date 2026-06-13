@@ -1,0 +1,19 @@
+{
+  "id": "the-rat-cage",
+  "name": "The Rat Cage",
+  "base": "scouts-vest",
+  "base_name": "Scout's Vest",
+  "item_class": "Body Armours",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(100 - 150) % increased Evasion Rating",
+    "+300 to maximum Life",
+    "25 % reduced Attribute Requirements",
+    "100 % of Fire Damage from Hits taken as Physical Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Rat_Cage",
+  "patch": "0.5.2"
+}

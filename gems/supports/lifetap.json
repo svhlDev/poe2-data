@@ -1,0 +1,16 @@
+{
+  "id": "lifetap",
+  "name": "Lifetap",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Lifetap",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have Mana Costs Converted to Life Costs"
+  ],
+  "description": "Supports any Skill, turning its Mana cost into a Life cost. Does not support Skills which reserve Spirit ."
+}

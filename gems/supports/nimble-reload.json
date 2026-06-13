@@ -1,0 +1,18 @@
+{
+  "id": "nimble-reload",
+  "name": "Nimble Reload",
+  "tags": [
+    "Support",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Nimble_Reload",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 60 % increased Crossbow Reload Speed"
+  ],
+  "description": "Supports Crossbow Ammunition Skills, causing them to Reload bolts significantly faster."
+}

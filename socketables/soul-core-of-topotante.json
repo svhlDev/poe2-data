@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-topotante",
+  "name": "Soul Core of Topotante",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "Attacks with this Weapon Penetrate 15 % Elemental Resistances Boots : 25 % increased Elemental Ailment Threshold"
+  },
+  "stats": [
+    "Attacks with this Weapon Penetrate 15 % Elemental Resistances Boots : 25 % increased Elemental Ailment Threshold"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Topotante",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "nascent-hope",
+  "name": "Nascent Hope",
+  "base": "thawing-charm",
+  "base_name": "Thawing Charm",
+  "item_class": "Charms",
+  "required_level": 12,
+  "implicit": [
+    "Used when you become Frozen"
+  ],
+  "explicit": [
+    "(20 - 25) % Chance to gain a Charge when you kill an enemy",
+    "Energy Shield Recharge starts on use"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Nascent_Hope",
+  "patch": "0.5.2"
+}

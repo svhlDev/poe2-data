@@ -1,0 +1,21 @@
+{
+  "id": "window-to-paradise",
+  "name": "Window to Paradise",
+  "base": "barricade-tower-shield",
+  "base_name": "Barricade Tower Shield",
+  "item_class": "Shields",
+  "required_level": 16,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(60 - 120) % increased Armour",
+    "+(60 - 100) to maximum Mana",
+    "+(10 - 15) % to all Elemental Resistances",
+    "Inflict Elemental Exposure to Enemies 3 metres in front of you for 4 seconds, every 0.25 seconds while raised"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Window_to_Paradise",
+  "patch": "0.5.2"
+}

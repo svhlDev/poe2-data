@@ -1,0 +1,22 @@
+{
+  "id": "rattling-sceptre",
+  "name": "Rattling Sceptre",
+  "item_class": "Sceptres",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {
+    "str": 4,
+    "int": 5
+  },
+  "implicit": [
+    "Grants Skill: Skeletal Warrior"
+  ],
+  "base_stats": {
+    "Spirit": "100"
+  },
+  "tags": [
+    "Sceptres"
+  ],
+  "source": "https://poe2db.tw/us/Rattling_Sceptre",
+  "patch": "0.5.2"
+}

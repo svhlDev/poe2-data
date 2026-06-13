@@ -1,0 +1,17 @@
+{
+  "id": "derange",
+  "name": "Derange",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Derange",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills gain an Energy Shield cost equal to your Intelligence",
+    "Supported Skills deal 8 % more non- Ailment Damage over time per 100 Intelligence"
+  ],
+  "description": "Supports Skills which you use yourself which can deal damage. Supported Skills gain an Energy Shield cost equal to your Intelligence , while also dealing more non- Ailment Damage over time based off of your Intelligence . Cannot support Channelling Skills."
+}

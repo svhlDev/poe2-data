@@ -1,0 +1,21 @@
+{
+  "id": "lochtonial-caress",
+  "name": "Lochtonial Caress",
+  "base": "tempered-mitts",
+  "base_name": "Tempered Mitts",
+  "item_class": "Gloves",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "(10 - 15) % increased Skill Speed",
+    "+(15 - 25) to Armour",
+    "+(40 - 60) to maximum Life",
+    "(10 - 15) % reduced maximum Mana",
+    "Share Charges with Allies in your Presence"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Lochtonial_Caress",
+  "patch": "0.5.2",
+  "base_absent": true
+}

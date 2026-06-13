@@ -1,0 +1,17 @@
+{
+  "id": "bloodstone-amulet",
+  "name": "Bloodstone Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": 18,
+  "requirements": {},
+  "implicit": [
+    "+(30 - 40) to maximum Life"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Bloodstone_Amulet",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "wildshards-i",
+  "name": "Wildshards I",
+  "tags": [
+    "Support",
+    "Spell",
+    "Projectile"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Wildshards_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills have a 20 % chance to fire 8 additional Projectiles in a circle"
+  ],
+  "description": "Supports Projectile Spells . Supported Spells have a chance to fire many additional Projectiles in a circle."
+}

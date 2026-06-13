@@ -1,0 +1,39 @@
+{
+  "id": "acidic-concoction",
+  "name": "Acidic Concoction",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Physical"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Acidic_Concoction",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "critical_chance": 5.0,
+  "base_stats": {
+    "Projectile Speed": "12 metres per Second",
+    "Attack Speed": "85% of base"
+  },
+  "stats": [
+    "(7 - 196) to (11 - 294) base Physical Damage",
+    "Fires +1 Projectiles",
+    "Consumes 5 Charges from your Mana Flask",
+    "Explosion radius is 1.8 metres",
+    "Cannot Poison",
+    "Fires +1 Projectiles",
+    "Burst radius is 1.5 metres",
+    "Cannot Poison",
+    "Enemies lose Life equal to 150 % of the expected remaining Damage of the Consumed Poison",
+    "30 % more Area of Effect per Poison affecting the Enemy"
+  ],
+  "quality_bonus": [],
+  "description": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Physical Attack damage in an area. The thrown flask Consumes Poison on Hit to cause an acidic burst. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack"
+}

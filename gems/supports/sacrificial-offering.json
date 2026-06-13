@@ -1,0 +1,18 @@
+{
+  "id": "sacrificial-offering",
+  "name": "Sacrificial Offering",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Sacrificial_Offering",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Offering Skills have 30 % increased Buff effect",
+    "Supported Skills Sacrifice 15 % of Life on use",
+    "Supported Offering Skills deal 30 % more Damage"
+  ],
+  "description": "Supports Offering Skills. Supported Skills Sacrifice a portion of your life on use, but deal much more damage and have more powerful Buffs in return."
+}

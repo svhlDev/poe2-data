@@ -1,0 +1,37 @@
+{
+  "id": "righteous-descent",
+  "name": "Righteous Descent",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Physical",
+    "Lightning",
+    "Travel"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Righteous_Descent",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Converts 40 % of Physical damage to Lightning damage",
+    "+2 seconds to Total Attack Time",
+    "Impact radius is 2.5 metres",
+    "Will Consume a Fragment of Divinity within 3 metres of you or targeted location when you leap to become Empowered",
+    "Converts 80 % of Physical damage to Lightning damage",
+    "Impact radius is 4 metres",
+    "Does not consume a Cooldown Use",
+    "Recover 10 % of maximum Life over 2 seconds",
+    "Recover 10 % of maximum Mana over 2 seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Leap into the air carried by divine wings, damaging enemies with your spear where you land. If there is a Fragment of Divinity near you or the targeted location, this attack will Consume it when you leap to become Empowered , dealing more damage and granting life and mana recovery. This skill does not use up its Cooldown when empowered."
+}

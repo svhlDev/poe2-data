@@ -1,0 +1,30 @@
+{
+  "id": "ruzhans-reckoning",
+  "name": "Ruzhan's Reckoning",
+  "tags": [
+    "Command",
+    "AoE",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ruzhan's_Reckoning",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 68.0,
+    "text": "(6 - 68) Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Deals 8 to 13 Fire Damage",
+    "Damage radius is 1.5 metres",
+    "100 % more Ignite Magnitude",
+    "Wave length is 4 metres",
+    "Deals ( - 29) to ( - 44) Fire Damage"
+  ],
+  "quality_bonus": [],
+  "description": "Command Ruzhan to teleport to the target location. Upon arrival, the Djinn deals Spell damage to enemies around him then slams his blazing sword into the ground, creating a wave of lava that also deals Spell damage."
+}

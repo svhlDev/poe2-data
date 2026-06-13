@@ -1,0 +1,16 @@
+{
+  "id": "soul-core-of-tacati",
+  "name": "Soul Core of Tacati",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "15 % chance to Poison on Hit with this weapon",
+    "armour": "+11 % to Chaos Resistance"
+  },
+  "stats": [
+    "15 % chance to Poison on Hit with this weapon",
+    "+11 % to Chaos Resistance"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Tacati",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "thunderfist",
+  "name": "Thunderfist",
+  "base": "utility-wraps",
+  "base_name": "Utility Wraps",
+  "item_class": "Gloves",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Level 15 Crackling Palm"
+  ],
+  "explicit": [
+    "(1 - 111) % increased Evasion and Energy Shield",
+    "(1 - 11) % increased Attack Speed",
+    "+(1 - 33) % to Lightning Resistance",
+    "Adds 1 to (77 - 111) Lightning Damage to Unarmed Melee Hits",
+    "+(0.1 - 1.1) % to Unarmed Melee Attack Critical Hit Chance",
+    "use thunderfist art variation [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Thunderfist",
+  "patch": "0.5.2",
+  "base_absent": true
+}

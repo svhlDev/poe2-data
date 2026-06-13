@@ -1,0 +1,16 @@
+{
+  "id": "lockdown",
+  "name": "Lockdown",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Lockdown",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 120 % more Pin Buildup against enemies within 2 metres of you, scaling to no change at 12 metres"
+  ],
+  "description": "Supports any skill that Hits enemies, causing any Pin buildup it inflicts to be stronger the closer the enemy is to you."
+}

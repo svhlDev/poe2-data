@@ -1,0 +1,18 @@
+{
+  "id": "bounty-ii",
+  "name": "Bounty II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Bounty_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Enemies killed by Hits from Supported Skills grant 100 % more Charm charges",
+    "Enemies killed by Hits from Supported Skills grant 100 % more Life Flask Charges",
+    "Enemies killed by Hits from Supported Skills grant 100 % more Mana Flask Charges"
+  ],
+  "description": "Supports any Skill that Hits Enemies, causing Enemies it kills to grant more Flask and Charm charges."
+}

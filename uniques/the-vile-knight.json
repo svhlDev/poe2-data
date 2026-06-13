@@ -1,0 +1,19 @@
+{
+  "id": "the-vile-knight",
+  "name": "The Vile Knight",
+  "base": "shielded-helm",
+  "base_name": "Shielded Helm",
+  "item_class": "Ezomyte Helmets",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Armour and Evasion",
+    "+(75 - 125) to Accuracy Rating",
+    "(10 - 15) Life Regeneration per second",
+    "Deal 4 % increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence , up to a maximum of 200%"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Vile_Knight",
+  "patch": "0.5.2"
+}

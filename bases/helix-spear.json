@@ -1,0 +1,25 @@
+{
+  "id": "helix-spear",
+  "name": "Helix Spear",
+  "item_class": "Spears",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 36,
+    "dex": 89
+  },
+  "implicit": [
+    "Grants Skill: Spear Throw"
+  ],
+  "base_stats": {
+    "Physical Damage": "37-68",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.6",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Spears"
+  ],
+  "source": "https://poe2db.tw/us/Helix_Spear",
+  "patch": "0.5.2"
+}

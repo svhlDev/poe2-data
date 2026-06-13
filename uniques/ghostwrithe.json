@@ -1,0 +1,18 @@
+{
+  "id": "ghostwrithe",
+  "name": "Ghostwrithe",
+  "base": "tattered-robe",
+  "base_name": "Tattered Robe",
+  "item_class": "Body Armours",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "+100 to maximum Energy Shield",
+    "+(29 - 37) % to Chaos Resistance",
+    "35 % of Maximum Life Converted to Energy Shield"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Ghostwrithe",
+  "patch": "0.5.2"
+}

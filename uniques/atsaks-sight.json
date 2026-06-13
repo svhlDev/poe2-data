@@ -1,0 +1,20 @@
+{
+  "id": "atsaks-sight",
+  "name": "Atsak's Sight",
+  "base": "veiled-mask",
+  "base_name": "Veiled Mask",
+  "item_class": "Helmets",
+  "required_level": 28,
+  "implicit": [],
+  "explicit": [
+    "(100 - 150) % increased Evasion and Energy Shield",
+    "(30 - 40) % increased Critical Hit Chance",
+    "+(10 - 20) to Dexterity",
+    "+(10 - 20) to Intelligence",
+    "Critical Hits Poison the enemy"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Atsaks_Sight",
+  "patch": "0.5.2"
+}

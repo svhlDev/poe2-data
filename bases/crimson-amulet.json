@@ -1,0 +1,17 @@
+{
+  "id": "crimson-amulet",
+  "name": "Crimson Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [
+    "(2 - 4) Life Regeneration per second"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Crimson_Amulet",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "attrition",
+  "name": "Attrition",
+  "tags": [
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Attrition",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "You have Culling Strike against Rare and Unique enemies that have been in your Presence for a total of at least (31 - 40) seconds",
+    "You deal 1 % more Hit damage to Rare and Unique enemies for every 2 seconds they have ever been in your Presence , up to (40 - 59) %"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % increased Presence Area of Effect"
+  ],
+  "description": "While active, causes you to deal more Hit damage to Rare and Unique enemies the longer you've been fighting them, and gain Culling Strike against them once you've been fighting them for long enough."
+}

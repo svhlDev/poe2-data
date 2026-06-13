@@ -1,0 +1,20 @@
+{
+  "id": "fur-plate",
+  "name": "Fur Plate",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 4,
+  "requirements": {
+    "str": 10
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "66",
+    "Base Movement Speed": "-0.05"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Fur_Plate",
+  "patch": "0.5.2"
+}

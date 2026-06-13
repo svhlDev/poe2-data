@@ -1,0 +1,21 @@
+{
+  "id": "voltaxic-rift",
+  "name": "Voltaxic Rift",
+  "base": "fanatic-bow",
+  "base_name": "Fanatic Bow",
+  "item_class": "Bows",
+  "required_level": 79,
+  "implicit": [
+    "local weapon implicit hidden added maximum chaos damage [64] local weapon implicit hidden added minimum chaos damage [28]"
+  ],
+  "explicit": [
+    "Adds 1 to (300 - 500) Lightning Damage",
+    "(10 - 15) % increased Attack Speed",
+    "100 % of Lightning Damage Converted to Chaos Damage",
+    "Chaos Damage from Hits also Contributes to Shock Chance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Voltaxic_Rift",
+  "patch": "0.5.2"
+}

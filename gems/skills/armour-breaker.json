@@ -1,0 +1,36 @@
+{
+  "id": "armour-breaker",
+  "name": "Armour Breaker",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Armour_Breaker",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 38.0,
+    "text": "(5 - 38) Mana"
+  },
+  "base_stats": {
+    "Tier": "3",
+    "Attack Speed": "80% of base"
+  },
+  "stats": [
+    "Hits Break (3 - 4918) Armour",
+    "+0.2 metres to Melee Strike Range",
+    "Knocks Back Enemies",
+    "40 % more attack speed while Dual Wielding"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more Physical damage"
+  ],
+  "description": "Strike with a forceful blow, knocking enemies back and weakening their Armour ."
+}

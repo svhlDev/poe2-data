@@ -1,0 +1,19 @@
+{
+  "id": "kaoms-heart",
+  "name": "Kaom's Heart",
+  "base": "conqueror-plate",
+  "base_name": "Conqueror Plate",
+  "item_class": "Body Armours",
+  "required_level": 68,
+  "implicit": [
+    "(30 - 40) % increased Stun Threshold"
+  ],
+  "explicit": [
+    "+1500 to maximum Life",
+    "You have no Spirit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Kaoms_Heart",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "bone-cage",
+  "name": "Bone Cage",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Physical",
+    "Duration",
+    "Nova",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Bone_Cage",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 80.0,
+    "text": "(7 - 80) Mana"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 15.0,
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "Deals (10 - 347) to (15 - 521) Physical Damage",
+    "Hits are Pinning",
+    "Pins Enemies as though dealing 50 % more Damage",
+    "Cage radius is 1.8 metres",
+    "Explosion radius is 1 metre",
+    "Cage duration is 1.6 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % more Magnitude of Bleeding inflicted"
+  ],
+  "description": "Raise a ring of bone spikes around you. The spikes are destroyed when enemies touch them, damaging and Pinning those enemies. Raising a new ring of spikes destroys the previous one."
+}

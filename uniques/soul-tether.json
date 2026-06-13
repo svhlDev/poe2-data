@@ -1,0 +1,22 @@
+{
+  "id": "soul-tether",
+  "name": "Soul Tether",
+  "base": "long-belt",
+  "base_name": "Long Belt",
+  "item_class": "Vaal Belts",
+  "required_level": 20,
+  "implicit": [
+    "Has (1 - 3) Charm Slots",
+    "(15 - 20) % increased Charm Effect Duration"
+  ],
+  "explicit": [
+    "+(40 - 60) to maximum Energy Shield",
+    "+(20 - 30) to Intelligence",
+    "You lose 5 % of maximum Energy Shield per second",
+    "Excess Life Recovery from Leech is applied to Energy Shield"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Soul_Tether",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "zerphis-serape",
+  "name": "Zerphi's Serape",
+  "base": "scalpers-jacket",
+  "base_name": "Scalper's Jacket",
+  "item_class": "Vaal Body Armours",
+  "required_level": 39,
+  "implicit": [],
+  "explicit": [
+    "(60 - 80) % increased Evasion and Energy Shield",
+    "+(40 - 60) to maximum Mana",
+    "50 % increased Attribute Requirements",
+    "(-30 - 30) % reduced Life Regeneration rate",
+    "(-30 - 30) % reduced Mana Regeneration Rate",
+    "Soul Eater"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Zerphis_Serape",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "magnified-area-ii",
+  "name": "Magnified Area II",
+  "tags": [
+    "Support",
+    "AoE"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Magnified_Area_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Supported Skills have 45 % increased Area of Effect"
+  ],
+  "description": "Supports any skill with an area of effect, making it larger."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "purity-of-fire",
+  "name": "Purity of Fire",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Aura",
+    "Fire"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Purity_of_Fire",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Aura grants +(22 - 41) % to Fire Resistance"
+  ],
+  "quality_bonus": [],
+  "description": "Emit an Aura that boosts the Fire Resistance of you and Allies in your Presence ."
+}

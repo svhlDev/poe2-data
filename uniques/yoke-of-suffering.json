@@ -1,0 +1,21 @@
+{
+  "id": "yoke-of-suffering",
+  "name": "Yoke of Suffering",
+  "base": "bloodstone-amulet",
+  "base_name": "Bloodstone Amulet",
+  "item_class": "Amulets",
+  "required_level": 18,
+  "implicit": [
+    "+(30 - 40) to maximum Life"
+  ],
+  "explicit": [
+    "+(10 - 15) % to all Elemental Resistances",
+    "(15 - 30) % increased Elemental Damage",
+    "Enemies take (15 - 20) % increased Damage for each Elemental Ailment type among your Ailments on them",
+    "(30 - 40) % reduced Duration of Ignite , Shock and Chill on Enemies"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Yoke_of_Suffering",
+  "patch": "0.5.2"
+}

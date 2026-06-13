@@ -1,0 +1,17 @@
+{
+  "id": "broadhead-quiver",
+  "name": "Broadhead Quiver",
+  "item_class": "Quivers",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [
+    "Adds 1 to 3 Physical Damage to Attacks"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Quivers"
+  ],
+  "source": "https://poe2db.tw/us/Broadhead_Quiver",
+  "patch": "0.5.2"
+}

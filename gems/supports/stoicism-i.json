@@ -1,0 +1,16 @@
+{
+  "id": "stoicism-i",
+  "name": "Stoicism I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Stoicism_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills gain 1 % more Damage every second, up to 20% This Damage Bonus resets if you Dodge Roll or use a Travel Skill"
+  ],
+  "description": "Supports Attack Skills you use yourself. Supported Skills steadily gain more Damage, up to a cap. This Damage bonus is reset if you Dodge Roll or use a Travel Skill."
+}

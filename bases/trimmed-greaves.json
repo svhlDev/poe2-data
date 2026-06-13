@@ -1,0 +1,19 @@
+{
+  "id": "trimmed-greaves",
+  "name": "Trimmed Greaves",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 27,
+  "requirements": {
+    "str": 38
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "112"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Trimmed_Greaves",
+  "patch": "0.5.2"
+}

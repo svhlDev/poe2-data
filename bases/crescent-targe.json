@@ -1,0 +1,25 @@
+{
+  "id": "crescent-targe",
+  "name": "Crescent Targe",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 26,
+  "requirements": {
+    "str": 22,
+    "dex": 22
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "25%",
+    "Armour": "50",
+    "Evasion Rating": "44",
+    "Base Movement Speed": "-0.015"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Crescent_Targe",
+  "patch": "0.5.2"
+}

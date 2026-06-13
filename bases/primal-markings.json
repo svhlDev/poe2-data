@@ -1,0 +1,22 @@
+{
+  "id": "primal-markings",
+  "name": "Primal Markings",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 70,
+  "requirements": {
+    "dex": 67,
+    "int": 67
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "268",
+    "Energy Shield": "82",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Primal_Markings",
+  "patch": "0.5.2"
+}

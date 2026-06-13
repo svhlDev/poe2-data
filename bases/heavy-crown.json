@@ -1,0 +1,21 @@
+{
+  "id": "heavy-crown",
+  "name": "Heavy Crown",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 27,
+    "int": 27
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "97",
+    "Energy Shield": "30"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Heavy_Crown",
+  "patch": "0.5.2"
+}

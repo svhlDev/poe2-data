@@ -1,0 +1,22 @@
+{
+  "id": "mj-lner",
+  "name": "Mjölner",
+  "base": "torment-club",
+  "base_name": "Torment Club",
+  "item_class": "Kalguuran One Hand Maces",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Level 15 Thundergod's Wrath"
+  ],
+  "explicit": [
+    "+200 Intelligence Requirement",
+    "+100 Strength Requirement",
+    "(250 - 350) % increased Physical Damage",
+    "(10 - 20) % increased Attack Speed",
+    "+(2 - 4) to Level of all Lightning Skills"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Mj%C3%B6lner",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "icetomb",
+  "name": "Icetomb",
+  "base": "mail-vestments",
+  "base_name": "Mail Vestments",
+  "item_class": "Body Armours",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "+(20 - 30) to Strength",
+    "+(20 - 30) to Intelligence",
+    "+(30 - 40) % to Cold Resistance",
+    "Gain Cold Thorns Damage equal to (10 - 18) % of your maximum Mana"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Icetomb",
+  "patch": "0.5.2"
+}

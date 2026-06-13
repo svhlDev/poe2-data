@@ -1,0 +1,32 @@
+{
+  "id": "exsanguinate",
+  "name": "Exsanguinate",
+  "tags": [
+    "Spell",
+    "Physical",
+    "Duration",
+    "Chaining",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Exsanguinate",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 8.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (2 - 84) to (3 - 125) Physical Damage",
+    "Chains 2 times",
+    "Fires tendrils at up to 3 Targets",
+    "Inflicts Bleeding on Hit"
+  ],
+  "quality_bonus": [],
+  "description": "Expel your own blood as Chaining blood tendrils in a cone in front of you. Enemies Hit by the tendrils take Physical damage and are inflicted with Bleeding ."
+}

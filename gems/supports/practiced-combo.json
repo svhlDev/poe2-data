@@ -1,0 +1,19 @@
+{
+  "id": "practiced-combo",
+  "name": "Practiced Combo",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Practiced_Combo",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Strike Skills have a 40 % chance to build an additional Combo on Hit"
+  ],
+  "description": "Supports Strike Skills. Supported Skills have a chance to build additional Combo on Hit . Cannot support Skills used by Minions ."
+}

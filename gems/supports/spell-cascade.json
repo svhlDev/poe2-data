@@ -1,0 +1,20 @@
+{
+  "id": "spell-cascade",
+  "name": "Spell Cascade",
+  "tags": [
+    "Support",
+    "AoE"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Spell_Cascade",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 20 % less Area of Effect",
+    "Cascades from Supported Skills have 20 % less Area of Effect",
+    "Supported Skills deal 30 % less Damage",
+    "Supported Skills Cascade to either side of the targeted Area along a random axis"
+  ],
+  "description": "Supports Cascadable Spells , causing them to Cascade to either side of the target area, along a randomly chosen axis."
+}

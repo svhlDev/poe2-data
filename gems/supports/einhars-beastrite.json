@@ -1,0 +1,21 @@
+{
+  "id": "einhars-beastrite",
+  "name": "Einhar's Beastrite",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Attack",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Einhar's_Beastrite",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills can only Damage Low Life Enemies",
+    "Killing Blows from Supported Strike Skills against Rare monsters grant two of their Modifiers for 300 seconds"
+  ],
+  "description": "Supports Melee Strike skills, causing them to steal a Modifier from Rare monsters they kill for a lengthy duration, while being unable to damage enemies not on low Life. Does not modify skills used by Minions ."
+}

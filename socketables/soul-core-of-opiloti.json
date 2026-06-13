@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-opiloti",
+  "name": "Soul Core of Opiloti",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "15 % chance to cause Bleeding on Hit Helmets : 20 % increased Charm Charges gained"
+  },
+  "stats": [
+    "15 % chance to cause Bleeding on Hit Helmets : 20 % increased Charm Charges gained"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Opiloti",
+  "patch": "0.5.2"
+}

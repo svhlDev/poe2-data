@@ -1,0 +1,19 @@
+{
+  "id": "cinched-boots",
+  "name": "Cinched Boots",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "dex": 86
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "222"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Cinched_Boots",
+  "patch": "0.5.2"
+}

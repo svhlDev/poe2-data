@@ -1,0 +1,21 @@
+{
+  "id": "secured-leggings",
+  "name": "Secured Leggings",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 14,
+    "int": 14
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "41",
+    "Energy Shield": "15"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Secured_Leggings",
+  "patch": "0.5.2"
+}

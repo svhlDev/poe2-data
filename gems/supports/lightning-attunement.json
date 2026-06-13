@@ -1,0 +1,18 @@
+{
+  "id": "lightning-attunement",
+  "name": "Lightning Attunement",
+  "tags": [
+    "Support",
+    "Lightning"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Lightning_Attunement",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gain 25 % of Damage as Extra Lightning Damage",
+    "Supported Skills deal 50 % less Cold and Fire Damage"
+  ],
+  "description": "Supports any skill that deals damage, causing them to Gain Lightning Damage but deal less Cold and Fire Damage."
+}

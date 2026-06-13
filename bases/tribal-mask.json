@@ -1,0 +1,21 @@
+{
+  "id": "tribal-mask",
+  "name": "Tribal Mask",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "dex": 27,
+    "int": 27
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "87",
+    "Energy Shield": "30"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Tribal_Mask",
+  "patch": "0.5.2"
+}

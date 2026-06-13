@@ -1,0 +1,20 @@
+{
+  "id": "the-everlasting-gaze",
+  "name": "The Everlasting Gaze",
+  "base": "azure-amulet",
+  "base_name": "Azure Amulet",
+  "item_class": "Amulets",
+  "required_level": 1,
+  "implicit": [
+    "(20 - 30) % increased Mana Regeneration Rate"
+  ],
+  "explicit": [
+    "+(40 - 60) to maximum Mana",
+    "(40 - 60) % increased Mana Regeneration Rate",
+    "Gain (4 - 6) % of maximum Mana as Extra maximum Energy Shield"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Everlasting_Gaze",
+  "patch": "0.5.2"
+}

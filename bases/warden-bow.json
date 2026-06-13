@@ -1,0 +1,23 @@
+{
+  "id": "warden-bow",
+  "name": "Warden Bow",
+  "item_class": "Bows",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "dex": 23
+  },
+  "implicit": [
+    "(25 - 35) % chance to Chain an additional time"
+  ],
+  "base_stats": {
+    "Physical Damage": "12-20",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.15"
+  },
+  "tags": [
+    "Bows"
+  ],
+  "source": "https://poe2db.tw/us/Warden_Bow",
+  "patch": "0.5.2"
+}

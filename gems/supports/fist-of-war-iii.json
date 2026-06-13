@@ -1,0 +1,21 @@
+{
+  "id": "fist-of-war-iii",
+  "name": "Fist of War III",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Slam"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Fist_of_War_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "200%",
+  "stat_modifiers": [
+    "Attacks with Supported Skill are Ancestrally Boosted , no more than once every 14 seconds",
+    "Ancestral Boost has double effect on Supported Skills"
+  ],
+  "description": "Supports Slams you use yourself, providing a very powerful Ancestral Boost infrequently."
+}

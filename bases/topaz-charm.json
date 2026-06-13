@@ -1,0 +1,17 @@
+{
+  "id": "topaz-charm",
+  "name": "Topaz Charm",
+  "item_class": "Charms",
+  "subtype": "",
+  "required_level": 5,
+  "requirements": {},
+  "implicit": [
+    "Used when you take Lightning damage from a Hit"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Charms"
+  ],
+  "source": "https://poe2db.tw/us/Topaz_Charm",
+  "patch": "0.5.2"
+}

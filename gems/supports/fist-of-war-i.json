@@ -1,0 +1,20 @@
+{
+  "id": "fist-of-war-i",
+  "name": "Fist of War I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Slam"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Fist_of_War_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "150%",
+  "stat_modifiers": [
+    "Attacks with Supported Skill are Ancestrally Boosted , no more than once every 6 seconds"
+  ],
+  "description": "Supports Slams you use yourself, providing a powerful Ancestral Boost every few seconds."
+}

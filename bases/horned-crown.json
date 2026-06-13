@@ -1,0 +1,21 @@
+{
+  "id": "horned-crown",
+  "name": "Horned Crown",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 10,
+  "requirements": {
+    "str": 10,
+    "int": 10
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "39",
+    "Energy Shield": "16"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Horned_Crown",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "threaded-light",
+  "name": "Threaded Light",
+  "base": "woven-focus",
+  "base_name": "Woven Focus",
+  "item_class": "Foci",
+  "required_level": 6,
+  "implicit": [],
+  "explicit": [
+    "(50 - 70) % increased Energy Shield",
+    "(30 - 40) % increased Mana Regeneration Rate",
+    "20 % increased Light Radius",
+    "(8 - 12) % increased Spell Damage per 10 Spirit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Threaded_Light",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rupture",
+  "name": "Rupture",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rupture",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Aggravate Bleeding on Hitting Heavy Stunned Enemies"
+  ],
+  "description": "Supports skills that Hit Enemies. Supported skills Aggravate Bleeding on Hitting Heavily Stunned Enemies."
+}

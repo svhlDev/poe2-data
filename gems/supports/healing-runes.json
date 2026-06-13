@@ -1,0 +1,18 @@
+{
+  "id": "healing-runes",
+  "name": "Healing Runes",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "none",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Healing_Runes",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Lose up to 10 % of your maximum Runic Ward every 5 seconds to heal nearby allies for a total of 200 % of the amount of Ward lost"
+  ],
+  "description": "Supports Persistent Buff Skills, causing you to lose Runic Ward and heal nearby allies based on the Ward lost. Healing done is split between allies who are not on full Life."
+}

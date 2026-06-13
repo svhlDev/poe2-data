@@ -1,0 +1,18 @@
+{
+  "id": "mark-of-siphoning",
+  "name": "Mark of Siphoning",
+  "tags": [
+    "Support",
+    "Mark"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Mark_of_Siphoning",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Enemies Marked by Supported Skills cause you to Leech Mana equal to 8 % of Physical Attack Damage they take from your Hits"
+  ],
+  "description": "Supports Mark Skills, causing enemies they Mark to Leech Mana to you when you Hit them with Attacks ."
+}

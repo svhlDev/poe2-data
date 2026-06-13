@@ -1,0 +1,19 @@
+{
+  "id": "elite-greathelm",
+  "name": "Elite Greathelm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 48
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "177"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Elite_Greathelm",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "furious-slam",
+  "name": "Furious Slam",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Bear",
+    "AoE",
+    "Melee",
+    "Slam"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Furious_Slam",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 69.0,
+    "text": "(10 - 69) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "60 % more Stun buildup",
+    "+ 0.4 seconds to base attack time if not standing",
+    "+ 0.4 seconds to base use time when Shapeshifting",
+    "Shockwave radius is 2 metres",
+    "Spends 10 Rage to perform enraged slam if possible",
+    "60 % more Stun buildup",
+    "+ 0.4 seconds to base attack time if not standing",
+    "+ 0.4 seconds to base use time when Shapeshifting",
+    "Shockwave radius is 3 metres",
+    "Jagged Ground duration is 4 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Area of Effect"
+  ],
+  "description": "Shapeshift into a Bear and Slam the ground with great force, causing a pair of shockwaves. Can spend Rage to create larger shockwaves that leave behind Jagged Ground ."
+}

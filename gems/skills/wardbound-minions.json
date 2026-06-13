@@ -1,0 +1,33 @@
+{
+  "id": "wardbound-minions",
+  "name": "Wardbound Minions",
+  "tags": [
+    "Spell",
+    "Minion",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Wardbound_Minions",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 11.0,
+    "amount_max": 59.0,
+    "text": "(11 - 59) Ward"
+  },
+  "cast_time": 0.75,
+  "base_stats": {},
+  "stats": [
+    "Limit (15 - 24) Summoned Wardbound Minions",
+    "Minion duration is 15 seconds",
+    "Minions disperse after casting 6 Spells",
+    "Summon one Wardbound Minion on Skill use and an additional Minion for each additional (11 - 59) Runic Ward spent"
+  ],
+  "quality_bonus": [
+    "+(0 - 5) s to Minion duration"
+  ],
+  "description": "Spend all your Runic Ward to summon Temporary Wardbound Casters. These Minions target nearby enemies with damaging Cold Spells ."
+}

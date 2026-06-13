@@ -1,0 +1,21 @@
+{
+  "id": "painters-servant",
+  "name": "Painter's Servant",
+  "base": "torn-gloves",
+  "base_name": "Torn Gloves",
+  "item_class": "Gloves",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "Gain (5 - 10) % of Elemental Damage as Extra Cold Damage",
+    "Gain (5 - 10) % of Elemental Damage as Extra Fire Damage",
+    "Gain (5 - 10) % of Elemental Damage as Extra Lightning Damage",
+    "33 % of Elemental Damage Converted to Cold Damage",
+    "33 % of Elemental Damage Converted to Fire Damage",
+    "33 % of Elemental Damage Converted to Lightning Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Painters_Servant",
+  "patch": "0.5.2"
+}

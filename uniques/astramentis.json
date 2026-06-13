@@ -1,0 +1,19 @@
+{
+  "id": "astramentis",
+  "name": "Astramentis",
+  "base": "stellar-amulet",
+  "base_name": "Stellar Amulet",
+  "item_class": "Amulets",
+  "required_level": 24,
+  "implicit": [
+    "+(5 - 7) to all Attributes"
+  ],
+  "explicit": [
+    "+(50 - 100) to all Attributes",
+    "-4 Physical Damage taken from Attack Hits"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Astramentis",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "catalysing-elements",
+  "name": "Catalysing Elements",
+  "tags": [
+    "Support",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Lightning",
+    "Cold",
+    "Fire"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Catalysing_Elements",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Trigger Catalysing Discharge when boosted by an Elemental Ground Surface",
+    "Discharge radius is 2 metres",
+    "Discharge radius is 2 metres",
+    "Deals (7 - 209) to (10 - 313) Fire Damage",
+    "Discharge radius is 2 metres",
+    "Deals (1 - 26) to (16 - 496) Lightning Damage",
+    "Discharge radius is 2 metres",
+    "Deals (6 - 186) to (9 - 279) Cold Damage"
+  ],
+  "description": "Supports Skills which are boosted by Elemental Ground Surfaces , Triggering Catalysing Discharge of the corresponding type when they are boosted by an allied Elemental Ground Surface ."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "clear-skies",
+  "name": "Clear Skies",
+  "base": "delirium-tablet",
+  "base_name": "Delirium Tablet",
+  "item_class": "Tablet",
+  "required_level": 65,
+  "implicit": [
+    "Adds a Mirror of Delirium to a Map 10 uses remaining"
+  ],
+  "explicit": [
+    "Delirium Fog in your Maps never dissipates",
+    "Delirium in Map increases (-10 - 10) % slower with distance from the mirror"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Clear_Skies",
+  "patch": "0.5.2"
+}

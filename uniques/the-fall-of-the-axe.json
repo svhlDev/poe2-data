@@ -1,0 +1,18 @@
+{
+  "id": "the-fall-of-the-axe",
+  "name": "The Fall of the Axe",
+  "base": "silver-charm",
+  "base_name": "Silver Charm",
+  "item_class": "Ezomyte Charms",
+  "required_level": 10,
+  "implicit": [
+    "Used when you are affected by a Slow"
+  ],
+  "explicit": [
+    "Grants Onslaught during effect"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Fall_of_the_Axe",
+  "patch": "0.5.2"
+}

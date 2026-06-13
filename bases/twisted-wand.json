@@ -1,0 +1,19 @@
+{
+  "id": "twisted-wand",
+  "name": "Twisted Wand",
+  "item_class": "Wands",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "int": 114
+  },
+  "implicit": [
+    "Grants Skill: Coiling Bolts"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Wands"
+  ],
+  "source": "https://poe2db.tw/us/Twisted_Wand",
+  "patch": "0.5.2"
+}

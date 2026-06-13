@@ -1,0 +1,17 @@
+{
+  "id": "fire-quiver",
+  "name": "Fire Quiver",
+  "item_class": "Quivers",
+  "subtype": "",
+  "required_level": 8,
+  "requirements": {},
+  "implicit": [
+    "Adds 3 to 5 Fire damage to Attacks"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Quivers"
+  ],
+  "source": "https://poe2db.tw/us/Fire_Quiver",
+  "patch": "0.5.2"
+}

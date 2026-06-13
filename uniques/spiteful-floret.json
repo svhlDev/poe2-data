@@ -1,0 +1,22 @@
+{
+  "id": "spiteful-floret",
+  "name": "Spiteful Floret",
+  "base": "nettle-talisman",
+  "base_name": "Nettle Talisman",
+  "item_class": "Ezomyte Talismans",
+  "required_level": 5,
+  "implicit": [
+    "Grants Skill: Level 2 Sanguine Revelry"
+  ],
+  "explicit": [
+    "(60 - 90) % increased Physical Damage",
+    "(6 - 10) % increased Attack Speed",
+    "+(7 - 14) to Strength",
+    "(20 - 30) % chance to cause Bleeding on Hit",
+    "Every 5 Rage also grants 5 % of Damage taken Recouped as Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Spiteful_Floret",
+  "patch": "0.5.2"
+}

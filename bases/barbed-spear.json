@@ -1,0 +1,26 @@
+{
+  "id": "barbed-spear",
+  "name": "Barbed Spear",
+  "item_class": "Spears",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 20,
+    "dex": 47
+  },
+  "implicit": [
+    "Grants Skill: Spear Throw",
+    "Bleeding you inflict deals Damage (10 - 20) % faster"
+  ],
+  "base_stats": {
+    "Physical Damage": "20-38",
+    "Critical Hit Chance": "6%",
+    "Attacks per Second": "1.5",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Spears"
+  ],
+  "source": "https://poe2db.tw/us/Barbed_Spear",
+  "patch": "0.5.2"
+}

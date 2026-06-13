@@ -1,0 +1,42 @@
+{
+  "id": "ice-shards",
+  "name": "Ice Shards",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Sustained",
+    "Cold",
+    "Hazard"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ice_Shards",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 85.0,
+    "text": "(12 - 85) Mana"
+  },
+  "base_stats": {
+    "Tier": "5"
+  },
+  "stats": [
+    "+16 Bolts loaded per clip",
+    "Converts 60 % of Physical damage to Cold damage",
+    "Cannot Chain",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Explosion radius is 2.5 metres",
+    "Shards arm after 1.5 seconds",
+    "Shards deal up to 400 % more damage 2 seconds after arming",
+    "Maximum 16 active shards",
+    "Chills Enemies as though dealing (200 - 390) % more damage"
+  ],
+  "quality_bonus": [
+    "(0 - 200) % more Freeze Buildup"
+  ],
+  "description": "Load your Crossbow with a clip of icy bolts that rapidly fire at the ground, leaving a shard of ice at the impact location that arms after a duration. After arming, the ice shards explode when enemies step on them, dealing more damage the longer they have been armed, up to a maximum. Using this Skill again reloads the clip."
+}

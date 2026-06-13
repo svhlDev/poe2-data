@@ -1,0 +1,27 @@
+{
+  "id": "herald-of-plague",
+  "name": "Herald of Plague",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Chaos",
+    "Herald"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Herald_of_Plague",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Spreads the most Damaging Poison on enemies you kill in a (1.5 - 1.8) metre radius",
+    "(10 - 29) % chance to Hinder enemies on spreading Poison to them"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % more Area of Effect"
+  ],
+  "description": "While active, killing a Poisoned enemy spreads its Poison to other nearby enemies, and has a chance to also Hinder them."
+}

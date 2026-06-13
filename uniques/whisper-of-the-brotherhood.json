@@ -1,0 +1,21 @@
+{
+  "id": "whisper-of-the-brotherhood",
+  "name": "Whisper of the Brotherhood",
+  "base": "sapphire-ring",
+  "base_name": "Sapphire Ring",
+  "item_class": "Rings",
+  "required_level": 32,
+  "implicit": [
+    "+(20 - 30) % to Cold Resistance"
+  ],
+  "explicit": [
+    "(5 - 10) % increased Skill Speed",
+    "+(10 - 20) to Dexterity",
+    "(25 - 35) % increased Mana Regeneration Rate",
+    "100 % of Cold Damage Converted to Lightning Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Whisper_of_the_Brotherhood",
+  "patch": "0.5.2"
+}

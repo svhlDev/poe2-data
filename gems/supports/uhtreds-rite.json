@@ -1,0 +1,20 @@
+{
+  "id": "uhtreds-rite",
+  "name": "Uhtred's Rite",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Uhtred's_Rite",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills grant Overflowing Chalice when used, for 1 second per 1 second of their cooldown",
+    "Supported Skills deal 20 % more damage during effect of any Life Flask",
+    "Supported Skills have 20 % increased Mana Cost Efficiency during effect of any Mana Flask"
+  ],
+  "description": "Supports skills with Cooldowns, causing them to grant Overflowing Chalice when used. Supported skills deal more damage during the effect of your Life Flask and have increased Mana Cost Efficiency during the effect of your Mana Flask."
+}

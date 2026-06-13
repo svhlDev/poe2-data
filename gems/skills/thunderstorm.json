@@ -1,0 +1,45 @@
+{
+  "id": "thunderstorm",
+  "name": "Thunderstorm",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Sustained",
+    "Lightning",
+    "Duration",
+    "Storm"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Thunderstorm",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 129.0,
+    "text": "(12 - 129) Mana"
+  },
+  "cast_time": 0.9,
+  "critical_chance": 9.0,
+  "base_stats": {
+    "Tier": "5"
+  },
+  "stats": [
+    "Deals (1 - 5) to (5 - 179) Lightning Damage",
+    "Storm radius is 2.3 metres",
+    "Impact radius is 0.8 metres",
+    "Storm duration is 12 seconds",
+    "Hits one target every 0.35 seconds",
+    "Can Hit each enemy only once every 0.5 seconds",
+    "Cannot Drench enemies above level (0 - 20)",
+    "Drenched enemies receive 25 % more Freeze buildup",
+    "Drenched enemies have 50 % more chance to be Shocked",
+    "Drenched lingers for 2 second duration",
+    "Limit 1 Thunderstorms"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Area of Effect"
+  ],
+  "description": "Conjure a thunderstorm which causes lightning strikes and torrential rain in an area. Enemies in the area are Drenched, causing them to become Shocked or Frozen more easily. Plants in the area become Overgrown ."
+}

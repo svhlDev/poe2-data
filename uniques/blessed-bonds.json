@@ -1,0 +1,21 @@
+{
+  "id": "blessed-bonds",
+  "name": "Blessed Bonds",
+  "base": "linen-wraps",
+  "base_name": "Linen Wraps",
+  "item_class": "Gloves",
+  "required_level": 56,
+  "implicit": [],
+  "explicit": [
+    "+(60 - 100) to Evasion Rating",
+    "+(30 - 50) to maximum Energy Shield",
+    "Gain (25 - 35) Mana per enemy killed",
+    "Inflict Cold Exposure on Igniting an Enemy",
+    "Inflict Fire Exposure on Shocking an Enemy",
+    "Inflict Lightning Exposure on Critical Hit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Blessed_Bonds",
+  "patch": "0.5.2"
+}

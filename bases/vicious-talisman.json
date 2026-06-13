@@ -1,0 +1,23 @@
+{
+  "id": "vicious-talisman",
+  "name": "Vicious Talisman",
+  "item_class": "Talismans",
+  "subtype": "",
+  "required_level": 40,
+  "requirements": {
+    "str": 47,
+    "int": 34
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "43-71",
+    "Critical Hit Chance": "8%",
+    "Attacks per Second": "1.25",
+    "Weapon Range": "1.2"
+  },
+  "tags": [
+    "Talismans"
+  ],
+  "source": "https://poe2db.tw/us/Vicious_Talisman",
+  "patch": "0.5.2"
+}

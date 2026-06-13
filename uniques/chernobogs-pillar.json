@@ -1,0 +1,22 @@
+{
+  "id": "chernobogs-pillar",
+  "name": "Chernobog's Pillar",
+  "base": "blacksteel-tower-shield",
+  "base_name": "Blacksteel Tower Shield",
+  "item_class": "Ezomyte Shields",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(100 - 150) % increased Armour",
+    "+(30 - 40) % to Fire Resistance",
+    "+(23 - 29) % to Chaos Resistance",
+    "+(150 - 200) to Stun Threshold",
+    "Gain 1% of damage as Fire damage per 1 % Chance to Block"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Chernobogs_Pillar",
+  "patch": "0.5.2"
+}

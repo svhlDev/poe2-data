@@ -1,0 +1,53 @@
+{
+  "id": "firestorm",
+  "name": "Firestorm",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Sustained",
+    "Fire",
+    "Duration",
+    "Repeatable",
+    "Storm"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Firestorm",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 147.0,
+    "text": "(14 - 147) Mana"
+  },
+  "cast_time": 1.4,
+  "critical_chance": 7.0,
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "Deals (3 - 111) to (5 - 167) Fire Damage",
+    "Can Hit each enemy only once every 0.15 seconds",
+    "Impact radius is 1 metre",
+    "Storm radius is 3 metres",
+    "Storm duration is 6 seconds",
+    "One impact every 0.2 seconds",
+    "Fire Infusion grants 100 % increased bolt frequency",
+    "Fire Infusion grants 100 % increased Damage",
+    "Fire Infusion grants +1.5 metres to storm radius",
+    "Limit 1 Firestorms",
+    "Can Hit each enemy only once every 0.15 seconds",
+    "Impact radius is 1.5 metres",
+    "One impact every 0.2 seconds",
+    "Deals (3 - 95) to (4 - 143) Cold Damage",
+    "Can Hit each enemy only once every 0.15 seconds",
+    "Impact radius is 0.7 metres",
+    "One impact every 0.2 seconds",
+    "Deals (1 - 16) to (9 - 302) Lightning Damage"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % chance to not remove an Infusion but still count as consuming them"
+  ],
+  "description": "Rain a storm of flaming bolts over the targeted area. Can Consume all three types of Elemental Infusion , creating a much larger storm when Fire-Infused , causing lightning bolts when Lightning-Infused , and raining ice bolts when Cold-Infused ."
+}

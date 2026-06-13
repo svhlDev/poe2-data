@@ -1,0 +1,29 @@
+{
+  "id": "savage-fury",
+  "name": "Savage Fury",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Duration"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Savage_Fury",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Gain 1 Fury on Attack Hit , no more than once per Skill use",
+    "20 maximum Fury",
+    "Buff duration is 0.5 seconds per Fury",
+    "Buff grants Onslaught and (20 - 29) % more damage",
+    "Buff causes you to lose 3 % of maximum Life per second"
+  ],
+  "quality_bonus": [
+    "Gain (0 - 1) additional Fury on Attack Hit"
+  ],
+  "description": "While active, your Fury builds from Attacking enemies. Using this Skill releases your Fury to send you into a bestial frenzy, gaining damage and Onslaught but constantly losing life and forcing you into animal form. The frenzy ends immediately if you return to human form. You cannot gain Fury while in a frenzy."
+}

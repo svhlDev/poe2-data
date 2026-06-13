@@ -1,0 +1,26 @@
+{
+  "id": "sacrificial-regalia",
+  "name": "Sacrificial Regalia",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 72,
+    "dex": 72,
+    "int": 72
+  },
+  "implicit": [
+    "+1 to Level of all Corrupted Skill Gems"
+  ],
+  "base_stats": {
+    "Armour": "273",
+    "Evasion Rating": "248",
+    "Energy Shield": "76",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Sacrificial_Regalia",
+  "patch": "0.5.2"
+}

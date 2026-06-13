@@ -1,0 +1,18 @@
+{
+  "id": "runeforging",
+  "name": "Runeforging",
+  "type": "endgame system",
+  "summary": "A crafting system introduced with Runes of Aldur. Crafting materials (Runic Alloys and recipes) found via the league are used to enhance Rare and Unique items.",
+  "rules": [
+    "Use Runic Recipes and Runic Alloys gathered from Remnant encounters.",
+    "Applies enhancements to Rares and Uniques rather than to white/blue bases only."
+  ],
+  "rewards": [
+    "Upgraded Rare and Unique gear"
+  ],
+  "interactions": [
+    "Consumes materials dropped by the Runes of Aldur league mechanic."
+  ],
+  "source": "https://maxroll.gg/poe2/news/path-of-exile-2-0-5-0-return-of-the-ancients-guide-updates-more",
+  "patch": "0.5.2"
+}

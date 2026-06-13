@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-tzamoto",
+  "name": "Soul Core of Tzamoto",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "30 % increased Freeze Buildup Helmets : +1 % to Maximum Cold Resistance"
+  },
+  "stats": [
+    "30 % increased Freeze Buildup Helmets : +1 % to Maximum Cold Resistance"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Tzamoto",
+  "patch": "0.5.2"
+}

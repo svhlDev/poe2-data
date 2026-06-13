@@ -1,0 +1,28 @@
+{
+  "id": "skeletal-brute",
+  "name": "Skeletal Brute",
+  "tags": [
+    "Minion",
+    "Warcry",
+    "Persistent",
+    "Physical",
+    "Payoff"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Skeletal_Brute",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "13",
+    "Reservation": "(165 - 48) Spirit"
+  },
+  "stats": [
+    "+0.2 metres to Melee Strike Range",
+    "+0.2 metres to Melee Strike Range"
+  ],
+  "quality_bonus": [
+    "Minions have (0 - 30) % more Maximum Life"
+  ],
+  "description": "Activate to summon hard-hitting, Reviving Skeletal Brutes that can Stun Primed enemies and Warcry on Command . This Warcry Intimidates nearby enemies and Consumes Freeze on enemies and allies to deal damage in an Area around them."
+}

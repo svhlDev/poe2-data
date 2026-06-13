@@ -1,0 +1,21 @@
+{
+  "id": "wulfsbane",
+  "name": "Wulfsbane",
+  "base": "painted-tower-shield",
+  "base_name": "Painted Tower Shield",
+  "item_class": "Ezomyte Shields",
+  "required_level": 6,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "+(40 - 60) to maximum Life",
+    "+(10 - 15) to Strength",
+    "+(60 - 80) to Stun Threshold",
+    "Permanently Intimidate enemies on Block"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Wulfsbane",
+  "patch": "0.5.2"
+}

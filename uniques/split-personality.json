@@ -1,0 +1,16 @@
+{
+  "id": "split-personality",
+  "name": "Split Personality",
+  "base": "ruby",
+  "base_name": "Ruby",
+  "item_class": "Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "Can Allocate Passive Skills from the Sorceress's starting point"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Split_Personality",
+  "patch": "0.5.2"
+}

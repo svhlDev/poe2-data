@@ -1,0 +1,36 @@
+{
+  "id": "killing-palm",
+  "name": "Killing Palm",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Killing_Palm",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 42.0,
+    "text": "(6 - 42) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Culling Strike",
+    "Can't be Evaded",
+    "Dashes and Strikes additional valid targets",
+    "Normal and Magic monsters grant 1 Power Charge Rare monsters grant 2 Power Charges Unique monsters grant 3 Power Charges"
+  ],
+  "quality_bonus": [
+    "Recover (0 - 10) % of maximum Life over four seconds on Culling an Enemy"
+  ],
+  "description": "Dash to an enemy and Strike them, Culling enemies if their life is low enough and performing additional dashing Strikes to other Cullable targets in range if your target was Culled . Each enemy killed by this strike grants a Power Charge , with higher Rarity monsters granting additional Charges . Enemies around you that can be Culled will be highlighted."
+}

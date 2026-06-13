@@ -1,0 +1,16 @@
+{
+  "id": "persistent-ground-i",
+  "name": "Persistent Ground I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Persistent_Ground_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "50 % increased duration of Ground Surfaces created by Supported Skills"
+  ],
+  "description": "Supports Skills which create Ground Surfaces, causing created Surfaces to last much longer."
+}

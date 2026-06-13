@@ -1,0 +1,21 @@
+{
+  "id": "decree-of-loyalty",
+  "name": "Decree of Loyalty",
+  "base": "ancient-mail",
+  "base_name": "Ancient Mail",
+  "item_class": "Body Armours",
+  "required_level": 70,
+  "implicit": [],
+  "explicit": [
+    "(200 - 300) % increased Armour and Energy Shield",
+    "+(15 - 25) to Strength and Intelligence",
+    "+(1 - 5) % to Maximum Chaos Resistance",
+    "Convert 1 % of maximum Life to twice as much Armour per 1% Chaos Resistance above 0%",
+    "Defend with (150 - 200) % of Armour while you have Energy Shield",
+    "Damage over Time cannot bypass your Energy Shield"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Decree_of_Loyalty",
+  "patch": "0.5.2"
+}

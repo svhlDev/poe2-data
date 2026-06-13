@@ -1,0 +1,17 @@
+{
+  "id": "ailiths-chimes",
+  "name": "Ailith's Chimes",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Ailith's_Chimes",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "25 % Surpassing chance to gain a Power Charge when expending Combo with Supported Skills per Combo expended"
+  ],
+  "description": "Supports Skills which can expend Combo . On expending Combo with Supported Skills, you have a chance to gain Power Charges based on the amount of Combo expended."
+}

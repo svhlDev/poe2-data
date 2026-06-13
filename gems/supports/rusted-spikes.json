@@ -1,0 +1,17 @@
+{
+  "id": "rusted-spikes",
+  "name": "Rusted Spikes",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rusted_Spikes",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Supported Skills Aggravate Bleeding on Enemies when Pinning them"
+  ],
+  "description": "Supports Skills which deal Damage with Hits . When Supported Skills Pin an Enemy, they also Aggravate Bleeding on that Enemy."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vestige-of-darkness",
+  "name": "Vestige of Darkness",
+  "base": "tenebrous-crown",
+  "base_name": "Tenebrous Crown",
+  "item_class": "Helmets",
+  "required_level": 65,
+  "implicit": [],
+  "explicit": [
+    "(150 - 200) % increased Armour and Energy Shield",
+    "+(20 - 30) to Strength and Intelligence",
+    "Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup",
+    "Enemies in your Presence are Blinded",
+    "The Bodach haunts your Presence",
+    "the wendigo manifestation delay randomisation ms [500]",
+    "the wendigo manifests +% faster per enemy power in your presence [5]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Vestige_of_Darkness",
+  "patch": "0.5.2"
+}

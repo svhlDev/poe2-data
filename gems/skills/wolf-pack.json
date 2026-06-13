@@ -1,0 +1,26 @@
+{
+  "id": "wolf-pack",
+  "name": "Wolf Pack",
+  "tags": [
+    "Minion",
+    "Companion",
+    "Persistent",
+    "Physical"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Wolf_Pack",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "60 Spirit"
+  },
+  "stats": [
+    "Summons (3 - 6) Wolves"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Minion Attack Speed"
+  ],
+  "description": "Activate to summon a pack of Wolf Companions . The pack treated as a single Companion for effects that count or limit Companions , regardless of the number of Wolves in the pack."
+}

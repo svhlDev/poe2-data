@@ -1,0 +1,21 @@
+{
+  "id": "crest-of-ardura",
+  "name": "Crest of Ardura",
+  "base": "jingling-crest-shield",
+  "base_name": "Jingling Crest Shield",
+  "item_class": "Shields",
+  "required_level": 28,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(60 - 100) % increased Armour and Energy Shield",
+    "+(10 - 20) to Intelligence",
+    "(30 - 50) % increased Mana Regeneration Rate",
+    "(30 - 50) % increased Cooldown Recovery Rate"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Crest_of_Ardura",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pierce-iii",
+  "name": "Pierce III",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Pierce_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Projectiles from Supported Skills Pierce all Targets",
+    "Projectiles from Supported Skills deal 20 % less Damage for each Enemy they Pierce"
+  ],
+  "description": "Supports Projectile skills, making their Projectiles Pierce an unlimited number of enemies, losing damage as they do so."
+}

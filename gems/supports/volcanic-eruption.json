@@ -1,0 +1,28 @@
+{
+  "id": "volcanic-eruption",
+  "name": "Volcanic Eruption",
+  "tags": [
+    "Support",
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Projectile",
+    "Trigger",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Volcanic_Eruption",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Strikes trigger Volcanic Eruption on Hitting Ignited Enemies",
+    "Converts 80 % of Physical damage to Fire damage",
+    "Attack Damage of this skill is 20 % of Default Attack Damage",
+    "Impact radius is 1 metre",
+    "Fires 4 Molten Projectiles"
+  ],
+  "description": "Supports Melee Strike Skills you use yourself. Supported Skills trigger Volcanic Eruption on Hit against Ignited Enemies."
+}

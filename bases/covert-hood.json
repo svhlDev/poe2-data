@@ -1,0 +1,19 @@
+{
+  "id": "covert-hood",
+  "name": "Covert Hood",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 56,
+  "requirements": {
+    "dex": 79
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "257"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Covert_Hood",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bleed-ii",
+  "name": "Bleed II",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Bleed_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 75 % chance to inflict Bleeding"
+  ],
+  "description": "Supports any skill that Hits enemies, giving it a chance to inflict Bleeding ."
+}

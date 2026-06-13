@@ -1,0 +1,52 @@
+{
+  "id": "ancestral-cry",
+  "name": "Ancestral Cry",
+  "tags": [
+    "Warcry",
+    "Attack",
+    "Buff",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Projectile",
+    "Trigger",
+    "Fire",
+    "Duration",
+    "Nova",
+    "Conditional"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ancestral_Cry",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 44.0,
+    "text": "(10 - 44) Mana"
+  },
+  "base_stats": {
+    "Tier": "13",
+    "Projectile Speed": "4 metres per Second"
+  },
+  "stats": [
+    "Generates 100 % of Monster Power as Glory for this Skill on Igniting an enemy",
+    "Requires 100 Glory to use",
+    "Warcry radius is 4 metres",
+    "Knocks back and interrupts enemies in a smaller area",
+    "Warcry duration is 8 seconds",
+    "Consumes all Endurance Charges to increase Warcry duration by 50 % per charge",
+    "Converts 100 % of Physical Damage to Fire damage with Boosted Attacks",
+    "Trigger Volcanic Steps every 1.2 metres travelled",
+    "Slam radius is 1.2 metres",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Impact Radius is 0.8 metres",
+    "Fires 3 Molten Projectiles"
+  ],
+  "quality_bonus": [
+    "Grants (0 - 10) % more Fire damage"
+  ],
+  "description": "Perform a Warcry using Glory gained by Igniting enemies to turn you into an embodiment of Kaom. While embodying Kaom, you Trigger Volcanic Steps while travelling, Melee Strikes and Slams are Ancestrally Boosted , and your Melee Strikes Trigger Volcanic Eruption."
+}

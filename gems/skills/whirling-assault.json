@@ -1,0 +1,35 @@
+{
+  "id": "whirling-assault",
+  "name": "Whirling Assault",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Whirling_Assault",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 18.0,
+    "amount_max": 126.0,
+    "text": "(18 - 126) Mana"
+  },
+  "base_stats": {
+    "Tier": "11",
+    "Projectile Speed": "32.6 metres per Second",
+    "Attack Speed": "85% of base"
+  },
+  "stats": [
+    "+1 second to Total Attack Time",
+    "+1.4 metres to Melee Strike Range",
+    "(1 - 20) % more Area of Effect"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more Physical damage"
+  ],
+  "description": "Advance while hitting enemies around you with a series of spinning Strikes ."
+}

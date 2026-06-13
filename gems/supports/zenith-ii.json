@@ -1,0 +1,18 @@
+{
+  "id": "zenith-ii",
+  "name": "Zenith II",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Zenith_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 25 % increased Mana Cost Efficiency",
+    "Supported Spells deal 30 % more Damage while you are above 90% of your Maximum Mana"
+  ],
+  "description": "Supports Spell Skills. Supported Skills have increased Mana cost Efficiency and deal more damage while you are above 90% of your maximum Mana. Does not modify Skills used by Minions ."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "elemental-sundering",
+  "name": "Elemental Sundering",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Lightning",
+    "Cold",
+    "Fire",
+    "Nova",
+    "Payoff"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Elemental_Sundering",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 50.0,
+    "text": "(7 - 50) Mana"
+  },
+  "base_stats": {
+    "Tier": "11",
+    "Attack Speed": "55% of base"
+  },
+  "stats": [
+    "Pulse radius is 5 metres",
+    "Consumes up to 20 Ailments",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Cannot inflict Freeze , Shock or Ignite",
+    "Explosion radius is 1.6 metres",
+    "50 % more damage with Hits for pulses originating from a Unique enemy",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Cannot inflict Freeze , Shock or Ignite",
+    "Explosion radius is 1.6 metres",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Cannot inflict Freeze , Shock or Ignite",
+    "Explosion radius is 1.6 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Critical Hit Chance"
+  ],
+  "description": "Plunge your Spear into the ground to emit a pulse that Consumes Freeze , Shock and Ignite on a number of nearby enemies, Allies and Corpses . The pulse itself deals no damage, but each Ailment Consumed causes an explosion of the corresponding elemental damage type."
+}

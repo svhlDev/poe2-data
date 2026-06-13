@@ -1,0 +1,32 @@
+{
+  "id": "herald-of-thunder",
+  "name": "Herald of Thunder",
+  "tags": [
+    "Buff",
+    "Attack",
+    "Persistent",
+    "AoE",
+    "Lightning",
+    "Herald",
+    "Payoff"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Herald_of_Thunder",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Lightning Bolts strike the targets of your next (2 - 3) Attack Hits after killing a Shocked enemy with Attack damage",
+    "Can't be Evaded",
+    "Bolt impact radius is 1 metre",
+    "100 % of Bolt Physical Damage Converted to Lightning Damage"
+  ],
+  "quality_bonus": [
+    "Buff grants (0 - 20) % increased Lightning damage"
+  ],
+  "description": "While active, killing Shocked enemies with a non- Herald Attack Hit will cause subsequent Attack Hits to release lightning bolts which deals Attack damage to all surrounding enemies."
+}

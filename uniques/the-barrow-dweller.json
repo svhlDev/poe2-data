@@ -1,0 +1,20 @@
+{
+  "id": "the-barrow-dweller",
+  "name": "The Barrow Dweller",
+  "base": "rogue-armour",
+  "base_name": "Rogue Armour",
+  "item_class": "Body Armours",
+  "required_level": 11,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Armour and Evasion",
+    "(-20 - -10) % to Fire Resistance",
+    "+50 % to Cold Resistance",
+    "Damage of Enemies Hitting you is Unlucky while you are on Low Life",
+    "50 % chance to Avoid Death from Hits"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Barrow_Dweller",
+  "patch": "0.5.2"
+}

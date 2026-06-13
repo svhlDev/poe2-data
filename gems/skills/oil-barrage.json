@@ -1,0 +1,54 @@
+{
+  "id": "oil-barrage",
+  "name": "Oil Barrage",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Wyvern",
+    "AoE",
+    "Projectile",
+    "Sustained",
+    "Channelling"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Oil_Barrage",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 40.5,
+    "text": "(6 - 41) Mana (6 - 40.5) Mana per second"
+  },
+  "base_stats": {
+    "Tier": "9",
+    "Projectile Speed": "15 metres per Second",
+    "Attack Speed": "300% of base"
+  },
+  "stats": [
+    "Fires 3 Projectiles",
+    "Oil Slows enemy movement speed by 20 %",
+    "Oil applies Exposure , lowering Total Elemental Resistances by 20 %",
+    "Oil spray radius is 2.1 metres",
+    "Oil Duration is 6 seconds",
+    "Channelling ends after one group of Projectiles",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Once Ignited , Oil Ground adds 100 % of this Attack's Fire Damage as unscalable Damage to the Ignite",
+    "Oil Slows enemy movement speed by 20 %",
+    "Oil applies Exposure , lowering Total Elemental Resistances by 20 %",
+    "Oil Ground radius is 2.1 metres",
+    "Oil Ground Duration is 6 seconds",
+    "Converts 40 % of Physical damage to Lightning damage",
+    "Fires 3 Projectiles",
+    "Oil Slows enemy movement speed by 20 %",
+    "Oil applies Exposure , lowering Total Elemental Resistances by 20 %",
+    "Impact radius is 2.1 metres",
+    "Oil duration is 6 seconds",
+    "Consumes a Power Charge every 1.5 seconds to continue Channelling"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % chance to not remove Charges on use"
+  ],
+  "description": "Shapeshift into a Wyvern and spit Oil at enemies, creating Oil Ground where the Projectiles land. Consumes Power Charges if possible to instead Channel a sustained barrage of electrified Oil that does not create Oil Ground . Projectiles are fired in sequence, allowing multiple Projectiles to Hit the same target."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "boneshatter",
+  "name": "Boneshatter",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Boneshatter",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 60.0,
+    "text": "(9 - 60) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Attack Speed": "60% of base"
+  },
+  "stats": [
+    "+0.2 metres to Melee Strike Range",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Cannot cause Stun buildup",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Shockwave radius is 2 metres",
+    "50 % more damage with Hits for Shockwaves originating from a Unique enemy"
+  ],
+  "quality_bonus": [
+    "Shockwave radius is (0 - 2) metres"
+  ],
+  "description": "Attack enemies with a melee Strike . The Strike will cause a Heavy Stun on enemies that are Primed for Stun . Upon causing a Heavy Stun it will also create a Shockwave, dealing a large amount of damage in an area."
+}

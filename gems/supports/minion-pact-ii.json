@@ -1,0 +1,17 @@
+{
+  "id": "minion-pact-ii",
+  "name": "Minion Pact II",
+  "tags": [
+    "Support",
+    "Minion"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Minion_Pact_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills remove 150 % of your maximum Life from a nearby Minion on use to deal 35 % more damage"
+  ],
+  "description": "Supports damaging skills you use yourself, draining the life from one of your Minions on use in order to boost the skill's damage. Only takes effect if you have a Minion with enough life to drain the full amount."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "vivid-stampede",
+  "name": "Vivid Stampede",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Vivid_Stampede",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Converts 60 % of Physical damage to Lightning damage",
+    "Triggered when you Attack , creating one Stag per Vivid Wisp",
+    "50 % more chance to Shock",
+    "Shockwave radius is 2 metres",
+    "Stags leap 4 times",
+    "Shocked Ground duration is 4 seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Call upon Spirits of the Stag, sending them leaping forward. Each Stag releases a damaging shockwave each time it lands, and any Stags that travel the maximum possible distance also leave behind Shocked Ground ."
+}

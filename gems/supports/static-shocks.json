@@ -1,0 +1,29 @@
+{
+  "id": "static-shocks",
+  "name": "Static Shocks",
+  "tags": [
+    "Support",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Sustained",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Static_Shocks",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Trigger Static Shocks when Shocking an enemy",
+    "Deals (1 - 7) to (4 - 142) Lightning Damage",
+    "Cannot Shock",
+    "Static Shocks target enemies within 3 metres of affected target",
+    "Static Shocks duration is 4 seconds",
+    "Static Shocks pulses towards up to 6 enemies",
+    "Static Shocks pulse every 0.65 seconds",
+    "Maximum 5 attached Static Shocks"
+  ],
+  "description": "Supports Skills which can Hit enemies. Shocking an enemy with Hits from Supported Skills Triggers Static Shocks, causing that enemy to become a source of Lightning damage sending pulses towards nearby enemies."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rune-of-consistency",
+  "name": "Rune of Consistency",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "caster_weapon": "50 % increased Spell Damage while your Companion is in your Presence"
+  },
+  "stats": [
+    "50 % increased Spell Damage while your Companion is in your Presence"
+  ],
+  "source": "https://poe2db.tw/us/Rune_of_Consistency",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "caster_weapon": "8 % increased Mana Recovery rate while your Companion is in your Presence"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ravenous-swarm",
+  "name": "Ravenous Swarm",
+  "tags": [
+    "Buff",
+    "Minion",
+    "Persistent",
+    "Physical",
+    "Chaos",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ravenous_Swarm",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Swarms Attack enemies within 4 metre radius of you",
+    "Spawn a new Swarm once every 6 seconds",
+    "Swarm duration is (6 - 9.8) seconds",
+    "Modifiers to Cooldown Recovery Rate also apply to Swarm spawning frequency"
+  ],
+  "quality_bonus": [
+    "Spawn a new Swarm once every (-2 - 0) seconds"
+  ],
+  "description": "While active and enemies are present, swarms of insects emerge from your body to pursue nearby enemies. The swarms are untargetable Minions that Attack and Poison enemies."
+}

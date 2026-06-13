@@ -1,0 +1,36 @@
+{
+  "id": "wind-blast",
+  "name": "Wind Blast",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Wind"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Wind_Blast",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 63.0,
+    "text": "(9 - 63) Mana"
+  },
+  "base_stats": {
+    "Tier": "3",
+    "Projectile Speed": "32.6 metres per Second",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "150 % more Stun buildup",
+    "Knocks Back Enemies",
+    "Cone length is 6 metres",
+    "Dazes on Hit"
+  ],
+  "quality_bonus": [
+    "Break Armour equal to (0 - 40) % of Physical damage dealt"
+  ],
+  "description": "Batter enemies at range by generating a gust of wind as you swing. Enemies will be Dazed and Knocked Back based on how close they are to you."
+}

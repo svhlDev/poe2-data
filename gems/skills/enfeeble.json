@@ -1,0 +1,37 @@
+{
+  "id": "enfeeble",
+  "name": "Enfeeble",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Duration",
+    "Curse",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Enfeeble",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 41.0,
+    "amount_max": 178.0,
+    "text": "(41 - 178) Mana"
+  },
+  "cast_time": 0.7,
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "Curse applies after 1.5 seconds delay",
+    "Curse does not apply to enemies above level (0 - 20)",
+    "Curse radius is (1.5 - 3.1) metres",
+    "Curse makes targets deal (20 - 29) % less Damage",
+    "Curse duration is (6 - 7.4) seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % reduced Mana Cost"
+  ],
+  "description": "Curse all targets in an area after a short delay, making them deal less damage."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blackheart",
+  "name": "Blackheart",
+  "base": "iron-ring",
+  "base_name": "Iron Ring",
+  "item_class": "Rings",
+  "required_level": 1,
+  "implicit": [
+    "Adds 1 to 4 Physical Damage to Attacks"
+  ],
+  "explicit": [
+    "(3 - 6) Life Regeneration per second",
+    "Adds (4 - 6) to (8 - 10) Chaos Damage to Attacks",
+    "25 % chance to Intimidate Enemies for 4 seconds on Hit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Blackheart",
+  "patch": "0.5.2"
+}

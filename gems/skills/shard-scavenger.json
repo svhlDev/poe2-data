@@ -1,0 +1,30 @@
+{
+  "id": "shard-scavenger",
+  "name": "Shard Scavenger",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Physical",
+    "Lightning",
+    "Cold",
+    "Fire",
+    "Duration"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Shard_Scavenger",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Instantly reloads your Crossbow and restores one cooldown use for your Grenades upon Consuming Freeze , Shock , Ignite , or Fully Broken Armour Minimum duration between consumptions is (6.05 - 7) seconds",
+    "Buff duration is 3 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Skill Effect Duration"
+  ],
+  "description": "While active, Consuming Freeze , Shock , Ignite , or Fully Broken Armour on an enemy reloads your Crossbow , restores one cooldown use for your Grenades and grants a Buff causing Crossbow Attacks to not consume bolts for a duration. This can only occur once every few seconds."
+}

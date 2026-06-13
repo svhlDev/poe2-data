@@ -1,0 +1,20 @@
+{
+  "id": "helbryms-hide",
+  "name": "Helbrym's Hide",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Shapeshift",
+    "Buff"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Helbrym's_Hide",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Gain Helbrym's Composure for 2 seconds when Supported Skills cause you to Shapeshift"
+  ],
+  "description": "Supports Shapeshifting Skills, causing them to grant Helbrym's Composure for a brief duration when they cause you to Shapeshift . Shapeshifting into a different form before the Buff expires causes it to be removed without effect."
+}

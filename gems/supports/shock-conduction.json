@@ -1,0 +1,19 @@
+{
+  "id": "shock-conduction",
+  "name": "Shock Conduction",
+  "tags": [
+    "Support",
+    "AoE",
+    "Lightning"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Shock_Conduction",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Shocking Hits from supported Skills have a 50 % chance to also Shock enemies in a 2.5 metre radius"
+  ],
+  "description": "Supports any skill that Hits enemies, giving it a chance to also Shock nearby enemies when you Shock an enemy."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "zenith-i",
+  "name": "Zenith I",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Zenith_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Spells deal 30 % more Damage while you are above 90% of your Maximum Mana"
+  ],
+  "description": "Supports Spell Skills. Supported Skills deal more damage while you are above 90% of your Maximum Mana. Does not modify Skills used by Minions ."
+}

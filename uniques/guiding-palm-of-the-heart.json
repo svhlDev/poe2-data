@@ -1,0 +1,23 @@
+{
+  "id": "guiding-palm-of-the-heart",
+  "name": "Guiding Palm of the Heart",
+  "base": "shrine-sceptre",
+  "base_name": "Shrine Sceptre",
+  "item_class": "Sceptres",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Purity of Fire"
+  ],
+  "explicit": [
+    "Gain 25 % of Damage as Extra Fire Damage",
+    "Allies in your Presence deal (15 - 23) to (28 - 35) added Attack Fire Damage",
+    "50 % of your Base Life Regeneration is granted to Allies in your Presence",
+    "+(20 - 30) to Strength",
+    "25 % increased Light Radius",
+    "Grants effect of Guided Meteoric Shrine"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Guiding_Palm_of_the_Heart",
+  "patch": "0.5.2"
+}

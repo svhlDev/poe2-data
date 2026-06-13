@@ -1,0 +1,26 @@
+{
+  "id": "cast-on-minion-death",
+  "name": "Cast on Minion Death",
+  "tags": [
+    "Buff",
+    "Minion",
+    "Persistent",
+    "Trigger",
+    "Meta"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Cast_on_Minion_Death",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gains 50 base Energy when a Minion is killed , modified by the Minion's Power",
+    "(0 - 57) % increased Energy gained",
+    "Triggers all Socketed Spells and loses all Energy on reaching maximum Energy",
+    "Has 10 maximum Energy per 0.1 seconds of base cast time of Socketed Spells"
+  ],
+  "description": "While active, gains Energy when one of your Persistent Minions is Killed , and triggers socketed Spells upon reaching maximum Energy . Very underlevelled Minions will incur an Energy generation penalty. Cannot socket Spells which create Minions .",
+  "quality_bonus": [
+    "Socketed Spells deal (0 - 20) % increased Damage when triggered"
+  ]
+}

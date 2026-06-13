@@ -1,0 +1,22 @@
+{
+  "id": "eyes-of-the-runefather",
+  "name": "Eyes of the Runefather",
+  "base": "venerable-defender",
+  "base_name": "Venerable Defender",
+  "item_class": "Kalguuran Shields",
+  "required_level": 62,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(300 - 400) % increased Armour and Evasion",
+    "+(40 - 50) % to Cold Resistance",
+    "Off-hand Hits inflict Runefather's Challenge",
+    "Inflicts Runefather's Challenge on enemies 6 metres in front of you when raised, no more than once every 2 seconds",
+    "Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Eyes_of_the_Runefather",
+  "patch": "0.5.2"
+}

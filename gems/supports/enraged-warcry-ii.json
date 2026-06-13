@@ -1,0 +1,17 @@
+{
+  "id": "enraged-warcry-ii",
+  "name": "Enraged Warcry II",
+  "tags": [
+    "Support",
+    "Warcry"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Enraged_Warcry_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Warcries spend 15 Rage to bypass their Cooldown, instead of an Endurance Charge"
+  ],
+  "description": "Supports Warcries , causing them to spend Rage to bypass their usual Cooldown."
+}

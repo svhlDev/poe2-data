@@ -1,0 +1,21 @@
+{
+  "id": "plate-gauntlets",
+  "name": "Plate Gauntlets",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 32,
+    "dex": 32
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "64",
+    "Evasion Rating": "58"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Plate_Gauntlets",
+  "patch": "0.5.2"
+}

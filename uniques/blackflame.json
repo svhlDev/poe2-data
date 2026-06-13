@@ -1,0 +1,24 @@
+{
+  "id": "blackflame",
+  "name": "Blackflame",
+  "base": "amethyst-ring",
+  "base_name": "Amethyst Ring",
+  "item_class": "Rings",
+  "required_level": 20,
+  "implicit": [
+    "+(7 - 13) % to Chaos Resistance"
+  ],
+  "explicit": [
+    "(15 - 30) % increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "(80 - 100) % increased Ignite Magnitude",
+    "(60 - 75) % reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Damage taken",
+    "Withered does not expire on Enemies Ignited by you",
+    "use unique blackflame ignite effect [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Blackflame",
+  "patch": "0.5.2"
+}

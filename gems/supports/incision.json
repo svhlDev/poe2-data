@@ -1,0 +1,20 @@
+{
+  "id": "incision",
+  "name": "Incision",
+  "tags": [
+    "Support",
+    "Attack",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Incision",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "Hits from Supported Skills inflict Incision",
+    "3 % more Magnitude of Bleeding inflicted with Supported Skills per Incision consumed Recently , up to 30%"
+  ],
+  "description": "Supports Attack Skills. Supported Skills inflict Incision on Hit , which causes Enemies to be increasingly more likely to be inflicted with Bleeding . All Incision is removed from a target on inflicting it with Bleeding ."
+}

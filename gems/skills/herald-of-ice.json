@@ -1,0 +1,32 @@
+{
+  "id": "herald-of-ice",
+  "name": "Herald of Ice",
+  "tags": [
+    "Buff",
+    "Attack",
+    "Persistent",
+    "AoE",
+    "Cold",
+    "Herald",
+    "Payoff"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Herald_of_Ice",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Enemies you Shatter explode",
+    "Can't be Evaded",
+    "Explosion radius is 1.6 metres",
+    "100 % of Explosion Physical Damage Converted to Cold Damage"
+  ],
+  "quality_bonus": [
+    "Buff grants (0 - 20) % increased Cold damage"
+  ],
+  "description": "While active, Shattering an enemy with a non- Herald Attack Hit will cause an icy explosion that deals Attack damage to surrounding enemies."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "hammer-of-the-gods",
+  "name": "Hammer of the Gods",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Duration",
+    "Conditional"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Hammer_of_the_Gods",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 73.0,
+    "text": "(10 - 73) Mana"
+  },
+  "base_stats": {
+    "Tier": "13",
+    "Attack Speed": "50% of base"
+  },
+  "stats": [
+    "Generates 100 % of Monster Power as Glory for this Skill on Heavy Stunning an enemy",
+    "Requires 20 Glory to use",
+    "Can't be Evaded",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Impact radius is 2.4 metres",
+    "Hammerfall duration is 2.5 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % chance to not consume Glory"
+  ],
+  "description": "Build Glory by Heavy Stunning enemies. When you have maximum Glory you may entreat the Ancestors to crush your enemies, manifesting a massive hammer that falls from the sky onto your target, Slamming into the ground after a short duration and dealing immense damage based on your weapon."
+}

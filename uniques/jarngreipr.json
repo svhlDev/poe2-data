@@ -1,0 +1,20 @@
+{
+  "id": "jarngreipr",
+  "name": "Jarngreipr",
+  "base": "ringmail-gauntlets",
+  "base_name": "Ringmail Gauntlets",
+  "item_class": "Gloves",
+  "required_level": 6,
+  "implicit": [],
+  "explicit": [
+    "50 % increased Armour and Evasion",
+    "Adds (2 - 3) to (5 - 6) Physical Damage to Attacks",
+    "+(30 - 50) to maximum Life",
+    "(4 - 8) % increased Attack Speed",
+    "Strength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Jarngreipr",
+  "patch": "0.5.2"
+}

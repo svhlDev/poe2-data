@@ -1,0 +1,20 @@
+{
+  "id": "fenumus-rune-of-agony",
+  "name": "Fenumus' Rune of Agony",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "Gain 13 % of Damage as Extra Chaos Damage",
+    "wand_or_staff": "Gain 13 % of Damage as Extra Chaos Damage"
+  },
+  "stats": [
+    "Gain 13 % of Damage as Extra Chaos Damage",
+    "Gain 13 % of Damage as Extra Chaos Damage"
+  ],
+  "source": "https://poe2db.tw/us/Fenumus'_Rune_of_Agony",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "Gain 8 % of Damage as Extra Physical Damage",
+    "wand_or_staff": "Gain 8 % of Damage as Extra Physical Damage"
+  }
+}

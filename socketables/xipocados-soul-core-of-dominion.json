@@ -1,0 +1,14 @@
+{
+  "id": "xipocados-soul-core-of-dominion",
+  "name": "Xipocado's Soul Core of Dominion",
+  "type": "soul-core",
+  "required_level": 50,
+  "effects_by_slot": {
+    "wand_or_staff": "Minions deal 40 % increased Damage with Command Skills Sceptres : Minions deal 40 % increased Damage with Command Skills"
+  },
+  "stats": [
+    "Minions deal 40 % increased Damage with Command Skills Sceptres : Minions deal 40 % increased Damage with Command Skills"
+  ],
+  "source": "https://poe2db.tw/us/Xipocado's_Soul_Core_of_Dominion",
+  "patch": "0.5.2"
+}

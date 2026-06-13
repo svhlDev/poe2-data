@@ -1,0 +1,17 @@
+{
+  "id": "unset-ring",
+  "name": "Unset Ring",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": 44,
+  "requirements": {},
+  "implicit": [
+    "Grants 1 additional Skill Slots"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Unset_Ring",
+  "patch": "0.5.2"
+}

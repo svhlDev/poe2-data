@@ -1,0 +1,26 @@
+{
+  "id": "rhoa-mount",
+  "name": "Rhoa Mount",
+  "tags": [
+    "Minion",
+    "Buff",
+    "Companion",
+    "Persistent"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Rhoa_Mount",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "14",
+    "Reservation": "100 Spirit"
+  },
+  "stats": [
+    "100 % reduced Movement Speed Penalty from using Skills while mounted"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % increased Reservation Efficiency"
+  ],
+  "description": "Harnesses a Companion Rhoa you can mount while you're wielding a Bow or Spear . While mounted you can use Bow , thrown Spear , and Mark Skills, and are much less slowed while using Skills, but being Hit will cause Heavy Stun buildup. While you aren't mounted, the Rhoa will attack your enemies alongside you with its beak, but can be damaged."
+}

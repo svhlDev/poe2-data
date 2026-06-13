@@ -1,0 +1,48 @@
+{
+  "id": "soaring-midnight",
+  "name": "Soaring Midnight",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Projectile",
+    "Physical",
+    "Cold",
+    "Travel"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Soaring_Midnight",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 10.0,
+  "base_stats": {
+    "Projectile Speed": "12 metres per Second"
+  },
+  "stats": [
+    "(2 - 64) to (5 - 149) Base Off Hand Physical Damage",
+    "Converts 50 % of Physical damage to Cold damage",
+    "Modifiers to number of Projectiles instead apply to number of targets Pierced",
+    "(6 - 7) to (10 - 11) Added Physical Damage per 15 Armour on Shield",
+    "Pierces 3 targets",
+    "Projectiles Return to you",
+    "Returning Projectiles Pierce all Targets",
+    "Projectiles cannot Fork",
+    "Projectiles cannot Split",
+    "(6 - 171) to (9 - 256) Base Off Hand Physical Damage",
+    "Converts 80 % of Physical damage to Cold damage",
+    "(12 - 14) to (20 - 22) Added Physical Damage per 15 Armour on Shield",
+    "+0.6 seconds to Total Attack Time",
+    "Impact radius is 3.7 metres",
+    "Hits destroy Ice Crystals"
+  ],
+  "quality_bonus": [],
+  "description": "Hurl your Shield as a Projectile which Returns to you at the end of its flight. While the Shield is in flight, this skill is replaced with Embrace the Fall. This skill's cooldown is skipped if you catch the Shield as it Returns , or destroy an Ice Crystal with the Embrace the Fall."
+}

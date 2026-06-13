@@ -1,0 +1,37 @@
+{
+  "id": "lunar-assault",
+  "name": "Lunar Assault",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Werewolf",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Cold"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Lunar_Assault",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 46.0,
+    "text": "(6 - 46) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Attack Speed": "110% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Cold damage",
+    "(240 - 506) % more Magnitude of Chill inflicted",
+    "(240 - 506) % more Freeze Buildup"
+  ],
+  "quality_bonus": [
+    "Penetrates (0 - 20) % Cold Resistance"
+  ],
+  "description": "Shapeshift into a Werewolf and swipe with your claws, projecting an arc of moonlight and ice forward in a crescent."
+}

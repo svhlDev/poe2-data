@@ -1,0 +1,35 @@
+{
+  "id": "ice-shot",
+  "name": "Ice Shot",
+  "tags": [
+    "Attack",
+    "Projectile",
+    "Cold",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ice_Shot",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 40.0,
+    "text": "(6 - 40) Mana"
+  },
+  "base_stats": {
+    "Tier": "9",
+    "Projectile Speed": "32.6 metres per Second",
+    "Attack Speed": "90% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Cold damage",
+    "50 % more Magnitude of Chill inflicted",
+    "25 % more Freeze Buildup"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % reduced Movement Speed Penalty from using Skills while moving"
+  ],
+  "description": "Fire an icy arrow that sprays a cone of ice shards when it hits a target."
+}

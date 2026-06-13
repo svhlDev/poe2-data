@@ -1,0 +1,17 @@
+{
+  "id": "two-stone-ring",
+  "name": "Two-Stone Ring",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": 35,
+  "requirements": {},
+  "implicit": [
+    "+(12 - 16) % to Fire and Cold Resistances"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Two-Stone_Ring",
+  "patch": "0.5.2"
+}

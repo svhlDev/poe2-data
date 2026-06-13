@@ -1,0 +1,22 @@
+{
+  "id": "conqueror-plate",
+  "name": "Conqueror Plate",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 68,
+  "requirements": {
+    "str": 121
+  },
+  "implicit": [
+    "(30 - 40) % increased Stun Threshold"
+  ],
+  "base_stats": {
+    "Armour": "496",
+    "Base Movement Speed": "-0.05"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Conqueror_Plate",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "duality",
+  "name": "Duality",
+  "base": "warding-quarterstaff",
+  "base_name": "Warding Quarterstaff",
+  "item_class": "Kalguuran Quarterstaves",
+  "required_level": 65,
+  "implicit": [
+    "+(30 - 50) to maximum Runic Ward"
+  ],
+  "explicit": [
+    "(200 - 300) % increased Physical Damage",
+    "+(20 - 30) % to Critical Damage Bonus",
+    "(12 - 22) % increased Attack Speed",
+    "Gain Finality for 0.5 seconds per Combo expended when using Skills",
+    "Gain (500 - 1000) Guard for 0.5 seconds per Combo expended when using Skills"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Duality",
+  "patch": "0.5.2"
+}

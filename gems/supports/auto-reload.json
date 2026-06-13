@@ -1,0 +1,18 @@
+{
+  "id": "auto-reload",
+  "name": "Auto Reload",
+  "tags": [
+    "Support",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Auto_Reload",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills reload automatically when Heavy Stunning an enemy with them"
+  ],
+  "description": "Supports Crossbow Ammunition Skills, causing them to automatically reload when they Heavy Stun an enemy."
+}

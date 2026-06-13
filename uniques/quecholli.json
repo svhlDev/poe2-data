@@ -1,0 +1,22 @@
+{
+  "id": "quecholli",
+  "name": "Quecholli",
+  "base": "crumbling-maul",
+  "base_name": "Crumbling Maul",
+  "item_class": "Vaal Two Hand Maces",
+  "required_level": 38,
+  "implicit": [
+    "Causes Enemies to Explode on Critical kill, for 10 % of their Life as Physical Damage"
+  ],
+  "explicit": [
+    "(100 - 150) % increased Physical Damage",
+    "+(10 - 15) to all Attributes",
+    "Gain 30 Life per enemy killed",
+    "Hits with this Weapon have no Critical Damage Bonus",
+    "This Weapon's Critical Hit Chance is 100 %"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Quecholli",
+  "patch": "0.5.2"
+}

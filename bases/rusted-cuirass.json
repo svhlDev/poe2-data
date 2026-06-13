@@ -1,0 +1,18 @@
+{
+  "id": "rusted-cuirass",
+  "name": "Rusted Cuirass",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Armour": "45",
+    "Base Movement Speed": "-0.05"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Rusted_Cuirass",
+  "patch": "0.5.2"
+}

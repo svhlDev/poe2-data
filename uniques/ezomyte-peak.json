@@ -1,0 +1,20 @@
+{
+  "id": "ezomyte-peak",
+  "name": "Ezomyte Peak",
+  "base": "soldier-greathelm",
+  "base_name": "Soldier Greathelm",
+  "item_class": "Ezomyte Helmets",
+  "required_level": 12,
+  "implicit": [],
+  "explicit": [
+    "(50 - 100) % increased Armour",
+    "+(50 - 80) to maximum Life",
+    "(3 - 6) Life Regeneration per second",
+    "(10 - 20) % increased Area of Effect",
+    "Unwavering Stance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Ezomyte_Peak",
+  "patch": "0.5.2"
+}

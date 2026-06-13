@@ -1,0 +1,17 @@
+{
+  "id": "selfless-remnants",
+  "name": "Selfless Remnants",
+  "tags": [
+    "Support",
+    "Remnant"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Selfless_Remnants",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Remnants from Supported Skills affect Allies in your Presence instead of you when collected"
+  ],
+  "description": "Supports Skills that generate Remnants , causing those Remnants to affect Allies in your Presence when collected instead of you."
+}

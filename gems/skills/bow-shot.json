@@ -1,0 +1,25 @@
+{
+  "id": "bow-shot",
+  "name": "Bow Shot",
+  "tags": [
+    "Attack",
+    "Projectile",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Bow_Shot",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "base_stats": {
+    "Projectile Speed": "32.6 metres per Second"
+  },
+  "stats": [],
+  "quality_bonus": [],
+  "description": "Fire an arrow with your Bow."
+}

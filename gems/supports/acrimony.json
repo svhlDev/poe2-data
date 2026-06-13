@@ -1,0 +1,17 @@
+{
+  "id": "acrimony",
+  "name": "Acrimony",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Acrimony",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Enemies affected by non- Ailment Damage over time from Supported Skills have 50 % reduced Life regeneration rate"
+  ],
+  "description": "Supports Skills which can Damage Enemies. Enemies affected by Damage over time from Supported Skills which was not caused by a Damaging Ailment have reduced Life regeneration rate. Only the strongest instance of this Debuff will apply. Does not Support Skills used by Minions ."
+}

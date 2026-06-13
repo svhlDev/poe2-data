@@ -1,0 +1,22 @@
+{
+  "id": "array-buckler",
+  "name": "Array Buckler",
+  "item_class": "Bucklers",
+  "subtype": "",
+  "required_level": 55,
+  "requirements": {
+    "dex": 78
+  },
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "base_stats": {
+    "Block chance": "20%",
+    "Evasion Rating": "126"
+  },
+  "tags": [
+    "Bucklers"
+  ],
+  "source": "https://poe2db.tw/us/Array_Buckler",
+  "patch": "0.5.2"
+}

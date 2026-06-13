@@ -1,0 +1,22 @@
+{
+  "id": "cleric-vestments",
+  "name": "Cleric Vestments",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 41,
+    "int": 41
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "195",
+    "Energy Shield": "57",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Cleric_Vestments",
+  "patch": "0.5.2"
+}

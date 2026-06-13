@@ -1,0 +1,21 @@
+{
+  "id": "the-taming",
+  "name": "The Taming",
+  "base": "prismatic-ring",
+  "base_name": "Prismatic Ring",
+  "item_class": "Rings",
+  "required_level": 42,
+  "implicit": [
+    "+(7 - 10) % to all Elemental Resistances"
+  ],
+  "explicit": [
+    "+(10 - 20) % to all Elemental Resistances",
+    "(10 - 20) % increased Damage for each type of Elemental Ailment on Enemy",
+    "Wind Skills which can be boosted by Elemental Ground Surfaces can be boosted by multiple Elemental Ground Surfaces",
+    "Wind Skills which can be boosted by Elemental Ground Surfaces count as being boosted by Ignited , Shocked , and Chilled Ground"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Taming",
+  "patch": "0.5.2"
+}

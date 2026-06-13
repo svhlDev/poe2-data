@@ -1,0 +1,23 @@
+{
+  "id": "mageblood",
+  "name": "Mageblood",
+  "base": "utility-belt",
+  "base_name": "Utility Belt",
+  "item_class": "Belts",
+  "required_level": 55,
+  "implicit": [
+    "Has (1 - 3) Charm Slots",
+    "20 % of Flask Recovery applied Instantly"
+  ],
+  "explicit": [
+    "Legacy of Mages Legacy",
+    "Legacy of Mages Legacy",
+    "Legacy of Mages Legacy",
+    "Legacy of Mages Legacy",
+    "All Mage's Legacies have (25 - 50) % increased effect per duplicate Mage's Legacy you have"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Mageblood",
+  "patch": "0.5.2"
+}

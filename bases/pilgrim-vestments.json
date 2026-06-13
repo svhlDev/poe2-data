@@ -1,0 +1,19 @@
+{
+  "id": "pilgrim-vestments",
+  "name": "Pilgrim Vestments",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Armour": "25",
+    "Energy Shield": "16",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Pilgrim_Vestments",
+  "patch": "0.5.2"
+}

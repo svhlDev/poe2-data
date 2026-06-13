@@ -1,0 +1,21 @@
+{
+  "id": "ancient-leggings",
+  "name": "Ancient Leggings",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 56,
+    "int": 56
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "134",
+    "Energy Shield": "37"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Ancient_Leggings",
+  "patch": "0.5.2"
+}

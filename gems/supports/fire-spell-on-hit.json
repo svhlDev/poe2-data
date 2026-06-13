@@ -1,0 +1,24 @@
+{
+  "id": "fire-spell-on-hit",
+  "name": "Fire Spell on Hit",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Trigger",
+    "Fire",
+    "Meta"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Fire_Spell_on_Hit",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gains 3 Energy per Power of enemies you Hit with Melee Attacks , modified by the percentage of the enemy's Ailment Threshold the Hit will deal",
+    "(0 - 57) % increased Energy gained",
+    "Supported Skills Cost nothing",
+    "Socketed Skills deal (10 - 200) % increased damage",
+    "Has 10 maximum Energy per 0.1 seconds of base cast time of Socketed Spells"
+  ],
+  "description": "While active, gains Energy when you Hit enemies with Melee Attacks and triggers socketed Fire spells on reaching maximum Energy ."
+}

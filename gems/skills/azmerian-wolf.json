@@ -1,0 +1,19 @@
+{
+  "id": "azmerian-wolf",
+  "name": "Azmerian Wolf",
+  "tags": [
+    "Minion",
+    "Companion",
+    "Persistent",
+    "Physical"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Azmerian_Wolf",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [],
+  "quality_bonus": [],
+  "description": "Summons an ancient Reviving Azmerian Wolf that can howl, calling to spirits convening an Eternal Hunt on Command . It Maims when attacking foes, and can lunge to bite and inflict Bleeding , or howl to inspire nearby allies."
+}

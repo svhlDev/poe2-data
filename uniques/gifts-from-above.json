@@ -1,0 +1,21 @@
+{
+  "id": "gifts-from-above",
+  "name": "Gifts from Above",
+  "base": "prismatic-ring",
+  "base_name": "Prismatic Ring",
+  "item_class": "Rings",
+  "required_level": 35,
+  "implicit": [
+    "+(7 - 10) % to all Elemental Resistances"
+  ],
+  "explicit": [
+    "(20 - 30) % increased Critical Hit Chance",
+    "(20 - 30) % increased Light Radius",
+    "(20 - 30) % increased Rarity of Items Dropped by Enemies killed with a Critical Hit",
+    "You have Consecrated Ground around you while stationary"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Gifts_from_Above",
+  "patch": "0.5.2"
+}

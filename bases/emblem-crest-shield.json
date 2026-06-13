@@ -1,0 +1,25 @@
+{
+  "id": "emblem-crest-shield",
+  "name": "Emblem Crest Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 15,
+    "int": 15
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "25%",
+    "Armour": "34",
+    "Energy Shield": "12",
+    "Base Movement Speed": "-0.015"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Emblem_Crest_Shield",
+  "patch": "0.5.2"
+}

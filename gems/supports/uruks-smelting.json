@@ -1,0 +1,19 @@
+{
+  "id": "uruks-smelting",
+  "name": "Uruk's Smelting",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Physical"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Uruk's_Smelting",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Fully Breaking Armour with Supported Skills causes affected targets to permanently take 5 % increased Physical Damage, up to 20%",
+    "Supported Skills Break 70 % more Armour"
+  ],
+  "description": "Supports any skill, causing Armour Break it inflicts to be stronger. Fully Breaking Armour with Supported Skills permanently increases the Physical Damage taken by those affected, up to a cap."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "electromagnetism",
+  "name": "Electromagnetism",
+  "tags": [
+    "Support",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Sustained",
+    "Lightning",
+    "Payoff"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Electromagnetism",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "On Shocking an enemy where there are at least 3 Shocked enemies within 4 metres that are not already in a Shocking Rift, Supported Skills Consume Shock of all enemies within 4 metres to trigger Shocking Rift",
+    "Deals (1 - 8) to (6 - 153) Lightning Damage",
+    "Cannot Shock",
+    "Shocking Rift radius is 2 metres",
+    "Shocking Rift pull radius is 2.5 metres",
+    "Limit 3 Shocking Rifts",
+    "20 % more Damage per pulse performed",
+    "Pulses apply Hinder for 0.9 seconds",
+    "Shocking Rift pulses every 0.85 seconds, up to 5 times",
+    "25 % increased pulse speed for each Shock Consumed by the rift",
+    "Cannot Shock",
+    "Shocking Rift radius is 2 metres",
+    "20 % more Damage per pulse performed",
+    "Pulses apply Hinder for 0.9 seconds",
+    "Deals (1 - 16) to (11 - 307) Lightning Damage"
+  ],
+  "description": "Supports Skills that Hit enemies. When Supported Skills Shock an enemy that is nearby other Shocked enemies, trigger Electromagnetism, sucking in nearby enemies, Hindering them, and dealing Lightning damage at an interval."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "deaths-harp",
+  "name": "Death's Harp",
+  "base": "dualstring-bow",
+  "base_name": "Dualstring Bow",
+  "item_class": "Bows",
+  "required_level": 28,
+  "implicit": [
+    "+50 % Surpassing chance to fire an additional Arrow"
+  ],
+  "explicit": [
+    "+(20 - 25) % to Critical Damage Bonus",
+    "Gain (20 - 30) Life per enemy killed",
+    "Gain (12 - 18) Mana per enemy killed",
+    "+(250 - 330) % Surpassing chance to fire an additional Arrow"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Deaths_Harp",
+  "patch": "0.5.2",
+  "base_absent": true
+}

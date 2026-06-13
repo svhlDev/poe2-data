@@ -1,0 +1,23 @@
+{
+  "id": "desolate-crossbow",
+  "name": "Desolate Crossbow",
+  "item_class": "Crossbows",
+  "subtype": "",
+  "required_level": 77,
+  "requirements": {
+    "str": 89,
+    "dex": 89
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "33-132",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.6",
+    "Reload Time": "0.8"
+  },
+  "tags": [
+    "Crossbows"
+  ],
+  "source": "https://poe2db.tw/us/Desolate_Crossbow",
+  "patch": "0.5.2"
+}

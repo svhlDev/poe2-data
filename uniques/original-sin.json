@@ -1,0 +1,19 @@
+{
+  "id": "original-sin",
+  "name": "Original Sin",
+  "base": "amethyst-ring",
+  "base_name": "Amethyst Ring",
+  "item_class": "Rings",
+  "required_level": 20,
+  "implicit": [
+    "+(7 - 13) % to Chaos Resistance"
+  ],
+  "explicit": [
+    "+(17 - 23) % to Chaos Resistance",
+    "100 % of Elemental Damage Converted to Chaos Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Original_Sin",
+  "patch": "0.5.2"
+}

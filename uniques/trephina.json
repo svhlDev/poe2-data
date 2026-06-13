@@ -1,0 +1,21 @@
+{
+  "id": "trephina",
+  "name": "Trephina",
+  "base": "forge-maul",
+  "base_name": "Forge Maul",
+  "item_class": "Two Hand Maces",
+  "required_level": 11,
+  "implicit": [
+    "Crushes Enemies on Hit"
+  ],
+  "explicit": [
+    "Adds (12 - 15) to (22 - 25) Physical Damage",
+    "(10 - 15) % increased Attack Speed",
+    "Causes (30 - 50) % increased Stun Buildup",
+    "Always deals Critical Hits against Heavy Stunned Enemies"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Trephina",
+  "patch": "0.5.2"
+}

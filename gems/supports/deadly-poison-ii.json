@@ -1,0 +1,18 @@
+{
+  "id": "deadly-poison-ii",
+  "name": "Deadly Poison II",
+  "tags": [
+    "Support",
+    "Chaos"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Deadly_Poison_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 30 % less Damage with Hits",
+    "100 % more Magnitude of Poison inflicted with Supported Skills"
+  ],
+  "description": "Supports any skill that Hits enemies, causing it to deal less damage but inflict more potent Poison ."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "lightning-arrow",
+  "name": "Lightning Arrow",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Lightning",
+    "Chaining",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Lightning_Arrow",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 40.0,
+    "text": "(6 - 40) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Projectile Speed": "54 metres per Second",
+    "Attack Speed": "90% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Lightning damage",
+    "Cannot Chain",
+    "Beam targeting radius is 3.2 metres",
+    "Fires beams at up to (2 - 4) additional Enemies near the target",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Chains 2 times",
+    "Beam targeting radius is 3.2 metres",
+    "Fires beams at up to additional Enemies near the target"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % chance for Lightning Damage with Hits to be Lucky"
+  ],
+  "description": "Fire a charged arrow at the target. On hitting an enemy or wall, the arrow will fire Chaining Lightning beams at nearby enemies."
+}

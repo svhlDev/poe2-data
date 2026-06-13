@@ -1,0 +1,35 @@
+{
+  "id": "freezing-mark",
+  "name": "Freezing Mark",
+  "tags": [
+    "Mark",
+    "Buff",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Freezing_Mark",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 18.0,
+    "amount_max": 79.0,
+    "text": "(18 - 79) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "Limit 1 Marked targets",
+    "Hits against Marked enemy cause (25 - 35) % more Freeze buildup",
+    "Marked enemy becomes Frozen when Hit while Primed for Freeze",
+    "Mark duration is 8 seconds",
+    "Buff grants 30 % of damage Gained as Cold damage"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % reduced Mana Cost"
+  ],
+  "description": "Mark a target, making them more susceptible to being Frozen . When the Marked target is Frozen , the Mark Activates , granting you a Buff which gives extra Cold damage and Consuming the Mark . Marking another target while you have the Buff will remove the Buff ."
+}

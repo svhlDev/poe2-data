@@ -1,0 +1,17 @@
+{
+  "id": "knockback",
+  "name": "Knockback",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Knockback",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Knock Enemies Back on Hit",
+    "Supported Skills have 40 % more Knockback Distance"
+  ],
+  "description": "Supports any skill that Hits enemies, causing it to Knock Back enemies."
+}

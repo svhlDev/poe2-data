@@ -1,0 +1,32 @@
+{
+  "id": "firebolt",
+  "name": "Firebolt",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Projectile",
+    "Fire",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Firebolt",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.9,
+  "critical_chance": 8.0,
+  "base_stats": {
+    "Projectile Speed": "10.4 metres per Second"
+  },
+  "stats": [
+    "Deals (7 - 290) to (10 - 435) Fire Damage",
+    "Explosion radius is 0.7 metres"
+  ],
+  "quality_bonus": [],
+  "description": "Launch a fiery Projectile towards a target. The Projectile explodes on impact, damaging foes in a small area."
+}

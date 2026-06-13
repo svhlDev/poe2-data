@@ -1,0 +1,19 @@
+{
+  "id": "trampletoe",
+  "name": "Trampletoe",
+  "base": "trimmed-greaves",
+  "base_name": "Trimmed Greaves",
+  "item_class": "Ezomyte Boots",
+  "required_level": 27,
+  "implicit": [],
+  "explicit": [
+    "15 % increased Movement Speed",
+    "(50 - 100) % increased Armour",
+    "50 % increased Attribute Requirements",
+    "Deal 30 % of Overkill damage to enemies within 2 metres of the enemy killed"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Trampletoe",
+  "patch": "0.5.2"
+}

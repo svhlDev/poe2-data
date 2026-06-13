@@ -1,0 +1,44 @@
+{
+  "id": "gas-grenade",
+  "name": "Gas Grenade",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Grenade",
+    "Fire",
+    "Chaos",
+    "Duration"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Gas_Grenade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 86.0,
+    "text": "(12 - 86) Mana"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Projectile Speed": "8 metres per Second",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Detonation Time is 2 seconds",
+    "Projectiles cannot Fork",
+    "Impact radius is (1.4 - 2) metres",
+    "Limit 6 Poison Clouds",
+    "Does not Hit , but Poisons enemies as though Hitting them",
+    "Gains 20 % more Radius per second, up to a maximum of 80 %",
+    "Projectiles cannot Fork",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Projectiles cannot Fork"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more Fire Damage"
+  ],
+  "description": "Fire a bouncing Grenade that causes a burst of Poison gas when its fuse expires, damaging enemies and leaving behind a growing Poison cloud. Burning effects or Detonator skills will cause the cloud to explode in a fiery blast."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "valakos-vice",
+  "name": "Valako's Vice",
+  "base": "plate-gauntlets",
+  "base_name": "Plate Gauntlets",
+  "item_class": "Gloves",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(50 - 100) % increased Armour and Evasion",
+    "(5 - 10) % increased Attack Speed",
+    "+(20 - 30) to Strength",
+    "+(20 - 30) to Dexterity",
+    "+(30 - 50) % to Lightning Resistance",
+    "100 % of Fire damage Converted to Lightning damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Valakos_Vice",
+  "patch": "0.5.2"
+}

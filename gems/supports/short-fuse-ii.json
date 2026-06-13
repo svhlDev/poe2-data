@@ -1,0 +1,18 @@
+{
+  "id": "short-fuse-ii",
+  "name": "Short Fuse II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Short_Fuse_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "Supported Skills have 80 % less Detonation Time",
+    "Supported Skills deal 30 % less Damage"
+  ],
+  "description": "Supports Skills which Detonate after some amount of time has elapsed, massively shortening the time before Detonation at the cost of Damage."
+}

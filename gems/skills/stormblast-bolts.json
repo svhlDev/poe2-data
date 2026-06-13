@@ -1,0 +1,41 @@
+{
+  "id": "stormblast-bolts",
+  "name": "Stormblast Bolts",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Stormblast_Bolts",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 63.0,
+    "text": "(9 - 63) Mana"
+  },
+  "base_stats": {
+    "Tier": "9"
+  },
+  "stats": [
+    "5 Bolts loaded per clip",
+    "Converts 60 % of Physical damage to Lightning damage",
+    "Maximum of 30 active Bolts",
+    "Impact radius is 0.8 metres",
+    "Fires 3 Bolts",
+    "Charged Bolt duration is 10 seconds",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Maximum of 30 active Bolts",
+    "Explosion radius is 1.6 metres"
+  ],
+  "quality_bonus": [
+    "+(0 - 2) Bolts loaded per clip"
+  ],
+  "description": "Load your Crossbow with charged bolts that land around the target location and explode if hit by a Detonator Skill. Using this Skill again reloads the clip."
+}

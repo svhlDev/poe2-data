@@ -1,0 +1,22 @@
+{
+  "id": "leaden-greathammer",
+  "name": "Leaden Greathammer",
+  "item_class": "Two Hand Maces",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 60
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "58-78",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.1",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Two Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Leaden_Greathammer",
+  "patch": "0.5.2"
+}

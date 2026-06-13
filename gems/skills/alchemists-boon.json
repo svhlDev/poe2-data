@@ -1,0 +1,26 @@
+{
+  "id": "alchemists-boon",
+  "name": "Alchemist's Boon",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Aura"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Alchemist's_Boon",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "14",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "(15 - 34) % of recovery from your Flasks is also granted to Allies in your Presence",
+    "Grants you (0.17 - 0.23) Flask charges per second"
+  ],
+  "quality_bonus": [
+    "Grants (0 - 20) % increased Attack speed during any Life Flask Effect Grants (0 - 20) % increased cast speed during any Mana Flask Effect"
+  ],
+  "description": "While active, grants you Flask charges passively and causes Life and Mana recovery from your Flasks to also apply to Allies in your Presence ."
+}

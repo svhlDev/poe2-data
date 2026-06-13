@@ -1,0 +1,19 @@
+{
+  "id": "crazed-minions",
+  "name": "Crazed Minions",
+  "tags": [
+    "Support",
+    "Minion",
+    "Persistent"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Crazed_Minions",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "Supported Minions deal 30 % more Damage if they have Revived Recently"
+  ],
+  "description": "Supports Minion Skills which summon Reviving Minions . Supported Minions deal significantly more Damage if they have Revived Recently ."
+}

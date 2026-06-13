@@ -1,0 +1,36 @@
+{
+  "id": "molten-crash",
+  "name": "Molten Crash",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Bear",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Travel"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Molten_Crash",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 97.0,
+    "text": "(14 - 97) Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "+0.55 seconds to Total Attack Time, plus up to +0.3 seconds based on distance travelled",
+    "Impact radius is 2 metres",
+    "Consumes 10 Rage on Landing to create 1 additional Fissure",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Fissures branch 2 times",
+    "Fissure duration is 8 seconds",
+    "Limit 8 Fissures"
+  ],
+  "quality_bonus": [],
+  "description": "Shapeshift into a burning monstrosity and leap through the air to crash down upon the earth, Slamming twice and creating Molten Fissures . Consumes Rage to create additional Molten Fissures ."
+}

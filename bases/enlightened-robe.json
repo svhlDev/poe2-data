@@ -1,0 +1,22 @@
+{
+  "id": "enlightened-robe",
+  "name": "Enlightened Robe",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 68,
+  "requirements": {
+    "int": 121
+  },
+  "implicit": [
+    "(40 - 50) % increased Mana Regeneration Rate"
+  ],
+  "base_stats": {
+    "Energy Shield": "138",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Enlightened_Robe",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "brittle-armour",
+  "name": "Brittle Armour",
+  "tags": [
+    "Support",
+    "Physical",
+    "Cold"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Brittle_Armour",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Hits against targets Frozen by Supported Skills Break Armour equal to 100 % of Physical damage dealt"
+  ],
+  "description": "Supports Skills which can Hit enemies. Hits with Supported Skills which Freeze enemies cause Physical damage against them to Break their Armour while they remain Frozen ."
+}

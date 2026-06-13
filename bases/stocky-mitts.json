@@ -1,0 +1,17 @@
+{
+  "id": "stocky-mitts",
+  "name": "Stocky Mitts",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Armour": "15"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Stocky_Mitts",
+  "patch": "0.5.2"
+}

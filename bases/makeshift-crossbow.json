@@ -1,0 +1,20 @@
+{
+  "id": "makeshift-crossbow",
+  "name": "Makeshift Crossbow",
+  "item_class": "Crossbows",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "7-12",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.6",
+    "Reload Time": "0.8"
+  },
+  "tags": [
+    "Crossbows"
+  ],
+  "source": "https://poe2db.tw/us/Makeshift_Crossbow",
+  "patch": "0.5.2"
+}

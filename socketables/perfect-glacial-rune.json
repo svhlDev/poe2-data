@@ -1,0 +1,23 @@
+{
+  "id": "perfect-glacial-rune",
+  "name": "Perfect Glacial Rune",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 16 to 20 Cold Damage",
+    "wand_or_staff": "Gain 12 % of Damage as Extra Cold Damage",
+    "armour": "+22 % to Cold Resistance"
+  },
+  "stats": [
+    "Adds 16 to 20 Cold Damage",
+    "Gain 12 % of Damage as Extra Cold Damage",
+    "+22 % to Cold Resistance"
+  ],
+  "source": "https://poe2db.tw/us/Perfect_Glacial_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "30 % increased Freeze Buildup",
+    "wand_or_staff": "30 % increased Freeze Buildup",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

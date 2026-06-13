@@ -1,0 +1,36 @@
+{
+  "id": "enervating-nova",
+  "name": "Enervating Nova",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Lightning",
+    "Duration",
+    "Nova",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Enervating_Nova",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 11.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (1 - 14) to (7 - 265) Lightning Damage",
+    "(100 - 157) % more Electrocution buildup",
+    "Lightning damage from this skill Contributes to Electrocution Buildup",
+    "Ring outer radius is 2.6 metres",
+    "Ring inner radius is 1 metre",
+    "Enemies Hit receive Electrocution buildup from Lightning damage for 4 second duration",
+    "Deals more damage to enemies based on distance from you, up to 100 % to enemies on the far edge of the ring"
+  ],
+  "quality_bonus": [],
+  "description": "Unleash a Nova of Lightning damage to Electrocute enemies. Enemies close to you take no damage while enemies at the edge of the ring take significantly more damage. Enemies Hit can be Electrocuted by all Lightning damage for a short duration."
+}

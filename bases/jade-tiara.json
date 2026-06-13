@@ -1,0 +1,19 @@
+{
+  "id": "jade-tiara",
+  "name": "Jade Tiara",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 50,
+  "requirements": {
+    "int": 71
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "73"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Jade_Tiara",
+  "patch": "0.5.2"
+}

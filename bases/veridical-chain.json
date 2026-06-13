@@ -1,0 +1,17 @@
+{
+  "id": "veridical-chain",
+  "name": "Veridical Chain",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {},
+  "implicit": [
+    "+(30 - 40) to maximum Runic Ward"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Veridical_Chain",
+  "patch": "0.5.2"
+}

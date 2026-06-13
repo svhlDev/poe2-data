@@ -1,0 +1,19 @@
+{
+  "id": "quill-rain",
+  "name": "Quill Rain",
+  "base": "shortbow",
+  "base_name": "Shortbow",
+  "item_class": "Ezomyte Bows",
+  "required_level": 5,
+  "implicit": [],
+  "explicit": [
+    "100 % increased Attack Speed",
+    "+(10 - 20) to Dexterity",
+    "(50 - 100) % increased Arrow Speed",
+    "40 % less Attack Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Quill_Rain",
+  "patch": "0.5.2"
+}

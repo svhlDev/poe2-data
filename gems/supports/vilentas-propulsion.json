@@ -1,0 +1,19 @@
+{
+  "id": "vilentas-propulsion",
+  "name": "Vilenta's Propulsion",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Spell",
+    "Projectile"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Vilenta's_Propulsion",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "75 % of increases and reductions to Cast speed also apply to Projectile Speed for Supported Skills"
+  ],
+  "description": "Supports Spell Skills that fire Projectiles , causing increases and reductions to cast speed to also apply to Projectile speed."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "demon-form",
+  "name": "Demon Form",
+  "tags": [
+    "Shapeshift",
+    "Buff"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Demon_Form",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 65.0,
+    "text": "(6 - 65) Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "(12 - 25) % increased Cast Speed while in Demon Form",
+    "(0.8 - 18.5) Life Loss per second per Demonflame",
+    "Deal 3 % more Spell damage per Demonflame"
+  ],
+  "quality_bonus": [],
+  "description": "Shapeshift into a demon, vastly boosting the power of your Spells . You gain Demonflame every second you remain in demon form, causing your Life to be lost at an ever-increasing rate. Maximum 10 Demonflame. Revert to human form if you reach 1 Life, use a Skill that isn't a Spell , or reactivate this Skill."
+}

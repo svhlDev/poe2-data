@@ -1,0 +1,18 @@
+{
+  "id": "heightened-curse",
+  "name": "Heightened Curse",
+  "tags": [
+    "Support",
+    "Curse"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Heightened_Curse",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "140%",
+  "stat_modifiers": [
+    "Supported Curses have 25 % increased Magnitudes"
+  ],
+  "description": "Supports Curse Skills, magnifying their power."
+}

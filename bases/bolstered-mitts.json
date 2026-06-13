@@ -1,0 +1,19 @@
+{
+  "id": "bolstered-mitts",
+  "name": "Bolstered Mitts",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 27,
+  "requirements": {
+    "str": 35
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "75"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Bolstered_Mitts",
+  "patch": "0.5.2"
+}

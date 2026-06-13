@@ -1,0 +1,46 @@
+{
+  "id": "frost-darts",
+  "name": "Frost Darts",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Projectile",
+    "Cold",
+    "Payoff",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Frost_Darts",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 59.0,
+    "text": "(5 - 59) Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 13.0,
+  "base_stats": {
+    "Tier": "3",
+    "Projectile Speed": "20 metres per Second"
+  },
+  "stats": [
+    "Deals (2 - 45) to (3 - 68) Cold Damage",
+    "Cannot cause Freeze buildup or inflict Chill",
+    "Fires 3 Projectiles",
+    "Cannot cause Freeze buildup or inflict Chill",
+    "Explosion radius is 1.8 metres",
+    "Each explosion creates 3 Ice Chunks",
+    "Deals (2 - 66) to (4 - 98) Cold Damage",
+    "Cannot cause Freeze buildup or inflict Chill",
+    "Number of Projectiles cannot be modified",
+    "Impact radius is 0.8 metres",
+    "Deals (2 - 53) to (3 - 80) Cold Damage"
+  ],
+  "quality_bonus": [
+    "Forks (0 - 2) additional Times"
+  ],
+  "description": "Conjures a number of icy Projectiles that launch towards the target. Projectiles that Hit a Chilled or Frozen target create chunks of ice that deal additional damage on impacting the ground. Consumes a Cold Infusion if possible to cause each Projectile to lodge into the enemy then explode."
+}

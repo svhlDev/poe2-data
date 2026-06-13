@@ -1,0 +1,38 @@
+{
+  "id": "electrocuting-arrow",
+  "name": "Electrocuting Arrow",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Lightning",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Electrocuting_Arrow",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 46.0,
+    "text": "(6 - 46) Mana"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Projectile Speed": "54 metres per Second",
+    "Attack Speed": "110% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Lightning damage",
+    "Cannot Chain",
+    "Cannot Pierce",
+    "Arrow duration is 25 seconds"
+  ],
+  "quality_bonus": [
+    "Targets with attached Rods take (0 - 20) % increased damage"
+  ],
+  "description": "Fire an electrifying arrow that explodes in an Area on Hit . Hitting an enemy will attach an Electrocuting Rod to them, causing all incoming Lightning damage to build up Electrocution. This rod is removed when the enemy is next Electrocuted."
+}

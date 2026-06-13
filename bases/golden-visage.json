@@ -1,0 +1,17 @@
+{
+  "id": "golden-visage",
+  "name": "Golden Visage",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 12,
+  "requirements": {},
+  "implicit": [
+    "+(8 - 16) % to all Elemental Resistances"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Golden_Visage",
+  "patch": "0.5.2"
+}

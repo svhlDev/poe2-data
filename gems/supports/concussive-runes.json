@@ -1,0 +1,23 @@
+{
+  "id": "concussive-runes",
+  "name": "Concussive Runes",
+  "tags": [
+    "Support",
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Trigger"
+  ],
+  "attribute": "none",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Concussive_Runes",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Trigger a Runic Shockwave on Heavy Stunning an enemy",
+    "Cannot cause Stun buildup",
+    "Shockwave radius is 2 metres"
+  ],
+  "description": "Supports Attacks , causing a Runic Shockwave to erupt under enemies they Heavy Stun . The Shockwave costs Runic Ward , and will not Trigger if you do not have enough Runic Ward ."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "heroic-tragedy",
+  "name": "Heroic Tragedy",
+  "base": "timeless-jewel",
+  "base_name": "Timeless Jewel",
+  "item_class": "Kalguuran Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "Remembrancing (100 - 8000) songworthy deeds by the line of Vorana Passives in radius are Conquered by the Kalguur",
+    "Historic",
+    "local unique jewel break timeless jewel calculators [0]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Heroic_Tragedy",
+  "patch": "0.5.2"
+}

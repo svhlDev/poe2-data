@@ -1,0 +1,21 @@
+{
+  "id": "the-sunken-vessel",
+  "name": "The Sunken Vessel",
+  "base": "knight-armour",
+  "base_name": "Knight Armour",
+  "item_class": "Body Armours",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(120 - 180) % increased Armour and Evasion",
+    "+(80 - 120) to maximum Life",
+    "30 % reduced Life Recovery rate",
+    "33 % chance to avoid Projectiles",
+    "Physical Damage of Enemies Hitting you is Unlucky",
+    "Convert All Armour to Evasion Rating"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Sunken_Vessel",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "lightning-rod",
+  "name": "Lightning Rod",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Sustained",
+    "Lightning",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Lightning_Rod",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 4.0,
+    "amount_max": 30.0,
+    "text": "(4 - 30) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Projectile Speed": "32.6 metres per Second",
+    "Attack Speed": "120% of base"
+  },
+  "stats": [
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Burst radius is 2 metres",
+    "Maximum Arrow duration is 20 seconds",
+    "Arrow disappears after being Chained to 8 times",
+    "Maximum 10 active Arrows"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Attack Speed"
+  ],
+  "description": "Fire an arrow that drops from above, creating a Lightning burst. The arrow remains in the ground, and any Chaining Lightning beams can Chain to it. When Chained to, the arrows charge up for a brief period before releasing another Lightning burst. The Lightning Arrow Skill reduces this delay, causing bursts to happen more quickly."
+}

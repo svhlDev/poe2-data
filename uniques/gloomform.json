@@ -1,0 +1,20 @@
+{
+  "id": "gloomform",
+  "name": "Gloomform",
+  "base": "waxed-jacket",
+  "base_name": "Waxed Jacket",
+  "item_class": "Body Armours",
+  "required_level": 11,
+  "implicit": [],
+  "explicit": [
+    "(100 - 150) % increased Evasion Rating",
+    "+(10 - 20) to Dexterity",
+    "+(10 - 20) % to Fire Resistance",
+    "20 % reduced Light Radius",
+    "You have a Smoke Cloud around you while stationary"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Gloomform",
+  "patch": "0.5.2"
+}

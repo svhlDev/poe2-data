@@ -1,0 +1,31 @@
+{
+  "id": "raging-spirits",
+  "name": "Raging Spirits",
+  "tags": [
+    "Buff",
+    "Minion",
+    "Persistent",
+    "Fire",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Raging_Spirits",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Minions from this skill convert 70 % of Physical Damage to Fire Damage",
+    "Limit 10 Summoned Raging Spirits",
+    "Fire Area Spells summon a Spirit per 1.5 metres of radius Projectiles from Fire Spells summon a Spirit on hit",
+    "Maximum 2 Spirits summoned per Spell cast",
+    "Spirit duration is 5 seconds"
+  ],
+  "quality_bonus": [
+    "Minions deal (0 - 50) % more damage"
+  ],
+  "description": "While active, Fire Spells you use yourself will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions , and can pass through them."
+}

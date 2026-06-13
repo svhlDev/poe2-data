@@ -1,0 +1,22 @@
+{
+  "id": "ancestral-spirits",
+  "name": "Ancestral Spirits",
+  "tags": [
+    "Minion",
+    "Trigger",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ancestral_Spirits",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Minions from this skill have 1% increased Attack Speed per 3 of your Dexterity",
+    "Modifiers to Totem Life also affects Minions from this Skill",
+    "Minions from this skill have 1% increased Damage per 1 of your Strength"
+  ],
+  "quality_bonus": [],
+  "description": "This skill is Triggered each time you summon a Totem , summoning an Ancestral Spirit Minion to fight for you. If the Totem dies then the Ancestral Spirit triggered by it's summoning will die too."
+}

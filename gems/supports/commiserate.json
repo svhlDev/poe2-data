@@ -1,0 +1,17 @@
+{
+  "id": "commiserate",
+  "name": "Commiserate",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Commiserate",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Ailments inflicted by Supported Skills have 40 % more Magnitude if you are afflicted with that Ailment when inflicting it",
+    "When inflicting an Ailment with Supported Skill, remove that Ailment from yourself"
+  ],
+  "description": "Supports Skills you use or Trigger yourself, which can cause Damaging Hits . Supported Skills inflict more powerful Ailments if you are afflicted with those Ailments when you inflict them, while also removing from you any Ailment that they inflict."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "stone-greaves",
+  "name": "Stone Greaves",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 45
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "133"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Stone_Greaves",
+  "patch": "0.5.2"
+}

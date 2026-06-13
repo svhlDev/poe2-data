@@ -1,0 +1,21 @@
+{
+  "id": "bhatairs-vengeance",
+  "name": "Bhatair's Vengeance",
+  "tags": [
+    "Support",
+    "Attack",
+    "Warcry",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Bhatair's_Vengeance",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "When you Freeze a target with Supported Skills, for each 2 Rage you have, you and Allies in your Presence gain 1% of Damage as Cold Damage for 15 seconds"
+  ],
+  "description": "Supports Attacks and Warcries you use yourself. Freezing an enemy with Supported Skills infuses you and your allies with Cold damage for a short time."
+}

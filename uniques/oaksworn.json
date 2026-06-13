@@ -1,0 +1,21 @@
+{
+  "id": "oaksworn",
+  "name": "Oaksworn",
+  "base": "sigil-crest-shield",
+  "base_name": "Sigil Crest Shield",
+  "item_class": "Ezomyte Shields",
+  "required_level": 7,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(40 - 60) % increased Block chance",
+    "(80 - 120) % increased Armour and Energy Shield",
+    "+(17 - 23) % to Chaos Resistance",
+    "50 % increased Life Regeneration rate"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Oaksworn",
+  "patch": "0.5.2"
+}

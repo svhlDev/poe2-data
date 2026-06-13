@@ -1,0 +1,23 @@
+{
+  "id": "guiding-palm-of-the-mind",
+  "name": "Guiding Palm of the Mind",
+  "base": "shrine-sceptre",
+  "base_name": "Shrine Sceptre",
+  "item_class": "Sceptres",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Purity of Lightning"
+  ],
+  "explicit": [
+    "Gain 25 % of Damage as Extra Lightning Damage",
+    "Allies in your Presence deal 1 to (56 - 70) added Attack Lightning Damage",
+    "50 % of your Base Life Regeneration is granted to Allies in your Presence",
+    "+(20 - 30) to Dexterity",
+    "25 % increased Light Radius",
+    "Grants effect of Guided Tempest Shrine"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Guiding_Palm_of_the_Mind",
+  "patch": "0.5.2"
+}

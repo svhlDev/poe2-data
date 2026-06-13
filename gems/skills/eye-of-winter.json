@@ -1,0 +1,35 @@
+{
+  "id": "eye-of-winter",
+  "name": "Eye of Winter",
+  "tags": [
+    "Spell",
+    "Projectile",
+    "Cold"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Eye_of_Winter",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 19.0,
+    "amount_max": 195.0,
+    "text": "(19 - 195) Mana"
+  },
+  "cast_time": 1.4,
+  "critical_chance": 12.0,
+  "base_stats": {
+    "Tier": "13",
+    "Projectile Speed": "2.25 metres per Second"
+  },
+  "stats": [
+    "Deals (1 - 40) to (2 - 59) Cold Damage",
+    "Gains 100 % of damage as damage of the corresponding Type when passing over an Elemental Ground Effect or Orb",
+    "Each use of this Skill deals 900 % more damage with its first Hit against each enemy"
+  ],
+  "quality_bonus": [
+    "Projectiles have (0 - 50) % chance to Return to you"
+  ],
+  "description": "Fire a single Eye Projectile which does not Hit enemies. The Eye constantly releases damaging shard Projectiles in a spiral as it flies. If the Eye passes over an Elemental Ground Surface or Orb , it will take on that surface's effect causing shards to deal more damage of the corresponding Type ."
+}

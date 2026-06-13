@@ -1,0 +1,42 @@
+{
+  "id": "tempest-flurry",
+  "name": "Tempest Flurry",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Lightning"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Tempest_Flurry",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 37.0,
+    "text": "(5 - 37) Mana"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Attack Speed": "140% of base"
+  },
+  "stats": [
+    "Converts 60 % of Physical damage to Lightning damage",
+    "+0.4 metres to Melee Strike Range",
+    "35 % less Attack Speed",
+    "Converts 60 % of Physical damage to Lightning damage",
+    "+0.4 metres to Melee Strike Range",
+    "45 % less Attack Speed",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "+0.6 metres to Melee Strike Range",
+    "100 % more chance to Shock",
+    "100 % increased Magnitude of Shock inflicted"
+  ],
+  "quality_bonus": [
+    "Final Strike targets (0 - 2) additional nearby enemies"
+  ],
+  "description": "Perform a series of aggressive Strikes . When used in quick succession, the third use Strikes three times, and the fourth use performs a Final Strike that calls down a powerful Shocking bolt."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lizardscale-boots",
+  "name": "Lizardscale Boots",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "dex": 45
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "118"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Lizardscale_Boots",
+  "patch": "0.5.2"
+}

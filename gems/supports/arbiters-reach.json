@@ -1,0 +1,20 @@
+{
+  "id": "arbiters-reach",
+  "name": "Arbiter's Reach",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Buff",
+    "Persistent",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Arbiter's_Reach",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Allies in your Presence gain Guard equal to 10% of your maximum Life for 4 seconds, every 6 seconds while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing you periodically grant Guard to allies in your Presence while the Skill is active."
+}

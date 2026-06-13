@@ -1,0 +1,23 @@
+{
+  "id": "loreweave",
+  "name": "Loreweave",
+  "base": "ornate-ringmail",
+  "base_name": "Ornate Ringmail",
+  "item_class": "Body Armours",
+  "required_level": 43,
+  "implicit": [],
+  "explicit": [
+    "Adds (1 - 4) to (8 - 12) Physical Damage to Attacks",
+    "+(200 - 300) to Accuracy Rating",
+    "+(20 - 30) to maximum Mana",
+    "(6 - 15) % increased Rarity of Items found",
+    "+(2 - 5) % to Quality of all Skills",
+    "(7 - 10) % increased Cast Speed",
+    "Your Maximum Resistances are (75 - 80) %",
+    "Random 3 Unique Ring Modifiers"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Loreweave",
+  "patch": "0.5.2"
+}

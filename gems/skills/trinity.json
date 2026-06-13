@@ -1,0 +1,28 @@
+{
+  "id": "trinity",
+  "name": "Trinity",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Lightning",
+    "Cold",
+    "Fire"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Trinity",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "14",
+    "Reservation": "100 Spirit"
+  },
+  "stats": [
+    "(1 - 6) % more Elemental Damage per 30 Affinity of any type",
+    "On dealing Elemental Damage with a Hit , gain (5 - 13) Affinity of the highest Elemental Damage type and lose 3 Affinity of the other types"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % of Physical damage Converted to a random Element"
+  ],
+  "description": "Become attuned to all Elements building up Fire, Cold and Lightning Affinity based off the highest Elemental Damage type dealt by your Hits . Your Elemental Damage is enhanced the more Affinity of any type you have."
+}

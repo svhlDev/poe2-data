@@ -1,0 +1,25 @@
+{
+  "id": "pronged-spear",
+  "name": "Pronged Spear",
+  "item_class": "Spears",
+  "subtype": "",
+  "required_level": 72,
+  "requirements": {
+    "str": 46,
+    "dex": 115
+  },
+  "implicit": [
+    "Grants Skill: Spear Throw"
+  ],
+  "base_stats": {
+    "Physical Damage": "30-89",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.55",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Spears"
+  ],
+  "source": "https://poe2db.tw/us/Pronged_Spear",
+  "patch": "0.5.2"
+}

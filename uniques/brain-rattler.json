@@ -1,0 +1,19 @@
+{
+  "id": "brain-rattler",
+  "name": "Brain Rattler",
+  "base": "studded-greatclub",
+  "base_name": "Studded Greatclub",
+  "item_class": "Ezomyte Two Hand Maces",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "Adds (18 - 22) to (24 - 28) Physical Damage",
+    "Adds 1 to (50 - 55) Lightning Damage",
+    "(10 - 15) % increased Attack Speed",
+    "All damage with this Weapon causes Electrocution buildup"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Brain_Rattler",
+  "patch": "0.5.2"
+}

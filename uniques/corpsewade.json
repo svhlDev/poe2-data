@@ -1,0 +1,21 @@
+{
+  "id": "corpsewade",
+  "name": "Corpsewade",
+  "base": "iron-greaves",
+  "base_name": "Iron Greaves",
+  "item_class": "Boots",
+  "required_level": 11,
+  "implicit": [
+    "Grants Skill: Level 4 Decompose"
+  ],
+  "explicit": [
+    "10 % increased Movement Speed",
+    "(30 - 50) % increased Armour",
+    "+(5 - 10) to Strength",
+    "Trigger Decompose every 1.2 metres travelled"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Corpsewade",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "upwelling-ii",
+  "name": "Upwelling II",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Upwelling_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Your Minions deal 50 % increased Damage while you are not on full Mana while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing your Minions to deal increased Damage while you are not on full Mana while the Supported Skill is active."
+}

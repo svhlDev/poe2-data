@@ -1,0 +1,23 @@
+{
+  "id": "bone-shrapnel",
+  "name": "Bone Shrapnel",
+  "tags": [
+    "Support",
+    "AoE",
+    "Trigger",
+    "Physical"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Bone_Shrapnel",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills cannot cause Pin buildup",
+    "Supported Skills trigger Bone Shrapnel Explosions on killing Pinned Enemies",
+    "Deals 25 % of Pinned target's Maximum Life as Physical Damage",
+    "Cannot cause Pin buildup",
+    "Explosion radius is 2 metres"
+  ],
+  "description": "Deal Physical Area Damage based off of the maximum Life of the Pinned target slain."
+}

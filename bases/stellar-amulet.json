@@ -1,0 +1,17 @@
+{
+  "id": "stellar-amulet",
+  "name": "Stellar Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": 25,
+  "requirements": {},
+  "implicit": [
+    "+(5 - 7) to all Attributes"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Stellar_Amulet",
+  "patch": "0.5.2"
+}

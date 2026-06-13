@@ -1,0 +1,20 @@
+{
+  "id": "stone-of-lazhwar",
+  "name": "Stone of Lazhwar",
+  "base": "lapis-amulet",
+  "base_name": "Lapis Amulet",
+  "item_class": "Amulets",
+  "required_level": 8,
+  "implicit": [
+    "+(10 - 15) to Intelligence"
+  ],
+  "explicit": [
+    "+(50 - 100) to maximum Mana",
+    "(15 - 25) % increased Cast Speed",
+    "+(15 - 25) % to Block Chance while holding a Focus"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Stone_of_Lazhwar",
+  "patch": "0.5.2"
+}

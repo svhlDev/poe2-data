@@ -1,0 +1,19 @@
+{
+  "id": "armoured-cap",
+  "name": "Armoured Cap",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "dex": 91
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "296"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Armoured_Cap",
+  "patch": "0.5.2"
+}

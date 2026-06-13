@@ -1,0 +1,23 @@
+{
+  "id": "tyrannys-grip",
+  "name": "Tyranny's Grip",
+  "base": "ironhead-spear",
+  "base_name": "Ironhead Spear",
+  "item_class": "Ezomyte Spears",
+  "required_level": 5,
+  "implicit": [
+    "Grants Skill: Spear Throw"
+  ],
+  "explicit": [
+    "(150 - 200) % increased Physical Damage",
+    "(10 - 15) % reduced Attack Speed",
+    "+(15 - 30) to Strength",
+    "Strikes deal Splash Damage",
+    "Knocks Back Enemies on Hit",
+    "Cannot use Projectile Attacks"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Tyrannys_Grip",
+  "patch": "0.5.2"
+}

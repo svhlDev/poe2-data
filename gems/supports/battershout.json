@@ -1,0 +1,28 @@
+{
+  "id": "battershout",
+  "name": "Battershout",
+  "tags": [
+    "Support",
+    "Warcry",
+    "AoE",
+    "Trigger",
+    "Physical",
+    "Payoff"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Battershout",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Supported Skills cannot Break Armour",
+    "Supported Skills Consume Fully Broken Armour on Enemies within range to Trigger Battershout",
+    "+5 % to Critical Hit Chance",
+    "50 % more damage against Unique enemies",
+    "Cannot Break Armour",
+    "Explosion radius is 2 metres",
+    "Deals Physical Damage equal to 40 % Broken Armour of the target Triggered from Does not take into account Overbroken Armour"
+  ],
+  "description": "Supports Warcry Skills. Supported Skills Consume Fully Broken Armour to trigger Physical Damage explosions on Enemies within their range but cannot themselves Break Armour ."
+}

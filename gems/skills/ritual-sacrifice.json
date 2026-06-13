@@ -1,0 +1,25 @@
+{
+  "id": "ritual-sacrifice",
+  "name": "Ritual Sacrifice",
+  "tags": [
+    "Buff",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ritual_Sacrifice",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 20.0,
+    "text": "20 Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Modifier duration is (82 - 120) seconds",
+    "When used on yourself, removes 20 % of maximum Life to grant a random Monster Modifier , replacing any previous Modifier gained this way"
+  ],
+  "quality_bonus": [],
+  "description": "Sacrifice the Corpse of a Rare Monster to grant you its Modifiers for a duration, or gain a single random Modifier at the cost of your own life force."
+}

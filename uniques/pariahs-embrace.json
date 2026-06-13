@@ -1,0 +1,20 @@
+{
+  "id": "pariahs-embrace",
+  "name": "Pariah's Embrace",
+  "base": "cloaked-mail",
+  "base_name": "Cloaked Mail",
+  "item_class": "Body Armours",
+  "required_level": 26,
+  "implicit": [],
+  "explicit": [
+    "(50 - 80) % increased Armour and Evasion",
+    "+50 to Spirit",
+    "+(10 - 15) to all Attributes",
+    "(10 - 15) Life Regeneration per second",
+    "(20 - 40) % increased Mana Cost Efficiency"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Pariahs_Embrace",
+  "patch": "0.5.2"
+}

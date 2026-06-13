@@ -1,0 +1,21 @@
+{
+  "id": "closed-helm",
+  "name": "Closed Helm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 36,
+    "dex": 36
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "128",
+    "Evasion Rating": "115"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Closed_Helm",
+  "patch": "0.5.2"
+}

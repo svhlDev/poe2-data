@@ -1,0 +1,22 @@
+{
+  "id": "saffells-frame",
+  "name": "Saffell's Frame",
+  "base": "emblem-crest-shield",
+  "base_name": "Emblem Crest Shield",
+  "item_class": "Shields",
+  "required_level": 16,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "+(15 - 25) % to Fire Resistance",
+    "+(15 - 25) % to Cold Resistance",
+    "+(15 - 25) % to Lightning Resistance",
+    "Cannot Block",
+    "Modifiers to Maximum Block Chance instead apply to Maximum Resistances"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Saffells_Frame",
+  "patch": "0.5.2"
+}

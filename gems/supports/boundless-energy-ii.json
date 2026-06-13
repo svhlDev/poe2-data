@@ -1,0 +1,17 @@
+{
+  "id": "boundless-energy-ii",
+  "name": "Boundless Energy II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Boundless_Energy_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "Supported Skills gain 45 % increased Energy"
+  ],
+  "description": "Supports Meta Skills. Supported Skills generate Energy significantly faster."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "snakebite",
+  "name": "Snakebite",
+  "base": "spined-bracers",
+  "base_name": "Spined Bracers",
+  "item_class": "Vaal Gloves",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(40 - 60) % increased Evasion Rating",
+    "+(7 - 17) % to Chaos Resistance",
+    "(6 - 10) Life Regeneration per second",
+    "(20 - 30) % chance to Poison on Hit",
+    "Targets can be affected by +1 of your Poisons at the same time"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Snakebite",
+  "patch": "0.5.2"
+}

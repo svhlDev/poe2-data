@@ -1,0 +1,21 @@
+{
+  "id": "matsya",
+  "name": "Matsya",
+  "base": "crescent-quarterstaff",
+  "base_name": "Crescent Quarterstaff",
+  "item_class": "Quarterstaves",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "Adds (6 - 9) to (10 - 15) Cold Damage",
+    "Adds 1 to (19 - 29) Lightning Damage",
+    "+(3 - 5) % to Critical Hit Chance",
+    "(15 - 20) % increased Attack Speed",
+    "(25 - 40) % increased Mana Regeneration Rate",
+    "Skills reserve 50% less Spirit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Matsya",
+  "patch": "0.5.2"
+}

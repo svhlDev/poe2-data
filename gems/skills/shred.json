@@ -1,0 +1,44 @@
+{
+  "id": "shred",
+  "name": "Shred",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Werewolf",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Projectile",
+    "Trigger",
+    "Cold",
+    "Payoff"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Shred",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "base_stats": {
+    "Attack Speed": "200% of base"
+  },
+  "stats": [
+    "Triggers Ice Fragments on Hit against Frozen enemies, no more than once per use",
+    "35 % more Attack Speed",
+    "Triggers Ice Fragments on Hit against Frozen enemies, no more than once per use",
+    "55 % less Attack Speed",
+    "+0.6 metres to Melee Strike Range",
+    "Triggers Ice Fragments on Hit against Frozen enemies, no more than once per use",
+    "Detonation Time is 2.5 seconds",
+    "60 % more Projectile Speed",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Fires 3 Projectiles",
+    "Explosion radius is 1.8 metres"
+  ],
+  "quality_bonus": [],
+  "description": "Shapeshift into a Werewolf and lash out with a flurry of claw swipes. The first Attack can dash to faraway enemies and the final Attack Strikes twice. Attacking a Frozen enemy will create Ice Fragments , which are Projectiles that land and explode after a short delay."
+}

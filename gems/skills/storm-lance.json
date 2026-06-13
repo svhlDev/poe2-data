@@ -1,0 +1,56 @@
+{
+  "id": "storm-lance",
+  "name": "Storm Lance",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Sustained",
+    "Lightning",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Storm_Lance",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 46.0,
+    "text": "(6 - 46) Mana"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Projectile Speed": "30 metres per Second",
+    "Attack Speed": "60% of base"
+  },
+  "stats": [
+    "Converts 30 % of Physical damage to Lightning damage",
+    "Pierces all Targets",
+    "Fires +1 Projectiles",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Fires +1 Projectiles",
+    "Fires bolts at enemies within a 3 metre radius",
+    "Shocked Ground duration is 8 seconds",
+    "Lodged spear duration is 1.5 seconds",
+    "Fires a bolt every 0.2 seconds",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Fires +1 Projectiles",
+    "Fires bolts at enemies within a 2 metre radius",
+    "Limit 3 lodged spears",
+    "Lodged spear duration is 6 seconds",
+    "Fires a bolt every 0.8 seconds",
+    "Bolts Chain to (4 - 6) enemies",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Fires +1 Projectiles",
+    "Fires bolts at enemies within a 3 metre radius",
+    "Fires 16 bolts"
+  ],
+  "quality_bonus": [
+    "Fires +(0 - 2) Projectiles",
+    "Fires +(0 - 2) Projectiles"
+  ],
+  "description": "Throw an electrified Spear that lodges in the ground and periodically zaps nearby enemies with Lightning bolts. If the Spear is Detonated by another Skill, it immediately unleashes a volley of bolts and expires. Consumes a Frenzy Charge if possible to fire bolts more frequently for a shorter duration, automatically Detonate at the end of its duration, and create Shocked Ground on Detonation."
+}

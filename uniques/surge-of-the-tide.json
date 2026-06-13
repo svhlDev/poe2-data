@@ -1,0 +1,20 @@
+{
+  "id": "surge-of-the-tide",
+  "name": "Surge of the Tide",
+  "base": "lumbering-talisman",
+  "base_name": "Lumbering Talisman",
+  "item_class": "Talismans",
+  "required_level": 52,
+  "implicit": [],
+  "explicit": [
+    "(250 - 300) % increased Physical Damage",
+    "(30 - 50) % increased Armour",
+    "(10 - 15) % reduced Attack Speed",
+    "+(20 - 30) to Strength",
+    "Every second Slam Skill you use while Shapeshifted is Ancestrally Boosted Every second Strike Skill you use while Shapeshifted is Ancestrally Boosted"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Surge_of_the_Tide",
+  "patch": "0.5.2"
+}

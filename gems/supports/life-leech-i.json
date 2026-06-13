@@ -1,0 +1,18 @@
+{
+  "id": "life-leech-i",
+  "name": "Life Leech I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Life_Leech_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Leech 12 % of Physical Attack Damage from Supported Skills as Life"
+  ],
+  "description": "Supports Attacks , causing their Physical damage to Leech Life."
+}

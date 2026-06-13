@@ -1,0 +1,19 @@
+{
+  "id": "flamepierce",
+  "name": "Flamepierce",
+  "tags": [
+    "Support",
+    "Projectile",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Flamepierce",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills cannot Ignite",
+    "Projectiles from Supported Skills Pierce Ignited Enemies"
+  ],
+  "description": "Supports Skills which can fire Projectiles . Initial Projectile created by Supported Skills will always Pierce Ignited Enemies, but Supported Skills cannot inflict Ignite themselves."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "apeps-supremacy",
+  "name": "Apep's Supremacy",
+  "base": "voodoo-focus",
+  "base_name": "Voodoo Focus",
+  "item_class": "Vaal Foci",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(100 - 200) % increased Energy Shield",
+    "(30 - 50) % increased Energy Shield Recharge Rate",
+    "20 % of Elemental damage from Hits taken as Chaos damage",
+    "+25 % chance to be Poisoned",
+    "100 % chance to Poison on Hit with Spell Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Apeps_Supremacy",
+  "patch": "0.5.2"
+}

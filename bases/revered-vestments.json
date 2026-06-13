@@ -1,0 +1,24 @@
+{
+  "id": "revered-vestments",
+  "name": "Revered Vestments",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 67,
+    "int": 67
+  },
+  "implicit": [
+    "+1 % to all Maximum Elemental Resistances"
+  ],
+  "base_stats": {
+    "Armour": "273",
+    "Energy Shield": "76",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Revered_Vestments",
+  "patch": "0.5.2"
+}

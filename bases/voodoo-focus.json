@@ -1,0 +1,19 @@
+{
+  "id": "voodoo-focus",
+  "name": "Voodoo Focus",
+  "item_class": "Foci",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "int": 48
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "34"
+  },
+  "tags": [
+    "Foci"
+  ],
+  "source": "https://poe2db.tw/us/Voodoo_Focus",
+  "patch": "0.5.2"
+}

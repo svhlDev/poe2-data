@@ -1,0 +1,21 @@
+{
+  "id": "blackbraid",
+  "name": "Blackbraid",
+  "base": "fur-plate",
+  "base_name": "Fur Plate",
+  "item_class": "Ezomyte Body Armours",
+  "required_level": 4,
+  "implicit": [],
+  "explicit": [
+    "+(40 - 60) to Armour",
+    "+(5 - 15) to Strength",
+    "+(5 - 15) to Intelligence",
+    "+10 % to all Elemental Resistances",
+    "+(100 - 150) % of Armour also applies to Elemental Damage",
+    "+(40 - 60) to Stun Threshold"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Blackbraid",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "the-anvil",
+  "name": "The Anvil",
+  "base": "bloodstone-amulet",
+  "base_name": "Bloodstone Amulet",
+  "item_class": "Amulets",
+  "required_level": 18,
+  "implicit": [
+    "+(30 - 40) to maximum Life"
+  ],
+  "explicit": [
+    "10 % reduced Movement Speed",
+    "10 % reduced Skill Speed",
+    "(25 - 50) % increased Armour",
+    "25 % increased Block chance",
+    "+(5 - 10) % to maximum Block chance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Anvil",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "redblade-banner",
+  "name": "Redblade Banner",
+  "base": "heraldric-tower-shield",
+  "base_name": "Heraldric Tower Shield",
+  "item_class": "Shields",
+  "required_level": 33,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(10 - 15) % increased Block chance",
+    "(60 - 100) % increased Armour",
+    "+(20 - 30) to Strength",
+    "+(100 - 150) to Stun Threshold",
+    "Enemies in your Presence count as having double Power"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Redblade_Banner",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "spiked-buckler",
+  "name": "Spiked Buckler",
+  "item_class": "Bucklers",
+  "subtype": "",
+  "required_level": 26,
+  "requirements": {
+    "dex": 38
+  },
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "base_stats": {
+    "Block chance": "20%",
+    "Evasion Rating": "64"
+  },
+  "tags": [
+    "Bucklers"
+  ],
+  "source": "https://poe2db.tw/us/Spiked_Buckler",
+  "patch": "0.5.2"
+}

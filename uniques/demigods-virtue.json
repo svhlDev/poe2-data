@@ -1,0 +1,17 @@
+{
+  "id": "demigods-virtue",
+  "name": "Demigod's Virtue",
+  "base": "golden-visage",
+  "base_name": "Golden Visage",
+  "item_class": "Helmets",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "25 % increased Rarity of Items found",
+    "Virtuous"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Demigods_Virtue",
+  "patch": "0.5.2"
+}

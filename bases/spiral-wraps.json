@@ -1,0 +1,21 @@
+{
+  "id": "spiral-wraps",
+  "name": "Spiral Wraps",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "dex": 24,
+    "int": 24
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "43",
+    "Energy Shield": "15"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Spiral_Wraps",
+  "patch": "0.5.2"
+}

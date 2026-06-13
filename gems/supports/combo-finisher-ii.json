@@ -1,0 +1,22 @@
+{
+  "id": "combo-finisher-ii",
+  "name": "Combo Finisher II",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Strike",
+    "Conditional"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Combo_Finisher_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills lose Combo if they generate no Combo for 4 seconds",
+    "Supported Skills deal 40 % more Damage",
+    "Supported Skills require 5 Combo to use"
+  ],
+  "description": "Supports Melee Attacks you use yourself. Supported Skills cannot be used until enough Combo has been built up, but deal massively more damage. Cannot support skills which already Combo ."
+}

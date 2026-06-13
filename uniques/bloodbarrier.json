@@ -1,0 +1,21 @@
+{
+  "id": "bloodbarrier",
+  "name": "Bloodbarrier",
+  "base": "iron-buckler",
+  "base_name": "Iron Buckler",
+  "item_class": "Bucklers",
+  "required_level": 16,
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "explicit": [
+    "(10 - 15) % increased Block chance",
+    "+(13 - 17) % to Chaos Resistance",
+    "(5 - 10) Life Regeneration per second",
+    "Inflict Corrupted Blood for 5 seconds on Block , dealing 50 % of your maximum Life as Physical damage per second"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Bloodbarrier",
+  "patch": "0.5.2"
+}

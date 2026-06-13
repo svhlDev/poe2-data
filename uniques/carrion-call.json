@@ -1,0 +1,19 @@
+{
+  "id": "carrion-call",
+  "name": "Carrion Call",
+  "base": "engraved-focus",
+  "base_name": "Engraved Focus",
+  "item_class": "Foci",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "+(30 - 40) to maximum Energy Shield",
+    "Minions have (20 - 30) % increased maximum Life",
+    "(20 - 30) % increased Mana Regeneration Rate",
+    "Minions' Resistances are equal to yours"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Carrion_Call",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ritualistic-curse",
+  "name": "Ritualistic Curse",
+  "tags": [
+    "Support",
+    "AoE",
+    "Curse"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Ritualistic_Curse",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 50 % increased Area of Effect",
+    "Curse zones from Supported Skills erupt after 30 % more delay"
+  ],
+  "description": "Supports Curse skills, causing them to cover a larger area but take longer to Curse enemies."
+}

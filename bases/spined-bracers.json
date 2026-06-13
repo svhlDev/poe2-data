@@ -1,0 +1,19 @@
+{
+  "id": "spined-bracers",
+  "name": "Spined Bracers",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "dex": 42
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "79"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Spined_Bracers",
+  "patch": "0.5.2"
+}

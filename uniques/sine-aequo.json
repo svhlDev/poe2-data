@@ -1,0 +1,19 @@
+{
+  "id": "sine-aequo",
+  "name": "Sine Aequo",
+  "base": "grand-manchettes",
+  "base_name": "Grand Manchettes",
+  "item_class": "Gloves",
+  "required_level": 65,
+  "implicit": [],
+  "explicit": [
+    "(10 - 15) % increased Skill Speed",
+    "(150 - 200) % increased Armour , Evasion and Energy Shield",
+    "Immobilise enemies at 50 % buildup instead of 100%",
+    "(30 - 50) % increased Damage against Immobilised Enemies"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Sine_Aequo",
+  "patch": "0.5.2"
+}

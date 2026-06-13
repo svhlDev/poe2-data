@@ -1,0 +1,20 @@
+{
+  "id": "darkray-vectors",
+  "name": "Darkray Vectors",
+  "base": "braced-sabatons",
+  "base_name": "Braced Sabatons",
+  "item_class": "Boots",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "(50 - 100) % increased Armour and Evasion",
+    "+(20 - 30) % to Lightning Resistance",
+    "25 % reduced Light Radius",
+    "5 % increased Movement Speed per Frenzy Charge",
+    "+1 to Maximum Frenzy Charges"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Darkray_Vectors",
+  "patch": "0.5.2"
+}

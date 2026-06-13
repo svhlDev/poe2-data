@@ -1,0 +1,18 @@
+{
+  "id": "heavy-belt",
+  "name": "Heavy Belt",
+  "item_class": "Belts",
+  "subtype": "",
+  "required_level": 50,
+  "requirements": {},
+  "implicit": [
+    "Has (1 - 3) Charm Slots",
+    "(20 - 30) % increased Stun Threshold"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Belts"
+  ],
+  "source": "https://poe2db.tw/us/Heavy_Belt",
+  "patch": "0.5.2"
+}

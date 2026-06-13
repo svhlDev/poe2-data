@@ -1,0 +1,45 @@
+{
+  "id": "icestorm",
+  "name": "Icestorm",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Sustained",
+    "Cold",
+    "Duration",
+    "Payoff",
+    "Repeatable",
+    "Storm"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Icestorm",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 126.0,
+    "text": "(12 - 126) Mana"
+  },
+  "cast_time": 1.2,
+  "critical_chance": 11.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (3 - 93) to (5 - 139) Cold Damage",
+    "Can Hit each enemy only once every 0.15 seconds",
+    "Impact radius is 0.9 metres",
+    "Storm radius is 2.6 metres",
+    "Storm duration is 6 seconds",
+    "One impact every 0.15 seconds",
+    "Improves 1 Bolts per Chill Consumed",
+    "Improves 1 Bolts per Power of enemies from which Freeze is Consumed",
+    "Limit 3 Icestorms",
+    "Can Hit each enemy only once every 0.15 seconds",
+    "Impact radius is 1.8 metres",
+    "Limit 3 Icestorms",
+    "Deals (19 - 564) to (28 - 847) Cold Damage"
+  ],
+  "quality_bonus": [],
+  "description": "Conjure a hail of icy bolts over the targeted area. Chill and Freeze on enemies in front of you are Consumed to fuel the Icestorm by creating improved bolts."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "tangletongue",
+  "name": "Tangletongue",
+  "base": "forked-spear",
+  "base_name": "Forked Spear",
+  "item_class": "Spears",
+  "required_level": 26,
+  "implicit": [
+    "Grants Skill: Spear Throw"
+  ],
+  "explicit": [
+    "Adds (14 - 18) to (30 - 36) Physical Damage",
+    "+(5 - 8) % to Critical Hit Chance",
+    "+(15 - 25) to Intelligence",
+    "Bifurcates Critical Hits",
+    "10 % of Skill Mana Costs Converted to Life Costs"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Tangletongue",
+  "patch": "0.5.2"
+}

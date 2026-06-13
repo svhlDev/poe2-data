@@ -1,0 +1,23 @@
+{
+  "id": "wildwoods-gifts",
+  "name": "Wildwood's Gifts",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Remnant"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Wildwood's_Gifts",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Ancient Blooms fade after 25 seconds if not picked up",
+    "Ancient Blooms within 5m of you are revealed",
+    "An Ancient Bloom manifests within 8.5m of you every (1.21 - 1.4) seconds",
+    "Ancient Blooms have (5 - 100) % increased effect"
+  ],
+  "quality_bonus": [],
+  "description": "You are chosen by Azmerian spirits who provide guidance, allowing you to see nearby Ancient Blooms ."
+}

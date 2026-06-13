@@ -1,0 +1,19 @@
+{
+  "id": "lightning-exposure",
+  "name": "Lightning Exposure",
+  "tags": [
+    "Support",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Lightning_Exposure",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills inflict Exposure for 8 seconds on Shocking a target"
+  ],
+  "description": "Supports any skill that Hits enemies, causing it to inflict Exposure when inflicting Shock ."
+}

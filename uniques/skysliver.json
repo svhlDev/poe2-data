@@ -1,0 +1,22 @@
+{
+  "id": "skysliver",
+  "name": "Skysliver",
+  "base": "winged-spear",
+  "base_name": "Winged Spear",
+  "item_class": "Spears",
+  "required_level": 16,
+  "implicit": [
+    "Grants Skill: Spear Throw"
+  ],
+  "explicit": [
+    "No Physical Damage",
+    "Adds 1 to (80 - 120) Lightning Damage",
+    "(15 - 30) % increased Attack Speed",
+    "(50 - 100) % increased chance to Shock",
+    "Rolls only the minimum or maximum Damage value for each Damage Type"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Skysliver",
+  "patch": "0.5.2"
+}

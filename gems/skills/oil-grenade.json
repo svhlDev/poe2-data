@@ -1,0 +1,47 @@
+{
+  "id": "oil-grenade",
+  "name": "Oil Grenade",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Grenade",
+    "Fire",
+    "Duration"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Oil_Grenade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 60.0,
+    "text": "(9 - 60) Mana"
+  },
+  "base_stats": {
+    "Tier": "9",
+    "Projectile Speed": "8 metres per Second",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Detonation Time is 1.6 seconds",
+    "Projectiles cannot Fork",
+    "Oil Slows enemy movement speed by 40 %",
+    "Oil applies Exposure , lowering Total Elemental Resistances by 20 %",
+    "Damage and Oil spray radius is (2 - 2.6) metres",
+    "Oil Duration is 6 seconds",
+    "Detonation Time is 1.6 seconds",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Once Ignited , Oil Ground adds 150 % of this Attack's Fire Damage as unscalable Damage to the Ignite",
+    "Projectiles cannot Fork",
+    "Oil Slows enemy movement speed by 40 %",
+    "Oil applies Exposure , lowering Total Elemental Resistances by 20 %",
+    "Oil Ground Duration is 6 seconds"
+  ],
+  "quality_bonus": [
+    "Exposure lowers Total Elemental Resistances by an additional (0 - 10) %"
+  ],
+  "description": "Fire a bouncing Grenade that bursts in a spray of Oil when the fuse expires or when it impacts an Enemy, dealing minimal damage but covering the ground and nearby enemies in Oil . Oil created this way can be Ignited by Detonator Skills or Ignited Ground ."
+}

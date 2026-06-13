@@ -1,0 +1,21 @@
+{
+  "id": "the-wicked-quill",
+  "name": "The Wicked Quill",
+  "base": "withered-wand",
+  "base_name": "Withered Wand",
+  "item_class": "Wands",
+  "required_level": 1,
+  "implicit": [
+    "Grants Skill: Chaos Bolt"
+  ],
+  "explicit": [
+    "(60 - 100) % increased Spell Damage",
+    "+(60 - 100) to maximum Mana",
+    "+(7 - 13) % to Chaos Resistance",
+    "Spells have a 25 % chance to inflict Withered for 4 seconds on Hit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Wicked_Quill",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "harbinger-of-madness",
+  "name": "Harbinger of Madness",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Physical"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Harbinger_of_Madness",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Deals (9 - 319) to (14 - 478) Physical Damage",
+    "Explosion radius is 2 metres",
+    "Unstable Apparitions spawned from slain enemies deal 8 % of that enemy's Life as added unscalable Physical damage",
+    "Unstable Apparitions deal 5 % more damage per Power of the enemy they're drawn from",
+    "Draws out an Unstable Apparition from Rare or Unique enemies you Hit",
+    "Draws out an Unstable Apparition from enemies you kill with Melee Hits , no more than once every 0.05 seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Draws out the latent fears of enemies you kill and Rare or Unique enemies you Hit , turning them into unstable apparitions which charge towards enemies and then explode."
+}

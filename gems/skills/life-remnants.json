@@ -1,0 +1,23 @@
+{
+  "id": "life-remnants",
+  "name": "Life Remnants",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Remnant"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Life_Remnants",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Remnants last for 8 seconds",
+    "25 % chance to spawn a Remnant on killing an enemy",
+    "Spawn a Remnant on Hitting a target, no more than once every 3 seconds",
+    "Each Remnant grants (11 - 410) Life"
+  ],
+  "quality_bonus": [],
+  "description": "Drink the blood of your enemies to restore your Life. While active, enemies you kill have a chance to spawn a Life Remnant , and Hitting a target spawns a Life Remnant every few seconds. Picking up a Life Remnant grants you Life which can Overflow maximum Life."
+}

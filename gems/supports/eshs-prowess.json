@@ -1,0 +1,19 @@
+{
+  "id": "eshs-prowess",
+  "name": "Esh's Prowess",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Lightning"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Esh's_Prowess",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "+1 to Level of Supported Lightning Skills",
+    "Supported Skills only roll the minimum or maximum Damage value for Lightning Damage"
+  ],
+  "description": "Supports Lightning skills that Hit targets, granting them an additional level and causing them to only roll the minimum or maximum value for Lightning damage. Does not support skills which do not have levels."
+}

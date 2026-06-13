@@ -1,0 +1,19 @@
+{
+  "id": "legionstride",
+  "name": "Legionstride",
+  "base": "rough-greaves",
+  "base_name": "Rough Greaves",
+  "item_class": "Ezomyte Boots",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "+(50 - 70) to Armour",
+    "+(50 - 70) to Stun Threshold",
+    "+10 % to Block chance",
+    "-10 Physical damage taken from Projectile Attacks"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Legionstride",
+  "patch": "0.5.2"
+}

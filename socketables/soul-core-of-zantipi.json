@@ -1,0 +1,16 @@
+{
+  "id": "soul-core-of-zantipi",
+  "name": "Soul Core of Zantipi",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "Convert 20 % of Requirements to Intelligence",
+    "armour": "Convert 20 % of Requirements to Intelligence"
+  },
+  "stats": [
+    "Convert 20 % of Requirements to Intelligence",
+    "Convert 20 % of Requirements to Intelligence"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Zantipi",
+  "patch": "0.5.2"
+}

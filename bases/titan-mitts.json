@@ -1,0 +1,19 @@
+{
+  "id": "titan-mitts",
+  "name": "Titan Mitts",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "str": 64
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "132"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Titan_Mitts",
+  "patch": "0.5.2"
+}

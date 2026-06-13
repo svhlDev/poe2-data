@@ -1,0 +1,41 @@
+{
+  "id": "sunder",
+  "name": "Sunder",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Duration",
+    "Payoff"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Sunder",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 15.0,
+    "amount_max": 106.0,
+    "text": "(15 - 106) Mana"
+  },
+  "base_stats": {
+    "Tier": "9",
+    "Attack Speed": "40% of base"
+  },
+  "stats": [
+    "+0.2 metres to wave length for each wave in the Sequence",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Wave length is 0.9 metres",
+    "Wave causes Shockwaves from up to 7 Enemies in each Area",
+    "Inflicts Sundered Armour on hitting Fully Armour Broken targets, causing 20 % additional increased Physical damage taken",
+    "Sundered Armour has 6 second duration, or until Fully Broken Armour is removed",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Shockwave radius is 1.2 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Attack Speed"
+  ],
+  "description": "Slam the ground, creating a roiling fissure that damages enemies in a sequence of areas in front of you. A number of enemies hit by the wave will release a shockwave, damaging other enemies. Hitting an enemy with Fully Broken Armour applies Sundered Armour , making it take additional increased Physical damage."
+}

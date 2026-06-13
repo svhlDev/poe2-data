@@ -1,0 +1,24 @@
+{
+  "id": "crumbling-maul",
+  "name": "Crumbling Maul",
+  "item_class": "Two Hand Maces",
+  "subtype": "",
+  "required_level": 38,
+  "requirements": {
+    "str": 68
+  },
+  "implicit": [
+    "Causes Enemies to Explode on Critical kill, for 10 % of their Life as Physical Damage"
+  ],
+  "base_stats": {
+    "Physical Damage": "62-75",
+    "Critical Hit Chance": "8%",
+    "Attacks per Second": "1.1",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Two Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Crumbling_Maul",
+  "patch": "0.5.2"
+}

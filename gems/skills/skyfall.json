@@ -1,0 +1,48 @@
+{
+  "id": "skyfall",
+  "name": "Skyfall",
+  "tags": [
+    "Spell",
+    "Minion",
+    "AoE",
+    "Physical",
+    "Cold",
+    "Conditional",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Skyfall",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 25.0,
+    "amount_max": 135.0,
+    "text": "(25 - 135) Ward"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 14.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (16 - 553) to (24 - 829) Physical Damage",
+    "Deals (16 - 553) to (24 - 829) Cold Damage",
+    "+1 second to Total Cast Time",
+    "Requires (50 - 270) Glory to use",
+    "Generates 100 % of Runic Ward spent as Glory for this Skill",
+    "Creates 3 Temporary Minions",
+    "Limit 12 Temporary Minions",
+    "Impact radius is 3 metres",
+    "+1 second to Total Cast Time",
+    "Generates 100 % of Runic Ward spent as Glory for this Skill",
+    "Creates 6 Temporary Minions",
+    "Limit 12 Temporary Minions",
+    "Impact radius is 3 metres",
+    "Deals (16 - 553) to (24 - 829) Physical Damage",
+    "Deals (16 - 553) to (24 - 829) Cold Damage"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % increased Damage with Hits against Frozen Enemies"
+  ],
+  "description": "Build Glory by spending Runic Ward . When you have maximum Glory , you may call down a mass of Verisium from the sky, dealing high damage at the targeted location and summoning a Temporary Minion . Targeting close to you will cause you to jump back as you cast. Consumes a Verisium Infusion , if possible, to increase the number of Minions summoned ."
+}

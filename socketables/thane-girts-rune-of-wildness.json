@@ -1,0 +1,17 @@
+{
+  "id": "thane-girts-rune-of-wildness",
+  "name": "Thane Girt's Rune of Wildness",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "wand_or_staff": "25 % chance for Spell Skills to fire 2 additional Projectiles"
+  },
+  "stats": [
+    "25 % chance for Spell Skills to fire 2 additional Projectiles"
+  ],
+  "source": "https://poe2db.tw/us/Thane_Girt's_Rune_of_Wildness",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "wand_or_staff": "Every Rage also grants 1 % increased Spell Damage"
+  }
+}

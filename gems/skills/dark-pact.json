@@ -1,0 +1,33 @@
+{
+  "id": "dark-pact",
+  "name": "Dark Pact",
+  "tags": [
+    "Spell",
+    "Minion",
+    "AoE",
+    "Chaos",
+    "Nova",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Dark_Pact",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.7,
+  "critical_chance": 7.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (1 - 52) to (3 - 97) Chaos Damage",
+    "Sacrifices 13 % of Minion's life to deal that much Chaos damage",
+    "Uses your life if no Minion in range",
+    "100 % more damage with Hits if using your life"
+  ],
+  "quality_bonus": [],
+  "description": "Sacrifice the life of a Minion to deal Chaos damage in an area around it. If you have no Minions , your own life is sacrificed instead."
+}

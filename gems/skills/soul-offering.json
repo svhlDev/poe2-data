@@ -1,0 +1,32 @@
+{
+  "id": "soul-offering",
+  "name": "Soul Offering",
+  "tags": [
+    "Minion",
+    "Buff",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Soul_Offering",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 32.0,
+    "amount_max": 141.0,
+    "text": "(32 - 141) Mana"
+  },
+  "base_stats": {
+    "Tier": "13"
+  },
+  "stats": [
+    "Limit 1 Soul Offering Spikes",
+    "Spike duration is 6 seconds",
+    "Buff grants you (20 - 77) % increased Spell damage"
+  ],
+  "quality_bonus": [
+    "Buff grants you (0 - 20) % increased Spell damage"
+  ],
+  "description": "Skewer a Skeleton on a bone spike, granting you a powerful Spell damage Buff as long as the spike remains. Does not affect your Minions . The bone spike is itself a Minion . If it dies, the effect ends immediately."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "magma-barrier",
+  "name": "Magma Barrier",
+  "tags": [
+    "Buff",
+    "Attack",
+    "Persistent",
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Magma_Barrier",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Fully imbues Shield in 8 seconds",
+    "% reduced Imbuement time",
+    "Grants 25 % increased Block chance",
+    "5 to 7 Added Fire damage per 15 Armour on Shield",
+    "5 to 7 Added Fire damage per 15 Evasion on Shield",
+    "(4 - 103) to (6 - 155) Base Off Hand Fire Damage",
+    "Magma Spray radius is 2.8 metres"
+  ],
+  "quality_bonus": [
+    "Buff grants +(0 - 5) % to maximum Block Chance"
+  ],
+  "description": "While active, increases your Block Chance passively and imbues your Shield with lava over time. When fully imbued, your next Block with your Shield raised will expend the lava to Trigger the Magma Spray skill and grant you an Endurance Charge ."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "xibaquas-rending",
+  "name": "Xibaqua's Rending",
+  "tags": [
+    "Support",
+    "Lineage",
+    "AoE",
+    "Trigger",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Xibaqua's_Rending",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "Supported Skills trigger Fiery Reclamation on landing",
+    "Explosion deals base Fire Damage equal to 6 % of the Corpse's Maximum Life",
+    "Explosion radius is 1.5 metres",
+    "Detonates Corpses in a radius of 3.5 metres"
+  ],
+  "description": "Supports Skills that leap into the air, causing Corpses in the area you land to violently explode, damaging surrounding enemies."
+}

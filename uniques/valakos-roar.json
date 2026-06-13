@@ -1,0 +1,19 @@
+{
+  "id": "valakos-roar",
+  "name": "Valako's Roar",
+  "base": "topaz-charm",
+  "base_name": "Topaz Charm",
+  "item_class": "Charms",
+  "required_level": 5,
+  "implicit": [
+    "Used when you take Lightning damage from a Hit"
+  ],
+  "explicit": [
+    "(30 - 40) % increased Charges gained",
+    "Grants a Frenzy Charge on use"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Valakos_Roar",
+  "patch": "0.5.2"
+}

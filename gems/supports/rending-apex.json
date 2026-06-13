@@ -1,0 +1,19 @@
+{
+  "id": "rending-apex",
+  "name": "Rending Apex",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rending_Apex",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Final Strikes of Supported Skills Break Armour equal to 75 % of Attack Damage dealt"
+  ],
+  "description": "Supports Strikes that perform a Final Strike at the end of a combination of attacks, causing the Final Strike to Break Armour based on a portion of Attack damage dealt."
+}

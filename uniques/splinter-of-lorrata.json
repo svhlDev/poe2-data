@@ -1,0 +1,22 @@
+{
+  "id": "splinter-of-lorrata",
+  "name": "Splinter of Lorrata",
+  "base": "hardwood-spear",
+  "base_name": "Hardwood Spear",
+  "item_class": "Spears",
+  "required_level": 1,
+  "implicit": [
+    "Grants Skill: Spear Throw"
+  ],
+  "explicit": [
+    "Adds (2 - 3) to (6 - 8) Physical Damage",
+    "Deal no Elemental Damage",
+    "20 % increased Melee Strike Range with this weapon",
+    "Any number of Poisons from this Weapon can affect a target at the same time",
+    "Always Poison on Hit with this weapon"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Splinter_of_Lorrata",
+  "patch": "0.5.2"
+}

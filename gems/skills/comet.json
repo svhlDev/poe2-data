@@ -1,0 +1,39 @@
+{
+  "id": "comet",
+  "name": "Comet",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Cold",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Comet",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 17.0,
+    "amount_max": 173.0,
+    "text": "(17 - 173) Mana"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 13.0,
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "Deals (23 - 787) to (35 - 1181) Cold Damage",
+    "+1 second to Total Cast Time",
+    "Impact radius is 2.8 metres",
+    "+1 second to Total Cast Time",
+    "Impact radius is 3.4 metres",
+    "Deals (23 - 787) to (35 - 1181) Fire Damage",
+    "Deals (23 - 787) to (35 - 1181) Cold Damage"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % increased Damage with Hits against Frozen Enemies"
+  ],
+  "description": "Call down a mass of ice from the sky, dealing high damage at the targeted location. Targeting close to you will cause you to jump back as you cast. Consumes a Fire Infusion if possible to cause a devastating blast of ice and fire."
+}

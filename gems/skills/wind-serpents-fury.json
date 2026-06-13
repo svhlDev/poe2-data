@@ -1,0 +1,43 @@
+{
+  "id": "wind-serpents-fury",
+  "name": "Wind Serpent's Fury",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Sustained",
+    "Conditional",
+    "Wind"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Wind_Serpent's_Fury",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 69.0,
+    "text": "(10 - 69) Mana"
+  },
+  "base_stats": {
+    "Tier": "13",
+    "Attack Speed": "40% of base"
+  },
+  "stats": [
+    "200 % more Knockback Distance against Unique Enemies",
+    "Knocks Back Enemies",
+    "Thrust length is 10 metres",
+    "Thrust width is 1.7 metres",
+    "Requires 1 Frenzy Charges to use",
+    "200 % more Knockback Distance against Unique Enemies",
+    "Knocks Back Enemies",
+    "Serpent length is 10 metres",
+    "Serpent width is 1.7 metres"
+  ],
+  "quality_bonus": [
+    "Gains (0 - 20) % of Damage as Extra Chaos Damage",
+    "Gains (0 - 20) % of Damage as Extra Chaos Damage"
+  ],
+  "description": "Consume all Frenzy Charges to perform a gigantic spear thrust that Knocks Back enemies. For each Frenzy Charge consumed, a Wind Serpent follows in the spear's wake. Each Serpent also damages and Knocks Back enemies."
+}

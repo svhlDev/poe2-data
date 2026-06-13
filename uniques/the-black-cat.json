@@ -1,0 +1,19 @@
+{
+  "id": "the-black-cat",
+  "name": "The Black Cat",
+  "base": "grounding-charm",
+  "base_name": "Grounding Charm",
+  "item_class": "Charms",
+  "required_level": 32,
+  "implicit": [
+    "Used when you become Shocked"
+  ],
+  "explicit": [
+    "(10 - 20) % increased Duration",
+    "Lightning Damage of Enemies Hitting you is Unlucky during effect"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Black_Cat",
+  "patch": "0.5.2"
+}

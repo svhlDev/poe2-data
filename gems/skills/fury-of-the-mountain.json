@@ -1,0 +1,41 @@
+{
+  "id": "fury-of-the-mountain",
+  "name": "Fury of the Mountain",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Bear",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Sustained",
+    "Duration",
+    "Channelling"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Fury_of_the_Mountain",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 67.52,
+    "text": "(10 - 67.52) Mana per second"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Fire damage",
+    "Modifers to Attack speed also affect this skill's cost",
+    "Gain 3 Rage on Hit",
+    "Fissure duration is 12 seconds",
+    "Limit 12 Fissures"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Attack Speed"
+  ],
+  "description": "Shapeshift into a Bear and repeatedly pound the ground, creating Molten Fissures that travel randomly in a wide arc in front of you."
+}

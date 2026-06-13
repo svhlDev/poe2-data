@@ -1,0 +1,21 @@
+{
+  "id": "hunting-shoes",
+  "name": "Hunting Shoes",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "dex": 26,
+    "int": 26
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "65",
+    "Energy Shield": "22"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Hunting_Shoes",
+  "patch": "0.5.2"
+}

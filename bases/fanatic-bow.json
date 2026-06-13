@@ -1,0 +1,23 @@
+{
+  "id": "fanatic-bow",
+  "name": "Fanatic Bow",
+  "item_class": "Bows",
+  "subtype": "",
+  "required_level": 79,
+  "requirements": {
+    "dex": 163
+  },
+  "implicit": [
+    "local weapon implicit hidden added maximum chaos damage [64] local weapon implicit hidden added minimum chaos damage [28]"
+  ],
+  "base_stats": {
+    "Physical Damage": "47-79",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.2"
+  },
+  "tags": [
+    "Bows"
+  ],
+  "source": "https://poe2db.tw/us/Fanatic_Bow",
+  "patch": "0.5.2"
+}

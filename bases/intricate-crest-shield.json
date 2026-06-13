@@ -1,0 +1,25 @@
+{
+  "id": "intricate-crest-shield",
+  "name": "Intricate Crest Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 50,
+    "int": 50
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "25%",
+    "Armour": "112",
+    "Energy Shield": "31",
+    "Base Movement Speed": "-0.015"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Intricate_Crest_Shield",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hollow-form",
+  "name": "Hollow Form",
+  "tags": [
+    "Attack",
+    "Melee",
+    "Sustained",
+    "Channelling",
+    "Meta"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Hollow_Form",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Images can be created within 6 metre radius of you",
+    "Creating an Image spends 80 % of Socketed Skill's Cost",
+    "Consumes a Power Charge to create 2 additional Images",
+    "Socketed Skills cannot consume Charges",
+    "Socketed Skills have 30 % less Attack speed",
+    "Socketed Skills deal 15 % less damage"
+  ],
+  "description": "Channel to create fleeting images of your astral self near the target location. The images perform a Socketed Melee Attack once then vanish, targeting the closest enemy if possible. The images cannot perform Channelled Skills or Conditional Skills. Consuming a Power Charge creates additional images."
+}

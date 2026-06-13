@@ -1,0 +1,39 @@
+{
+  "id": "shockwave-totem",
+  "name": "Shockwave Totem",
+  "tags": [
+    "Attack",
+    "Totem",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Duration",
+    "Nova"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Shockwave_Totem",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 15.0,
+    "amount_max": 103.0,
+    "text": "(15 - 103) Mana"
+  },
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "Totem duration is 12 seconds",
+    "Limit 1 Totems",
+    "Totem gains +(0 - 75) % to all Elemental Resistances",
+    "Totem gains + (0 - 35) % to Chaos Resistance",
+    "Shockwave radius is 3 metres",
+    "Shockwave radius is 3 metres"
+  ],
+  "quality_bonus": [
+    "Limit (0 - 1) Totems"
+  ],
+  "description": "Raise a Totem that Slams the ground around it, repeatedly damaging nearby enemies. Jagged Ground erupts when hit by this Slam , damaging enemies standing on it. The Totem cannot create Jagged Ground . This Skill can be used while Shapeshifted ."
+}

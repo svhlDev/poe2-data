@@ -1,0 +1,17 @@
+{
+  "id": "neural-overload",
+  "name": "Neural Overload",
+  "tags": [
+    "Support",
+    "Lightning"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Neural_Overload",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Electrocute Primed enemies on Hit"
+  ],
+  "description": "Supports any skill that Hits enemies. Nearby enemies are marked when they are Primed for Electrocution , and hitting a marked enemy with a supported skill will Electrocute them."
+}

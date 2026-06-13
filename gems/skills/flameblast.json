@@ -1,0 +1,39 @@
+{
+  "id": "flameblast",
+  "name": "Flameblast",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Fire",
+    "Channelling",
+    "Nova",
+    "Staged"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Flameblast",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.62,
+    "amount_max": 57.5,
+    "text": "(5.62 - 57.5) Mana per second"
+  },
+  "cast_time": 0.25,
+  "critical_chance": 8.0,
+  "base_stats": {
+    "Tier": "13"
+  },
+  "stats": [
+    "Deals (7 - 244) to (11 - 367) Fire Damage",
+    "75 % more damage per Stage",
+    "Modifiers to cast speed also affect this skill's cost",
+    "10 maximum Stages",
+    "Explosion radius is 0.6 metres per Stage"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Magnitude of Damaging Ailments per Stage"
+  ],
+  "description": "Channel to build destructive energy around you. Releasing the energy causes a devastating explosion that is larger and more intense the longer you Channelled for."
+}

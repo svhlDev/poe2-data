@@ -1,0 +1,42 @@
+{
+  "id": "staggering-palm",
+  "name": "Staggering Palm",
+  "tags": [
+    "Attack",
+    "Buff",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Projectile",
+    "Physical",
+    "Duration",
+    "Wind"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Staggering_Palm",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 47.0,
+    "text": "(7 - 47) Mana"
+  },
+  "base_stats": {
+    "Tier": "3",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Can't be Evaded",
+    "Dashes and Strikes additional valid targets",
+    "Buff duration is 7.5 seconds",
+    "Maximum Buff duration is 30 seconds",
+    "Pierces all Targets",
+    "Fires +1 Projectiles"
+  ],
+  "quality_bonus": [
+    "Fires +(0 - 2) Projectiles"
+  ],
+  "description": "Dash to an enemy and Strike them, instantly Heavily Stunning enemies which are Primed for Stun and performing additional dashing Strikes to other Primed targets in range if your first target was Stunned . Heavy Stunning an enemy with this Skill grants you a Buff that causes your Quarterstaff Attacks to also fire Projectiles for a short duration. Heavy Stunning additional enemies adds to the Buff 's duration."
+}

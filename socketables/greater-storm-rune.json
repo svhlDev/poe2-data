@@ -1,0 +1,23 @@
+{
+  "id": "greater-storm-rune",
+  "name": "Greater Storm Rune",
+  "type": "rune",
+  "required_level": 30,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 1 to 30 Lightning Damage",
+    "wand_or_staff": "Gain 10 % of Damage as Extra Lightning Damage",
+    "armour": "+18 % to Lightning Resistance"
+  },
+  "stats": [
+    "Adds 1 to 30 Lightning Damage",
+    "Gain 10 % of Damage as Extra Lightning Damage",
+    "+18 % to Lightning Resistance"
+  ],
+  "source": "https://poe2db.tw/us/Greater_Storm_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "30 % increased Magnitude of Shock you inflict",
+    "wand_or_staff": "30 % increased Magnitude of Shock you inflict",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

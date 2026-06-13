@@ -1,0 +1,35 @@
+{
+  "id": "wave-of-frost",
+  "name": "Wave of Frost",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Cold"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Wave_of_Frost",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 100.0,
+    "text": "(14 - 100) Mana"
+  },
+  "base_stats": {
+    "Tier": "7",
+    "Attack Speed": "55% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Cold damage",
+    "(300 - 585) % more Magnitude of Chill inflicted",
+    "(300 - 585) % more Freeze Buildup",
+    "Wave length is 6 metres"
+  ],
+  "quality_bonus": [
+    "Enemies Frozen by this Skill take (0 - 40) % increased damage"
+  ],
+  "description": "Flip backwards and send forth a Freezing wave in front of you, immediately Freezing enemies which are Primed for Freeze ."
+}

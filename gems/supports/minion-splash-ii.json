@@ -1,0 +1,22 @@
+{
+  "id": "minion-splash-ii",
+  "name": "Minion Splash II",
+  "tags": [
+    "Support",
+    "Attack",
+    "Minion",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Minion_Splash_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Minions have 20 % increased Area of Effect",
+    "Supported Minions ' Strikes have Melee Splash"
+  ],
+  "description": "Supports Skills which create Minions which Strike , increasing their Area of Effect and causing those Minions ' Strikes to have Melee Splash ."
+}

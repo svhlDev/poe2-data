@@ -1,0 +1,18 @@
+{
+  "id": "mana-leech",
+  "name": "Mana Leech",
+  "tags": [
+    "Support",
+    "Attack",
+    "Physical"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Mana_Leech",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Leech 8 % of Physical Attack Damage from Supported Skills as Mana"
+  ],
+  "description": "Supports Attacks , causing their Physical damage to Leech Mana."
+}

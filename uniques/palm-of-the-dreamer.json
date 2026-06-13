@@ -1,0 +1,23 @@
+{
+  "id": "palm-of-the-dreamer",
+  "name": "Palm of the Dreamer",
+  "base": "shrine-sceptre",
+  "base_name": "Shrine Sceptre",
+  "item_class": "Sceptres",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Impurity"
+  ],
+  "explicit": [
+    "Allies in your Presence deal (13 - 17) to (25 - 37) added Attack Chaos Damage",
+    "+(7 - 13) to all Attributes",
+    "23 % reduced Light Radius",
+    "(-13 - 13) % reduced Skill Effect Duration",
+    "Gain 27 % of Damage as Extra Chaos Damage",
+    "Grants effect of Dreaming Gloom Shrine"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Palm_of_the_Dreamer",
+  "patch": "0.5.2"
+}

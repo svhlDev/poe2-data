@@ -1,0 +1,17 @@
+{
+  "id": "inexorable-critical-i",
+  "name": "Inexorable Critical I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Inexorable_Critical_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills gain 10 % increased Critical Hit Chance each second, up to 100 %. This Critical Hit Chance is lost whenever a skill supported by Inexorable Critical Critically Hits"
+  ],
+  "description": "Supports any skill you use yourself that Hits enemies, causing it to accumulate Critical Hit chance over time."
+}

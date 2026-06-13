@@ -1,0 +1,18 @@
+{
+  "id": "swift-affliction-iii",
+  "name": "Swift Affliction III",
+  "tags": [
+    "Support",
+    "Duration"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Swift_Affliction_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 50 % more non- Ailment damage over time if their duration is less than one second",
+    "30 % less Duration of Supported Skills and Damaging Ailments they inflict"
+  ],
+  "description": "Supports any skill that deals damage, causing effects with a duration of one second or less to deal more non- Ailment damage over time."
+}

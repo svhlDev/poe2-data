@@ -1,0 +1,30 @@
+{
+  "id": "inevitable-agony",
+  "name": "Inevitable Agony",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Inevitable_Agony",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 41.0,
+    "amount_max": 178.0,
+    "text": "(41 - 178) Mana"
+  },
+  "cast_time": 0.7,
+  "base_stats": {},
+  "stats": [
+    "Initial cast radius is (1.5 - 3.1) metres",
+    "Debuff duration is 12 seconds",
+    "Debuffed targets lose life equal to 25 % of Hit Damage dealt to them while Debuffed when Debuff expires Culls enemies if Debuff reaches Culling Strike Threshold"
+  ],
+  "quality_bonus": [],
+  "description": "Debuff all targets in an area, causing a portion of Damage they take from Hits to be tracked by the Debuff . When the debuff's duration expires or can kill the target, the target loses life equal to that tracked damage all at once."
+}

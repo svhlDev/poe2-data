@@ -1,0 +1,41 @@
+{
+  "id": "glacial-bolt",
+  "name": "Glacial Bolt",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Glacial_Bolt",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 49.0,
+    "text": "(7 - 49) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "+1 Bolt loaded per clip",
+    "Converts 60 % of Physical damage to Cold damage",
+    "Converts 100 % of Physical damage to Cold damage",
+    "50 % more area of effect if Shattered",
+    "% more damage if Shattered",
+    "80 % less damage if destroyed within 0.5 seconds by something other than you",
+    "Explosion radius is 1.8 metres",
+    "Wall lasts 8 seconds",
+    "Ice Crystals have (36 - 12714) maximum Life"
+  ],
+  "quality_bonus": [
+    "Explosion radius is (0 - 1) metre"
+  ],
+  "description": "Load your Crossbow with icy bolts that create two walls of Ice Crystals at the end of their flight."
+}

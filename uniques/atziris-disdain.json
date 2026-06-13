@@ -1,0 +1,19 @@
+{
+  "id": "atziris-disdain",
+  "name": "Atziri's Disdain",
+  "base": "gold-circlet",
+  "base_name": "Gold Circlet",
+  "item_class": "Vaal Helmets",
+  "required_level": 40,
+  "implicit": [],
+  "explicit": [
+    "+(60 - 100) to maximum Mana",
+    "(10 - 20) % increased Rarity of Items found",
+    "Gain (10 - 15) % of maximum Life as Extra maximum Energy Shield",
+    "10 % of Damage taken bypasses Energy Shield"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Atziris_Disdain",
+  "patch": "0.5.2"
+}

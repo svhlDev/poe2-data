@@ -1,0 +1,36 @@
+{
+  "id": "parry",
+  "name": "Parry",
+  "tags": [
+    "Attack",
+    "Melee",
+    "Physical",
+    "Duration",
+    "Channelling"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Parry",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "amount_max": 0.0,
+    "text": "0 Mana 0 Mana per second"
+  },
+  "cast_time": 0.75,
+  "critical_chance": 5.0,
+  "base_stats": {},
+  "stats": [
+    "Can't be Evaded",
+    "400 % more Stun buildup",
+    "Can Block Damage from enemies within 1 metre",
+    "Can Block Projectile Damage from enemies within 1.5 metres",
+    "Parried Debuff makes targets take 50 % more Attack Damage",
+    "Parried Debuff duration is 2 seconds",
+    "3 to 4 Added Physical Damage per 5 Evasion Rating on Buckler"
+  ],
+  "quality_bonus": [],
+  "description": "Ready your Buckler to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup."
+}

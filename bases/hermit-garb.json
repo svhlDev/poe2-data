@@ -1,0 +1,19 @@
+{
+  "id": "hermit-garb",
+  "name": "Hermit Garb",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "16",
+    "Energy Shield": "16",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Hermit_Garb",
+  "patch": "0.5.2"
+}

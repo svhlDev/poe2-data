@@ -1,0 +1,31 @@
+{
+  "id": "siphon-elements",
+  "name": "Siphon Elements",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Lightning",
+    "Cold",
+    "Fire",
+    "Remnant"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Siphon_Elements",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Remnants created by Supported Skills can be collected from (0 - 38) % further away",
+    "5 % chance per Power to spawn a Cold Remnant on Freezing a target",
+    "5 % chance to spawn a Fire Remnant on Igniting a non-Ignited target",
+    "5 % chance to spawn a Lightning Remnant on Shocking a non-Shocked target"
+  ],
+  "quality_bonus": [
+    "Remnants created by Supported Skills can be collected from (0 - 30) % further away"
+  ],
+  "description": "While active, has a chance to create an Infusion Remnant when you Freeze , Shock or Ignite a target."
+}

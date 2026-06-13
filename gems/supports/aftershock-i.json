@@ -1,0 +1,19 @@
+{
+  "id": "aftershock-i",
+  "name": "Aftershock I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Slam"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Aftershock_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported skills have 25 % chance to cause an additional Aftershock"
+  ],
+  "description": "Supports Slams you use yourself, giving them a chance to create an Aftershock ."
+}

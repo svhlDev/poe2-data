@@ -1,0 +1,20 @@
+{
+  "id": "crown-of-the-pale-king",
+  "name": "Crown of the Pale King",
+  "base": "cultist-crown",
+  "base_name": "Cultist Crown",
+  "item_class": "Helmets",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "(50 - 100) % increased Armour and Energy Shield",
+    "+(40 - 80) to maximum Life",
+    "10 % increased Rarity of Items found",
+    "(10 - 15) to (20 - 25) Physical Thorns damage",
+    "Thorns can Retaliate against all Hits"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Crown_of_the_Pale_King",
+  "patch": "0.5.2"
+}

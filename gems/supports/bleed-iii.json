@@ -1,0 +1,17 @@
+{
+  "id": "bleed-iii",
+  "name": "Bleed III",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Bleed_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 100 % chance to inflict Bleeding"
+  ],
+  "description": "Supports any skill that Hits enemies, causing it to inflict Bleeding ."
+}

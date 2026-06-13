@@ -1,0 +1,25 @@
+{
+  "id": "sigil-crest-shield",
+  "name": "Sigil Crest Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 7,
+  "requirements": {
+    "str": 8,
+    "int": 8
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "25%",
+    "Armour": "20",
+    "Energy Shield": "9",
+    "Base Movement Speed": "-0.015"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Sigil_Crest_Shield",
+  "patch": "0.5.2"
+}

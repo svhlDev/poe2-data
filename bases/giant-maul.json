@@ -1,0 +1,22 @@
+{
+  "id": "giant-maul",
+  "name": "Giant Maul",
+  "item_class": "Two Hand Maces",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 114
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "96-144",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.1",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Two Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Giant_Maul",
+  "patch": "0.5.2"
+}

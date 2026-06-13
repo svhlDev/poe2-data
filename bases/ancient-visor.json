@@ -1,0 +1,21 @@
+{
+  "id": "ancient-visor",
+  "name": "Ancient Visor",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 59,
+    "dex": 59
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "179",
+    "Evasion Rating": "163"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Ancient_Visor",
+  "patch": "0.5.2"
+}

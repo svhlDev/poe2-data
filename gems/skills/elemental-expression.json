@@ -1,0 +1,39 @@
+{
+  "id": "elemental-expression",
+  "name": "Elemental Expression",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Projectile",
+    "Trigger",
+    "Lightning",
+    "Cold",
+    "Fire",
+    "Chaining"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Elemental_Expression",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 3.0,
+    "amount_max": 39.0,
+    "text": "(3 - 39) Mana"
+  },
+  "cast_time": null,
+  "base_stats": {},
+  "stats": [
+    "Triggers Fiery Explosion, Arcing Bolt, or Icy Wave on Melee Critical Hit",
+    "Explosion radius is 3.6 metres",
+    "Deals (8 - 244) to (12 - 366) Fire Damage",
+    "Pierces all Targets",
+    "Fires 3 Projectiles",
+    "Deals (7 - 200) to (10 - 300) Cold Damage",
+    "Chains 7 times",
+    "Deals (3 - 84) to (16 - 477) Lightning Damage"
+  ],
+  "quality_bonus": [],
+  "description": "Create a fiery explosion, an arcing bolt of lightning, or an icy wave of projectiles. The chance for an explosion is proportional to your Strength , for a bolt proportional to your Dexterity , and for a wave proportional to your Intelligence ."
+}

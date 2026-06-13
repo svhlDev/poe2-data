@@ -1,0 +1,41 @@
+{
+  "id": "siege-cascade",
+  "name": "Siege Cascade",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Sustained"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Siege_Cascade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 81.0,
+    "text": "(12 - 81) Mana"
+  },
+  "base_stats": {
+    "Tier": "13"
+  },
+  "stats": [
+    "30 % less reload speed",
+    "+1 Bolt loaded per clip",
+    "100 % more damage against Immobilised enemies",
+    "Fires +1 Projectiles",
+    "Fires Bolts at every Enemy within a 4 metre radius",
+    "Bolt explosion radius is 0.4 metres",
+    "100 % more damage against Immobilised enemies",
+    "Fires +1 Projectiles",
+    "Fires Bolts at every Enemy within a 4 metre radius",
+    "Bolt explosion radius is 0.8 metres"
+  ],
+  "quality_bonus": [
+    "+(0 - 3) Bolts loaded per clip"
+  ],
+  "description": "Load your Crossbow with enemy-seeking payloads which are fired into the air, dropping a bolt near every enemy in the target area. These bolts lodge in the ground and explode after a short delay."
+}

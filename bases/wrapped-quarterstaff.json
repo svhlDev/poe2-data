@@ -1,0 +1,20 @@
+{
+  "id": "wrapped-quarterstaff",
+  "name": "Wrapped Quarterstaff",
+  "item_class": "Quarterstaves",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "7-12",
+    "Critical Hit Chance": "10%",
+    "Attacks per Second": "1.4",
+    "Weapon Range": "1.4"
+  },
+  "tags": [
+    "Quarterstaves"
+  ],
+  "source": "https://poe2db.tw/us/Wrapped_Quarterstaff",
+  "patch": "0.5.2"
+}

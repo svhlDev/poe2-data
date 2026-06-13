@@ -1,0 +1,20 @@
+{
+  "id": "mind-of-the-council",
+  "name": "Mind of the Council",
+  "base": "death-mask",
+  "base_name": "Death Mask",
+  "item_class": "Helmets",
+  "required_level": 65,
+  "implicit": [],
+  "explicit": [
+    "(150 - 200) % increased Evasion and Energy Shield",
+    "+(60 - 90) to maximum Mana",
+    "+(20 - 30) % to Lightning Resistance",
+    "Attacks cost an additional 6 % of your maximum Mana",
+    "Attacks have Added maximum Lightning Damage equal to (6 - 9) % of maximum Mana"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Mind_of_the_Council",
+  "patch": "0.5.2"
+}

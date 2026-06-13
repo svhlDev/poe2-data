@@ -1,0 +1,18 @@
+{
+  "id": "cruel-hegemony",
+  "name": "Cruel Hegemony",
+  "base": "overseer-tablet",
+  "base_name": "Overseer Tablet",
+  "item_class": "Tablet",
+  "required_level": 65,
+  "implicit": [
+    "Empowers the Map Boss of a Map 10 uses remaining"
+  ],
+  "explicit": [
+    "Map Bosses have 1 additional Modifier"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Cruel_Hegemony",
+  "patch": "0.5.2"
+}

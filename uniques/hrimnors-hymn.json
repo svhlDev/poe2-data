@@ -1,0 +1,21 @@
+{
+  "id": "hrimnors-hymn",
+  "name": "Hrimnor's Hymn",
+  "base": "oak-greathammer",
+  "base_name": "Oak Greathammer",
+  "item_class": "Ezomyte Two Hand Maces",
+  "required_level": 4,
+  "implicit": [
+    "Causes (20 - 40) % increased Stun Buildup"
+  ],
+  "explicit": [
+    "(80 - 120) % increased Physical Damage",
+    "+(10 - 15) to Strength",
+    "Gain (10 - 20) Life per enemy killed",
+    "Slam Skills you use yourself cause an additional Aftershock"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Hrimnors_Hymn",
+  "patch": "0.5.2"
+}

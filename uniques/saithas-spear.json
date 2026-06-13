@@ -1,0 +1,23 @@
+{
+  "id": "saithas-spear",
+  "name": "Saitha's Spear",
+  "base": "barbed-spear",
+  "base_name": "Barbed Spear",
+  "item_class": "Vaal Spears",
+  "required_level": 33,
+  "implicit": [
+    "Grants Skill: Spear Throw",
+    "Bleeding you inflict deals Damage (10 - 20) % faster"
+  ],
+  "explicit": [
+    "Adds (14 - 26) to (27 - 32) Physical Damage",
+    "Adds (33 - 41) to (47 - 53) Fire Damage",
+    "(15 - 25) % chance to cause Bleeding on Hit",
+    "Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target",
+    "(25 - 40) % chance to Aggravate Bleeding on Hit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Saithas_Spear",
+  "patch": "0.5.2"
+}

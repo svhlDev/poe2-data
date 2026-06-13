@@ -1,0 +1,19 @@
+{
+  "id": "acrid-wand",
+  "name": "Acrid Wand",
+  "item_class": "Wands",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "int": 60
+  },
+  "implicit": [
+    "Grants Skill: Decompose"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Wands"
+  ],
+  "source": "https://poe2db.tw/us/Acrid_Wand",
+  "patch": "0.5.2"
+}

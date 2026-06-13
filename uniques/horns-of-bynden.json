@@ -1,0 +1,20 @@
+{
+  "id": "horns-of-bynden",
+  "name": "Horns of Bynden",
+  "base": "rusted-greathelm",
+  "base_name": "Rusted Greathelm",
+  "item_class": "Ezomyte Helmets",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "+20 to Armour",
+    "(5 - 15) % increased Rarity of Items found",
+    "+(20 - 30) to Strength",
+    "Every Rage also grants 1 % increased Armour",
+    "Gain 1 Rage on Melee Hit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Horns_of_Bynden",
+  "patch": "0.5.2"
+}

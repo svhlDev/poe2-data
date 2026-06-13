@@ -1,0 +1,24 @@
+{
+  "id": "grand-regalia",
+  "name": "Grand Regalia",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 41,
+    "dex": 41,
+    "int": 41
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "182",
+    "Evasion Rating": "165",
+    "Energy Shield": "50",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Grand_Regalia",
+  "patch": "0.5.2"
+}

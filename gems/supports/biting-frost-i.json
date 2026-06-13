@@ -1,0 +1,21 @@
+{
+  "id": "biting-frost-i",
+  "name": "Biting Frost I",
+  "tags": [
+    "Support",
+    "Cold",
+    "Payoff"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Biting_Frost_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills cannot cause Freeze buildup",
+    "Supported Skills deal 20 % more damage to Frozen Unique enemies",
+    "Supported Skills Consume Freeze on enemies to deal 40 % more Damage"
+  ],
+  "description": "Supports any skill that Hits enemies, causing them to deal more damage to Frozen enemies but consume their Freeze . Cannot support skills that Consume Freeze ."
+}

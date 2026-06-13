@@ -1,0 +1,21 @@
+{
+  "id": "rampart-raptor",
+  "name": "Rampart Raptor",
+  "base": "tense-crossbow",
+  "base_name": "Tense Crossbow",
+  "item_class": "Crossbows",
+  "required_level": 4,
+  "implicit": [
+    "(20 - 30) % increased Bolt Speed"
+  ],
+  "explicit": [
+    "(40 - 60) % increased Physical Damage",
+    "(30 - 40) % increased Attack Speed",
+    "30 % reduced Reload Speed",
+    "Bolts fired by Crossbow Attacks have 100 % chance to not expend Ammunition if you've Reloaded Recently"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Rampart_Raptor",
+  "patch": "0.5.2"
+}

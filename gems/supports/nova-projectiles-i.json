@@ -1,0 +1,17 @@
+{
+  "id": "nova-projectiles-i",
+  "name": "Nova Projectiles I",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Nova_Projectiles_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills fire Projectiles in a circle"
+  ],
+  "description": "Supports Projectile Skills, making them fire Projectiles in a circle. Does not Support Skills which rain down Projectiles from above."
+}

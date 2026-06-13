@@ -1,0 +1,20 @@
+{
+  "id": "vaal-cuirass",
+  "name": "Vaal Cuirass",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 37,
+  "requirements": {
+    "str": 60
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "298",
+    "Base Movement Speed": "-0.05"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Vaal_Cuirass",
+  "patch": "0.5.2"
+}

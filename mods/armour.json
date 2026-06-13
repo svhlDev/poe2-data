@@ -1,0 +1,353 @@
+[
+  {
+    "id": "increased-energy-shield-armour",
+    "name": "#% increased Energy Shield",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Focus"
+    ],
+    "group": "IncreasedEnergyShield",
+    "tags": [
+      "energy_shield"
+    ],
+    "internal_id": "CorruptionLocalIncreasedEnergyShieldPercent1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            15.0,
+            25.0
+          ]
+        ],
+        "text": "#% increased Energy Shield"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Foci",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "reduced-attribute-requirements-armour",
+    "name": "#% reduced Attribute Requirements",
+    "affix": "suffix",
+    "domain": "armour",
+    "applies_to": [
+      "Focus"
+    ],
+    "group": "AttributeRequirements",
+    "tags": [
+      "generic"
+    ],
+    "internal_id": "CorruptionReducedLocalAttributeRequirements1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            20.0
+          ]
+        ],
+        "text": "#% reduced Attribute Requirements"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Foci",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-maximum-mana-armour",
+    "name": "+# to maximum Mana",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Focus",
+      "Quiver"
+    ],
+    "group": "Mana",
+    "tags": [
+      "mana"
+    ],
+    "internal_id": "CorruptionIncreasedMana1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            25.0
+          ]
+        ],
+        "text": "+# to maximum Mana"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Foci",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-spell-damage-armour",
+    "name": "#% increased Spell Damage",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Focus"
+    ],
+    "group": "IncreasedSpellDamage",
+    "tags": [
+      "damage",
+      "caster"
+    ],
+    "internal_id": "CorruptionSpellDamageOnWeapon1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased Spell Damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Foci",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-accuracy-rating-armour",
+    "name": "+# to Accuracy Rating",
+    "affix": "suffix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "group": "Accuracy",
+    "tags": [
+      "attack"
+    ],
+    "internal_id": "CorruptionIncreasedAccuracy1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            50.0,
+            100.0
+          ]
+        ],
+        "text": "+# to Accuracy Rating"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Quivers",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-damage-armour",
+    "name": "#% increased Damage",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "group": "IncreasedDamage",
+    "tags": [
+      "damage"
+    ],
+    "internal_id": "CorruptionAllDamage1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased Damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Quivers",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-skill-speed-armour",
+    "name": "#% increased Skill Speed",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "group": "IncreasedSkillSpeed",
+    "tags": [
+      "speed"
+    ],
+    "internal_id": "CorruptionIncreasedSkillSpeed1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            4.0,
+            6.0
+          ]
+        ],
+        "text": "#% increased Skill Speed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Quivers",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-critical-damage-bonus-armour",
+    "name": "#% increased Critical Damage Bonus",
+    "affix": "suffix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "group": "Critical",
+    "tags": [
+      "damage",
+      "critical"
+    ],
+    "internal_id": "CorruptionCriticalStrikeMultiplier1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            15.0,
+            20.0
+          ]
+        ],
+        "text": "#% increased Critical Damage Bonus"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Quivers",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "gain-life-per-enemy-killed-armour",
+    "name": "Gain # Life per enemy killed",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "group": "GainLifePer",
+    "tags": [
+      "life"
+    ],
+    "internal_id": "CorruptionLifeGainedFromEnemyDeath1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            25.0
+          ]
+        ],
+        "text": "Gain # Life per enemy killed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Quivers",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "gain-mana-per-enemy-killed-armour",
+    "name": "Gain # Mana per enemy killed",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "group": "GainManaPer",
+    "tags": [
+      "mana"
+    ],
+    "internal_id": "CorruptionManaGainedFromEnemyDeath1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "Gain # Mana per enemy killed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Quivers",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "chance-to-pierce-an-enemy-armour",
+    "name": "#% chance to Pierce an Enemy",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "group": "ChanceToPierce",
+    "tags": [
+      "generic"
+    ],
+    "internal_id": "CorruptionChanceToPierce1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% chance to Pierce an Enemy"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Quivers",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "projectiles-have-chance-to-chain-an-additional-time-from-terrain-armour",
+    "name": "Projectiles have #% chance to Chain an additional time from terrain",
+    "affix": "prefix",
+    "domain": "armour",
+    "applies_to": [
+      "Quiver"
+    ],
+    "group": "ProjectilesHaveChance",
+    "tags": [
+      "generic"
+    ],
+    "internal_id": "CorruptionChainFromTerrain1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            20.0
+          ]
+        ],
+        "text": "Projectiles have #% chance to Chain an additional time from terrain"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Quivers",
+    "patch": "0.5.2"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "projectile-deceleration-ii",
+  "name": "Projectile Deceleration II",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Projectile_Deceleration_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 30 % less Projectile Speed"
+  ],
+  "description": "Supports Projectile skills, making those Projectiles travel more slowly."
+}

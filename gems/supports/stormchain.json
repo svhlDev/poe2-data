@@ -1,0 +1,19 @@
+{
+  "id": "stormchain",
+  "name": "Stormchain",
+  "tags": [
+    "Support",
+    "Projectile",
+    "Lightning",
+    "Chaining"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Stormchain",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Cannot inflict Shock"
+  ],
+  "description": "Supports Projectile Skills and Skills which can Chain . Supported Skills always Chain when initially Hitting a Shocked Enemy, but cannot themselves inflict Shock . Does not support Skills which cannot Chain ."
+}

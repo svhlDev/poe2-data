@@ -1,0 +1,20 @@
+{
+  "id": "ironride",
+  "name": "Ironride",
+  "base": "visored-helm",
+  "base_name": "Visored Helm",
+  "item_class": "Helmets",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "(60 - 80) % increased Armour and Evasion",
+    "+(30 - 50) to maximum Life",
+    "+(30 - 50) to maximum Mana",
+    "+(10 - 15) % to Lightning Resistance",
+    "You have no Accuracy Penalty at Distance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Ironride",
+  "patch": "0.5.2"
+}

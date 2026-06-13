@@ -1,0 +1,19 @@
+{
+  "id": "crystalline-shards",
+  "name": "Crystalline Shards",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Crystalline_Shards",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills cannot Extract Impale",
+    "Ice Crystals created by Supported Skills can Impale with Cold Damage as though it was Physical",
+    "Ice Crystals created by Supported Skills have 100 % chance to Impale"
+  ],
+  "description": "Supports Skills which create Ice Crystals . Damaging Explosions caused by Ice Crystals from Supported Skills will Impale Enemies."
+}

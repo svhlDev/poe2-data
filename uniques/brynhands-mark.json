@@ -1,0 +1,20 @@
+{
+  "id": "brynhands-mark",
+  "name": "Brynhand's Mark",
+  "base": "wooden-club",
+  "base_name": "Wooden Club",
+  "item_class": "Ezomyte One Hand Maces",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "Adds (10 - 14) to (16 - 20) Physical Damage",
+    "+(30 - 50) to Accuracy Rating",
+    "20 % reduced Attack Speed",
+    "+(10 - 20) to Strength",
+    "Causes Double Stun Buildup"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Brynhands_Mark",
+  "patch": "0.5.2"
+}

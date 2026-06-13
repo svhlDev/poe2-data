@@ -1,0 +1,38 @@
+{
+  "id": "explosive-concoction",
+  "name": "Explosive Concoction",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Explosive_Concoction",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "critical_chance": 5.0,
+  "base_stats": {
+    "Projectile Speed": "12 metres per Second",
+    "Attack Speed": "85% of base"
+  },
+  "stats": [
+    "(14 - 384) to (21 - 576) base Fire Damage",
+    "Inflicts 100 % more Flammability Magnitude",
+    "Fires +1 Projectiles",
+    "Consumes 5 Charges from your Mana Flask",
+    "Explosion radius is 1.8 metres",
+    "Fires +1 Projectiles",
+    "Explosion radius is 1.2 metres",
+    "Throw additional Projectiles at up to 4 Ignited Enemies",
+    "Cannot Ignite"
+  ],
+  "quality_bonus": [],
+  "description": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Fire Attack damage in an area. Additional smaller flasks are thrown at nearby Ignited Enemies. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rearm-i",
+  "name": "Rearm I",
+  "tags": [
+    "Support",
+    "Hazard"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rearm_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Hazards created by Supported Skills have 20 % chance to rearm after they are triggered"
+  ],
+  "description": "Supports Skills which create Hazards . Hazards created by Supported Skills have a chance to be rearmed a short duration after triggering."
+}

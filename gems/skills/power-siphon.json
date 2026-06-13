@@ -1,0 +1,27 @@
+{
+  "id": "power-siphon",
+  "name": "Power Siphon",
+  "tags": [
+    "Spell",
+    "Physical"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Power_Siphon",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.7,
+  "critical_chance": 15.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (3 - 109) to (5 - 202) Physical Damage",
+    "(0 - 76) % chance to grant an additional Power Charge on Cull"
+  ],
+  "quality_bonus": [],
+  "description": "Attempt to rip the lifeforce from an enemy. Enemies within Culling range will be highlighted and instantly killed on Hit , granting a Power Charge . Can only target Enemies in Culling range."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "solar-orb",
+  "name": "Solar Orb",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Sustained",
+    "Fire",
+    "Duration",
+    "Orb",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Solar_Orb",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 7.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (4 - 181) to (5 - 271) Fire Damage",
+    "Pulses every 1.4 seconds",
+    "Explosion radius is 2.5 metres",
+    "Orb duration is 10 seconds",
+    "Limit 1 Solar Orbs",
+    "Ignite radius is 1 metre",
+    "Ignites as though dealing (6 - 287) to (8 - 430) Fire damage"
+  ],
+  "quality_bonus": [],
+  "description": "Create a fiery Orb that periodically releases fiery pulses. Enemies that are very close to the Orb are Ignited . Flameblast can target a Solar Orb to be centred on the Orb instead of your location."
+}

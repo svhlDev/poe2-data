@@ -1,0 +1,21 @@
+{
+  "id": "sacred-flame",
+  "name": "Sacred Flame",
+  "base": "shrine-sceptre",
+  "base_name": "Shrine Sceptre",
+  "item_class": "Sceptres",
+  "required_level": 26,
+  "implicit": [
+    "Grants Skill: Purity of Fire"
+  ],
+  "explicit": [
+    "Gain (40 - 60) % of Damage as Extra Fire Damage",
+    "Allies in your Presence Regenerate (2 - 3) % of their Maximum Life per second",
+    "Allies in your Presence Gain (20 - 30) % of Damage as Extra Fire Damage",
+    "Enemies in your Presence Resist Elemental Damage based on their Lowest Resistance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Sacred_Flame",
+  "patch": "0.5.2"
+}

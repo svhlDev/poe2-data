@@ -1,0 +1,18 @@
+{
+  "id": "deathmarch",
+  "name": "Deathmarch",
+  "tags": [
+    "Support",
+    "Minion",
+    "Persistent"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Deathmarch",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Minions from Supported Skills heal Allied Minions within 3 metres for 25 % of Supported Minions' life on death, as well as removing all Ailments from those Minions"
+  ],
+  "description": "Supports Skills which create Persistent Minions . Supported Minions will restore Life to nearby Allied Minions on death, as well as removing Ailments from those Minions ."
+}

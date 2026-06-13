@@ -1,0 +1,19 @@
+{
+  "id": "brutus-brain",
+  "name": "Brutus' Brain",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Minion"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Brutus'_Brain",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Minions from Supported Skills cannot be Damaged",
+    "Minions from Supported Skills deal no Damage"
+  ],
+  "description": "Supports skills which create Minions , causing those Minions to be unable to deal or take Damage. Cannot support skills which create undamageable Minions ."
+}

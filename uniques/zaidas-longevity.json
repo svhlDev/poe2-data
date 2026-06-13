@@ -1,0 +1,19 @@
+{
+  "id": "zaidas-longevity",
+  "name": "Zaida's Longevity",
+  "base": "ring",
+  "base_name": "Ring",
+  "item_class": "Rings",
+  "required_level": 40,
+  "implicit": [],
+  "explicit": [
+    "You can only Socket Emerald Jewels in this item",
+    "(10 - 20) % increased Rarity of Items found",
+    "+(10 - 20) to all Attributes",
+    "+(5 - 10) % to Fire and Lightning Resistances per Equipped Item with a Cold Resistance Modifier"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Zaidas_Longevity",
+  "patch": "0.5.2"
+}

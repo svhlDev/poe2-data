@@ -1,0 +1,18 @@
+{
+  "id": "cursed-ground",
+  "name": "Cursed Ground",
+  "tags": [
+    "Support",
+    "Curse"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Cursed_Ground",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills create Cursed Ground Enemies on the Cursed Ground from a Supported Skill are Cursed while within it",
+    "Limit 2 areas of Cursed Ground"
+  ],
+  "description": "Supports Curse Skills. Supported Curse Skills create areas which Curse Enemies so long as they are within them."
+}

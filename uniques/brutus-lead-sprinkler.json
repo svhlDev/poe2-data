@@ -1,0 +1,23 @@
+{
+  "id": "brutus-lead-sprinkler",
+  "name": "Brutus' Lead Sprinkler",
+  "base": "morning-star",
+  "base_name": "Morning Star",
+  "item_class": "One Hand Maces",
+  "required_level": 45,
+  "implicit": [
+    "Grants Skill: Level 11 Molten Shower"
+  ],
+  "explicit": [
+    "Hits with this Weapon have 5 % chance to Trigger Molten Shower per 25 Strength",
+    "(80 - 120) % increased Physical Damage",
+    "(5 - 10) % increased Attack Speed",
+    "+(15 - 25) to Strength",
+    "5 to 10 Added Attack Fire Damage per 25 Strength",
+    "local display grants level X molten shower [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Brutus_Lead_Sprinkler",
+  "patch": "0.5.2"
+}

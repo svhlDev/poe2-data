@@ -1,0 +1,17 @@
+{
+  "id": "armour-break-i",
+  "name": "Armour Break I",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Armour_Break_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Break Armour equal to 15 % of Physical Damage dealt by Supported Skill"
+  ],
+  "description": "Supports Skills that Hit Enemies, causing those Hits to Break Armour based on a portion of Physical Damage dealt."
+}

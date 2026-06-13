@@ -1,0 +1,22 @@
+{
+  "id": "ancestral-mail",
+  "name": "Ancestral Mail",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 50,
+  "requirements": {
+    "str": 44,
+    "dex": 44
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "214",
+    "Evasion Rating": "194",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Ancestral_Mail",
+  "patch": "0.5.2"
+}

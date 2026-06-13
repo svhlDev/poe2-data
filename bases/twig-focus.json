@@ -1,0 +1,17 @@
+{
+  "id": "twig-focus",
+  "name": "Twig Focus",
+  "item_class": "Foci",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "12"
+  },
+  "tags": [
+    "Foci"
+  ],
+  "source": "https://poe2db.tw/us/Twig_Focus",
+  "patch": "0.5.2"
+}

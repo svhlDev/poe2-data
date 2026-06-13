@@ -1,0 +1,18 @@
+{
+  "id": "stormfire",
+  "name": "Stormfire",
+  "tags": [
+    "Support",
+    "Lightning",
+    "Fire"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Stormfire",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Enemies Shocked by Supported Skills take 20 % of damage from Ignite as Lightning damage as well as Fire damage"
+  ],
+  "description": "Supports any skill that Hits enemies. Enemies Shocked by Supported Skills take a percentage of damage from Ignite as Lightning damage as well as Fire damage."
+}

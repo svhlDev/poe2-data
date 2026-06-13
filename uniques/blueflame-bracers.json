@@ -1,0 +1,20 @@
+{
+  "id": "blueflame-bracers",
+  "name": "Blueflame Bracers",
+  "base": "goldcast-cuffs",
+  "base_name": "Goldcast Cuffs",
+  "item_class": "Gloves",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "+20 to maximum Energy Shield",
+    "+(10 - 20) to Intelligence",
+    "+(5 - 15) % to Fire Resistance",
+    "+(5 - 15) % to Cold Resistance",
+    "100 % of Fire Damage Converted to Cold Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Blueflame_Bracers",
+  "patch": "0.5.2"
+}

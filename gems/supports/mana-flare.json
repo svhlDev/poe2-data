@@ -1,0 +1,22 @@
+{
+  "id": "mana-flare",
+  "name": "Mana Flare",
+  "tags": [
+    "Support",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Fire"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Mana_Flare",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills trigger Mana Flare on Critical Hit",
+    "Consumes 25 % of current Mana to deal that much Fire damage",
+    "Flare radius is 2 metres"
+  ],
+  "description": "Supports any Spell that Hits enemies, causing it to trigger a Mana Flare on Critical Hit . The Mana Flare consumes your Mana to deal Fire damage. Cannot support the skills of Minions ."
+}

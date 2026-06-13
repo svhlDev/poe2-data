@@ -1,0 +1,33 @@
+{
+  "id": "hollow-shell",
+  "name": "Hollow Shell",
+  "tags": [
+    "Spell",
+    "Buff",
+    "AoE",
+    "Nova"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Hollow_Shell",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 3.0,
+    "amount_max": 13.0,
+    "text": "(3 - 13) Ward"
+  },
+  "cast_time": 0.6,
+  "base_stats": {},
+  "stats": [
+    "Pulse spends 100% of your Runic Ward to grant Allies Guard equal to (45 - 64) % of Runic Ward spent",
+    "Pulse radius is (3 - 4) metres",
+    "Guard duration is 6 seconds",
+    "Cannot affect the same target more than once every 6 seconds"
+  ],
+  "quality_bonus": [
+    "+(0 - 2) seconds to Guard duration"
+  ],
+  "description": "Sacrifice your Runic Ward to send out an energy pulse that grants nearby Allies Guard ."
+}

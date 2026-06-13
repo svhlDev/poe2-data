@@ -1,0 +1,21 @@
+{
+  "id": "cultist-crown",
+  "name": "Cultist Crown",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 15,
+    "int": 15
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "54",
+    "Energy Shield": "19"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Cultist_Crown",
+  "patch": "0.5.2"
+}

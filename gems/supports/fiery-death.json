@@ -1,0 +1,23 @@
+{
+  "id": "fiery-death",
+  "name": "Fiery Death",
+  "tags": [
+    "Support",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Fire"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Fiery_Death",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Enemies Ignited by Supported Skills have 60 % chance to explode on death",
+    "Explosion deals base Fire Damage equal to 10 % of the Corpse's Maximum Life",
+    "Explosion radius is 2 metres"
+  ],
+  "description": "Supports any skill that Hits enemies, causing enemies it Ignites to have a chance to explode on death."
+}

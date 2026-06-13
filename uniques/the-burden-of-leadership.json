@@ -1,0 +1,18 @@
+{
+  "id": "the-burden-of-leadership",
+  "name": "The Burden of Leadership",
+  "base": "tapestry-relic",
+  "base_name": "Tapestry Relic",
+  "item_class": "Relics",
+  "required_level": 64,
+  "implicit": [],
+  "explicit": [
+    "Zarokh, the Temporal drops Sekhema's Resolve",
+    "Rooms are unknown on the Trial Map",
+    "This item is destroyed when applied to a Trial"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Burden_of_Leadership",
+  "patch": "0.5.2"
+}

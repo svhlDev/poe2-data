@@ -1,0 +1,20 @@
+{
+  "id": "mahuxotls-machination",
+  "name": "Mahuxotl's Machination",
+  "base": "omen-crest-shield",
+  "base_name": "Omen Crest Shield",
+  "item_class": "Vaal Shields",
+  "required_level": 48,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(66 - 333) % increased effect of Socketed Soul Cores",
+    "(333 - 666) % increased Armour and Energy Shield",
+    "Everlasting Sacrifice"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Mahuxotls_Machination",
+  "patch": "0.5.2"
+}

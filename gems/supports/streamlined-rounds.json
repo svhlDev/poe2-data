@@ -1,0 +1,22 @@
+{
+  "id": "streamlined-rounds",
+  "name": "Streamlined Rounds",
+  "tags": [
+    "Support",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Streamlined_Rounds",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills have 50 % more Attack speed",
+    "Supported Skills deal 60 % less Damage",
+    "Supported Skills have 50 % less reload speed",
+    "Supported Skills load 5 additional bolts"
+  ],
+  "description": "Supports Crossbow Ammunition Skills. Supported Skills have significantly higher Attack speed and bolt capacity, but deal less damage and have longer reload time."
+}

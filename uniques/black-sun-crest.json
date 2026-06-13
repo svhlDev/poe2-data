@@ -1,0 +1,20 @@
+{
+  "id": "black-sun-crest",
+  "name": "Black Sun Crest",
+  "base": "wrapped-greathelm",
+  "base_name": "Wrapped Greathelm",
+  "item_class": "Helmets",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "(50 - 80) % increased Armour",
+    "(5 - 15) % increased Strength",
+    "(5 - 15) % increased Dexterity",
+    "(5 - 15) % increased Intelligence",
+    "20 % reduced Light Radius"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Black_Sun_Crest",
+  "patch": "0.5.2"
+}

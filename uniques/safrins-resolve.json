@@ -1,0 +1,19 @@
+{
+  "id": "safrins-resolve",
+  "name": "Safrin's Resolve",
+  "base": "ring",
+  "base_name": "Ring",
+  "item_class": "Rings",
+  "required_level": 40,
+  "implicit": [],
+  "explicit": [
+    "You can only Socket Ruby Jewels in this item",
+    "(10 - 20) % increased Rarity of Items found",
+    "+(10 - 20) to all Attributes",
+    "+(5 - 10) % to Cold and Lightning Resistances per Equipped Item with a Fire Resistance Modifier"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Safrins_Resolve",
+  "patch": "0.5.2"
+}

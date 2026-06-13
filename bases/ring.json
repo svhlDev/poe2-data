@@ -1,0 +1,15 @@
+{
+  "id": "ring",
+  "name": "Ring",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Ring",
+  "patch": "0.5.2"
+}

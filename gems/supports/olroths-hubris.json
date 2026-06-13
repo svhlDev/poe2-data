@@ -1,0 +1,20 @@
+{
+  "id": "olroths-hubris",
+  "name": "Olroth's Hubris",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Olroth's_Hubris",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Physical Damage from Hits also Contributes to Freeze Buildup",
+    "Supported Skills cost an additional 20 % of maximum Runic Ward",
+    "Supported Skills deal added Cold damage equal to 15 % of Runic Ward cost",
+    "Supported Skills deal added Physical damage equal to 15 % of Runic Ward cost"
+  ],
+  "description": "Supports Attacks you use or Trigger yourself, causing them to cost Runic Ward to use but deal additional Physical and Cold damage based on their Runic Ward cost, in addition to causing Physical damage to Contribute to Freeze buildup. Cannot Support Channelling Skills, Sustained Skills, or Skills without a cost."
+}

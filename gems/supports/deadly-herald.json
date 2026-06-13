@@ -1,0 +1,17 @@
+{
+  "id": "deadly-herald",
+  "name": "Deadly Herald",
+  "tags": [
+    "Support",
+    "Herald"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Deadly_Herald",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 30 % more Damage"
+  ],
+  "description": "Supports Herald Skills, making their triggered effects deal more damage at the expense of higher Spirit cost."
+}

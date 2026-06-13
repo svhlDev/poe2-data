@@ -1,0 +1,23 @@
+{
+  "id": "rampart-tower-shield",
+  "name": "Rampart Tower Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 28,
+  "requirements": {
+    "str": 42
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "26%",
+    "Armour": "96",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Rampart_Tower_Shield",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "warding-rune-of-annihilation",
+  "name": "Warding Rune of Annihilation",
+  "type": "rune",
+  "required_level": 30,
+  "effects_by_slot": {
+    "martial_weapon": "Attacks spend 5 % of your maximum Runic Ward if possible to gain that much added Physical damage"
+  },
+  "stats": [
+    "Attacks spend 5 % of your maximum Runic Ward if possible to gain that much added Physical damage"
+  ],
+  "source": "https://poe2db.tw/us/Warding_Rune_of_Annihilation",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "10 % reduced Runic Ward Cost Efficiency"
+  }
+}

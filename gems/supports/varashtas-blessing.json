@@ -1,0 +1,18 @@
+{
+  "id": "varashtas-blessing",
+  "name": "Varashta's Blessing",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Varashta's_Blessing",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 10 % more Damage for each different Command Skill you have used in the last 15 seconds"
+  ],
+  "description": "Supports any Skill that can deal damage, causing it to deal more damage for each different Command Skill you have used in the past few seconds. Cannot modify the Skills of Minions ."
+}

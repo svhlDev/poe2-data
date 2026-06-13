@@ -1,0 +1,18 @@
+{
+  "id": "controlled-metamorphosis",
+  "name": "Controlled Metamorphosis",
+  "base": "diamond",
+  "base_name": "Diamond",
+  "item_class": "Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "Only affects Passives in Medium-Large Ring",
+    "Passives in Radius can be Allocated without being connected to your tree",
+    "(-20 - -5) % to all Elemental Resistances"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Controlled_Metamorphosis",
+  "patch": "0.5.2"
+}

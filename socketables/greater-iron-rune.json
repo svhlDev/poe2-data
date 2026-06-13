@@ -1,0 +1,23 @@
+{
+  "id": "greater-iron-rune",
+  "name": "Greater Iron Rune",
+  "type": "rune",
+  "required_level": 30,
+  "effects_by_slot": {
+    "martial_weapon": "18 % increased Physical Damage",
+    "wand_or_staff": "30 % increased Spell Damage",
+    "armour": "18 % increased Armour , Evasion and Energy Shield"
+  },
+  "stats": [
+    "18 % increased Physical Damage",
+    "30 % increased Spell Damage",
+    "18 % increased Armour , Evasion and Energy Shield"
+  ],
+  "source": "https://poe2db.tw/us/Greater_Iron_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "20 % increased effect of Fully Broken Armour",
+    "wand_or_staff": "Break Armour on Critical Hit with Spells equal to 12 % of Physical Damage dealt",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

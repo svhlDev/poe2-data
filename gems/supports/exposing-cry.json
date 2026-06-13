@@ -1,0 +1,19 @@
+{
+  "id": "exposing-cry",
+  "name": "Exposing Cry",
+  "tags": [
+    "Support",
+    "Warcry",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Exposing_Cry",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Supported Skills apply Exposure on Hit for 5 seconds"
+  ],
+  "description": "Supports Warcries . Supported Skills apply Exposure on Hitting enemies."
+}

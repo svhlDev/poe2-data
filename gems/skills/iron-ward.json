@@ -1,0 +1,30 @@
+{
+  "id": "iron-ward",
+  "name": "Iron Ward",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Physical",
+    "Nova"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Iron_Ward",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Stores (100 - 480) % of mitigated Physical damage, up to (65 - 22886)",
+    "200 % more Stun buildup",
+    "Nova radius is 6 metres",
+    "Stored damage grants up to 200 % more Area of Effect"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more Physical damage"
+  ],
+  "description": "While active, stores a percentage of the Physical damage that is prevented by your Armour or other sources of damage reduction. Using this Skill releases the stored damage as a nova of spikes."
+}

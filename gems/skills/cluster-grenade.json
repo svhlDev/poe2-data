@@ -1,0 +1,45 @@
+{
+  "id": "cluster-grenade",
+  "name": "Cluster Grenade",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Grenade",
+    "Fire"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Cluster_Grenade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 99.0,
+    "text": "(14 - 99) Mana"
+  },
+  "base_stats": {
+    "Tier": "13",
+    "Projectile Speed": "8 metres per Second",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Detonation Time is 2 seconds",
+    "Converts 20 % of Physical damage to Fire damage",
+    "Consumes 15 Heat if possible to Gain 50 % of damage as Fire damage",
+    "Projectiles cannot Fork",
+    "Explosion radius is 2.5 metres",
+    "Detonation Time is 3 seconds",
+    "Converts 40 % of Physical damage to Fire damage",
+    "Number of Projectiles cannot be modified",
+    "Fires 18 Projectiles",
+    "Consumes 15 Heat if possible to Gain 50 % of damage as Fire damage",
+    "Projectiles cannot Fork",
+    "Explosion radius is 1.4 metres"
+  ],
+  "quality_bonus": [
+    "Gain (0 - 20) % damage as Extra Fire Damage"
+  ],
+  "description": "Fire a bouncing Grenade that explodes when its fuse expires, throwing out a ring of mini Grenades that explode when they come to a stop."
+}

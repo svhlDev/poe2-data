@@ -1,0 +1,19 @@
+{
+  "id": "iron-greaves",
+  "name": "Iron Greaves",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "str": 17
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "57"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Iron_Greaves",
+  "patch": "0.5.2"
+}

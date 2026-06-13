@@ -1,0 +1,44 @@
+{
+  "id": "orb-of-storms",
+  "name": "Orb of Storms",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Sustained",
+    "Lightning",
+    "Duration",
+    "Chaining",
+    "Orb",
+    "Remnant",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Orb_of_Storms",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 129.0,
+    "text": "(12 - 129) Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 10.0,
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "Deals (1 - 14) to (8 - 260) Lightning Damage",
+    "Chains (3 - 5) times",
+    "Fires a bolt every 4 seconds, and when you cast a Spell near the Orb",
+    "Orb expires after firing 6 bolts",
+    "Orb radius is 3.6 metres",
+    "Orb duration is 12 seconds",
+    "Limit 1 Orb of Storms"
+  ],
+  "quality_bonus": [
+    "Orb expires after firing (0 - 6) bolts"
+  ],
+  "description": "Create an Orb of electricity that fires Chaining Lightning bolts at nearby enemies. The Orb leaves behind a Lightning Infusion Remnant when it expires."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "herald-of-blood",
+  "name": "Herald of Blood",
+  "tags": [
+    "Buff",
+    "Attack",
+    "Persistent",
+    "AoE",
+    "Physical",
+    "Herald",
+    "Payoff"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Herald_of_Blood",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Enemies with Blood Loss you kill explode",
+    "Can't be Evaded",
+    "Explosion radius is 1.5 metres",
+    "(4 - 107) to (6 - 160) base Physical Damage",
+    "Deals +15 % of exploded enemy's Blood Loss as unscalable Physical Attack Damage",
+    "(40 - 59) % chance to Aggravate Bleeding on Hit"
+  ],
+  "quality_bonus": [
+    "Buff grants (0 - 15) % increased Physical damage"
+  ],
+  "description": "While active, killing an enemy with Blood Loss will cause a bloody explosion that deals Physical Attack damage to surrounding enemies. This damage is not based on your Weapon , but is partially based on their accumulated Blood Loss . The explosion destroys their Corpse if the enemy was Normal or Magic , and has a chance to Aggravate Bleeding ."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "shocking-leap",
+  "name": "Shocking Leap",
+  "tags": [
+    "Support",
+    "AoE",
+    "Duration"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Shocking_Leap",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills create Shocked Ground for 4 seconds when they Critically Hit , no more than once per Skill use Shocked Ground created this way has a radius of 2 metres"
+  ],
+  "description": "Supports Skills that leap into the air and deal damage, causing them to create Shocked Ground the first time they Critically Hit an enemy."
+}

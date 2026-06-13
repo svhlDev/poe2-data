@@ -1,0 +1,17 @@
+{
+  "id": "slow-potency",
+  "name": "Slow Potency",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Slow_Potency",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Debuffs inflicted with Supported Skills have 15 % increased Slow Magnitude"
+  ],
+  "description": "Supports any skill, causing inflicted Slows to be more powerful."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "vitality-ii",
+  "name": "Vitality II",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Vitality_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Regenerate 2 % of maximum Life per second while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing you to gain Life Regeneration while the Skill is active."
+}

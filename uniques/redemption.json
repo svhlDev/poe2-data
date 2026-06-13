@@ -1,0 +1,22 @@
+{
+  "id": "redemption",
+  "name": "Redemption",
+  "base": "trarthan-cannon",
+  "base_name": "Trarthan Cannon",
+  "item_class": "Crossbows",
+  "required_level": 65,
+  "implicit": [
+    "Cannot load or fire Ammunition"
+  ],
+  "explicit": [
+    "(300 - 400) % increased Physical Damage",
+    "Hits with this Weapon have no Critical Damage Bonus",
+    "(20 - 40) % reduced Cooldown Recovery Rate",
+    "Gain 1 Explosive Rhythm every (2 - 3) times you use a Grenade Skill Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Redemption",
+  "patch": "0.5.2",
+  "base_absent": true
+}

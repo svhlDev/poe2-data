@@ -1,0 +1,36 @@
+{
+  "id": "trail-of-caltrops",
+  "name": "Trail of Caltrops",
+  "tags": [
+    "Attack",
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Projectile",
+    "Trigger",
+    "Physical",
+    "Duration",
+    "Hazard"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Trail_of_Caltrops",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Scatters 3 caltrops when you dodge",
+    "(6 - 159) to (9 - 238) base Physical Damage",
+    "Increases and reductions to Thorns Damage apply to Hit Damage with this skill",
+    "Maim on Hit",
+    "Caltrop radius is 0.5 metres",
+    "Caltrop duration is 8 seconds"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more Physical damage"
+  ],
+  "description": "While active, scatters caltrops in your wake when you dodge."
+}

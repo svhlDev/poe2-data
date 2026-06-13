@@ -1,0 +1,20 @@
+{
+  "id": "garukhans-resolve",
+  "name": "Garukhan's Resolve",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Attack",
+    "Conditional"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Garukhan's_Resolve",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Maximum Critical Hit chance with Supported Skills is 50 %",
+    "Attack Critical Hit Chance with Supported Skills Bifurcates"
+  ],
+  "description": "Supports Attack Skills you use yourself which do not already have some Condition for use. Supported Skills have a maximum Critical Hit chance , but will Bifurcate Critical Hit Chance ."
+}

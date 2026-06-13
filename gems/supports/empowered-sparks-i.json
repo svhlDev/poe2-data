@@ -1,0 +1,29 @@
+{
+  "id": "empowered-sparks-i",
+  "name": "Empowered Sparks I",
+  "tags": [
+    "Support",
+    "Projectile",
+    "Trigger",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Empowered_Sparks_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Generating a Power Charge with supported Skills Empowers 3 Attacks",
+    "Deals (1 - 8) to (7 - 144) Lightning Damage",
+    "Fires (4 - 9) Projectiles",
+    "Projectile duration is 2 seconds",
+    "Projectiles fired at the same time can Hit the same target no more than once every 0.66 seconds",
+    "Projectile duration is 2 seconds",
+    "Projectiles fired at the same time can Hit the same target no more than once every 0.66 seconds",
+    "Deals (5 - 122) to (7 - 182) Cold Damage",
+    "Deals (1 - 8) to (7 - 144) Lightning Damage",
+    "Fires (12 - 16) Projectiles in a circle"
+  ],
+  "description": "Supports Skills which generate Charges . When generating Power Charge with Supported Skills, Empower some of your Attacks to Trigger Spark Projectiles on use."
+}

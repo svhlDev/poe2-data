@@ -1,0 +1,21 @@
+{
+  "id": "beacon-of-azis",
+  "name": "Beacon of Azis",
+  "base": "solar-amulet",
+  "base_name": "Solar Amulet",
+  "item_class": "Amulets",
+  "required_level": 30,
+  "implicit": [
+    "+(10 - 15) to Spirit"
+  ],
+  "explicit": [
+    "+(60 - 100) to maximum Mana",
+    "+30 to Spirit",
+    "30 % increased Light Radius",
+    "Critical Hits ignore Enemy Monster Elemental Resistances"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Beacon_of_Azis",
+  "patch": "0.5.2"
+}

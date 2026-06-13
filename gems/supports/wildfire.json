@@ -1,0 +1,19 @@
+{
+  "id": "wildfire",
+  "name": "Wildfire",
+  "tags": [
+    "Support",
+    "AoE",
+    "Fire"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Wildfire",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Ignites inflicted by Supported Skills Spread to other enemies that stay within 1.5 metres for 1 second"
+  ],
+  "description": "Supports any skill that Hits enemies, Spreading Ignites it inflicts to nearby enemies after a delay."
+}

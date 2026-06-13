@@ -1,0 +1,18 @@
+{
+  "id": "ricochet-iii",
+  "name": "Ricochet III",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Ricochet_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Projectiles from Supported Skills Pierce all Targets",
+    "Modifiers to number of Projectiles instead apply to the number times Projectiles from Supported Skills Chain from terrain"
+  ],
+  "description": "Supports any Skill which creates Projectiles , causing those Projectiles to Chain when impacting terrain, at the cost of any additional Projectiles , as well as causing them to always Pierce ."
+}

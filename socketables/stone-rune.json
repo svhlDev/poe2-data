@@ -1,0 +1,23 @@
+{
+  "id": "stone-rune",
+  "name": "Stone Rune",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "martial_weapon": "Causes 30 % increased Stun Buildup",
+    "wand_or_staff": "Gain additional Stun Threshold equal to 12 % of maximum Energy Shield",
+    "armour": "+75 to Stun Threshold"
+  },
+  "stats": [
+    "Causes 30 % increased Stun Buildup",
+    "Gain additional Stun Threshold equal to 12 % of maximum Energy Shield",
+    "+75 to Stun Threshold"
+  ],
+  "source": "https://poe2db.tw/us/Stone_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "40 % increased Damage against Immobilised Enemies",
+    "wand_or_staff": "30 % increased Immobilisation buildup",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

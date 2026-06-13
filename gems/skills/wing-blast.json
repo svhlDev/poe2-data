@@ -1,0 +1,39 @@
+{
+  "id": "wing-blast",
+  "name": "Wing Blast",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Wyvern",
+    "AoE",
+    "Melee",
+    "Wind"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Wing_Blast",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 55.0,
+    "text": "(8 - 55) Mana"
+  },
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "+0.3 seconds to Total Attack Time",
+    "Cannot cause Stun buildup",
+    "Knocks Back Enemies",
+    "Blast length is 6 metres",
+    "15 % Surpassing chance to grant a Power Charge on Heavy Stun , modified by Monster Power",
+    "Shockwave radius is 2 metres",
+    "50 % more damage with Hits for Shockwaves originating from a Unique enemy"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more Physical damage"
+  ],
+  "description": "Shapeshift into a Wyvern and launch yourself backwards with a powerful wingbeat that Knocks Back enemies. Enemies Primed for Heavy Stun will be stunned, release a shockwave, and have a chance to grant you a Power Charge . This skill can be used while using other skills to interrupt them."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "cornathaum",
+  "name": "Cornathaum",
+  "base": "heavy-crown",
+  "base_name": "Heavy Crown",
+  "item_class": "Helmets",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(10 - 20) % increased Rarity of Items found",
+    "+(40 - 50) to Intelligence",
+    "30 % increased Light Radius",
+    "5 % increased Experience gain"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Cornathaum",
+  "patch": "0.5.2"
+}

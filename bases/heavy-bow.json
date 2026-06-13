@@ -1,0 +1,21 @@
+{
+  "id": "heavy-bow",
+  "name": "Heavy Bow",
+  "item_class": "Bows",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "dex": 114
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "45-75",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.2"
+  },
+  "tags": [
+    "Bows"
+  ],
+  "source": "https://poe2db.tw/us/Heavy_Bow",
+  "patch": "0.5.2"
+}

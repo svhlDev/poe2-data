@@ -1,0 +1,17 @@
+{
+  "id": "emerald-ring",
+  "name": "Emerald Ring",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": 26,
+  "requirements": {},
+  "implicit": [
+    "+(120 - 160) to Accuracy Rating"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Emerald_Ring",
+  "patch": "0.5.2"
+}

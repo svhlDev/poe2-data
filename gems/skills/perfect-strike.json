@@ -1,0 +1,38 @@
+{
+  "id": "perfect-strike",
+  "name": "Perfect Strike",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Fire",
+    "Channelling"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Perfect_Strike",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.2,
+    "amount_max": 41.92,
+    "text": "(6.2 - 41.92) Mana per second"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Attack Speed": "30% of base"
+  },
+  "stats": [
+    "Converts 40 % of Physical damage to Fire damage",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Converts 80 % of Physical damage to Fire damage",
+    "+3.5 metres to Melee Strike Range",
+    "While Dual Wielding , both weapons hit with 30 % less damage"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % more Attack Speed"
+  ],
+  "description": "Channel to charge up your weapon with Fire . Releasing with Perfect Timing will create a damaging wave of intense Fire ."
+}

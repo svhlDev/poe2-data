@@ -1,0 +1,22 @@
+{
+  "id": "feathered-fortress",
+  "name": "Feathered Fortress",
+  "base": "crescent-targe",
+  "base_name": "Crescent Targe",
+  "item_class": "Shields",
+  "required_level": 26,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "+(20 - 30) to Strength",
+    "+(20 - 30) to Dexterity",
+    "+(20 - 30) % to Fire Resistance",
+    "+(20 - 30) % to Cold Resistance",
+    "No Movement Speed Penalty while Shield is Raised"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Feathered_Fortress",
+  "patch": "0.5.2"
+}

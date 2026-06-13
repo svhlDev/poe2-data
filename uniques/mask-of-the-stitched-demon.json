@@ -1,0 +1,19 @@
+{
+  "id": "mask-of-the-stitched-demon",
+  "name": "Mask of the Stitched Demon",
+  "base": "feathered-tiara",
+  "base_name": "Feathered Tiara",
+  "item_class": "Vaal Helmets",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(120 - 160) % increased Energy Shield",
+    "+(17 - 23) % to Chaos Resistance",
+    "Cannot have Energy Shield",
+    "Regenerate 0.05 Life per second per Maximum Energy Shield"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Mask_of_the_Stitched_Demon",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "crescendo-i",
+  "name": "Crescendo I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Crescendo_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Final Strike of Supported Skills can be performed twice in succession"
+  ],
+  "description": "Supports Strikes that perform a Final Strike at the end of a combination of attacks, allowing you to use the Final Strike twice in succession."
+}

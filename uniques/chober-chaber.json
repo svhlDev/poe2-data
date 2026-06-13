@@ -1,0 +1,20 @@
+{
+  "id": "chober-chaber",
+  "name": "Chober Chaber",
+  "base": "leaden-greathammer",
+  "base_name": "Leaden Greathammer",
+  "item_class": "Two Hand Maces",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "+100 Intelligence Requirement",
+    "Adds (58 - 65) to (102 - 110) Physical Damage",
+    "+(80 - 100) to maximum Mana",
+    "+50 to Spirit",
+    "Increases and Reductions to Minion Damage also affect you"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Chober_Chaber",
+  "patch": "0.5.2"
+}

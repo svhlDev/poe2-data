@@ -1,0 +1,16 @@
+{
+  "id": "life-drain",
+  "name": "Life Drain",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Life_Drain",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Recover 12 % of maximum Life over four seconds when Supported Skills Cull an Enemy"
+  ],
+  "description": "Supports any skill that Hits enemies, causing you to recover Life when it Culls an enemy."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "khatals-rejuvenation",
+  "name": "Khatal's Rejuvenation",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Remnant"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Khatal's_Rejuvenation",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Remnants created by Supported Skills grant Khatal's Rejuvenation when collected"
+  ],
+  "description": "Supports Skills that generate Remnants . Picking up Remnants from Supported Skills grants Khatal's Rejuvenation ."
+}

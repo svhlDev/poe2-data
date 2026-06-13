@@ -1,0 +1,22 @@
+{
+  "id": "shaman-mantle",
+  "name": "Shaman Mantle",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 28,
+  "requirements": {
+    "str": 26,
+    "int": 26
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "129",
+    "Energy Shield": "41",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Shaman_Mantle",
+  "patch": "0.5.2"
+}

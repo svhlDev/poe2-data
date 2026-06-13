@@ -1,0 +1,23 @@
+{
+  "id": "burning-inscription",
+  "name": "Burning Inscription",
+  "tags": [
+    "Support",
+    "AoE",
+    "Trigger",
+    "Fire"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Burning_Inscription",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Supported Skills trigger Burning Inscription after their Runic Inscriptions expire",
+    "Create Ignited Ground , Igniting enemies as though dealing Fire Damage equal to 20 % of your Maximum Mana",
+    "Ignited Ground radius is 2 metres",
+    "Ignited Ground duration is 4 seconds"
+  ],
+  "description": "Create Ignited Ground Igniting Enemies based on a percentage of your Maximum Mana."
+}

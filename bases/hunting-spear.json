@@ -1,0 +1,26 @@
+{
+  "id": "hunting-spear",
+  "name": "Hunting Spear",
+  "item_class": "Spears",
+  "subtype": "",
+  "required_level": 10,
+  "requirements": {
+    "str": 9,
+    "dex": 17
+  },
+  "implicit": [
+    "Grants Skill: Spear Throw",
+    "(15 - 25) % chance to Maim on Hit"
+  ],
+  "base_stats": {
+    "Physical Damage": "10-17",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.55",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Spears"
+  ],
+  "source": "https://poe2db.tw/us/Hunting_Spear",
+  "patch": "0.5.2"
+}

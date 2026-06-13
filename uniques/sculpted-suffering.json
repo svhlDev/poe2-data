@@ -1,0 +1,22 @@
+{
+  "id": "sculpted-suffering",
+  "name": "Sculpted Suffering",
+  "base": "warpick",
+  "base_name": "Warpick",
+  "item_class": "One Hand Maces",
+  "required_level": 22,
+  "implicit": [
+    "+(5 - 10) % to Critical Damage Bonus"
+  ],
+  "explicit": [
+    "Adds (21 - 26) to (25 - 31) Physical Damage",
+    "(10 - 15) % increased Attack Speed",
+    "Breaks Armour equal to 40 % of damage from Hits with this weapon",
+    "Fully Armour Broken enemies you kill with Hits Shatter"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Sculpted_Suffering",
+  "patch": "0.5.2",
+  "base_absent": true
+}

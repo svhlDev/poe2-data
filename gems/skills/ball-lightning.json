@@ -1,0 +1,47 @@
+{
+  "id": "ball-lightning",
+  "name": "Ball Lightning",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Projectile",
+    "Sustained",
+    "Lightning",
+    "Duration",
+    "Chaining",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ball_Lightning",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 96.0,
+    "text": "(9 - 96) Mana"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 9.0,
+  "base_stats": {
+    "Tier": "11",
+    "Projectile Speed": "4 metres per Second"
+  },
+  "stats": [
+    "Deals (1 - 6) to (4 - 105) Lightning Damage",
+    "Hits enemies in range every 0.2 seconds",
+    "375 % more chance to Shock",
+    "Bolts target enemies within 1.8 metres",
+    "Fire-Infused explosion radius is 2.6 metres",
+    "Creates Ignited Ground every 0.35 seconds",
+    "Fire-Infused explosion deals (19 - 570) to (29 - 856) Fire damage",
+    "Ignited Ground radius is 0.9 metres",
+    "Ignited Ground duration is 4 seconds",
+    "Ignites as though dealing (22 - 744) to (33 - 1116) Fire damage"
+  ],
+  "quality_bonus": [
+    "(-30 - 0) % more Projectile Speed"
+  ],
+  "description": "Fire a slow-moving Projectile that moves through enemies. The Projectile itself does not Hit enemies, but repeatedly discharges bolts of Lightning at nearby enemies. Consumes a Fire Infusion if possible to slow down over time, create Ignited Ground as it travels, and explode dealing Fire damage in an Area after it dissipates."
+}

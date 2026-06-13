@@ -1,0 +1,16 @@
+{
+  "id": "guatelitzis-soul-core-of-endurance",
+  "name": "Guatelitzi's Soul Core of Endurance",
+  "type": "soul-core",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "50 % chance when you gain an Endurance Charge to gain an additional Endurance Charge",
+    "wand_or_staff": "50 % chance when you gain an Endurance Charge to gain an additional Endurance Charge"
+  },
+  "stats": [
+    "50 % chance when you gain an Endurance Charge to gain an additional Endurance Charge",
+    "50 % chance when you gain an Endurance Charge to gain an additional Endurance Charge"
+  ],
+  "source": "https://poe2db.tw/us/Guatelitzi's_Soul_Core_of_Endurance",
+  "patch": "0.5.2"
+}

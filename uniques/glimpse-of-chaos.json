@@ -1,0 +1,22 @@
+{
+  "id": "glimpse-of-chaos",
+  "name": "Glimpse of Chaos",
+  "base": "tribal-mask",
+  "base_name": "Tribal Mask",
+  "item_class": "Vaal Helmets",
+  "required_level": 52,
+  "implicit": [],
+  "explicit": [
+    "Can be modified while Corrupted",
+    "+(50 - 150) to maximum Life",
+    "+(50 - 150) to maximum Mana",
+    "(-30 - 30) % to Fire Resistance",
+    "(-30 - 30) % to Cold Resistance",
+    "(-30 - 30) % to Lightning Resistance",
+    "Chaos Resistance is zero"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Glimpse_of_Chaos",
+  "patch": "0.5.2"
+}

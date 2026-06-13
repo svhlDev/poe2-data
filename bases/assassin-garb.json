@@ -1,0 +1,24 @@
+{
+  "id": "assassin-garb",
+  "name": "Assassin Garb",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 73,
+  "requirements": {
+    "dex": 67,
+    "int": 67
+  },
+  "implicit": [
+    "5 % increased Movement Speed"
+  ],
+  "base_stats": {
+    "Evasion Rating": "248",
+    "Energy Shield": "76",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Assassin_Garb",
+  "patch": "0.5.2"
+}

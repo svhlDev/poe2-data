@@ -1,0 +1,18 @@
+{
+  "id": "focused-curse",
+  "name": "Focused Curse",
+  "tags": [
+    "Support",
+    "Curse"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Focused_Curse",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Curse zones from Supported Skills erupt after 50 % less delay"
+  ],
+  "description": "Supports Curse skills, causing them to Curse enemies more quickly after being cast."
+}

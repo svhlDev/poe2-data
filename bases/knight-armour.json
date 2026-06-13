@@ -1,0 +1,22 @@
+{
+  "id": "knight-armour",
+  "name": "Knight Armour",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 41,
+    "dex": 41
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "195",
+    "Evasion Rating": "176",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Knight_Armour",
+  "patch": "0.5.2"
+}

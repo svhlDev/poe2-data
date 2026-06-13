@@ -1,0 +1,33 @@
+{
+  "id": "raise-shield",
+  "name": "Raise Shield",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Physical",
+    "Channelling"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Raise_Shield",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "amount_max": 0.0,
+    "text": "0 Mana 0 Mana per second"
+  },
+  "cast_time": 0.55,
+  "critical_chance": 5.0,
+  "base_stats": {},
+  "stats": [
+    "Shield Bash causes 600 % more Heavy Stun buildup",
+    "Shield Bash always Light Stuns Shield Bash Dazes if holding a Tower Shield",
+    "Shield Bash can't be Evaded",
+    "Shield Bash deals 3 to 4 Physical Damage per 5 Armour on Shield"
+  ],
+  "quality_bonus": [],
+  "description": "Raise your Shield to Block all incoming Blockable hits. Release immediately after Blocking when an enemy is close to perform a Shield Bash, damaging and Stunning enemies. While your Shield is raised you cannot be Light Stunned by hits you Block , but Blocking too much damage may Heavy Stun you. You cannot Evade while your Shield is raised, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup."
+}

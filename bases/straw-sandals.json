@@ -1,0 +1,17 @@
+{
+  "id": "straw-sandals",
+  "name": "Straw Sandals",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "14"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Straw_Sandals",
+  "patch": "0.5.2"
+}

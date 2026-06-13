@@ -1,0 +1,18 @@
+{
+  "id": "lasting-shock",
+  "name": "Lasting Shock",
+  "tags": [
+    "Support",
+    "Lightning"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Lasting_Shock",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 100 % increased Shock Duration",
+    "Supported Skills have 30 % less chance to Shock"
+  ],
+  "description": "Supports any skill that Hits enemies or inflicts Shock , causing its Shocks to be inflicted less often but last longer."
+}

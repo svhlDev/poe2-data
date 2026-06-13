@@ -1,0 +1,21 @@
+{
+  "id": "soul-mantle",
+  "name": "Soul Mantle",
+  "base": "sacrificial-mantle",
+  "base_name": "Sacrificial Mantle",
+  "item_class": "Vaal Body Armours",
+  "required_level": 36,
+  "implicit": [],
+  "explicit": [
+    "(80 - 120) % increased Armour and Energy Shield",
+    "+75 to Spirit",
+    "+10 to Strength",
+    "+15 to Intelligence",
+    "+1 to maximum number of Summoned Totems",
+    "Inflicts a random Curse on you when your Totems die, ignoring Curse limit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Soul_Mantle",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "tornado",
+  "name": "Tornado",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Physical",
+    "Duration",
+    "Wind",
+    "Storm"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Tornado",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 110.0,
+    "text": "(10 - 110) Mana"
+  },
+  "cast_time": 0.75,
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "Deals (3 - 146.1) Physical damage per second",
+    "Modifiers to Spell Damage apply to Debuff 's Damage over Time",
+    "Tornado radius is 3 metres",
+    "Deals (6.1 - 292.2) damage per second of each absorbed Elemental Damage type",
+    "Tornado duration is 8 seconds",
+    "Limit 1 Tornado"
+  ],
+  "quality_bonus": [
+    "+ (0 - 2) to Limit of Tornadoes"
+  ],
+  "description": "Create a storm that sucks in enemies and deals Physical damage over time. A Tornado that overlaps an Elemental Ground Surface absorbs that surface's Debuff , applying it to enemies inside the Tornado and causing the Tornado to deal extra damage of that element."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dustbloom",
+  "name": "Dustbloom",
+  "base": "studded-vest",
+  "base_name": "Studded Vest",
+  "item_class": "Body Armours",
+  "required_level": 26,
+  "implicit": [],
+  "explicit": [
+    "(100 - 150) % increased Evasion Rating",
+    "+(20 - 30) % to Cold Resistance",
+    "Maximum 10 Fragile Regrowth",
+    "0.5 % of maximum Life Regenerated per second per Fragile Regrowth",
+    "10 % increased Mana Regeneration Rate per Fragile Regrowth",
+    "Lose all Fragile Regrowth when Hit",
+    "Gain 1 Fragile Regrowth each second"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Dustbloom",
+  "patch": "0.5.2"
+}

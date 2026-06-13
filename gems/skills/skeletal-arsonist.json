@@ -1,0 +1,30 @@
+{
+  "id": "skeletal-arsonist",
+  "name": "Skeletal Arsonist",
+  "tags": [
+    "Minion",
+    "Persistent",
+    "Fire",
+    "Detonator"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Skeletal_Arsonist",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "3",
+    "Reservation": "(90 - 39) Spirit"
+  },
+  "stats": [
+    "Can target Minions with (29 - 1379) Life or less",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Deals additional Fire damage equal to 8 % of Minion 's maximum Life",
+    "Can target Minions with (30 - 1096) Life or less",
+    "Explosion radius is 2.4 metres"
+  ],
+  "quality_bonus": [
+    "Fires +(0 - 2) Projectiles"
+  ],
+  "description": "Activate to summon bomb-throwing, Reviving Skeletal Arsonists that can detonate other Minions on Command ."
+}

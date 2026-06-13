@@ -1,0 +1,17 @@
+{
+  "id": "arakaalis-lust",
+  "name": "Arakaali's Lust",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Arakaali's_Lust",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 8 % more Damage with Hits for each Poison on the Enemy, up to 40 %"
+  ],
+  "description": "Supports any Skill that Hits Enemies, causing it to deal increasingly higher damage the more Poisons are on the target."
+}

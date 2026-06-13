@@ -1,0 +1,21 @@
+{
+  "id": "brimmed-helm",
+  "name": "Brimmed Helm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 5,
+  "requirements": {
+    "str": 7,
+    "dex": 7
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "26",
+    "Evasion Rating": "20"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Brimmed_Helm",
+  "patch": "0.5.2"
+}

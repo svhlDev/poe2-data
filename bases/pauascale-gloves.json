@@ -1,0 +1,19 @@
+{
+  "id": "pauascale-gloves",
+  "name": "Pauascale Gloves",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "int": 56
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "34"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Pauascale_Gloves",
+  "patch": "0.5.2"
+}

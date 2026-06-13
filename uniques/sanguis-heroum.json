@@ -1,0 +1,21 @@
+{
+  "id": "sanguis-heroum",
+  "name": "Sanguis Heroum",
+  "base": "staunching-charm",
+  "base_name": "Staunching Charm",
+  "item_class": "Charms",
+  "required_level": 18,
+  "implicit": [
+    "Used when you start Bleeding"
+  ],
+  "explicit": [
+    "Gains (0.15 - 0.2) Charges per Second",
+    "Creates Consecrated Ground on use",
+    "charm create consecrated ground when used duration ms [4000]",
+    "charm create consecrated ground when used radius [14]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Sanguis_Heroum",
+  "patch": "0.5.2"
+}

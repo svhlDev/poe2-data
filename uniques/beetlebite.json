@@ -1,0 +1,19 @@
+{
+  "id": "beetlebite",
+  "name": "Beetlebite",
+  "base": "velour-shoes",
+  "base_name": "Velour Shoes",
+  "item_class": "Boots",
+  "required_level": 52,
+  "implicit": [],
+  "explicit": [
+    "(20 - 30) % increased Movement Speed",
+    "(60 - 120) % increased Evasion and Energy Shield",
+    "Aggravate Bleeding on Enemies when they Enter your Presence",
+    "100 % increased Thorns damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Beetlebite",
+  "patch": "0.5.2"
+}

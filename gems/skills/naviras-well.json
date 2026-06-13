@@ -1,0 +1,26 @@
+{
+  "id": "naviras-well",
+  "name": "Navira's Well",
+  "tags": [
+    "Command",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Navira's_Well",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 63.0,
+    "text": "(6 - 63) Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Buff duration is 6 seconds",
+    "Buff grants (10 - 109) % Increased Energy Shield Recharge Rate"
+  ],
+  "quality_bonus": [],
+  "description": "Command Navira to bolster your Energy Shield , causing it to begin Recharging immediately and granting you increased Energy Shield Recharge Rate for a duration."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "veilpiercer",
+  "name": "Veilpiercer",
+  "base": "amethyst-ring",
+  "base_name": "Amethyst Ring",
+  "item_class": "Rings",
+  "required_level": 20,
+  "implicit": [
+    "+(7 - 13) % to Chaos Resistance"
+  ],
+  "explicit": [
+    "+(60 - 100) to maximum Mana",
+    "+(15 - 25) to Intelligence",
+    "Curses you inflict can affect Hexproof Enemies",
+    "Curses you inflict spread to enemies within 3 metres when Cursed enemy dies",
+    "Gain 1 Dark Whisper every second there is a Cursed Enemy in your Presence",
+    "(20 - 40) % increased Damage with Hits against targets in your Presence"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Veilpiercer",
+  "patch": "0.5.2"
+}

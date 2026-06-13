@@ -1,0 +1,20 @@
+{
+  "id": "greymake",
+  "name": "Greymake",
+  "base": "brimmed-helm",
+  "base_name": "Brimmed Helm",
+  "item_class": "Ezomyte Helmets",
+  "required_level": 5,
+  "implicit": [],
+  "explicit": [
+    "+(30 - 50) to Strength",
+    "+(30 - 50) to Dexterity",
+    "+(30 - 50) to Intelligence",
+    "-1 to all Attributes per Level",
+    "Has 4 Augment Sockets (Hidden)"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Greymake",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "scolds-bridle",
+  "name": "Scold's Bridle",
+  "base": "jade-tiara",
+  "base_name": "Jade Tiara",
+  "item_class": "Helmets",
+  "required_level": 50,
+  "implicit": [],
+  "explicit": [
+    "+(75 - 150) to maximum Energy Shield",
+    "(60 - 100) % increased Spell Damage",
+    "+(80 - 100) to maximum Mana",
+    "15 % reduced Cast Speed",
+    "Take (25 - 100) % of Mana Costs you pay for Skills as Physical Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Scolds_Bridle",
+  "patch": "0.5.2"
+}

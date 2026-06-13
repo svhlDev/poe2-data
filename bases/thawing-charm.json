@@ -1,0 +1,17 @@
+{
+  "id": "thawing-charm",
+  "name": "Thawing Charm",
+  "item_class": "Charms",
+  "subtype": "",
+  "required_level": 12,
+  "requirements": {},
+  "implicit": [
+    "Used when you become Frozen"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Charms"
+  ],
+  "source": "https://poe2db.tw/us/Thawing_Charm",
+  "patch": "0.5.2"
+}

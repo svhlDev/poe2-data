@@ -1,0 +1,23 @@
+{
+  "id": "the-hollow-mask",
+  "name": "The Hollow Mask",
+  "base": "hewn-mask",
+  "base_name": "Hewn Mask",
+  "item_class": "Helmets",
+  "required_level": 5,
+  "implicit": [
+    "Grants Skill: Level 2 Wildwood's Gifts"
+  ],
+  "explicit": [
+    "+(60 - 80) to maximum Life",
+    "15 % additional Physical Damage Reduction",
+    "-10 % to all Elemental Resistances",
+    "+13 % to Chaos Resistance",
+    "Remnants you create affect Allies in your Presence as well as you when collected",
+    "(80 - 100) % increased Reservation Efficiency of Remnant Skills"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Hollow_Mask",
+  "patch": "0.5.2"
+}

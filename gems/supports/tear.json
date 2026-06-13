@@ -1,0 +1,20 @@
+{
+  "id": "tear",
+  "name": "Tear",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Tear",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "50 % Chance for On-Kill Effects caused by killing blows on Bleeding Enemies with Supported Skills to occur twice"
+  ],
+  "description": "Supports Melee Attacks you use or Trigger yourself. On-Kill effects caused by Killing Blows with Supported Skills on Bleeding enemies have a chance to occur twice."
+}

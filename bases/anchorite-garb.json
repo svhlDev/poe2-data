@@ -1,0 +1,22 @@
+{
+  "id": "anchorite-garb",
+  "name": "Anchorite Garb",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "dex": 31,
+    "int": 31
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "132",
+    "Energy Shield": "46",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Anchorite_Garb",
+  "patch": "0.5.2"
+}

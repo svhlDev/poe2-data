@@ -1,0 +1,17 @@
+{
+  "id": "shabby-hood",
+  "name": "Shabby Hood",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "19"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Shabby_Hood",
+  "patch": "0.5.2"
+}

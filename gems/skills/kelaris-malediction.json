@@ -1,0 +1,23 @@
+{
+  "id": "kelaris-malediction",
+  "name": "Kelari's Malediction",
+  "tags": [
+    "Minion",
+    "Persistent",
+    "Command",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Kelari's_Malediction",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "(0.9 - 1.5) second duration between Corpse consumptions",
+    "Maximum (4 - 8) Corpse Beetles",
+    "Summons 2 Beetles per Corpse consumed"
+  ],
+  "quality_bonus": [],
+  "description": "Harness Kelari's power to passively Consume Corpses in your Presence , causing Corpse Beetle Minions to burst forth. The Beetles passively follow you until Commanded . On your Command , they rush the target and explode."
+}

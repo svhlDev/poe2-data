@@ -1,0 +1,21 @@
+{
+  "id": "shortbow",
+  "name": "Shortbow",
+  "item_class": "Bows",
+  "subtype": "",
+  "required_level": 5,
+  "requirements": {
+    "dex": 12
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "7-14",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.25"
+  },
+  "tags": [
+    "Bows"
+  ],
+  "source": "https://poe2db.tw/us/Shortbow",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bushwhack",
+  "name": "Bushwhack",
+  "base": "lizardscale-boots",
+  "base_name": "Lizardscale Boots",
+  "item_class": "Ezomyte Boots",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(15 - 25) % increased Movement Speed",
+    "(50 - 80) % increased Evasion Rating",
+    "+(10 - 20) to Dexterity",
+    "Physical Damage is Pinning"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Bushwhack",
+  "patch": "0.5.2"
+}

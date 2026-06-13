@@ -1,0 +1,21 @@
+{
+  "id": "waveshaper",
+  "name": "Waveshaper",
+  "base": "tideseer-mantle",
+  "base_name": "Tideseer Mantle",
+  "item_class": "Body Armours",
+  "required_level": 51,
+  "implicit": [],
+  "explicit": [
+    "+(100 - 200) to maximum Energy Shield",
+    "+(20 - 40) to Spirit",
+    "+(25 - 35) % to Fire Resistance",
+    "+(25 - 35) % to Cold Resistance",
+    "Increases and Reductions to Mana Regeneration Rate also apply to Energy Shield Recharge Rate",
+    "Gain (30 - 50) % of Maximum Mana as Armour"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Waveshaper",
+  "patch": "0.5.2"
+}

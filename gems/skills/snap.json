@@ -1,0 +1,44 @@
+{
+  "id": "snap",
+  "name": "Snap",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Lightning",
+    "Cold",
+    "Fire",
+    "Payoff",
+    "Remnant",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Snap",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 89.0,
+    "text": "(8 - 89) Mana"
+  },
+  "cast_time": 0.5,
+  "critical_chance": 13.0,
+  "base_stats": {
+    "Tier": "5"
+  },
+  "stats": [
+    "Deals (14 - 473) to (21 - 709) Cold Damage",
+    "Enemy explosion radius is 1.6 metres",
+    "Frostbolt explosion radius is 3.2 metres",
+    "50 % more damage with Hits for blasts originating from a Unique enemy",
+    "Enemy explosion radius is 1.6 metres",
+    "Deals (1 - 27) to (15 - 512) Lightning Damage",
+    "Enemy explosion radius is 1.6 metres",
+    "Deals (6 - 192) to (8 - 288) Fire Damage"
+  ],
+  "quality_bonus": [
+    "(0 - 100) % increased Cooldown Recovery Rate"
+  ],
+  "description": "Consume the elemental energy from a Frozen , Shocked or Ignited enemy, creating an elemental blast that leaves behind an Infusion Remnant . The blast will spread to other enemies affected by the same Ailment , but those blasts cannot spread further. Can also be cast on a Frostbolt to create a larger cold blast."
+}

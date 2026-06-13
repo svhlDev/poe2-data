@@ -1,0 +1,15 @@
+{
+  "id": "ruby",
+  "name": "Ruby",
+  "item_class": "Jewels",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Jewels"
+  ],
+  "source": "https://poe2db.tw/us/Ruby",
+  "patch": "0.5.2"
+}

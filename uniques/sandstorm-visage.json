@@ -1,0 +1,19 @@
+{
+  "id": "sandstorm-visage",
+  "name": "Sandstorm Visage",
+  "base": "chain-tiara",
+  "base_name": "Chain Tiara",
+  "item_class": "Helmets",
+  "required_level": 52,
+  "implicit": [],
+  "explicit": [
+    "+(80 - 120) to maximum Energy Shield",
+    "+(20 - 30) to Dexterity",
+    "Enemies in your Presence are Blinded",
+    "Every second, inflicts Critical Weakness on enemies in your Presence for (15 - 20) seconds"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Sandstorm_Visage",
+  "patch": "0.5.2"
+}

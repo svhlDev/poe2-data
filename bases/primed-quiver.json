@@ -1,0 +1,17 @@
+{
+  "id": "primed-quiver",
+  "name": "Primed Quiver",
+  "item_class": "Quivers",
+  "subtype": "",
+  "required_level": 51,
+  "requirements": {},
+  "implicit": [
+    "(7 - 10) % increased Attack Speed"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Quivers"
+  ],
+  "source": "https://poe2db.tw/us/Primed_Quiver",
+  "patch": "0.5.2"
+}

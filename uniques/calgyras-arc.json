@@ -1,0 +1,23 @@
+{
+  "id": "calgyras-arc",
+  "name": "Calgyra's Arc",
+  "base": "ornate-buckler",
+  "base_name": "Ornate Buckler",
+  "item_class": "Bucklers",
+  "required_level": 52,
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "explicit": [
+    "(60 - 100) % increased Evasion Rating",
+    "+(60 - 100) to maximum Mana",
+    "+(10 - 20) to Intelligence",
+    "Infinite Parry Range",
+    "50 % increased Parried Debuff Duration",
+    "parry skill art variation from item [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Calgyras_Arc",
+  "patch": "0.5.2"
+}

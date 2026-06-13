@@ -1,0 +1,21 @@
+{
+  "id": "bereks-respite",
+  "name": "Berek's Respite",
+  "base": "two-stone-ring",
+  "base_name": "Two-Stone Ring",
+  "item_class": "Rings",
+  "required_level": 42,
+  "implicit": [
+    "+(12 - 16) % to Fire and Lightning Resistances"
+  ],
+  "explicit": [
+    "+(10 - 20) to Strength and Dexterity",
+    "+(10 - 20) % to Fire and Lightning Resistances",
+    "(15 - 25) % increased Critical Damage Bonus while Shocked",
+    "Wind Skills which can be boosted by Elemental Ground Surfaces count as being boosted by Ignited Ground"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Bereks_Respite",
+  "patch": "0.5.2"
+}

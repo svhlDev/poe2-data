@@ -1,0 +1,16 @@
+{
+  "id": "the-adorned",
+  "name": "The Adorned",
+  "base": "diamond",
+  "base_name": "Diamond",
+  "item_class": "Vaal Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "(0 - 150) % increased Effect of Jewel Socket Passive Skills containing Corrupted Magic Jewels"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Adorned",
+  "patch": "0.5.2"
+}

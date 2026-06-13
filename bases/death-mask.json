@@ -1,0 +1,21 @@
+{
+  "id": "death-mask",
+  "name": "Death Mask",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "dex": 50,
+    "int": 50
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "163",
+    "Energy Shield": "50"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Death_Mask",
+  "patch": "0.5.2"
+}

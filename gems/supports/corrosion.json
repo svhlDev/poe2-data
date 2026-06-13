@@ -1,0 +1,19 @@
+{
+  "id": "corrosion",
+  "name": "Corrosion",
+  "tags": [
+    "Support",
+    "Physical",
+    "Chaos"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Corrosion",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Poison applied by supported Skills also Breaks Armour equal to 80 % of Poison damage"
+  ],
+  "description": "Supports any skill that Hits enemies, causing Poison it applies to also Break enemy Armour . Cannot support skills that Consume Fully Broken Armour ."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "skeletal-reaver",
+  "name": "Skeletal Reaver",
+  "tags": [
+    "Minion",
+    "Persistent",
+    "Physical"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Skeletal_Reaver",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "9",
+    "Reservation": "(90 - 30) Spirit"
+  },
+  "stats": [
+    "Lose 1 % of maximum Life per second 20 % more Life loss each second",
+    "Gain 2 Rage on Hit"
+  ],
+  "quality_bonus": [
+    "Break Armour equal to (0 - 30) % of Physical damage dealt"
+  ],
+  "description": "Activate to summon aggressive, Reviving Skeletal Reavers that can enrage on Command . Skeletal Reavers do more Attack Damage and gain increased Attack speed based on their Rage"
+}

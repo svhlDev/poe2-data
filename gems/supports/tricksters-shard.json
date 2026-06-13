@@ -1,0 +1,25 @@
+{
+  "id": "tricksters-shard",
+  "name": "Trickster's Shard",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Trickster's_Shard",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Spells Trigger Fragment Self",
+    "Supported Spells deal 50 % less Damage when cast by Fractured Mimics",
+    "Fractured Mimics are created within 1.5 metres",
+    "Fractured Mimic duration is 5 seconds",
+    "Limit 4 Fractured Mimics"
+  ],
+  "description": "Supports non-instant Spells you cast yourself. Supported Spells will Trigger Fragment Self, creating a Fractured Mimic which will cast that Spell if you get enough of them."
+}

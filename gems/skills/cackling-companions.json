@@ -1,0 +1,21 @@
+{
+  "id": "cackling-companions",
+  "name": "Cackling Companions",
+  "tags": [
+    "Minion",
+    "Companion",
+    "Persistent",
+    "Physical"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Cackling_Companions",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Summons (6 - 9) Hyenas"
+  ],
+  "quality_bonus": [],
+  "description": "Activate to summon a cackle of Hyena Companions . The cackle is treated as a single Companion for effects that count or limit Companions , regardless of the number of Hyenas in the cackle. Hyenas whoop when they first appear, Hindering nearby enemies, and have a chance to Maim enemies they Hit ."
+}

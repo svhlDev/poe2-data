@@ -1,0 +1,19 @@
+{
+  "id": "wanderlust",
+  "name": "Wanderlust",
+  "base": "wrapped-sandals",
+  "base_name": "Wrapped Sandals",
+  "item_class": "Ezomyte Boots",
+  "required_level": 11,
+  "implicit": [],
+  "explicit": [
+    "20 % increased Movement Speed",
+    "+(10 - 20) to maximum Energy Shield",
+    "+5 to Dexterity",
+    "Your speed is unaffected by Slows"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Wanderlust",
+  "patch": "0.5.2"
+}

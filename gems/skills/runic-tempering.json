@@ -1,0 +1,28 @@
+{
+  "id": "runic-tempering",
+  "name": "Runic Tempering",
+  "tags": [
+    "Channelling"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Runic_Tempering",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 2.9,
+    "amount_max": 19.65,
+    "text": "(2.9 - 19.65) Mana per second"
+  },
+  "base_stats": {},
+  "stats": [
+    "Backlash radius is 1.9 metres",
+    "Can backlash once every 0.4 seconds",
+    "You take 10 % less Damage from Hits while you have Runic Plates",
+    "A Runic Plate is lost for every 5 backlashes",
+    "Maximum 4 Runic Plates"
+  ],
+  "quality_bonus": [],
+  "description": "Channel to imbue your armour with Runic Plates. When you are Hit while you have these plates, some of the damage you would take will be prevented, and this skill will cause backlash, dealing your Thorns damage in an area around your attacker."
+}

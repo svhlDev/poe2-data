@@ -1,0 +1,18 @@
+{
+  "id": "for-utopia",
+  "name": "For Utopia",
+  "base": "stone-charm",
+  "base_name": "Stone Charm",
+  "item_class": "Charms",
+  "required_level": 8,
+  "implicit": [
+    "Used when you become Stunned"
+  ],
+  "explicit": [
+    "Defend with 200% of Armour during effect"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/For_Utopia",
+  "patch": "0.5.2"
+}

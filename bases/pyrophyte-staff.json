@@ -1,0 +1,19 @@
+{
+  "id": "pyrophyte-staff",
+  "name": "Pyrophyte Staff",
+  "item_class": "Staves",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "int": 31
+  },
+  "implicit": [
+    "Grants Skill: Solar Orb"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Staves"
+  ],
+  "source": "https://poe2db.tw/us/Pyrophyte_Staff",
+  "patch": "0.5.2"
+}

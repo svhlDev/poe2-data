@@ -1,0 +1,23 @@
+{
+  "id": "lesser-vision-rune",
+  "name": "Lesser Vision Rune",
+  "type": "rune",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "+60 to Accuracy Rating",
+    "wand_or_staff": "16 % increased Critical Hit Chance for Spells",
+    "armour": "8 % increased Life and Mana Recovery from Flasks"
+  },
+  "stats": [
+    "+60 to Accuracy Rating",
+    "16 % increased Critical Hit Chance for Spells",
+    "8 % increased Life and Mana Recovery from Flasks"
+  ],
+  "source": "https://poe2db.tw/us/Lesser_Vision_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "Attacks have +1 % to Critical Hit Chance",
+    "wand_or_staff": "25 % increased Critical Damage Bonus",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

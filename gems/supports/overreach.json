@@ -1,0 +1,19 @@
+{
+  "id": "overreach",
+  "name": "Overreach",
+  "tags": [
+    "Support",
+    "Attack",
+    "AoE"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Overreach",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 40 % increased Area of Effect",
+    "Supported Skills have 80 % less Accuracy Rating against Enemies within two metres"
+  ],
+  "description": "Supports Attack Skills which deal Damage in an Area. Supported Skills have significantly increased Area of Effect, but are less Accurate against nearby targets."
+}

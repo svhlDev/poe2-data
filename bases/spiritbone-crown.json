@@ -1,0 +1,21 @@
+{
+  "id": "spiritbone-crown",
+  "name": "Spiritbone Crown",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 36,
+    "int": 36
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "128",
+    "Energy Shield": "37"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Spiritbone_Crown",
+  "patch": "0.5.2"
+}

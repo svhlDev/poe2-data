@@ -1,0 +1,21 @@
+{
+  "id": "doubled-gauntlets",
+  "name": "Doubled Gauntlets",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 24,
+    "dex": 24
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "49",
+    "Evasion Rating": "43"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Doubled_Gauntlets",
+  "patch": "0.5.2"
+}

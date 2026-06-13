@@ -1,0 +1,24 @@
+{
+  "id": "ironhead-spear",
+  "name": "Ironhead Spear",
+  "item_class": "Spears",
+  "subtype": "",
+  "required_level": 5,
+  "requirements": {
+    "dex": 10
+  },
+  "implicit": [
+    "Grants Skill: Spear Throw"
+  ],
+  "base_stats": {
+    "Physical Damage": "9-12",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.6",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Spears"
+  ],
+  "source": "https://poe2db.tw/us/Ironhead_Spear",
+  "patch": "0.5.2"
+}

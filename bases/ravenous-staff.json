@@ -1,0 +1,19 @@
+{
+  "id": "ravenous-staff",
+  "name": "Ravenous Staff",
+  "item_class": "Staves",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "int": 114
+  },
+  "implicit": [
+    "Grants Skill: Feast of Flesh"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Staves"
+  ],
+  "source": "https://poe2db.tw/us/Ravenous_Staff",
+  "patch": "0.5.2"
+}

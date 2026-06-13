@@ -1,0 +1,21 @@
+{
+  "id": "furtive-wraps",
+  "name": "Furtive Wraps",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "dex": 36,
+    "int": 36
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "66",
+    "Energy Shield": "21"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Furtive_Wraps",
+  "patch": "0.5.2"
+}

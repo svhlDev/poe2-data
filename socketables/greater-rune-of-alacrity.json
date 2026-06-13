@@ -1,0 +1,20 @@
+{
+  "id": "greater-rune-of-alacrity",
+  "name": "Greater Rune of Alacrity",
+  "type": "rune",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "8 % increased Skill Speed",
+    "armour": "Debuffs on you expire 8 % faster"
+  },
+  "stats": [
+    "8 % increased Skill Speed",
+    "Debuffs on you expire 8 % faster"
+  ],
+  "source": "https://poe2db.tw/us/Greater_Rune_of_Alacrity",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "15 % increased Reservation Efficiency of Herald Skills",
+    "armour": "15 % increased Elemental Ailment Threshold"
+  }
+}

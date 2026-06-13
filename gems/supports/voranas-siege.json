@@ -1,0 +1,19 @@
+{
+  "id": "voranas-siege",
+  "name": "Vorana's Siege",
+  "tags": [
+    "Support",
+    "Lineage",
+    "AoE"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Vorana's_Siege",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 35 % increased Area of Effect",
+    "Supported Skills deal 20 % more Damage with Hits against Isolated targets"
+  ],
+  "description": "Supports skills which Hit targets and have an area of effect, increasing the affected area and causing it to Hit Isolated targets harder."
+}

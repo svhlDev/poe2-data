@@ -1,0 +1,24 @@
+{
+  "id": "accelerated-growth-ii",
+  "name": "Accelerated Growth II",
+  "tags": [
+    "Support",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Plant"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Accelerated_Growth_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Triggers Accelerated Growth on Overgrowing Plants created by Supported Skills",
+    "Deals (4 - 111) to (6 - 167) Physical Damage",
+    "Blind enemies on Hit",
+    "Explosion radius is 1.8 metres",
+    "Explosion occurs after 1.2 seconds"
+  ],
+  "description": "Supports Plant Skills, causing them to Trigger an explosion after they have been Overgrown , Blinding enemies Hit ."
+}

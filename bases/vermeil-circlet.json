@@ -1,0 +1,19 @@
+{
+  "id": "vermeil-circlet",
+  "name": "Vermeil Circlet",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "int": 64
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "68"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Vermeil_Circlet",
+  "patch": "0.5.2"
+}

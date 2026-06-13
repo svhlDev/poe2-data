@@ -1,0 +1,27 @@
+{
+  "id": "skeletal-frost-mage",
+  "name": "Skeletal Frost Mage",
+  "tags": [
+    "Minion",
+    "Persistent",
+    "Cold"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Skeletal_Frost_Mage",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "5",
+    "Reservation": "(120 - 39) Spirit"
+  },
+  "stats": [
+    "Deals 16 to 23 Cold Damage",
+    "100 % more Magnitude of Chill inflicted",
+    "Explosion radius is 2.6 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % increased Spirit Reservation Efficiency"
+  ],
+  "description": "Activate to summon Reviving Skeletal Frost Mages that can envelop your Minions in an icy shield on Command ."
+}

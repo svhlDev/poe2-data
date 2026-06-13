@@ -1,0 +1,29 @@
+{
+  "id": "gemini-surge",
+  "name": "Gemini Surge",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Cold",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Gemini_Surge",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Converts 100 % of Physical damage to Cold damage",
+    "Cannot Consume Charges",
+    "Explosion radius is 1.6 metres",
+    "No more than once per Skill use",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Cannot Consume Charges",
+    "Explosion radius is 1.6 metres",
+    "No more than once per Skill use"
+  ],
+  "quality_bonus": [],
+  "description": "Grants your weapon Surges . Non- Melee Projectile Attacks with that weapon Consume Surges to cause the Projectiles fired to explode at the end of their flight."
+}

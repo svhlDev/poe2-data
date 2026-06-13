@@ -1,0 +1,23 @@
+{
+  "id": "charged-mark",
+  "name": "Charged Mark",
+  "tags": [
+    "Support",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Mark",
+    "Duration"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Charged_Mark",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Mark Skills Trigger Charged Mark when they are Activated",
+    "Shocked Ground radius is (1.4 - 2.3) metres",
+    "Creates Shocked Ground with a 6 second duration"
+  ],
+  "description": "Supports Mark Skills, causing them to Trigger Charged Mark when they are Activated . Charged Mark creates Shocked Ground at the target's location."
+}

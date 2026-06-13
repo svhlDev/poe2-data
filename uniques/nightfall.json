@@ -1,0 +1,23 @@
+{
+  "id": "nightfall",
+  "name": "Nightfall",
+  "base": "fortress-tower-shield",
+  "base_name": "Fortress Tower Shield",
+  "item_class": "Shields",
+  "required_level": 70,
+  "implicit": [
+    "Grants Skill: Raise Shield",
+    "Grants Skill: Level 16 Soaring Midnight"
+  ],
+  "explicit": [
+    "+150 Strength Requirement",
+    "(10 - 20) % increased Block chance",
+    "(150 - 200) % increased Armour",
+    "(10 - 20) % of Fire damage taken as Cold damage",
+    "(10 - 20) % of Lightning damage taken as Cold damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Nightfall",
+  "patch": "0.5.2"
+}

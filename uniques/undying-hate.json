@@ -1,0 +1,18 @@
+{
+  "id": "undying-hate",
+  "name": "Undying Hate",
+  "base": "timeless-jewel",
+  "base_name": "Timeless Jewel",
+  "item_class": "Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "Glorifying the defilement of (79 - 30977) souls in tribute to Amanamu Passives in radius are Conquered by the Abyssals Desecration makes this item unstable",
+    "Historic",
+    "local unique jewel break timeless jewel calculators [0]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Undying_Hate",
+  "patch": "0.5.2"
+}

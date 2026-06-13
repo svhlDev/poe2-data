@@ -1,0 +1,43 @@
+{
+  "id": "gas-arrow",
+  "name": "Gas Arrow",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Fire",
+    "Chaos",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Gas_Arrow",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 62.0,
+    "text": "(9 - 62) Mana"
+  },
+  "base_stats": {
+    "Tier": "7",
+    "Projectile Speed": "32.6 metres per Second"
+  },
+  "stats": [
+    "Impact radius is 1.8 metres",
+    "Limit 6 Poison Clouds",
+    "Does not Hit , but Poisons enemies as though Hitting them",
+    "Gains +20 % more Radius per second, up to a maximum of +80 %",
+    "Cloud radius is 1.8 metres",
+    "Cloud duration is 4 seconds",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Impact radius is 1.8 metres"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more Fire Damage",
+    "Deals (0 - 20) % more Fire Damage"
+  ],
+  "description": "Fire a noxious arrow at the ground, creating a cloud of flammable poisonous gas at the end of its flight. The cloud will detonate if hit by a Detonator skill or if an Ignited enemy touches it, creating a fiery explosion."
+}

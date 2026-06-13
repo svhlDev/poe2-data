@@ -1,0 +1,18 @@
+{
+  "id": "atziris-call",
+  "name": "Atziri's Call",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Spell",
+    "AoE",
+    "Trigger"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Atziri's_Call",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [],
+  "description": "[DNT] Supports Spells you use yourself which Hit enemies. On Critical Hit with supported Spells , Trigger Atziri's Storm at the location of the nearest enemy."
+}

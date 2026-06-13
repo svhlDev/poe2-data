@@ -1,0 +1,22 @@
+{
+  "id": "torment-club",
+  "name": "Torment Club",
+  "item_class": "One Hand Maces",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 114
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "44-73",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.45",
+    "Weapon Range": "1.3"
+  },
+  "tags": [
+    "One Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Torment_Club",
+  "patch": "0.5.2"
+}

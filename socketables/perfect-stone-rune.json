@@ -1,0 +1,23 @@
+{
+  "id": "perfect-stone-rune",
+  "name": "Perfect Stone Rune",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "Causes 50 % increased Stun Buildup",
+    "wand_or_staff": "Gain additional Stun Threshold equal to 16 % of maximum Energy Shield",
+    "armour": "+125 to Stun Threshold"
+  },
+  "stats": [
+    "Causes 50 % increased Stun Buildup",
+    "Gain additional Stun Threshold equal to 16 % of maximum Energy Shield",
+    "+125 to Stun Threshold"
+  ],
+  "source": "https://poe2db.tw/us/Perfect_Stone_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "40 % increased Damage against Immobilised Enemies",
+    "wand_or_staff": "30 % increased Immobilisation buildup",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

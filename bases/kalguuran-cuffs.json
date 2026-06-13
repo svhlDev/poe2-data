@@ -1,0 +1,21 @@
+{
+  "id": "kalguuran-cuffs",
+  "name": "Kalguuran Cuffs",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 32,
+    "int": 32
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "64",
+    "Energy Shield": "19"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Kalguuran_Cuffs",
+  "patch": "0.5.2"
+}

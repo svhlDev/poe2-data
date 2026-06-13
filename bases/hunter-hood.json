@@ -1,0 +1,19 @@
+{
+  "id": "hunter-hood",
+  "name": "Hunter Hood",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "dex": 48
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "158"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Hunter_Hood",
+  "patch": "0.5.2"
+}

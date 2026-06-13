@@ -1,0 +1,20 @@
+{
+  "id": "doedres-damning",
+  "name": "Doedre's Damning",
+  "base": "lazuli-ring",
+  "base_name": "Lazuli Ring",
+  "item_class": "Rings",
+  "required_level": 1,
+  "implicit": [
+    "+(20 - 30) to maximum Mana"
+  ],
+  "explicit": [
+    "+(5 - 15) % to all Elemental Resistances",
+    "Gain (1 - 10) Mana per enemy killed",
+    "You can apply an additional Curse"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Doedres_Damning",
+  "patch": "0.5.2"
+}

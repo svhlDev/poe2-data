@@ -1,0 +1,16 @@
+{
+  "id": "from-nothing",
+  "name": "From Nothing",
+  "base": "diamond",
+  "base_name": "Diamond",
+  "item_class": "Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "Passives in Radius of Passive Skill can be Allocated without being connected to your tree"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/From_Nothing",
+  "patch": "0.5.2"
+}

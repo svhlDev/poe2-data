@@ -1,0 +1,21 @@
+{
+  "id": "minion-splash-i",
+  "name": "Minion Splash I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Minion",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Minion_Splash_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Supported Minions ' Strikes have Melee Splash"
+  ],
+  "description": "Supports Skills which create Minions which Strike , causing those Minions ' Strikes to have Melee Splash ."
+}

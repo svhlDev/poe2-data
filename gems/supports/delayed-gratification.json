@@ -1,0 +1,17 @@
+{
+  "id": "delayed-gratification",
+  "name": "Delayed Gratification",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Delayed_Gratification",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Conditional Skills can be used an additional time within 10 seconds of using them after meeting their requirements",
+    "Conditional requirements of Supported Skills are 150 % harder to meet"
+  ],
+  "description": "Supports Skills which require some Condition to be met for use. Supported Skills can be used an additional time after their Condition has been met, but meeting that Condition is harder."
+}

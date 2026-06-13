@@ -1,0 +1,17 @@
+{
+  "id": "sapphire-ring",
+  "name": "Sapphire Ring",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": 12,
+  "requirements": {},
+  "implicit": [
+    "+(20 - 30) % to Cold Resistance"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Sapphire_Ring",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "mirror-of-refraction",
+  "name": "Mirror of Refraction",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Mirror_of_Refraction",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "A Mirror appears in your Presence every (2 - 3.9) seconds",
+    "Limit 4 Mirrors of Refraction",
+    "Modifiers to Cooldown Recovery Rate also apply to Mirror appearance frequency"
+  ],
+  "quality_bonus": [],
+  "description": "Mirrors of Refraction appear in your Presence periodically. Hitting a mirror with a Spell Projectile causes it to shatter, copying the projectiles in a nova around the destroyed mirror. Copied Projectiles may be copied again when colliding with other mirrors."
+}

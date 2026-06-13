@@ -1,0 +1,18 @@
+{
+  "id": "poison-ii",
+  "name": "Poison II",
+  "tags": [
+    "Support",
+    "Chaos"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Poison_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills have 60 % chance to Poison on Hit"
+  ],
+  "description": "Supports any skill that Hits enemies, giving it a chance to Poison enemies."
+}

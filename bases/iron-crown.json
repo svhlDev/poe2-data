@@ -1,0 +1,21 @@
+{
+  "id": "iron-crown",
+  "name": "Iron Crown",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 5,
+  "requirements": {
+    "str": 7,
+    "int": 7
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "26",
+    "Energy Shield": "13"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Iron_Crown",
+  "patch": "0.5.2"
+}

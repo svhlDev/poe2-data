@@ -1,0 +1,19 @@
+{
+  "id": "brink-i",
+  "name": "Brink I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Brink_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Stun buildup caused by Supported Skills cannot reach 100%",
+    "Hits with Supported Skills cause 30 % more Stun buildup"
+  ],
+  "description": "Supports Melee Attack Skills. Supported Skills build up Heavy Stun more quickly, but cannot themselves Heavy Stun ."
+}

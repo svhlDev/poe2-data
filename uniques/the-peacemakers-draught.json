@@ -1,0 +1,18 @@
+{
+  "id": "the-peacemakers-draught",
+  "name": "The Peacemaker's Draught",
+  "base": "amphora-relic",
+  "base_name": "Amphora Relic",
+  "item_class": "Relics",
+  "required_level": 64,
+  "implicit": [],
+  "explicit": [
+    "Zarokh, the Temporal drops an additional Barya",
+    "Your Armour , Evasion and Energy Shield are zero",
+    "This item is destroyed when applied to a Trial"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Peacemakers_Draught",
+  "patch": "0.5.2"
+}

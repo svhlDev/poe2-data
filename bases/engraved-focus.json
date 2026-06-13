@@ -1,0 +1,19 @@
+{
+  "id": "engraved-focus",
+  "name": "Engraved Focus",
+  "item_class": "Foci",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "int": 25
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "22"
+  },
+  "tags": [
+    "Foci"
+  ],
+  "source": "https://poe2db.tw/us/Engraved_Focus",
+  "patch": "0.5.2"
+}

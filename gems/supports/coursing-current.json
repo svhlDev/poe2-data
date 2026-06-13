@@ -1,0 +1,24 @@
+{
+  "id": "coursing-current",
+  "name": "Coursing Current",
+  "tags": [
+    "Support",
+    "Spell",
+    "Projectile",
+    "Trigger",
+    "Lightning",
+    "Chaining"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Coursing_Current",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Trigger Coursing Current when a Hit from Supported Skills Shocks",
+    "Deals (1 - 8) to (11 - 294) Lightning Damage",
+    "Chains 6 times",
+    "Projectiles can only collide with Drenched targets"
+  ],
+  "description": "Supports Skills which Hit enemies. Shocking an enemy with Supported Skills Triggers Coursing Current, which sends Chaining Lightning Projectiles to nearby Drenched enemies."
+}

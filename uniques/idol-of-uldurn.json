@@ -1,0 +1,22 @@
+{
+  "id": "idol-of-uldurn",
+  "name": "Idol of Uldurn",
+  "base": "crimson-amulet",
+  "base_name": "Crimson Amulet",
+  "item_class": "Amulets",
+  "required_level": 24,
+  "implicit": [
+    "(2 - 4) Life Regeneration per second"
+  ],
+  "explicit": [
+    "+(60 - 80) to maximum Life",
+    "+(10 - 20) to Dexterity",
+    "(20 - 40) % reduced Presence Area of Effect",
+    "(10 - 15) % increased Spirit",
+    "Skills have + 1 to Limit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Idol_of_Uldurn",
+  "patch": "0.5.2"
+}

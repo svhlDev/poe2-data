@@ -1,0 +1,18 @@
+{
+  "id": "ois-ns-oath",
+  "name": "Oisín's Oath",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Spell"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Oisín's_Oath",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Mana Leech from Supported Skills recovers based on Elemental Damage Types instead of Physical Damage"
+  ],
+  "description": "Supports Skills which Hit enemies, causing their Mana Leech to recover based on Elemental damage instead of Physical damage."
+}

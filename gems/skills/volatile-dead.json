@@ -1,0 +1,35 @@
+{
+  "id": "volatile-dead",
+  "name": "Volatile Dead",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Fire",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Volatile_Dead",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 7.0,
+  "base_stats": {},
+  "stats": [
+    "Consumes up to 1 Corpse",
+    "Core duration is 5 seconds",
+    "Volatile Dead Consumes up to 1 additional corpse",
+    "Explosion radius is 2.2 metres",
+    "Deals (3 - 20) to (4 - 29) Fire Damage",
+    "Volatile Dead Consumes up to 1 additional corpse",
+    "Ignites enemies within 1.5 metre radius",
+    "Ignites as though dealing (4 - 146) to (6 - 218) Fire damage"
+  ],
+  "quality_bonus": [],
+  "description": "Consume a Corpse to create a volatile core that seeks out enemies and Ignites enemies near it. The core explodes at the end of its duration."
+}

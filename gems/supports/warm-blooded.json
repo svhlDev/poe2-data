@@ -1,0 +1,18 @@
+{
+  "id": "warm-blooded",
+  "name": "Warm Blooded",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Warm_Blooded",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "50 % less Freeze duration on you while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing Freeze applied to you to last for a shorter duration while the Supported Skill is active."
+}

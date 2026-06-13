@@ -1,0 +1,18 @@
+{
+  "id": "deep-freeze",
+  "name": "Deep Freeze",
+  "tags": [
+    "Support",
+    "Cold"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Deep_Freeze",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills have 50 % increased Freeze Duration on Enemies"
+  ],
+  "description": "Supports any skill that Hits enemies, causing Freeze it inflicts to last longer."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "crude-bow",
+  "name": "Crude Bow",
+  "item_class": "Bows",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "6-9",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.2"
+  },
+  "tags": [
+    "Bows"
+  ],
+  "source": "https://poe2db.tw/us/Crude_Bow",
+  "patch": "0.5.2"
+}

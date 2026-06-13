@@ -1,0 +1,19 @@
+{
+  "id": "thrill-of-the-kill",
+  "name": "Thrill of the Kill",
+  "tags": [
+    "Support",
+    "Attack",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Thrill_of_the_Kill",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Attacks Gain 25 % of Damage as Lightning Damage for 8 seconds on Culling an enemy with Supported Skills"
+  ],
+  "description": "Supports Skills you use yourself which Hit enemies. Culling a Shocked enemy with Supported Skills infuses all of your Attacks with Lightning damage for a short time."
+}

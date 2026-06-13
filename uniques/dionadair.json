@@ -1,0 +1,22 @@
+{
+  "id": "dionadair",
+  "name": "Dionadair",
+  "base": "splintered-tower-shield",
+  "base_name": "Splintered Tower Shield",
+  "item_class": "Ezomyte Shields",
+  "required_level": 1,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(60 - 80) % increased Armour",
+    "+(10 - 15) to Strength",
+    "(3 - 5) Life Regeneration per second",
+    "20 % reduced Stun Threshold",
+    "Double Stun Threshold while Shield is Raised"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Dionadair",
+  "patch": "0.5.2"
+}

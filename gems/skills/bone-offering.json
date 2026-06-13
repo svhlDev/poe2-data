@@ -1,0 +1,35 @@
+{
+  "id": "bone-offering",
+  "name": "Bone Offering",
+  "tags": [
+    "Minion",
+    "Buff",
+    "AoE",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Bone_Offering",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 25.0,
+    "amount_max": 110.0,
+    "text": "(25 - 110) Mana"
+  },
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "Limit 1 Bone Offering Spikes",
+    "Spike duration is 8 seconds",
+    "Minions take (15 - 25) % reduced damage from Hits while shielded",
+    "Absorbs first Hit dealing over 25 % of Minion's maximum life"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % more Skill Effect Duration"
+  ],
+  "description": "Impale a Skeleton on a bone spike to shield your Minions while the spike remains, reducing the amount of damage taken from Hits . Taking a Hit that deals damage above a certain threshold will cause that Minion's shield to absorb all damage from that Hit , then explode. The bone spike is itself a Minion , and shields itself. If it dies, shields on your other Minions disappear."
+}

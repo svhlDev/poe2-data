@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pinnacle-bosses",
+    "name": "Pinnacle Bosses",
+    "slug": "pinnacle-bosses",
+    "type": "endgame system",
+    "path": "league/pinnacle-bosses.json"
+  },
+  {
+    "id": "runeforging",
+    "name": "Runeforging",
+    "slug": "runeforging",
+    "type": "endgame system",
+    "path": "league/runeforging.json"
+  },
+  {
+    "id": "runes-of-aldur",
+    "name": "Runes of Aldur",
+    "slug": "runes-of-aldur",
+    "type": "league mechanic",
+    "path": "league/runes-of-aldur.json"
+  },
+  {
+    "id": "waystones-and-the-atlas",
+    "name": "Waystones and the Atlas",
+    "slug": "waystones-and-the-atlas",
+    "type": "endgame system",
+    "path": "league/waystones-and-the-atlas.json"
+  }
+]

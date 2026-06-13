@@ -1,0 +1,18 @@
+{
+  "id": "elemental-armament-i",
+  "name": "Elemental Armament I",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Elemental_Armament_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 20 % more Elemental Attack damage"
+  ],
+  "description": "Supports Attacks , causing them to deal more Elemental damage."
+}

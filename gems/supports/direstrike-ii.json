@@ -1,0 +1,18 @@
+{
+  "id": "direstrike-ii",
+  "name": "Direstrike II",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Direstrike_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Deal 70 % increased Attack Damage while on Low Life while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing you to deal increased Attack Damage while on Low Life while the Supported Skill is active."
+}

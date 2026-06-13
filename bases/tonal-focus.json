@@ -1,0 +1,19 @@
+{
+  "id": "tonal-focus",
+  "name": "Tonal Focus",
+  "item_class": "Foci",
+  "subtype": "",
+  "required_level": 22,
+  "requirements": {
+    "int": 33
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "26"
+  },
+  "tags": [
+    "Foci"
+  ],
+  "source": "https://poe2db.tw/us/Tonal_Focus",
+  "patch": "0.5.2"
+}

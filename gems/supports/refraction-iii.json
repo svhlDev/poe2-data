@@ -1,0 +1,18 @@
+{
+  "id": "refraction-iii",
+  "name": "Refraction III",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Refraction_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Banners apply Refractive Dissolution to Enemies in their radius Refractive Dissolution applies 2 % Elemental Exposure per 1000 player Armour , up to 80%"
+  ],
+  "description": "Supports Banner Skills, causing Enemies within their area to gain Refractive Dissolution, a Debuff which lowers Elemental Resistances ."
+}

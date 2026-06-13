@@ -1,0 +1,17 @@
+{
+  "id": "compressed-duration-i",
+  "name": "Compressed Duration I",
+  "tags": [
+    "Support",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Compressed_Duration_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 30 % less Skill Effect Duration"
+  ],
+  "description": "Supports any skill that has a duration making that duration shorter."
+}

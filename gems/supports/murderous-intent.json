@@ -1,0 +1,17 @@
+{
+  "id": "murderous-intent",
+  "name": "Murderous Intent",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Murderous_Intent",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Skills Empowered by Supported Skills have Culling Strike"
+  ],
+  "description": "Supports skills that can Empower skills other than themselves, causing skills they Empower to Cull enemies."
+}

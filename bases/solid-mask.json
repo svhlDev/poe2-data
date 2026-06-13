@@ -1,0 +1,21 @@
+{
+  "id": "solid-mask",
+  "name": "Solid Mask",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "dex": 36,
+    "int": 36
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "115",
+    "Energy Shield": "37"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Solid_Mask",
+  "patch": "0.5.2"
+}

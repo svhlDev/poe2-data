@@ -1,0 +1,23 @@
+{
+  "id": "nocturne",
+  "name": "Nocturne",
+  "base": "wooden-buckler",
+  "base_name": "Wooden Buckler",
+  "item_class": "Bucklers",
+  "required_level": 5,
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "explicit": [
+    "+(60 - 80) to maximum Mana",
+    "+(10 - 15) % to all Elemental Resistances",
+    "20 % increased Accuracy Rating",
+    "Parried enemies take more Spell Damage instead of more Attack Damage",
+    "100 % increased Parried Debuff Duration",
+    "parry skill art variation from item [2]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Nocturne",
+  "patch": "0.5.2"
+}

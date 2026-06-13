@@ -1,0 +1,17 @@
+{
+  "id": "perfected-endurance",
+  "name": "Perfected Endurance",
+  "tags": [
+    "Support",
+    "Channelling"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Perfected_Endurance",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gain an Endurance Charge when hitting an Enemy with Supported Skill when Perfectly Timed"
+  ],
+  "description": "Supports skills which have a benefit for Perfect Timing . Supported Skills grant at least one Endurance Charge when Hitting an enemy with Perfect Timing ."
+}

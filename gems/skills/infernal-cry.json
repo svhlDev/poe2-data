@@ -1,0 +1,38 @@
+{
+  "id": "infernal-cry",
+  "name": "Infernal Cry",
+  "tags": [
+    "Warcry",
+    "AoE",
+    "Trigger",
+    "Fire",
+    "Duration",
+    "Nova"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Infernal_Cry",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 19.0,
+    "amount_max": 85.0,
+    "text": "(19 - 85) Mana"
+  },
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "Empowers one Attack per 10 enemy Power in range, counting up to 50 Power",
+    "Empowered Attacks Gain (30 - 49) % of damage as extra Fire damage",
+    "Warcry radius is 4 metres",
+    "Deals (3 - 112) to (5 - 167) Fire Damage",
+    "Deals 10 % more Fire Damage per 1 Power of exploding Corpse",
+    "Explosion radius is 1.6 metres"
+  ],
+  "quality_bonus": [
+    "Warcry radius is (0 - 3) metres"
+  ],
+  "description": "Perform a Warcry , Empowering subsequent Melee Attacks if there are enemies nearby. Enemies in the warcry's area are destabilised and will Combust on death. This Skill's cooldown can be bypassed by expending an Endurance Charge ."
+}

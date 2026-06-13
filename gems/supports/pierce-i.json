@@ -1,0 +1,18 @@
+{
+  "id": "pierce-i",
+  "name": "Pierce I",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Pierce_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Projectiles from Supported Skills Pierce an Enemy",
+    "Projectiles from Supported Skills deal 20 % less Damage if they've Pierced an enemy"
+  ],
+  "description": "Supports Projectile skills, making their Projectiles Pierce an enemy but deal less damage after doing so."
+}

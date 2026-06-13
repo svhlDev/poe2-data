@@ -1,0 +1,20 @@
+{
+  "id": "elementalist-robe",
+  "name": "Elementalist Robe",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "int": 72
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "103",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Elementalist_Robe",
+  "patch": "0.5.2"
+}

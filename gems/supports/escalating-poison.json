@@ -1,0 +1,18 @@
+{
+  "id": "escalating-poison",
+  "name": "Escalating Poison",
+  "tags": [
+    "Support",
+    "Chaos"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Escalating_Poison",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Targets can be affected by +1 Poisons from Supported Skills at the same time",
+    "Supported Skills have 20 % less Poison Duration"
+  ],
+  "description": "Supports any skill that Hits enemies, allowing it to inflict an extra Poison on enemies but shortening the duration of those Poisons ."
+}

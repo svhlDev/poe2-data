@@ -1,0 +1,26 @@
+{
+  "id": "dreamers-knell",
+  "name": "Dreamer's Knell",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Attack",
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Dreamer's_Knell",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "[DNT-UNUSED] Supported Skills create a Bell for every 2 Combo expended when expending Combo",
+    "Attack Damage of this skill is 40 % of Default Attack Damage",
+    "Shockwave radius is 1 metre",
+    "Bell duration is 8 seconds",
+    "[DNT-UNUSED] Limit 8 Bells"
+  ],
+  "description": "[DNT-UNUSED] Ezomyte Four"
+}

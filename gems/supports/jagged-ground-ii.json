@@ -1,0 +1,23 @@
+{
+  "id": "jagged-ground-ii",
+  "name": "Jagged Ground II",
+  "tags": [
+    "Support",
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Jagged_Ground_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Aftershocks caused by Supported Skills create Jagged Ground",
+    "Jagged Ground lasts 4 seconds"
+  ],
+  "description": "Supports Slam skills. Aftershocks caused by Supported Slam Skills always create patches of Jagged Ground ."
+}

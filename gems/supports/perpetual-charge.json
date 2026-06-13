@@ -1,0 +1,17 @@
+{
+  "id": "perpetual-charge",
+  "name": "Perpetual Charge",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Perpetual_Charge",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Supported Skills have 25 % chance to not remove Charges but still count as consuming them"
+  ],
+  "description": "Supports skills that consume Power, Frenzy or Endurance Charges on use, giving them a chance not to remove each Charge while still gaining the benefits of consuming them."
+}

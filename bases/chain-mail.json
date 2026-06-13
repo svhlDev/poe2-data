@@ -1,0 +1,19 @@
+{
+  "id": "chain-mail",
+  "name": "Chain Mail",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Armour": "25",
+    "Evasion Rating": "16",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Chain_Mail",
+  "patch": "0.5.2"
+}

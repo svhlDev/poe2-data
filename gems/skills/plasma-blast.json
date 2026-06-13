@@ -1,0 +1,42 @@
+{
+  "id": "plasma-blast",
+  "name": "Plasma Blast",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Lightning",
+    "Channelling"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Plasma_Blast",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 18.0,
+    "amount_max": 122.0,
+    "text": "(18 - 122) Mana"
+  },
+  "base_stats": {
+    "Tier": "13"
+  },
+  "stats": [
+    "1 Bolt loaded per clip",
+    "Converts 80 % of Physical damage to Lightning damage",
+    "+2 seconds to Total Attack Time",
+    "Pierces all Targets",
+    "Fires +1 Projectiles",
+    "50 % increased Magnitude of Shock inflicted",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Fires +1 Projectiles",
+    "50 % increased Magnitude of Shock inflicted",
+    "Explosion radius is 3.2 metres"
+  ],
+  "quality_bonus": [
+    "Fires +(0 - 2) Projectiles"
+  ],
+  "description": "Load your Crossbow with unstable bolts that require a lengthy charging period to fire but deal devastating damage, Pierce through enemies, and explode upon hitting terrain. Additional Projectiles are fired in a spread, unlike other Crossbow Skills."
+}

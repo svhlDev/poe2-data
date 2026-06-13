@@ -1,0 +1,18 @@
+{
+  "id": "pinnacle-bosses",
+  "name": "Pinnacle Bosses",
+  "type": "endgame system",
+  "summary": "The hardest endgame encounters, accessed by collecting keys/fragments from mapping and league content.",
+  "rules": [
+    "Gather the required fragments/keys from endgame activities to open each fight.",
+    "Pinnacle fights gate the strongest unique rewards."
+  ],
+  "rewards": [
+    "Pinnacle-exclusive Unique items and crafting materials"
+  ],
+  "interactions": [
+    "Runes of Aldur adds new Bosses and Pinnacle Bosses to the pool."
+  ],
+  "source": "https://poe2db.tw/us/EndGame",
+  "patch": "0.5.2"
+}

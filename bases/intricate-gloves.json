@@ -1,0 +1,19 @@
+{
+  "id": "intricate-gloves",
+  "name": "Intricate Gloves",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "int": 42
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "27"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Intricate_Gloves",
+  "patch": "0.5.2"
+}

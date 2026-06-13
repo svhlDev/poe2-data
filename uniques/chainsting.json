@@ -1,0 +1,23 @@
+{
+  "id": "chainsting",
+  "name": "Chainsting",
+  "base": "hunting-spear",
+  "base_name": "Hunting Spear",
+  "item_class": "Spears",
+  "required_level": 10,
+  "implicit": [
+    "Grants Skill: Spear Throw",
+    "(15 - 25) % chance to Maim on Hit"
+  ],
+  "explicit": [
+    "Adds (13 - 17) to (22 - 28) Physical Damage",
+    "+(100 - 150) to Accuracy Rating",
+    "10 % increased Attack Speed",
+    "All Damage from Hits with this Weapon Contributes to Pin Buildup",
+    "(20 - 30) % increased Projectile Speed with this Weapon"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Chainsting",
+  "patch": "0.5.2"
+}

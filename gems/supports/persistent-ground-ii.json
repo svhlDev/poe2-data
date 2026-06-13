@@ -1,0 +1,17 @@
+{
+  "id": "persistent-ground-ii",
+  "name": "Persistent Ground II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Persistent_Ground_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "50 % increased duration of Ground Surfaces created by Supported Skills",
+    "Ground Surfaces created by Supported Skills cannot be destroyed except by expiring"
+  ],
+  "description": "Supports Skills which create Ground Surfaces, causing created Surfaces to last much longer and only end when their duration expires."
+}

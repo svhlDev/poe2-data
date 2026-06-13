@@ -1,0 +1,22 @@
+{
+  "id": "skeletal-warrior",
+  "name": "Skeletal Warrior",
+  "tags": [
+    "Minion",
+    "Persistent",
+    "Physical"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Skeletal_Warrior",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Reservation": "(60 - 20) Spirit"
+  },
+  "stats": [
+    "First 2 minions summoned have no base spirit reservation"
+  ],
+  "quality_bonus": [],
+  "description": "Activate to summon Reviving Skeletal Warriors."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "midnight-braid",
+  "name": "Midnight Braid",
+  "base": "rawhide-belt",
+  "base_name": "Rawhide Belt",
+  "item_class": "Ezomyte Belts",
+  "required_level": 1,
+  "implicit": [
+    "Has (1 - 3) Charm Slots",
+    "(20 - 30) % increased Life Recovery from Flasks"
+  ],
+  "explicit": [
+    "+(30 - 50) to maximum Mana",
+    "+(5 - 10) % to all Elemental Resistances",
+    "50 % of Damage taken Recouped as Mana"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Midnight_Braid",
+  "patch": "0.5.2"
+}

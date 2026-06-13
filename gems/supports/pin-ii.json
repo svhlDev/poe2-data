@@ -1,0 +1,19 @@
+{
+  "id": "pin-ii",
+  "name": "Pin II",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Pin_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 50 % increased Critical Hit Chance against Immobilised Enemies",
+    "Modifiers to Stun Buildup for Supported Skills instead apply to Pin Buildup Supported Skills cannot cause Stun Buildup",
+    "Physical Damage from Supported Skill is Pinning"
+  ],
+  "description": "Supports any skill that Hits enemies, allowing its Physical damage to Pin enemies but making it unable to Stun , as well as granting Critial Hit Chance against Immobilised enemies."
+}

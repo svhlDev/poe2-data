@@ -1,0 +1,24 @@
+{
+  "id": "virtuous-barrier",
+  "name": "Virtuous Barrier",
+  "tags": [
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Virtuous_Barrier",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Gains a random Mote every (1.53 - 2) seconds",
+    "Maximum of each Attribute of Mote is 3 plus the number of Skills you have which require that Attribute Single- Attribute Skills grant twice as many maximum Motes",
+    "2 % increased maximum Life per Strength Mote",
+    "5 % increased Armour , Evasion and Energy Shield per Dexterity Mote",
+    "5 % increased Life Regeneration rate per Intelligence Mote",
+    "5 % increased Mana Regeneration rate per Intelligence Mote"
+  ],
+  "quality_bonus": [],
+  "description": "While active, conjures a glittering barrier that accumulates protective gemstone Motes of each Attribute type over time, but loses a random Mote when you are Hit ."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "alkem-eira",
+  "name": "Alkem Eira",
+  "base": "blazon-crest-shield",
+  "base_name": "Blazon Crest Shield",
+  "item_class": "Ezomyte Shields",
+  "required_level": 1,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(10 - 15) % increased Block chance",
+    "(30 - 50) % increased Armour and Energy Shield",
+    "+(50 - 70) to maximum Mana",
+    "Damage Blocked is Recouped as Mana"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Alkem_Eira",
+  "patch": "0.5.2"
+}

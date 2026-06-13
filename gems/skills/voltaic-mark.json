@@ -1,0 +1,35 @@
+{
+  "id": "voltaic-mark",
+  "name": "Voltaic Mark",
+  "tags": [
+    "Mark",
+    "Buff",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Voltaic_Mark",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 18.0,
+    "amount_max": 79.0,
+    "text": "(18 - 79) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "Limit 1 Marked targets",
+    "Marked enemy becomes Electrocuted when Hit while Primed for Electrocution",
+    "Mark duration is 8 seconds",
+    "Buff grants 30 % of damage Gained as Lightning damage",
+    "Hits against Marked enemy cause (25 - 35) % increased Electrocute buildup"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % reduced Mana Cost"
+  ],
+  "description": "Mark a target, making them more susceptible to being Electrocuted . When the Marked target is Electrocuted , the Mark Activates , granting a Buff which gives extra Lightning damage and Consuming the Mark . Marking another target while you have the Buff will remove the Buff ."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "expand",
+  "name": "Expand",
+  "tags": [
+    "Support",
+    "Spell",
+    "AoE"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Expand",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills have a maximum of 3 Seals",
+    "Supported Skills get 30 % increased area of effect per Seal broken",
+    "Supported Spells gain a Seal every 200 % of cast time"
+  ],
+  "description": "Supports Spells you cast yourself, Sealing them over time. The Seals are broken when cast, increasing area of effect. Cannot support Channelling Skills or Skills with a Cooldown or which already gain Seals."
+}

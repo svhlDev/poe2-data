@@ -1,0 +1,19 @@
+{
+  "id": "heightened-accuracy-ii",
+  "name": "Heightened Accuracy II",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Heightened_Accuracy_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Supported Skills Always Hit Enemies on full Life",
+    "Supported Skills have 50 % more Accuracy Rating"
+  ],
+  "description": "Supports Attacks , causing them to gain Accuracy , and never miss against Enemies on full Life."
+}

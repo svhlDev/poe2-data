@@ -1,0 +1,23 @@
+{
+  "id": "into-the-breach",
+  "name": "Into the Breach",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Remnant"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Into_the_Breach",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "A Flame of Chayula manifests within 8.5m of you every (1.21 - 1.4) seconds",
+    "Flames of Chayula fade after 25 seconds if not picked up",
+    "Flame of Chayula within 5m of you are revealed",
+    "Flames of Chayula have (0 - 50) % increased effect"
+  ],
+  "quality_bonus": [],
+  "description": "Create a Breach around you, allowing you to see nearby Flames of Chayula . You are considered to be in a Breach while this skill is active."
+}

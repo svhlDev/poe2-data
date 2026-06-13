@@ -1,0 +1,17 @@
+{
+  "id": "staunching-charm",
+  "name": "Staunching Charm",
+  "item_class": "Charms",
+  "subtype": "",
+  "required_level": 18,
+  "requirements": {},
+  "implicit": [
+    "Used when you start Bleeding"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Charms"
+  ],
+  "source": "https://poe2db.tw/us/Staunching_Charm",
+  "patch": "0.5.2"
+}

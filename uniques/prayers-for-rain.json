@@ -1,0 +1,20 @@
+{
+  "id": "prayers-for-rain",
+  "name": "Prayers for Rain",
+  "base": "keth-raiment",
+  "base_name": "Keth Raiment",
+  "item_class": "Body Armours",
+  "required_level": 28,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Energy Shield",
+    "+(10 - 15) to Intelligence",
+    "+(10 - 20) % to Lightning Resistance",
+    "30 % slower start of Energy Shield Recharge",
+    "Energy Shield Recharge is not interrupted by Damage if Recharge began Recently"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Prayers_for_Rain",
+  "patch": "0.5.2"
+}

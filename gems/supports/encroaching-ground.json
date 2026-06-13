@@ -1,0 +1,18 @@
+{
+  "id": "encroaching-ground",
+  "name": "Encroaching Ground",
+  "tags": [
+    "Support",
+    "AoE"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Encroaching_Ground",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Ground Surfaces created by Supported Skills gain 20 % increased Area of Effect per second, up to a maximum of 100 %"
+  ],
+  "description": "Supports Skills that create Ground Surfaces, causing those Surfaces to grow over time, up to a limit."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "longshot-i",
+  "name": "Longshot I",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Longshot_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 25 % more Attack Damage to enemies further than 7 metres from you, scaling down to no bonus at 3.5 metres or closer"
+  ],
+  "description": "Supports Attacks , causing them to deal more damage from farther away."
+}

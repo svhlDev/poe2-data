@@ -1,0 +1,17 @@
+{
+  "id": "adhesive-grenades-ii",
+  "name": "Adhesive Grenades II",
+  "tags": [
+    "Support",
+    "Grenade"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Adhesive_Grenades_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Grenade Skills stop where they initially land"
+  ],
+  "description": "Supports Grenade Skills. Grenades from Supported Skills do not bounce, instead halting movement where they intially land."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "the-searing-touch",
+  "name": "The Searing Touch",
+  "base": "pyrophyte-staff",
+  "base_name": "Pyrophyte Staff",
+  "item_class": "Staves",
+  "required_level": 16,
+  "implicit": [
+    "Grants Skill: Solar Orb"
+  ],
+  "explicit": [
+    "(80 - 120) % increased Fire Damage",
+    "(10 - 20) % increased Cast Speed",
+    "100 % increased Flammability Magnitude",
+    "100 % increased Ignite Magnitude",
+    "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Searing_Touch",
+  "patch": "0.5.2"
+}

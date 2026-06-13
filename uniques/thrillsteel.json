@@ -1,0 +1,16 @@
+{
+  "id": "thrillsteel",
+  "name": "Thrillsteel",
+  "base": "spired-greathelm",
+  "base_name": "Spired Greathelm",
+  "item_class": "Helmets",
+  "required_level": 27,
+  "implicit": [],
+  "explicit": [
+    "Onslaught"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Thrillsteel",
+  "patch": "0.5.2"
+}

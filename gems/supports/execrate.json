@@ -1,0 +1,17 @@
+{
+  "id": "execrate",
+  "name": "Execrate",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Execrate",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 100 % more chance to inflict Ailments",
+    "Supported Skills have a Cooldown of 8 seconds"
+  ],
+  "description": "Supports any damaging Skill that you use yourself, granting it significantly higher chance to inflict Ailments on hit, but causing it to gain a long cooldown. Cannot support Skills which already have a cooldown."
+}

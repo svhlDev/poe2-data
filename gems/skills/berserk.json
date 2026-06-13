@@ -1,0 +1,25 @@
+{
+  "id": "berserk",
+  "name": "Berserk",
+  "tags": [
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Berserk",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "14",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Lose 0.1 % of maximum Life per Rage per second while not losing Rage",
+    "Grants (40 - 59) % increased Rage effect"
+  ],
+  "quality_bonus": [
+    "Buff grants +(0 - 8) to maximum Rage"
+  ],
+  "description": "While active, strengthens your Rage , but causes you to lose Life while not losing Rage ."
+}

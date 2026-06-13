@@ -1,0 +1,18 @@
+{
+  "id": "freeze",
+  "name": "Freeze",
+  "tags": [
+    "Support",
+    "Cold"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Freeze",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills cause 50 % more Freeze Buildup"
+  ],
+  "description": "Supports any skill that Hits enemies, making it more effective at Freezing enemies."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "elemental-conflux",
+  "name": "Elemental Conflux",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Lightning",
+    "Cold",
+    "Fire",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Elemental_Conflux",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "14",
+    "Reservation": "60 Spirit"
+  },
+  "stats": [
+    "8 second duration between Element randomisations",
+    "Buff grants (40 - 59) % more damage with the affected Element"
+  ],
+  "quality_bonus": [
+    "(0 - 4) second duration between Element randomisations"
+  ],
+  "description": "Tap into a current of raw and unpredictable Elemental power, causing you to deal greatly more damage of a randomly chosen Element . The Element affected changes frequently, though the same Element can be affected multiple times in succession."
+}

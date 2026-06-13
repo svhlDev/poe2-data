@@ -1,0 +1,20 @@
+{
+  "id": "steel-plate",
+  "name": "Steel Plate",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 27,
+  "requirements": {
+    "str": 45
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "228",
+    "Base Movement Speed": "-0.05"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Steel_Plate",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "escape-shot",
+  "name": "Escape Shot",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Trigger",
+    "Cold"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Escape_Shot",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 11.0,
+    "amount_max": 74.0,
+    "text": "(11 - 74) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Projectile Speed": "30 metres per Second"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Cold damage",
+    "Number of Projectiles cannot be modified",
+    "+0.7 seconds to Total Attack Time",
+    "(300 - 585) % more Magnitude of Chill inflicted",
+    "(300 - 585) % more Freeze Buildup",
+    "Impact radius is 2.4 metres",
+    "Detonation Time is 2.5 seconds",
+    "80 % more Projectile Speed",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Fires (7 - 11) Projectiles",
+    "Explosion radius is 2 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % increased Damage with Hits against Frozen Enemies"
+  ],
+  "description": "Leap backwards, firing an icy arrow which can Chill or Freeze enemies around the location from which you escaped. This arrow will create Ice Fragments on impact."
+}

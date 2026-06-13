@@ -1,0 +1,17 @@
+{
+  "id": "urgent-totems-i",
+  "name": "Urgent Totems I",
+  "tags": [
+    "Support",
+    "Totem"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Urgent_Totems_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 80 % increased Totem Placement speed"
+  ],
+  "description": "Supports Skills which create Totems , causing those Skills to place Totems much more quickly."
+}

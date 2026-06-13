@@ -1,0 +1,24 @@
+{
+  "id": "overwhelming-presence",
+  "name": "Overwhelming Presence",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Aura"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Overwhelming_Presence",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Enemies in your Presence have (15 - 24) % reduced Elemental Ailment Threshold",
+    "Enemies in your Presence have (15 - 25) % reduced Stun Threshold"
+  ],
+  "quality_bonus": [],
+  "description": "While active, emits an Aura that makes enemies in your Presence easier to Stun and inflict Elemental Ailments upon."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "earthshatter",
+  "name": "Earthshatter",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Earthshatter",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 51.0,
+    "text": "(7 - 51) Mana"
+  },
+  "base_stats": {
+    "Tier": "7",
+    "Attack Speed": "80% of base"
+  },
+  "stats": [
+    "While Dual Wielding , both weapons hit with 30 % less attack speed",
+    "Deals damage along the fissure's path and in a 1 metre radius around the emerging spike",
+    "Spike duration is 6 seconds",
+    "Limit 6 Spikes",
+    "While Dual Wielding , both weapons hit with 30 % less attack speed",
+    "Explosion radius is 2 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % chance to cause an additional Aftershock"
+  ],
+  "description": "Slam the ground, sending out a fissure that deals area damage to enemies it passes under and thrusts a spike from the ground when it ends. Warcries performed near the spike will cause it to shatter, damaging surrounding enemies."
+}

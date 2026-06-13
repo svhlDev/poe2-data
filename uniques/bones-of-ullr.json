@@ -1,0 +1,20 @@
+{
+  "id": "bones-of-ullr",
+  "name": "Bones of Ullr",
+  "base": "lattice-sandals",
+  "base_name": "Lattice Sandals",
+  "item_class": "Boots",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "(5 - 15) % increased Movement Speed",
+    "(40 - 60) % increased Energy Shield",
+    "+(20 - 40) to maximum Life",
+    "+(20 - 40) to maximum Mana",
+    "(20 - 30) % increased Reservation Efficiency of Skills which create Undead Minions"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Bones_of_Ullr",
+  "patch": "0.5.2"
+}

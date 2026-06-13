@@ -1,0 +1,37 @@
+{
+  "id": "profane-ritual",
+  "name": "Profane Ritual",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Chaos",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Profane_Ritual",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 65.0,
+    "text": "(6 - 65) Mana"
+  },
+  "cast_time": 1.0,
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "Deals (13.5 - 652.2) Chaos damage per second",
+    "Limit 5 active rituals",
+    "Modifiers to Spell Damage apply to Debuff 's Damage over Time",
+    "Ritual radius is 2.2 metres",
+    "Ritual duration is 2 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 100) % more Skill Effect Duration"
+  ],
+  "description": "Mark a Corpse with a profane rune, dealing Chaos damage over time to nearby enemies. When the ritual is complete the Corpse is consumed and you gain a Power Charge ."
+}

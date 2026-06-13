@@ -1,0 +1,18 @@
+{
+  "id": "close-combat-ii",
+  "name": "Close Combat II",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Close_Combat_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 30 % more Attack Damage to enemies within 1 metre of you, scaling down to no bonus at 3.5 metres or further"
+  ],
+  "description": "Supports Attacks , causing them to deal more damage to enemies based on how close they are to you."
+}

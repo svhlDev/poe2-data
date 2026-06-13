@@ -1,0 +1,23 @@
+{
+  "id": "grand-visage",
+  "name": "Grand Visage",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 36,
+    "dex": 36,
+    "int": 36
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "119",
+    "Evasion Rating": "109",
+    "Energy Shield": "33"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Grand_Visage",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "forge-maul",
+  "name": "Forge Maul",
+  "item_class": "Two Hand Maces",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "str": 23
+  },
+  "implicit": [
+    "Crushes Enemies on Hit"
+  ],
+  "base_stats": {
+    "Physical Damage": "26-35",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.05",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Two Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Forge_Maul",
+  "patch": "0.5.2"
+}

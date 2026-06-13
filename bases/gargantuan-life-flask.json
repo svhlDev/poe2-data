@@ -1,0 +1,15 @@
+{
+  "id": "gargantuan-life-flask",
+  "name": "Gargantuan Life Flask",
+  "item_class": "Life Flasks",
+  "subtype": "",
+  "required_level": 40,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Life Flasks"
+  ],
+  "source": "https://poe2db.tw/us/Gargantuan_Life_Flask",
+  "patch": "0.5.2"
+}

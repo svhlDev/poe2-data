@@ -1,0 +1,21 @@
+{
+  "id": "levinstone",
+  "name": "Levinstone",
+  "base": "topaz-ring",
+  "base_name": "Topaz Ring",
+  "item_class": "Rings",
+  "required_level": 16,
+  "implicit": [
+    "+(20 - 30) % to Lightning Resistance"
+  ],
+  "explicit": [
+    "+(40 - 60) to maximum Mana",
+    "(10 - 20) % increased chance to Shock",
+    "Lightning Skills Chain +1 times",
+    "(10 - 20) % increased Magnitude of Shock you inflict"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Levinstone",
+  "patch": "0.5.2"
+}

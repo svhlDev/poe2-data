@@ -1,0 +1,20 @@
+{
+  "id": "eye-of-chayula",
+  "name": "Eye of Chayula",
+  "base": "gold-amulet",
+  "base_name": "Gold Amulet",
+  "item_class": "Amulets",
+  "required_level": 35,
+  "implicit": [
+    "(12 - 20) % increased Rarity of Items found"
+  ],
+  "explicit": [
+    "(20 - 30) % reduced maximum Life",
+    "+(10 - 15) to all Attributes",
+    "Cannot be Light Stunned"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Eye_of_Chayula",
+  "patch": "0.5.2"
+}

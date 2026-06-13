@@ -1,0 +1,20 @@
+{
+  "id": "shrouded-vest",
+  "name": "Shrouded Vest",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "dex": 28
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "128",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Shrouded_Vest",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "flanged-mace",
+  "name": "Flanged Mace",
+  "item_class": "One Hand Maces",
+  "subtype": "",
+  "required_level": 67,
+  "requirements": {
+    "str": 134
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "45-67",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.55",
+    "Weapon Range": "1.3"
+  },
+  "tags": [
+    "One Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Flanged_Mace",
+  "patch": "0.5.2"
+}

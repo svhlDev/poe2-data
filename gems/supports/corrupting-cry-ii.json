@@ -1,0 +1,22 @@
+{
+  "id": "corrupting-cry-ii",
+  "name": "Corrupting Cry II",
+  "tags": [
+    "Support",
+    "Warcry",
+    "Trigger",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Corrupting_Cry_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Trigger Corrupted Cry for each enemy in range",
+    "Corrupted Blood deals (5.9 - 287) Physical damage per second",
+    "Corrupted Blood duration is 5 seconds"
+  ],
+  "description": "Supports Warcries , Triggering Corrupted Cry to inflict Corrupted Blood on enemies in their area of effect."
+}

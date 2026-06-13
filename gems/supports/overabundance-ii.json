@@ -1,0 +1,17 @@
+{
+  "id": "overabundance-ii",
+  "name": "Overabundance II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Overabundance_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have + 1 to Limit",
+    "Supported Skills have 40 % less Skill Effect Duration"
+  ],
+  "description": "Supports Skills which have a Limit , increasing that Limit at the cost of their duration. Only applies to restrictions that use the word \" Limit \"."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "skeletal-sniper",
+  "name": "Skeletal Sniper",
+  "tags": [
+    "Minion",
+    "Persistent",
+    "Physical",
+    "Fire",
+    "Chaos"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Skeletal_Sniper",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Reservation": "(90 - 30) Spirit"
+  },
+  "stats": [
+    "Impact radius is 1.4 metres",
+    "Does not Hit , but Poisons enemies as though Hitting them",
+    "Gains 20 % more Radius per second, up to a maximum of 80 %",
+    "Cloud radius is 1.4 metres",
+    "Cloud duration is 8 seconds",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Impact radius is 1.4 metres"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 50) % more Fire Damage"
+  ],
+  "description": "Activate to summon long-ranged, Reviving Skeletal Snipers that can fire a gas arrow on Command ."
+}

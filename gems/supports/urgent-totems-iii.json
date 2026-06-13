@@ -1,0 +1,19 @@
+{
+  "id": "urgent-totems-iii",
+  "name": "Urgent Totems III",
+  "tags": [
+    "Support",
+    "Totem"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Urgent_Totems_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Spells Cast by Totems created by Supported Skills have 20 % increased Cast Speed",
+    "Attacks used by Totems created by Supported Skills have 20 % increased Attack Speed",
+    "Supported Skills have 100 % increased Totem Placement speed"
+  ],
+  "description": "Supports Skills which create Totems , causing those Skills to place Totems much more quickly. Totems created by Supported Skills have increased Attack and Cast Speed."
+}

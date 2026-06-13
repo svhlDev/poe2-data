@@ -1,0 +1,21 @@
+{
+  "id": "wraeclast-besieged",
+  "name": "Wraeclast Besieged",
+  "base": "breach-tablet",
+  "base_name": "Breach Tablet",
+  "item_class": "Tablet",
+  "required_level": 65,
+  "implicit": [
+    "Adds an Otherworldy Breach to a Map 10 uses remaining"
+  ],
+  "explicit": [
+    "Breach Hives in Map have (2 - 5) additional waves of Hiveborn Monsters",
+    "Breaches in Map have (-10 - 20) % reduced Pack Size",
+    "Unstable Breaches in Map take 120 additional seconds to collapse after timer is filled",
+    "Unstable Breaches in Map spawn (2 - 5) additional Rare Monsters when Stabilised"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Wraeclast_Besieged",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "warding-rune-of-protection",
+  "name": "Warding Rune of Protection",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "armour": "Every 4 seconds, gain Guard equal to 20 % of maximum Runic Ward for 2 seconds"
+  },
+  "stats": [
+    "Every 4 seconds, gain Guard equal to 20 % of maximum Runic Ward for 2 seconds"
+  ],
+  "source": "https://poe2db.tw/us/Warding_Rune_of_Protection",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "armour": "8 % increased Guard gained"
+  }
+}

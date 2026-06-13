@@ -1,0 +1,18 @@
+{
+  "id": "hardy-totems-i",
+  "name": "Hardy Totems I",
+  "tags": [
+    "Support",
+    "Totem"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Hardy_Totems_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Totems created by Supported Skills have 40 % more maximum Life"
+  ],
+  "description": "Supports Skills which create Totems , causing those Totems to have more Life."
+}

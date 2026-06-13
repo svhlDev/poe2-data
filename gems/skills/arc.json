@@ -1,0 +1,39 @@
+{
+  "id": "arc",
+  "name": "Arc",
+  "tags": [
+    "Spell",
+    "Projectile",
+    "Lightning",
+    "Chaining",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Arc",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 81.0,
+    "text": "(8 - 81) Mana"
+  },
+  "cast_time": 1.1,
+  "critical_chance": 9.0,
+  "base_stats": {
+    "Tier": "5",
+    "Projectile Speed": "42.5 metres per Second"
+  },
+  "stats": [
+    "Deals (1 - 20) to (13 - 386) Lightning Damage",
+    "Chains (5 - 9) times",
+    "Chains 6 additional times when Lightning Infused",
+    "200 % more damage when Lightning Infused",
+    "50 % increased Magnitude of Shock inflicted"
+  ],
+  "quality_bonus": [
+    "Projectiles deal (0 - 3) % more Damage with Hits for each remaining Chain"
+  ],
+  "description": "An arc of Lightning stretches from the caster to a targeted enemy and Chains on to other nearby enemies. Consumes a Lightning Infusion if possible to deal more damage and Chain further."
+}

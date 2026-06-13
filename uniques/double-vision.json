@@ -1,0 +1,23 @@
+{
+  "id": "double-vision",
+  "name": "Double Vision",
+  "base": "dyad-crossbow",
+  "base_name": "Dyad Crossbow",
+  "item_class": "Crossbows",
+  "required_level": 20,
+  "implicit": [
+    "Grants Skill: Level 6 Gemini Surge",
+    "Loads an additional bolt"
+  ],
+  "explicit": [
+    "Adds (14 - 21) to (25 - 37) Physical Damage",
+    "+5 % to Critical Hit Chance",
+    "(15 - 25) % increased Reload Speed",
+    "When you reload, triggers Gemini Surge to alternately gain (2 - 6) Cold Surges or (2 - 6) Fire Surges",
+    "trigger reload infusion on reload [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Double_Vision",
+  "patch": "0.5.2"
+}

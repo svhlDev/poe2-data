@@ -1,0 +1,23 @@
+{
+  "id": "lioneyes-glare",
+  "name": "Lioneye's Glare",
+  "base": "heavy-bow",
+  "base_name": "Heavy Bow",
+  "item_class": "Bows",
+  "required_level": 65,
+  "implicit": [],
+  "explicit": [
+    "(150 - 240) % increased Physical Damage",
+    "+(300 - 500) to Accuracy Rating",
+    "10 % increased Attack Speed",
+    "+(20 - 30) to Dexterity",
+    "+2 metres to Dodge Roll distance if you haven't Dodge Rolled Recently",
+    "-1 metre to Dodge Roll distance if you've Dodge Rolled Recently",
+    "Repeatable Attacks with this Bow Repeat +2 times if no enemies are in your Presence",
+    "enable lioneyes glow task [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Lioneyes_Glare",
+  "patch": "0.5.2"
+}

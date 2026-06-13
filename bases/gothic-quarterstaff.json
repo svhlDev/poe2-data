@@ -1,0 +1,23 @@
+{
+  "id": "gothic-quarterstaff",
+  "name": "Gothic Quarterstaff",
+  "item_class": "Quarterstaves",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "dex": 18,
+    "int": 9
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "16-26",
+    "Critical Hit Chance": "12%",
+    "Attacks per Second": "1.4",
+    "Weapon Range": "1.4"
+  },
+  "tags": [
+    "Quarterstaves"
+  ],
+  "source": "https://poe2db.tw/us/Gothic_Quarterstaff",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hourglass",
+  "name": "Hourglass",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Hourglass",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 30 % more Damage",
+    "Supported Skills have a Cooldown of 10 seconds"
+  ],
+  "description": "Supports any damaging skill that you use yourself, causing it to deal significantly more damage but gain a long cooldown. Cannot support Skills which already have a cooldown."
+}

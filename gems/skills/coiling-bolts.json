@@ -1,0 +1,39 @@
+{
+  "id": "coiling-bolts",
+  "name": "Coiling Bolts",
+  "tags": [
+    "Spell",
+    "Projectile",
+    "Chaos",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Coiling_Bolts",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 7.0,
+  "base_stats": {
+    "Projectile Speed": "38 metres per Second"
+  },
+  "stats": [
+    "Deals (9 - 279) to (14 - 418) Physical Damage",
+    "Modifiers to number of Projectiles instead apply to the number of targets Projectile Splits towards",
+    "Projectiles Split towards 2 targets",
+    "Can Chain from any number of Cursed targets",
+    "50 % increased Chaining range",
+    "Modifiers to number of Projectiles instead apply to the number of targets Projectile Splits towards",
+    "Projectiles Split towards 2 targets",
+    "Can Chain from any number of Cursed targets",
+    "50 % increased Chaining range",
+    "Deals (8 - 244) to (15 - 453) Chaos Damage"
+  ],
+  "quality_bonus": [],
+  "description": "Simultaneously fires a Physical Projectile and a Chaos Projectile at the target. These projectiles Chain through any number of Cursed targets."
+}

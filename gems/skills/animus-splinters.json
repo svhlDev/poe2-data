@@ -1,0 +1,26 @@
+{
+  "id": "animus-splinters",
+  "name": "Animus Splinters",
+  "tags": [
+    "Meta"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Animus_Splinters",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Ward"
+  },
+  "base_stats": {},
+  "stats": [
+    "This Skill's base cost is equal to (153 - 200) % of the base costs of Socketed Skills",
+    "Gains 100 % of Life and Mana Cost as Extra Runic Ward Cost"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % increased Skill Effect Duration"
+  ],
+  "description": "Expend a large amount of Runic Ward to instantly create a short-lived copy of yourself that uses a Socketed Skill once, then vanishes. This Skill's cost is equal to the total cost of Socketed Skills. The copy cannot perform Channelled , Remote , Cooldown or Conditional Skills, or summon Minions ."
+}

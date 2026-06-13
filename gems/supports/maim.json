@@ -1,0 +1,17 @@
+{
+  "id": "maim",
+  "name": "Maim",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Maim",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Attacks always Maim on Hit"
+  ],
+  "description": "Supports Attacks , causing them to Maim enemies."
+}

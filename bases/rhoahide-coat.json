@@ -1,0 +1,20 @@
+{
+  "id": "rhoahide-coat",
+  "name": "Rhoahide Coat",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 22,
+  "requirements": {
+    "dex": 37
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "168",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Rhoahide_Coat",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "goregirdle",
+  "name": "Goregirdle",
+  "base": "plate-belt",
+  "base_name": "Plate Belt",
+  "item_class": "Ezomyte Belts",
+  "required_level": 24,
+  "implicit": [
+    "Has (1 - 3) Charm Slots",
+    "+(140 - 180) to Armour"
+  ],
+  "explicit": [
+    "+(20 - 30) to Strength",
+    "(10 - 20) Life Regeneration per second",
+    "Defend with 200% of Armour",
+    "Maximum Physical Damage Reduction is 50%"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Goregirdle",
+  "patch": "0.5.2"
+}

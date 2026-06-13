@@ -1,0 +1,20 @@
+{
+  "id": "atziris-allure",
+  "name": "Atziri's Allure",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Curse"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Atziri's_Allure",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Curses inflicted by Supported Skills ignore Curse limit",
+    "Curses inflicted by Supported Skills are reflected back to you",
+    "Supported Skills have 20 % less Curse Effect"
+  ],
+  "description": "Supports Curse Spells you cast yourself, causing those Curses to ignore the usual Curse Limit , but be reflected back to you when inflicted."
+}

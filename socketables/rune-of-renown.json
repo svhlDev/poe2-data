@@ -1,0 +1,17 @@
+{
+  "id": "rune-of-renown",
+  "name": "Rune of Renown",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "caster_weapon": "Archon recovery period expires 30 % faster"
+  },
+  "stats": [
+    "Archon recovery period expires 30 % faster"
+  ],
+  "source": "https://poe2db.tw/us/Rune_of_Renown",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "caster_weapon": "30 % increased Archon Buff duration"
+  }
+}

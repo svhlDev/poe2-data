@@ -1,0 +1,17 @@
+{
+  "id": "malady",
+  "name": "Malady",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Malady",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Chance to inflict Bleeding with Supported Skills is calculated from their base chance to Poison instead",
+    "Chance to Poison with Supported Skills is calculated from their base chance to inflict Bleeding instead"
+  ],
+  "description": "Supports Skills which can cause Damaging Hits , causing base chance to inflict Bleeding with Supported Skills to instead apply to base chance to Poison , and causing base chance to Poison to instead apply to Bleeding ."
+}

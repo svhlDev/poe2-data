@@ -1,0 +1,37 @@
+{
+  "id": "contagion",
+  "name": "Contagion",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Chaos",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Contagion",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 83.0,
+    "text": "(8 - 83) Mana"
+  },
+  "cast_time": 1.0,
+  "base_stats": {
+    "Tier": "1"
+  },
+  "stats": [
+    "Deals (2 - 93.9) Chaos damage per second",
+    "Modifiers to Spell Damage apply to Debuff 's Damage over Time",
+    "Debuff deals 100 % more Damage for each time it has spread, up to 300 %",
+    "Spread radius is 1.7 metres",
+    "Debuff duration is 5 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % more Area of Effect"
+  ],
+  "description": "Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses , and other Chaos damage over time Debuffs on the target to nearby enemies. This refreshes their durations. Reanimating or detonating a corpse affected by Contagion will cause the Minion or explosion to spread Contagion on hit."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lightning-penetration",
+  "name": "Lightning Penetration",
+  "tags": [
+    "Support",
+    "Lightning"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Lightning_Penetration",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills Penetrate 30 % Lightning Resistance"
+  ],
+  "description": "Supports any skill that Hits enemies, making those Hits Penetrate enemy Lightning resistance."
+}

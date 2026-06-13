@@ -1,0 +1,42 @@
+{
+  "id": "spearfield",
+  "name": "Spearfield",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Sustained",
+    "Duration",
+    "Hazard"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Spearfield",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 39.0,
+    "text": "(5 - 39) Mana"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "Creates 1 Spear per 0.2 metres of Radius",
+    "80 % less damage if destroyed within 0.5 seconds by something other than you",
+    "Spears emerge within a (4 - 6.9) metre length cone",
+    "Spear duration is 10 seconds",
+    "Maximum 70 active spears",
+    "Maim on Hit",
+    "80 % less damage if destroyed within 0.5 seconds by something other than you",
+    "Maims from this Skill Slow an additional 10 %",
+    "Explosion radius is 0.6 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Attack Speed"
+  ],
+  "description": "Stab the ground causing multiple spears to burst out of the ground in front of you in a large area. The spears remain for a duration, or explode when enemies touch them, damaging and Maiming them."
+}

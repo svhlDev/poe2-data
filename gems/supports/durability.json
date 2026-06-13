@@ -1,0 +1,16 @@
+{
+  "id": "durability",
+  "name": "Durability",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Durability",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Objects created by Supported Skills can be Hit +2 times"
+  ],
+  "description": "Supports Skills which create objects that are destroyed after being Hit a number of times, allowing for them to last for additional Hits . Does not modify Skills used by Minions ."
+}

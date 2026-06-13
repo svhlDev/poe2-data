@@ -1,0 +1,21 @@
+{
+  "id": "martyr-crown",
+  "name": "Martyr Crown",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 28,
+  "requirements": {
+    "str": 23,
+    "int": 23
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "85",
+    "Energy Shield": "27"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Martyr_Crown",
+  "patch": "0.5.2"
+}

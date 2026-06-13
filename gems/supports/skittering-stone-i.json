@@ -1,0 +1,25 @@
+{
+  "id": "skittering-stone-i",
+  "name": "Skittering Stone I",
+  "tags": [
+    "Support",
+    "Minion",
+    "Trigger",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Skittering_Stone_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "After 5 Enemies are killed within 4 metres of objects created by Supported Skills, they will shatter and Trigger Skittering Stones",
+    "Minions from this skill have 1% increased Damage per 1 of your Strength",
+    "Creates 1 Skittering Stones",
+    "Level of Minions is based on Level of Triggering Skill",
+    "Minion duration is 10 seconds",
+    "Limit 8 Skittering Stones"
+  ],
+  "description": "Supports Skills which create shatterable earthen objects. After killing enough Enemies in range of these objects, they will shatter, releasing skittering stone Minions ."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "yriels-fostering",
+  "name": "Yriel's Fostering",
+  "base": "strider-vest",
+  "base_name": "Strider Vest",
+  "item_class": "Body Armours",
+  "required_level": 52,
+  "implicit": [],
+  "explicit": [
+    "(100 - 150) % increased Evasion Rating",
+    "+(80 - 120) to maximum Life",
+    "+(10 - 30) to Spirit",
+    "(40 - 60) % reduced Poison Duration on you",
+    "(40 - 60) % reduced Duration of Bleeding on You",
+    "You can have two Companions of different types"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Yriels_Fostering",
+  "patch": "0.5.2"
+}

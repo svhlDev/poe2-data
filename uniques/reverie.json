@@ -1,0 +1,22 @@
+{
+  "id": "reverie",
+  "name": "Reverie",
+  "base": "shaman-mantle",
+  "base_name": "Shaman Mantle",
+  "item_class": "Body Armours",
+  "required_level": 28,
+  "implicit": [
+    "Grants Skill: Level 8 Rite of Restoration"
+  ],
+  "explicit": [
+    "(100 - 150) % increased Armour and Energy Shield",
+    "-10 % to Fire Resistance",
+    "+(17 - 23) % to Chaos Resistance",
+    "Cannot use Life Flasks Non-Unique Life Flasks apply their Effects constantly Recovery from Life Flasks cannot be Instant Recovery from your Life Flasks cannot be applied to anything other than you",
+    "(40 - 60) % less Life Flask Recovery"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Reverie",
+  "patch": "0.5.2"
+}

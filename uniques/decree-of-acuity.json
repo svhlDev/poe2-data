@@ -1,0 +1,20 @@
+{
+  "id": "decree-of-acuity",
+  "name": "Decree of Acuity",
+  "base": "ancient-visor",
+  "base_name": "Ancient Visor",
+  "item_class": "Helmets",
+  "required_level": 65,
+  "implicit": [],
+  "explicit": [
+    "(150 - 250) % increased Armour and Evasion",
+    "+(25 - 35) to Dexterity",
+    "Gain (15 - 30) % of Evasion Rating as extra Armour",
+    "You are Blind",
+    "The Effect of Blind on you is reversed"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Decree_of_Acuity",
+  "patch": "0.5.2"
+}

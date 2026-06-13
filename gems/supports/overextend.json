@@ -1,0 +1,19 @@
+{
+  "id": "overextend",
+  "name": "Overextend",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Overextend",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "You are Dazed for 5 seconds on Critically Striking with Supported Skill",
+    "Supported Skills have 30 % more Critical Damage Bonus"
+  ],
+  "description": "Supports Attack Skills you use yourself. Supported Skills deal more Damage with Critical Hits , but Critically Hitting an Enemy with them will Daze you for a short time."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "kalguuran-forgehammer",
+  "name": "Kalguuran Forgehammer",
+  "item_class": "One Hand Maces",
+  "subtype": "",
+  "required_level": 47,
+  "requirements": {},
+  "implicit": [
+    "Has 3 Sockets"
+  ],
+  "base_stats": {
+    "Physical Damage": "33-55",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.45",
+    "Weapon Range": "1.3"
+  },
+  "tags": [
+    "One Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Kalguuran_Forgehammer",
+  "patch": "0.5.2"
+}

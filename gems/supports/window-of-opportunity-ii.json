@@ -1,0 +1,19 @@
+{
+  "id": "window-of-opportunity-ii",
+  "name": "Window of Opportunity II",
+  "tags": [
+    "Support",
+    "Channelling"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Window_of_Opportunity_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Releasing Supported Skills with Perfect Timing grants Deflection Rating equal to 15 % of Evasion Rating for 8 seconds",
+    "Supported Skills have a 35 % shorter Perfect Timing window",
+    "Supported Skills deal 35 % more Damage when released with Perfect Timing"
+  ],
+  "description": "Supports Channelling skills that have special effects if released with Perfect Timing , causing them to deal much more damage and grant Perfect Deflection if released with Perfect Timing but reducing the Perfect Timing window."
+}

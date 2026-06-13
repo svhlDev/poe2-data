@@ -1,0 +1,21 @@
+{
+  "id": "ornate-gauntlets",
+  "name": "Ornate Gauntlets",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 44,
+    "dex": 44
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "89",
+    "Evasion Rating": "81"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Ornate_Gauntlets",
+  "patch": "0.5.2"
+}

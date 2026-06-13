@@ -1,0 +1,19 @@
+{
+  "id": "gold-circlet",
+  "name": "Gold Circlet",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 40,
+  "requirements": {
+    "int": 58
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "62"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Gold_Circlet",
+  "patch": "0.5.2"
+}

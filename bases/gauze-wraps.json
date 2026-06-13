@@ -1,0 +1,21 @@
+{
+  "id": "gauze-wraps",
+  "name": "Gauze Wraps",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 4,
+  "requirements": {
+    "dex": 6,
+    "int": 6
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "9",
+    "Energy Shield": "6"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Gauze_Wraps",
+  "patch": "0.5.2"
+}

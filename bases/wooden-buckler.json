@@ -1,0 +1,22 @@
+{
+  "id": "wooden-buckler",
+  "name": "Wooden Buckler",
+  "item_class": "Bucklers",
+  "subtype": "",
+  "required_level": 5,
+  "requirements": {
+    "dex": 10
+  },
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "base_stats": {
+    "Block chance": "20%",
+    "Evasion Rating": "18"
+  },
+  "tags": [
+    "Bucklers"
+  ],
+  "source": "https://poe2db.tw/us/Wooden_Buckler",
+  "patch": "0.5.2"
+}

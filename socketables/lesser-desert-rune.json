@@ -1,0 +1,23 @@
+{
+  "id": "lesser-desert-rune",
+  "name": "Lesser Desert Rune",
+  "type": "rune",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 4 to 6 Fire Damage",
+    "wand_or_staff": "Gain 6 % of Damage as Extra Fire Damage",
+    "armour": "+10 % to Fire Resistance"
+  },
+  "stats": [
+    "Adds 4 to 6 Fire Damage",
+    "Gain 6 % of Damage as Extra Fire Damage",
+    "+10 % to Fire Resistance"
+  ],
+  "source": "https://poe2db.tw/us/Lesser_Desert_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "30 % increased Ignite Magnitude",
+    "wand_or_staff": "30 % increased Ignite Magnitude",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

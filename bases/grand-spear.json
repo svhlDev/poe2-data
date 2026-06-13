@@ -1,0 +1,26 @@
+{
+  "id": "grand-spear",
+  "name": "Grand Spear",
+  "item_class": "Spears",
+  "subtype": "",
+  "required_level": 79,
+  "requirements": {
+    "str": 68,
+    "dex": 109
+  },
+  "implicit": [
+    "Grants Skill: Spear Throw",
+    "25 % increased Melee Strike Range with this weapon"
+  ],
+  "base_stats": {
+    "Physical Damage": "56-84",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.4",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Spears"
+  ],
+  "source": "https://poe2db.tw/us/Grand_Spear",
+  "patch": "0.5.2"
+}

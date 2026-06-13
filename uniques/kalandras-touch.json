@@ -1,0 +1,16 @@
+{
+  "id": "kalandras-touch",
+  "name": "Kalandra's Touch",
+  "base": "ring",
+  "base_name": "Ring",
+  "item_class": "Rings",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "Reflects opposite Ring"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Kalandras_Touch",
+  "patch": "0.5.2"
+}

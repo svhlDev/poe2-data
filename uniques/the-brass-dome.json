@@ -1,0 +1,19 @@
+{
+  "id": "the-brass-dome",
+  "name": "The Brass Dome",
+  "base": "champion-cuirass",
+  "base_name": "Champion Cuirass",
+  "item_class": "Body Armours",
+  "required_level": 58,
+  "implicit": [],
+  "explicit": [
+    "(500 - 600) % increased Armour",
+    "(-5 - -1) % to all Maximum Elemental Resistances",
+    "+(200 - 300) to Stun Threshold",
+    "Take no Extra Damage from Critical Hits"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Brass_Dome",
+  "patch": "0.5.2"
+}

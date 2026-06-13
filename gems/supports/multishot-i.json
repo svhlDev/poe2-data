@@ -1,0 +1,19 @@
+{
+  "id": "multishot-i",
+  "name": "Multishot I",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Multishot_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 35 % less Damage",
+    "Supported Skills fire 2 additional Projectiles",
+    "Supported Skills have 20 % less Skill Speed"
+  ],
+  "description": "Supports Projectile skills, making them fire extra Projectiles . Also lowers Attack and Cast speed of supported skills, as well as lessening their damage."
+}

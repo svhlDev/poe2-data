@@ -1,0 +1,21 @@
+{
+  "id": "guarded-helm",
+  "name": "Guarded Helm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "str": 11,
+    "dex": 11
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "42",
+    "Evasion Rating": "34"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Guarded_Helm",
+  "patch": "0.5.2"
+}

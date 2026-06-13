@@ -1,0 +1,34 @@
+{
+  "id": "seismic-cry",
+  "name": "Seismic Cry",
+  "tags": [
+    "Warcry",
+    "AoE",
+    "Physical",
+    "Nova"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Seismic_Cry",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 19.0,
+    "amount_max": 85.0,
+    "text": "(19 - 85) Mana"
+  },
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "Deals (7 - 223) to (10 - 335) Physical Damage",
+    "Knocks Back Enemies",
+    "Warcry radius is 4 metres",
+    "Empowers one Slam per 10 enemy Power in range, counting up to 50 Power"
+  ],
+  "quality_bonus": [
+    "Gains (0 - 20) % of Physical damage as Fire damage"
+  ],
+  "description": "Perform a damaging Warcry , Knocking Back nearby enemies and Heavy Stunning enemies that are Primed for Stun . If an enemy is Heavy Stunned or a currently Heavy Stunned enemy is Hit , this Skill Empowers subsequent Slams to perform an additional Aftershock . This Skill's cooldown can be bypassed by expending an Endurance Charge ."
+}

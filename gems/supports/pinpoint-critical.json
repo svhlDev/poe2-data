@@ -1,0 +1,17 @@
+{
+  "id": "pinpoint-critical",
+  "name": "Pinpoint Critical",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Pinpoint_Critical",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 60 % more Critical Hit Chance",
+    "Supported Skills have 30 % less Critical Damage Bonus"
+  ],
+  "description": "Supports any skill that Hits Enemies, causing it to Critically Hit more often but deal less damage with Critical Hits ."
+}

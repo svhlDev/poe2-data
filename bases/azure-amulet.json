@@ -1,0 +1,17 @@
+{
+  "id": "azure-amulet",
+  "name": "Azure Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [
+    "(20 - 30) % increased Mana Regeneration Rate"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Azure_Amulet",
+  "patch": "0.5.2"
+}

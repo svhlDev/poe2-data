@@ -1,0 +1,19 @@
+{
+  "id": "hex-bloom",
+  "name": "Hex Bloom",
+  "tags": [
+    "Support",
+    "AoE",
+    "Curse"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Hex_Bloom",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Curses from Supported Skills spread to enemies within 3 metres when a Cursed enemy dies"
+  ],
+  "description": "Supports Curses , spreading their effects when a Cursed enemy dies."
+}

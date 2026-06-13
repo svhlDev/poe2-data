@@ -1,0 +1,27 @@
+{
+  "id": "ghost-dance",
+  "name": "Ghost Dance",
+  "tags": [
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ghost_Dance",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Gain a Ghost Shroud every (10.1 - 12) seconds",
+    "Modifiers to Cooldown Recovery Rate also apply to Ghost Shroud gain frequency",
+    "Maximum 3 Ghost Shrouds",
+    "When Hit , lose a Ghost Shroud Regenerate Energy Shield equal to 2 % of your Evasion Rating per second if you have lost a Ghost Shroud Recently"
+  ],
+  "quality_bonus": [
+    "Maximum (0 - 1) Ghost Shrouds"
+  ],
+  "description": "While active, causes you to periodically gain Ghost Shrouds. If you are Hit while you have a Ghost Shroud, it is immediately consumed to recover Energy Shield based on your Evasion ."
+}

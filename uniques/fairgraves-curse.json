@@ -1,0 +1,24 @@
+{
+  "id": "fairgraves-curse",
+  "name": "Fairgraves' Curse",
+  "base": "artillery-bow",
+  "base_name": "Artillery Bow",
+  "item_class": "Bows",
+  "required_level": 45,
+  "implicit": [
+    "Grants Skill: Level 11 Phantasmal Arrow",
+    "50 % reduced Projectile Range"
+  ],
+  "explicit": [
+    "Adds (76 - 98) to (126 - 193) Fire Damage",
+    "(30 - 50) % increased Flammability Magnitude",
+    "(10 - 20) % increased Ignite Magnitude",
+    "30 % reduced Life Recovery rate",
+    "-30 Physical Damage taken from Hits",
+    "Attack Hits inflict Spectral Fire for 8 seconds"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Fairgraves_Curse",
+  "patch": "0.5.2"
+}

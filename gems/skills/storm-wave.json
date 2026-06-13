@@ -1,0 +1,35 @@
+{
+  "id": "storm-wave",
+  "name": "Storm Wave",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Lightning"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Storm_Wave",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 54.0,
+    "text": "(8 - 54) Mana"
+  },
+  "base_stats": {
+    "Tier": "7",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Lightning damage",
+    "100 % more chance to Shock",
+    "Wave length is 8 metres",
+    "Wave width is 1 metre"
+  ],
+  "quality_bonus": [
+    "Wave length is + (0 - 4) metres"
+  ],
+  "description": "Sweep your Quarterstaff , projecting a bolt of Lightning through the ground in a long fissure ahead of you."
+}

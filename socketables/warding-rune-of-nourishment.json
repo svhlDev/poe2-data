@@ -1,0 +1,17 @@
+{
+  "id": "warding-rune-of-nourishment",
+  "name": "Warding Rune of Nourishment",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "armour": "15 % Life Recovery from Flasks also applies to Runic Ward"
+  },
+  "stats": [
+    "15 % Life Recovery from Flasks also applies to Runic Ward"
+  ],
+  "source": "https://poe2db.tw/us/Warding_Rune_of_Nourishment",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "armour": "15 % increased Life Recovery from Flasks"
+  }
+}

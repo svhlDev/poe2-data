@@ -1,0 +1,32 @@
+{
+  "id": "pinnacle-of-power",
+  "name": "Pinnacle of Power",
+  "tags": [
+    "Spell",
+    "Buff",
+    "Lightning",
+    "Cold",
+    "Fire",
+    "Duration",
+    "Conditional"
+  ],
+  "attribute": "none",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Pinnacle_of_Power",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 93.0,
+    "amount_max": 0.0,
+    "text": "(93 - 0) Mana"
+  },
+  "cast_time": null,
+  "base_stats": {},
+  "stats": [
+    "Buff duration is 5 seconds per Power Charge Consumed",
+    "15 % more Elemental Damage per Power Charge Consumed Buff causes all Elemental Damage to Contribute to Flammability and Ignite Magnitudes , Shock chance, and Freeze buildup"
+  ],
+  "quality_bonus": [],
+  "description": "Consume all Power Charges to master the elements, gaining Elemental Damage and the ability to apply Elemental Ailments with other damage types. Can only be used while you have maximum Power Charges ."
+}

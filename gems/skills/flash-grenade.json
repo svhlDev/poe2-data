@@ -1,0 +1,37 @@
+{
+  "id": "flash-grenade",
+  "name": "Flash Grenade",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Grenade"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Flash_Grenade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 53.0,
+    "text": "(7 - 53) Mana"
+  },
+  "base_stats": {
+    "Tier": "3",
+    "Projectile Speed": "8 metres per Second",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Detonation Time is 0.85 seconds",
+    "Blinds Enemies",
+    "500 % more Stun buildup",
+    "Projectiles cannot Fork",
+    "Explosion radius is (2.6 - 3.3) metres"
+  ],
+  "quality_bonus": [
+    "Gain (0 - 10) % damage as Extra Lightning Damage active skill base all damage % to gain as cold [0,10]"
+  ],
+  "description": "Fire a bouncing Grenade that unleashes a Blinding , Stunning explosion when its fuse expires."
+}

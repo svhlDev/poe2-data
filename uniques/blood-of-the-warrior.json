@@ -1,0 +1,21 @@
+{
+  "id": "blood-of-the-warrior",
+  "name": "Blood of the Warrior",
+  "base": "gargantuan-life-flask",
+  "base_name": "Gargantuan Life Flask",
+  "item_class": "Life Flasks",
+  "required_level": 40,
+  "implicit": [],
+  "explicit": [
+    "90 % less Life Recovered",
+    "Effect is not removed when Unreserved Life is Filled",
+    "(15 - 30) % of Damage taken during effect Recouped as Life",
+    "Gain (3 - 5) Rage when Hit by an Enemy during effect",
+    "No Inherent loss of Rage during effect",
+    "(25 - 50) % increased Duration"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Blood_of_the_Warrior",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "gold-ring",
+  "name": "Gold Ring",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": 40,
+  "requirements": {},
+  "implicit": [
+    "(6 - 15) % increased Rarity of Items found"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Gold_Ring",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "revered-resin",
+  "name": "Revered Resin",
+  "base": "amber-amulet",
+  "base_name": "Amber Amulet",
+  "item_class": "Amulets",
+  "required_level": 8,
+  "implicit": [
+    "+(10 - 15) to Strength"
+  ],
+  "explicit": [
+    "+(40 - 60) to maximum Life",
+    "(20 - 30) % increased Flask Life Recovery rate",
+    "Life Flasks gain (0.17 - 0.25) charges per Second"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Revered_Resin",
+  "patch": "0.5.2"
+}

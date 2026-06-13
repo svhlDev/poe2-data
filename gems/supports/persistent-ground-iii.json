@@ -1,0 +1,18 @@
+{
+  "id": "persistent-ground-iii",
+  "name": "Persistent Ground III",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Persistent_Ground_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "50 % increased duration of Ground Surfaces created by Supported Skills",
+    "Ground Surfaces from Supported Skills apply Suppressive Ground Suppressive Ground inflicts 30 % less Cooldown Recovery Rate",
+    "Ground Surfaces created by Supported Skills cannot be destroyed except by expiring"
+  ],
+  "description": "Supports Skills which create Ground Surfaces, causing created Surfaces to last much longer as well as lowering the Cooldown Recovery Speed of affected Enemies. Ground Surfaces from Supported Skills only end when their duration expires."
+}

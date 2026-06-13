@@ -1,0 +1,20 @@
+{
+  "id": "silk-robe",
+  "name": "Silk Robe",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 22,
+  "requirements": {
+    "int": 37
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "64",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Silk_Robe",
+  "patch": "0.5.2"
+}

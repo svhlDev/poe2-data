@@ -1,0 +1,41 @@
+{
+  "id": "rapid-assault",
+  "name": "Rapid Assault",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Rapid_Assault",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 69.0,
+    "text": "(10 - 69) Mana"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Attack Speed": "40% of base"
+  },
+  "stats": [
+    "+0.6 metres to Melee Strike Range",
+    "Limit 5 Spearheads stuck in each Target",
+    "+1.2 metres to Melee Strike Range",
+    "Inflicts Bleeding on Hit",
+    "Knocks Back Enemies",
+    "Spearhead duration is 30 seconds",
+    "Inflicts Bleeding on Hit",
+    "Explosion radius is 2.4 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % more Magnitude of Bleeding inflicted"
+  ],
+  "description": "Perform a series of six rapid stabs. The final stab inflicts Bleeding and leaves a spearhead stuck in the target, Maiming them for a duration. Detonator Skills will cause the stuck spearheads to explode, dealing further damage to the target and other nearby enemies."
+}

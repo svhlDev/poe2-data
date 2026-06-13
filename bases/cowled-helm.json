@@ -1,0 +1,21 @@
+{
+  "id": "cowled-helm",
+  "name": "Cowled Helm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 26,
+  "requirements": {
+    "str": 22,
+    "dex": 22
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "80",
+    "Evasion Rating": "70"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Cowled_Helm",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hateforge",
+  "name": "Hateforge",
+  "base": "moulded-mitts",
+  "base_name": "Moulded Mitts",
+  "item_class": "Vaal Gloves",
+  "required_level": 60,
+  "implicit": [],
+  "explicit": [
+    "(300 - 400) % increased Armour",
+    "Gain (3 - 6) Rage on Hit",
+    "Gain a random Charge on reaching Maximum Rage , no more than once every (3 - 6) seconds",
+    "Lose all Rage on reaching Maximum Rage",
+    "(-10 - 10) to Maximum Rage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Hateforge",
+  "patch": "0.5.2"
+}

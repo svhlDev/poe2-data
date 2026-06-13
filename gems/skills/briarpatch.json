@@ -1,0 +1,38 @@
+{
+  "id": "briarpatch",
+  "name": "Briarpatch",
+  "tags": [
+    "Buff",
+    "Spell",
+    "Persistent",
+    "AoE",
+    "Sustained",
+    "Physical",
+    "Duration",
+    "Plant"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Briarpatch",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cast_time": null,
+  "critical_chance": 10.0,
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Modifiers to Thorns damage apply to this Skill's Spell damage",
+    "Stores 1 % of Physical Attack damage dealt, up to (9 - 256)",
+    "Thorny Ground radius is 3 metres",
+    "Limit 1 patch of Thorny Ground",
+    "Thorny Ground duration is 6 seconds",
+    "Cannot create more than one patch of Thorny Ground every 8 seconds",
+    "Overgrown Thorny Ground deals damage 50% more frequently and expires 50% slower"
+  ],
+  "quality_bonus": [
+    "Thorny Ground radius is (0 - 0.6) metres"
+  ],
+  "description": "While active, a portion of the Physical Attack damage you deal is stored. Casting a Spell uses the stored damage to create a patch of Thorny Ground that deals Spell damage to moving enemies."
+}

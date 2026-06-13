@@ -1,0 +1,48 @@
+{
+  "id": "entangle",
+  "name": "Entangle",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Sustained",
+    "Physical",
+    "Duration",
+    "Repeatable",
+    "Plant"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Entangle",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 95.0,
+    "text": "(9 - 95) Mana"
+  },
+  "cast_time": 0.9,
+  "critical_chance": 10.0,
+  "base_stats": {
+    "Tier": "1"
+  },
+  "stats": [
+    "Deals (4 - 111) to (6 - 167) Physical Damage",
+    "Fissure length is 8 metres",
+    "Attaches Vines to enemies within 1.5 metres",
+    "Limit (4 - 8) Fissures",
+    "Fissure duration is 8 seconds",
+    "Attaches a Vine every 0.1 seconds",
+    "Overgrown fissures expire 25 % slower",
+    "Vines can stretch to a 2 metre length before breaking",
+    "Each attached Vine Slows enemy by 15 %",
+    "Vines remain attached for up to 1 second",
+    "Can attach up to 3 Vines to each enemy",
+    "Overgrown fissures can attach up to 3 additional Vines",
+    "Deals (1 - 29) to (1 - 43) Physical Damage"
+  ],
+  "quality_bonus": [
+    "+(0 - 4) to Fissure Limit"
+  ],
+  "description": "Conjures a rootbound fissure that crawls forward, damaging enemies in its path. While the fissure persists, vines lash out from it and attach to nearby enemies, damaging and Slowing them."
+}

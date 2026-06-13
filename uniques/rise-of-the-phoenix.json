@@ -1,0 +1,22 @@
+{
+  "id": "rise-of-the-phoenix",
+  "name": "Rise of the Phoenix",
+  "base": "omen-crest-shield",
+  "base_name": "Omen Crest Shield",
+  "item_class": "Vaal Shields",
+  "required_level": 36,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "+5 % to Maximum Fire Resistance",
+    "+(20 - 25) % to Fire Resistance",
+    "+25 % to Fire Resistance while on Low Life",
+    "Regenerate 3 % of maximum Life per second",
+    "Regenerate 3 % of maximum Life per second while on Low Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Rise_of_the_Phoenix",
+  "patch": "0.5.2"
+}

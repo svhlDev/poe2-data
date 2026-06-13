@@ -1,0 +1,29 @@
+{
+  "id": "convalescence",
+  "name": "Convalescence",
+  "tags": [
+    "Spell",
+    "Buff",
+    "Persistent",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Convalescence",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Must be active in both Weapon Sets",
+    "Cooldown does not recover during Buff effect",
+    "Cooldown is 30 seconds",
+    "Buff duration is (3 - 3.95) seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % increased Cooldown Recovery Rate"
+  ],
+  "description": "While active, grants a skill that you can use to instantly begin Recharging Energy Shield and gain a Buff for a duration that prevents that Recharge being interrupted. The Buff is removed at maximum Energy Shield and the skill cannot be used while Energy Shield is full."
+}

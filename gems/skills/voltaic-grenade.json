@@ -1,0 +1,41 @@
+{
+  "id": "voltaic-grenade",
+  "name": "Voltaic Grenade",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Grenade",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Voltaic_Grenade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 73.0,
+    "text": "(10 - 73) Mana"
+  },
+  "base_stats": {
+    "Tier": "7",
+    "Projectile Speed": "8 metres per Second",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Detonation Time is 2.5 seconds",
+    "Projectiles cannot Fork",
+    "Explosion radius is (2 - 2.4) metres",
+    "Converts 80 % of Physical Damage to Lightning Damage",
+    "Lightning damage from Hits with this skill Contributes to Electrocution Buildup",
+    "(150 - 340) % more Electrocution buildup from Hits with this skill",
+    "Electrocution buildup Debuff duration is 6 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Lightning Damage"
+  ],
+  "description": "Fire a bouncing Grenade that discharges an Electrocuting Lightning blast when its fuse expires, causing all Lightning Hits against enemies to contribute to Electrocution buildup for a duration."
+}

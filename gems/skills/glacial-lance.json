@@ -1,0 +1,46 @@
+{
+  "id": "glacial-lance",
+  "name": "Glacial Lance",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Cold",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Glacial_Lance",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 55.0,
+    "text": "(8 - 55) Mana"
+  },
+  "base_stats": {
+    "Tier": "7",
+    "Projectile Speed": "32.5 metres per Second",
+    "Attack Speed": "60% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Cold damage",
+    "Number of Projectiles cannot be modified",
+    "(100 - 157) % more Magnitude of Chill inflicted",
+    "(100 - 157) % more Freeze Buildup",
+    "Pierces all Targets",
+    "Projectiles cannot Fork",
+    "Projectiles cannot Split",
+    "Frenzy-Charged fragment duration is 1 second",
+    "Converts 100 % of Physical damage to Cold damage",
+    "50 % more Magnitude of Chill inflicted",
+    "50 % more Freeze Buildup",
+    "Explosion length is 2.6 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % chance to not remove Charges on use"
+  ],
+  "description": "Throw a single Piercing lance that leaves icy fragments in its wake. The fragments Chill nearby enemies. Consumes a Frenzy Charge if possible to cause the glacial fragments created by the first Projectile to explode outwards after a short duration, peppering enemies with shrapnel."
+}

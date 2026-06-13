@@ -1,0 +1,26 @@
+{
+  "id": "mace-strike",
+  "name": "Mace Strike",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Mace_Strike",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "base_stats": {
+    "Projectile Speed": "32.6 metres per Second"
+  },
+  "stats": [],
+  "quality_bonus": [],
+  "description": "Strike with your Mace."
+}

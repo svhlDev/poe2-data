@@ -1,0 +1,23 @@
+{
+  "id": "impending-doom",
+  "name": "Impending Doom",
+  "tags": [
+    "Support",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Chaos"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Impending_Doom",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Trigger Doom Blast when Curses from Supported Skills expire",
+    "Deals (10 - 304) to (18 - 565) Chaos Damage",
+    "Blast radius is 2 metres"
+  ],
+  "description": "Supports Curse skills you cast yourself, causing them to trigger Doom Blast on Cursed enemies when the Curse expires."
+}

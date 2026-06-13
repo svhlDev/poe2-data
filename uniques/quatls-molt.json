@@ -1,0 +1,21 @@
+{
+  "id": "quatls-molt",
+  "name": "Quatl's Molt",
+  "base": "serpentscale-coat",
+  "base_name": "Serpentscale Coat",
+  "item_class": "Vaal Body Armours",
+  "required_level": 36,
+  "implicit": [],
+  "explicit": [
+    "(60 - 80) % increased Evasion Rating",
+    "+(60 - 80) to maximum Life",
+    "+(17 - 23) % to Chaos Resistance",
+    "Gain Deflection Rating equal to (40 - 60) % of Evasion Rating",
+    "(10 - 20) Life Regeneration per second",
+    "Cannot be Poisoned"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Quatls_Molt",
+  "patch": "0.5.2"
+}

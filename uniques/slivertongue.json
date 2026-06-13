@@ -1,0 +1,21 @@
+{
+  "id": "slivertongue",
+  "name": "Slivertongue",
+  "base": "zealot-bow",
+  "base_name": "Zealot Bow",
+  "item_class": "Bows",
+  "required_level": 39,
+  "implicit": [],
+  "explicit": [
+    "Adds (40 - 48) to (65 - 72) Physical Damage",
+    "+(4 - 6) % to Critical Hit Chance",
+    "Leeches (5 - 8) % of Physical Damage as Life",
+    "Leeches (4 - 7) % of Physical Damage as Mana",
+    "Arrows Fork",
+    "Arrows Pierce all targets after Forking"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Slivertongue",
+  "patch": "0.5.2"
+}

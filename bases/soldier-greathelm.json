@@ -1,0 +1,19 @@
+{
+  "id": "soldier-greathelm",
+  "name": "Soldier Greathelm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 12,
+  "requirements": {
+    "str": 19
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "80"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Soldier_Greathelm",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "cloaked-mail",
+  "name": "Cloaked Mail",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 26,
+  "requirements": {
+    "str": 25,
+    "dex": 25
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "121",
+    "Evasion Rating": "107",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Cloaked_Mail",
+  "patch": "0.5.2"
+}

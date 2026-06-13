@@ -1,0 +1,25 @@
+{
+  "id": "eonyrs-thunder",
+  "name": "Eonyr's Thunder",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Lightning"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Eonyr's_Thunder",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Cannot inflict Shock",
+    "Lightning Damage from Supported Skills Contributes to Electrocution Buildup",
+    "Supported Skills Trigger Voltaic Fulmination on killing Electrocuted enemies",
+    "Explosion radius is (1.5 - 2.1) metres",
+    "Deals Lightning damage equal to (5 - 14) % of Corpse's maximum Life"
+  ],
+  "description": "Supports any Skill which can deal damage. Lightning damage from Supported Skills can inflict Electrocute , but Supported Skills cannot inflict Shock . Enemies slain while Electrocuted by Supported Skills explode, dealing a percentage of their maximum Life as Lightning damage."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gilded-vestments",
+  "name": "Gilded Vestments",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "str": 46,
+    "int": 46
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "222",
+    "Energy Shield": "63",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Gilded_Vestments",
+  "patch": "0.5.2"
+}

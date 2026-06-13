@@ -1,0 +1,20 @@
+{
+  "id": "innsmouth",
+  "name": "Innsmouth",
+  "base": "shabby-hood",
+  "base_name": "Shabby Hood",
+  "item_class": "Helmets",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "+(20 - 30) to Evasion Rating",
+    "25 % reduced maximum Mana",
+    "+(10 - 20) % to Cold Resistance",
+    "+(13 - 19) % to Chaos Resistance",
+    "100 % increased Mana Regeneration Rate"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Innsmouth",
+  "patch": "0.5.2"
+}

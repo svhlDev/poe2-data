@@ -1,0 +1,22 @@
+{
+  "id": "plated-buckler",
+  "name": "Plated Buckler",
+  "item_class": "Bucklers",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "dex": 18
+  },
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "base_stats": {
+    "Block chance": "20%",
+    "Evasion Rating": "31"
+  },
+  "tags": [
+    "Bucklers"
+  ],
+  "source": "https://poe2db.tw/us/Plated_Buckler",
+  "patch": "0.5.2"
+}

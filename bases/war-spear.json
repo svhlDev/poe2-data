@@ -1,0 +1,26 @@
+{
+  "id": "war-spear",
+  "name": "War Spear",
+  "item_class": "Spears",
+  "subtype": "",
+  "required_level": 21,
+  "requirements": {
+    "str": 14,
+    "dex": 31
+  },
+  "implicit": [
+    "Grants Skill: Spear Throw",
+    "(25 - 35) % increased Projectile Speed with this Weapon"
+  ],
+  "base_stats": {
+    "Physical Damage": "16-27",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.6",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Spears"
+  ],
+  "source": "https://poe2db.tw/us/War_Spear",
+  "patch": "0.5.2"
+}

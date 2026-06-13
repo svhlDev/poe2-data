@@ -1,0 +1,21 @@
+{
+  "id": "breachlords-amalgam",
+  "name": "Breachlord's Amalgam",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Projectile",
+    "Lightning",
+    "Cold"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Breachlord's_Amalgam",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Projectiles from Supported Skills Return to you",
+    "Returning Projectiles from Supported Skills Pierce all targets"
+  ],
+  "description": "Supports Lightning or Cold skills you use yourself which fire Projectiles and do not already have cooldowns, adding a cooldown and making the Projectiles return, piercing through targets as they do so."
+}

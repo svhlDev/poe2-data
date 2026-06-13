@@ -1,0 +1,19 @@
+{
+  "id": "fluke",
+  "name": "Fluke",
+  "tags": [
+    "Support",
+    "Trigger"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Fluke",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Skills Triggered by Supported Skills deal between 40 % less and 60 % more Damage",
+    "Skills Triggered by Supported Skills recover between % and 20 % of cost on use"
+  ],
+  "description": "Supports Skills which Trigger other Skills. Skills Triggered by Supported Skills have their Damage randomly raised or lowered when Triggered , as well as recovering a random amount of their cost when Triggered ."
+}

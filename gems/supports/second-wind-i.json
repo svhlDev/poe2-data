@@ -1,0 +1,18 @@
+{
+  "id": "second-wind-i",
+  "name": "Second Wind I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Second_Wind_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "150%",
+  "stat_modifiers": [
+    "Supported Skills have 50 % less Cooldown Recovery Rate",
+    "Supported Skills have twice as many Cooldown Uses"
+  ],
+  "description": "Supports Skills which have a cooldown, giving them extra uses of that cooldown. Cannot support Meta , instant, or Triggered Skills, and cannot modify the Skills of Minions ."
+}

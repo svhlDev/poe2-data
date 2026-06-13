@@ -1,0 +1,42 @@
+{
+  "id": "repulsion",
+  "name": "Repulsion",
+  "tags": [
+    "Spell",
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Physical",
+    "Duration",
+    "Curse",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Repulsion",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 15.0,
+    "amount_max": 116.0,
+    "text": "(15 - 116) Ward"
+  },
+  "cast_time": 0.5,
+  "base_stats": {},
+  "stats": [
+    "Curse applies after 1.5 seconds delay",
+    "Curse does not apply to enemies above level (0 - 20)",
+    "Curse duration is (6 - 7.4) seconds",
+    "Curse applies 20 Fragility",
+    "(5 - 128) to (7 - 192) base Physical Damage",
+    "200 % increased Knockback Distance",
+    "Knocks Back Enemies",
+    "Explosion radius is 1.5 metres",
+    "10 % more Stun buildup on Hit per Fragility on the target"
+  ],
+  "quality_bonus": [
+    "+(0 - 20) % more damage against Immobilised enemies"
+  ],
+  "description": "Target an area and Curse enemies within with a Verisium Rune, inflicting them with Fragility. Hitting these enemies causes the Curse to Trigger an explosion to deal damage in an area and apply significant Knockback to other enemies near the Cursed target, with more Stun buildup based on the Fragility on the target Hit ."
+}

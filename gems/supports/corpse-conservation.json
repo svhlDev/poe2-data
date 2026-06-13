@@ -1,0 +1,16 @@
+{
+  "id": "corpse-conservation",
+  "name": "Corpse Conservation",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Corpse_Conservation",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Corpses consumed by Supported Skills have 25 % chance to not be destroyed"
+  ],
+  "description": "Supports skills that consume Corpses , giving them a chance to take effect without destroying the Corpse ."
+}

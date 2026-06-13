@@ -1,0 +1,41 @@
+{
+  "id": "conductive-runes",
+  "name": "Conductive Runes",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Lightning",
+    "Duration",
+    "Hazard"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Conductive_Runes",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 15.0,
+    "amount_max": 81.0,
+    "text": "(15 - 81) Ward"
+  },
+  "critical_chance": 7.0,
+  "base_stats": {},
+  "stats": [
+    "Runes emerge within a 8.5 metre length cone",
+    "Rune duration is 10 seconds",
+    "Runes arm after 0.4 seconds",
+    "Limit 20 active Runes",
+    "Runes detonate 0.3 seconds after activation",
+    "Creates 10 Runes",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Lightning damage from this skill Contributes to Electrocution Buildup",
+    "Rune explosion radius is 1.4 metres",
+    "(1 - 16) to (11 - 304) base Lightning Damage",
+    "50 % more Electrocution buildup from Hits with this skill"
+  ],
+  "quality_bonus": [
+    "Runes emerge within a (0 - 0.6) metre length cone"
+  ],
+  "description": "Spend Runic Ward to create a number of Hazardous Runes in a cone in front of you, which arm after a time. After arming, these Runes will activate when enemies step on them, exploding to deal Attack damage that is not based on your Weapon 's damage and apply Electrocution buildup."
+}

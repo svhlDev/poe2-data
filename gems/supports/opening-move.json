@@ -1,0 +1,16 @@
+{
+  "id": "opening-move",
+  "name": "Opening Move",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Opening_Move",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Daze when Hitting enemies that are on full life"
+  ],
+  "description": "Supports Travel Skills which Hit enemies. Hits with Supported Skills against enemies on full life will Daze ."
+}

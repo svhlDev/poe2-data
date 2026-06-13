@@ -1,0 +1,28 @@
+{
+  "id": "animus-exchange",
+  "name": "Animus Exchange",
+  "tags": [
+    "Spell"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Animus_Exchange",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 15.0,
+    "amount_max": 101.0,
+    "text": "(15 - 101) Mana"
+  },
+  "cast_time": 0.6,
+  "base_stats": {},
+  "stats": [
+    "Sacrifices up to (25 - 800) Life",
+    "Gain Runic Ward equal to 70 % of Sacrificed Life"
+  ],
+  "quality_bonus": [
+    "Gain Runic Ward equal to (0 - 5) % of Sacrificed Life"
+  ],
+  "description": "Sacrifice a portion of your Life to recover Runic Ward . Runic Ward recovered by this Skill can Overflow ."
+}

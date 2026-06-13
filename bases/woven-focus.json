@@ -1,0 +1,19 @@
+{
+  "id": "woven-focus",
+  "name": "Woven Focus",
+  "item_class": "Foci",
+  "subtype": "",
+  "required_level": 6,
+  "requirements": {
+    "int": 11
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "15"
+  },
+  "tags": [
+    "Foci"
+  ],
+  "source": "https://poe2db.tw/us/Woven_Focus",
+  "patch": "0.5.2"
+}

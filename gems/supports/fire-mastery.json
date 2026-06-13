@@ -1,0 +1,17 @@
+{
+  "id": "fire-mastery",
+  "name": "Fire Mastery",
+  "tags": [
+    "Support",
+    "Fire"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Fire_Mastery",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "+1 to Level of Supported Fire Skills"
+  ],
+  "description": "Supports Fire skills, granting them an additional level. Does not support skills which do not have levels."
+}

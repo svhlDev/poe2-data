@@ -1,0 +1,23 @@
+{
+  "id": "the-coming-calamity",
+  "name": "The Coming Calamity",
+  "base": "heroic-armour",
+  "base_name": "Heroic Armour",
+  "item_class": "Body Armours",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Level 15 Herald of Ash",
+    "Grants Skill: Level 15 Herald of Ice",
+    "Grants Skill: Level 15 Herald of Thunder",
+    "+(60 - 80) to maximum Life"
+  ],
+  "explicit": [
+    "+(30 - 40) % to all Elemental Resistances",
+    "Herald Skills deal (50 - 100) % increased Damage",
+    "Enemies in your Presence have no Elemental Resistances"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Coming_Calamity",
+  "patch": "0.5.2"
+}

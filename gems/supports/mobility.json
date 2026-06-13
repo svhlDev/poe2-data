@@ -1,0 +1,16 @@
+{
+  "id": "mobility",
+  "name": "Mobility",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Mobility",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "25 % less Movement Speed penalty while using Supported Skills"
+  ],
+  "description": "Supports skills that can be used while moving, allowing you to move faster while using them."
+}

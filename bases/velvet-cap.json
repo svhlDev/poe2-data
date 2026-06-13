@@ -1,0 +1,19 @@
+{
+  "id": "velvet-cap",
+  "name": "Velvet Cap",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "dex": 74
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "240"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Velvet_Cap",
+  "patch": "0.5.2"
+}

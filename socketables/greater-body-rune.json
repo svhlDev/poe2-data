@@ -1,0 +1,23 @@
+{
+  "id": "greater-body-rune",
+  "name": "Greater Body Rune",
+  "type": "rune",
+  "required_level": 30,
+  "effects_by_slot": {
+    "martial_weapon": "Leeches 5 % of Physical Damage as Life",
+    "wand_or_staff": "+50 to maximum Energy Shield",
+    "armour": "+60 to maximum Life"
+  },
+  "stats": [
+    "Leeches 5 % of Physical Damage as Life",
+    "+50 to maximum Energy Shield",
+    "+60 to maximum Life"
+  ],
+  "source": "https://poe2db.tw/us/Greater_Body_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "5 % increased maximum Life",
+    "wand_or_staff": "5 % increased maximum Life",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "defy-i",
+  "name": "Defy I",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Defy_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Attack Damage with Hits with Supported Skills is Lucky while you are Surrounded"
+  ],
+  "description": "Supports Attack Skills you use yourself. Hit Damage from Supported Skills is Lucky if you are Surrounded ."
+}

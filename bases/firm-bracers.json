@@ -1,0 +1,19 @@
+{
+  "id": "firm-bracers",
+  "name": "Firm Bracers",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "dex": 16
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "31"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Firm_Bracers",
+  "patch": "0.5.2"
+}

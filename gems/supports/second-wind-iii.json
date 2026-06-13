@@ -1,0 +1,19 @@
+{
+  "id": "second-wind-iii",
+  "name": "Second Wind III",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Second_Wind_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "150%",
+  "stat_modifiers": [
+    "Supported Skills have 40 % less Cooldown Recovery Rate",
+    "When a Supported Skill is used and goes on cooldown, recover 1 % of maximum Life per second of cooldown",
+    "Supported Skills have twice as many Cooldown Uses"
+  ],
+  "description": "Supports Skills which have a cooldown, giving them extra uses of that cooldown and causing them to recover your Life when a Skill is used and goes on cooldown. Cannot support Meta , instant, or Triggered Skills, and cannot modify the Skills of Minions ."
+}

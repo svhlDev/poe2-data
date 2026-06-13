@@ -1,0 +1,21 @@
+{
+  "id": "rope-cuffs",
+  "name": "Rope Cuffs",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 5,
+  "requirements": {
+    "str": 6,
+    "int": 6
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "13",
+    "Energy Shield": "6"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Rope_Cuffs",
+  "patch": "0.5.2"
+}

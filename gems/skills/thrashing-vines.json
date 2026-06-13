@@ -1,0 +1,43 @@
+{
+  "id": "thrashing-vines",
+  "name": "Thrashing Vines",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Sustained",
+    "Physical",
+    "Duration",
+    "Plant"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Thrashing_Vines",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 152.0,
+    "text": "(14 - 152) Mana"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 10.0,
+  "base_stats": {
+    "Tier": "9"
+  },
+  "stats": [
+    "Deals (5 - 151) to (8 - 226) Physical Damage",
+    "Vine length is 2.5 metres",
+    "Vine growth area radius is 4 metres",
+    "Overgrown vines are 50 % larger",
+    "Time between vine growths is 50 % of this Skill's Cast Time",
+    "Limit 1 vine growth areas",
+    "Vines grow for 8 second duration",
+    "Overgrown vines deal 50 % more damage",
+    "Vines grow facing nearby targets, no more than once per 0.5 seconds for each target"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % chance to Impale Enemies on Hit"
+  ],
+  "description": "Spur the growth of huge vines, which emerge randomly within the target area. The vines crash to the ground then retreat, targeting nearby enemies if possible."
+}

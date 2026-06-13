@@ -1,0 +1,16 @@
+{
+  "id": "tempered-rune",
+  "name": "Tempered Rune",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 6 to 9 Physical Damage",
+    "armour": "14 to 21 Physical Thorns damage"
+  },
+  "stats": [
+    "Adds 6 to 9 Physical Damage",
+    "14 to 21 Physical Thorns damage"
+  ],
+  "source": "https://poe2db.tw/us/Tempered_Rune",
+  "patch": "0.5.2"
+}

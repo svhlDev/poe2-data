@@ -1,0 +1,19 @@
+{
+  "id": "ammo-conservation-iii",
+  "name": "Ammo Conservation III",
+  "tags": [
+    "Support",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Ammo_Conservation_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Bolts fired by Supported Crossbow Attacks have 30 % chance to not expend Ammunition",
+    "Supported Skills have 20 % less Reload speed"
+  ],
+  "description": "Supports Crossbow Ammunition Skills, granting a chance to not consume a Bolt when firing, at the cost of Reload speed."
+}

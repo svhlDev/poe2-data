@@ -1,0 +1,24 @@
+{
+  "id": "combat-frenzy",
+  "name": "Combat Frenzy",
+  "tags": [
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Combat_Frenzy",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Gain a Frenzy Charge when you Freeze , Electrocute or Pin an enemy, no more than once every (6.1 - 8) seconds"
+  ],
+  "quality_bonus": [
+    "(-1 - 0) seconds to delay on gaining a Frenzy Charge"
+  ],
+  "description": "While active, grants you a Frenzy Charge when you Freeze , Electrocute or Pin an enemy. This can only occur once every few seconds."
+}

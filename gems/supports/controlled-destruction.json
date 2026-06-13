@@ -1,0 +1,18 @@
+{
+  "id": "controlled-destruction",
+  "name": "Controlled Destruction",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Controlled_Destruction",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Spells deal 25 % more Hit Damage",
+    "Supported Skills cannot deal Critical Hits"
+  ],
+  "description": "Supports Spells that Hit enemies, boosting their damage but preventing them from dealing Critical Hits ."
+}

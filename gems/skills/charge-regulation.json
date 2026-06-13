@@ -1,0 +1,27 @@
+{
+  "id": "charge-regulation",
+  "name": "Charge Regulation",
+  "tags": [
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Charge_Regulation",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "14",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "(20 - 26) % more Critical Hit Chance while you have a Power Charge",
+    "(15 - 20) % more Armour , Evasion and Energy Shield while you have an Endurance Charge",
+    "(20 - 25) % increased Skill Speed while you have a Frenzy Charge",
+    "Consumes one of each Charge every 10 seconds"
+  ],
+  "quality_bonus": [
+    "Buff grants (0 - 2) % increased damage per Charge"
+  ],
+  "description": "While active, you gain powerful Buffs based on your active Charges . However, maintaining the Buff Consumes Charges every few seconds."
+}

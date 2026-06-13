@@ -1,0 +1,16 @@
+{
+  "id": "efficiency-i",
+  "name": "Efficiency I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Efficiency_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 30 % less Cost"
+  ],
+  "description": "Supports any skill, making it cost less to use. Cannot support skills which reserve Spirit ."
+}

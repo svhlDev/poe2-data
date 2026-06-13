@@ -1,0 +1,23 @@
+{
+  "id": "grand-cuisses",
+  "name": "Grand Cuisses",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 34,
+    "dex": 34,
+    "int": 34
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "89",
+    "Evasion Rating": "81",
+    "Energy Shield": "25"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Grand_Cuisses",
+  "patch": "0.5.2"
+}

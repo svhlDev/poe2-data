@@ -1,0 +1,18 @@
+{
+  "id": "blind-ii",
+  "name": "Blind II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Blind_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Supported Skills Blind Enemies on Hit",
+    "Blind inflicted with Supported Skills has 20 % increased Effect"
+  ],
+  "description": "Supports any skill that Hits enemies, causing them to Blind on Hit with increased effect."
+}

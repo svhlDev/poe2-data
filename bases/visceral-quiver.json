@@ -1,0 +1,17 @@
+{
+  "id": "visceral-quiver",
+  "name": "Visceral Quiver",
+  "item_class": "Quivers",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {},
+  "implicit": [
+    "(20 - 30) % increased Critical Hit Chance for Attacks"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Quivers"
+  ],
+  "source": "https://poe2db.tw/us/Visceral_Quiver",
+  "patch": "0.5.2"
+}

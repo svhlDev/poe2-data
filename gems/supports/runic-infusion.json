@@ -1,0 +1,19 @@
+{
+  "id": "runic-infusion",
+  "name": "Runic Infusion",
+  "tags": [
+    "Support",
+    "Attack",
+    "Physical"
+  ],
+  "attribute": "none",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Runic_Infusion",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills cost an additional 20 % of maximum Runic Ward",
+    "Supported Skills deal added Physical damage equal to 25 % of Runic Ward cost"
+  ],
+  "description": "Supports Attacks you use or Trigger yourself, causing them to cost Runic Ward to use but deal additional Physical damage based on their Runic Ward cost. Cannot Support Channelling Skills, Sustained Skills, or Skills without a cost."
+}

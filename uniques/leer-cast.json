@@ -1,0 +1,20 @@
+{
+  "id": "leer-cast",
+  "name": "Leer Cast",
+  "base": "hooded-mask",
+  "base_name": "Hooded Mask",
+  "item_class": "Helmets",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "+(30 - 50) to maximum Life",
+    "+(30 - 50) to maximum Mana",
+    "Allies in your Presence deal 50 % increased Damage",
+    "+(10 - 20) to Dexterity",
+    "25 % reduced Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Leer_Cast",
+  "patch": "0.5.2"
+}

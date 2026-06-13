@@ -1,0 +1,22 @@
+{
+  "id": "aberrant-sledge",
+  "name": "Aberrant Sledge",
+  "item_class": "Two Hand Maces",
+  "subtype": "",
+  "required_level": 70,
+  "requirements": {
+    "str": 163
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "74-154",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.2",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Two Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Aberrant_Sledge",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "punch-through",
+  "name": "Punch Through",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Punch_Through",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "Supported Skills apply Easy Target on Knockback Easy Target applied this way has a magnitude of 3 % per metre of Expected Knockback Distance"
+  ],
+  "description": "Supports Melee Attack Skills. Supported Skills apply Easy Target when Knocking Back Enemies, causing the next Projectile Attack Hit they take to deal increased Damage."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "minion-mastery",
+  "name": "Minion Mastery",
+  "tags": [
+    "Support",
+    "Minion"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Minion_Mastery",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "+1 to Level of Supported Minion Skills"
+  ],
+  "description": "Supports Minion skills, granting them an additional level. Does not support skills which do not have levels."
+}

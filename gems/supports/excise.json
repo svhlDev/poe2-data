@@ -1,0 +1,17 @@
+{
+  "id": "excise",
+  "name": "Excise",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Excise",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 40 % more chance to Critically Hit",
+    "Supported Skills have a Cooldown of 8 seconds"
+  ],
+  "description": "Supports any damaging Skill that you use yourself, granting it significantly higher chance to Critically Hit , but causing it to gain a long cooldown. Cannot support Skills which already have a cooldown."
+}

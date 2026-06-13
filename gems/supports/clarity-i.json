@@ -1,0 +1,18 @@
+{
+  "id": "clarity-i",
+  "name": "Clarity I",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Clarity_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "30 % Increased Mana Regeneration Rate while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing you to gain increased Mana Regeneration while the Skill is active."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "transcendent-mana-flask",
+  "name": "Transcendent Mana Flask",
+  "item_class": "Mana Flasks",
+  "subtype": "",
+  "required_level": 50,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Mana Flasks"
+  ],
+  "source": "https://poe2db.tw/us/Transcendent_Mana_Flask",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "the-black-insignia",
+  "name": "The Black Insignia",
+  "base": "corsair-cap",
+  "base_name": "Corsair Cap",
+  "item_class": "Helmets",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(70 - 100) % increased Evasion Rating",
+    "(10 - 20) % increased Rarity of Items found",
+    "+(15 - 25) % to Lightning Resistance",
+    "Gain Tailwind on Critical Hit , no more than once per second",
+    "Lose all Tailwind when Hit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Black_Insignia",
+  "patch": "0.5.2"
+}

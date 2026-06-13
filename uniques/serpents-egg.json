@@ -1,0 +1,21 @@
+{
+  "id": "serpents-egg",
+  "name": "Serpent's Egg",
+  "base": "gold-amulet",
+  "base_name": "Gold Amulet",
+  "item_class": "Amulets",
+  "required_level": 35,
+  "implicit": [
+    "(12 - 20) % increased Rarity of Items found"
+  ],
+  "explicit": [
+    "+(10 - 20) to all Attributes",
+    "+(17 - 23) % to Chaos Resistance",
+    "(20 - 30) % increased Mana Regeneration Rate",
+    "Gain an additional Charge when you gain a Charge"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Serpents_Egg",
+  "patch": "0.5.2"
+}

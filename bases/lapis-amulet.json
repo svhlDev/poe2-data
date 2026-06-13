@@ -1,0 +1,17 @@
+{
+  "id": "lapis-amulet",
+  "name": "Lapis Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": 8,
+  "requirements": {},
+  "implicit": [
+    "+(10 - 15) to Intelligence"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Lapis_Amulet",
+  "patch": "0.5.2"
+}

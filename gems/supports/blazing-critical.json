@@ -1,0 +1,19 @@
+{
+  "id": "blazing-critical",
+  "name": "Blazing Critical",
+  "tags": [
+    "Support",
+    "Attack",
+    "Fire",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Blazing_Critical",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Attacks Gain 15 % of Damage as Fire Damage for 5 seconds on Critically Hitting with Supported Skills"
+  ],
+  "description": "Supports Skills you use yourself which Hit enemies. Critical Hits with Supported Skills imbue all of your Attacks with Fire damage for a duration."
+}

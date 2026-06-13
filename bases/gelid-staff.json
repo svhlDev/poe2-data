@@ -1,0 +1,19 @@
+{
+  "id": "gelid-staff",
+  "name": "Gelid Staff",
+  "item_class": "Staves",
+  "subtype": "",
+  "required_level": 2,
+  "requirements": {
+    "int": 7
+  },
+  "implicit": [
+    "Grants Skill: Freezing Shards"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Staves"
+  ],
+  "source": "https://poe2db.tw/us/Gelid_Staff",
+  "patch": "0.5.2"
+}

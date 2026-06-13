@@ -1,0 +1,20 @@
+{
+  "id": "wandering-reliquary",
+  "name": "Wandering Reliquary",
+  "base": "steel-plate",
+  "base_name": "Steel Plate",
+  "item_class": "Body Armours",
+  "required_level": 27,
+  "implicit": [],
+  "explicit": [
+    "(50 - 100) % increased Armour",
+    "+(40 - 60) to maximum Mana",
+    "+(10 - 20) to Strength",
+    "+(60 - 80) to Stun Threshold",
+    "50 % of Physical Damage prevented Recouped as Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Wandering_Reliquary",
+  "patch": "0.5.2"
+}

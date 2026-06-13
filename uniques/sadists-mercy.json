@@ -1,0 +1,22 @@
+{
+  "id": "sadists-mercy",
+  "name": "Sadist's Mercy",
+  "base": "flanged-mace",
+  "base_name": "Flanged Mace",
+  "item_class": "One Hand Maces",
+  "required_level": 67,
+  "implicit": [
+    "Grants Skill: Level 16 Harbinger of Madness"
+  ],
+  "explicit": [
+    "(240 - 300) % increased Physical Damage",
+    "+(5 - 8) % to Critical Hit Chance",
+    "(14 - 22) % increased Attack Speed",
+    "Hits with this Weapon inflict (2 - 5) Gruelling Madness",
+    "Enemies in your Presence have additional Power equal to their Gruelling Madness"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Sadists_Mercy",
+  "patch": "0.5.2"
+}

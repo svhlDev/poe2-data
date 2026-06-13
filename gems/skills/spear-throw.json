@@ -1,0 +1,24 @@
+{
+  "id": "spear-throw",
+  "name": "Spear Throw",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Spear_Throw",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Projectile Speed": "37 metres per Second",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "Explosion radius is 2 metres"
+  ],
+  "quality_bonus": [],
+  "description": "Hurl your Spear with force. Consumes a Frenzy Charge if you have one to cause the Spear to explode at the end of its flight."
+}

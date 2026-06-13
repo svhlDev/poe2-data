@@ -1,0 +1,19 @@
+{
+  "id": "corsair-cap",
+  "name": "Corsair Cap",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "dex": 64
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "210"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Corsair_Cap",
+  "patch": "0.5.2"
+}

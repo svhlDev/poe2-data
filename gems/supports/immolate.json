@@ -1,0 +1,19 @@
+{
+  "id": "immolate",
+  "name": "Immolate",
+  "tags": [
+    "Support",
+    "Fire",
+    "Payoff"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Immolate",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills cannot Ignite",
+    "Supported Attacks Gain 30 % of Damage as extra Fire Damage against Ignited enemies"
+  ],
+  "description": "Supports Attacks , granting them extra Fire damage against Ignited enemies but making them unable to Ignite enemies themselves."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "purity-of-ice",
+  "name": "Purity of Ice",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Aura",
+    "Cold"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Purity_of_Ice",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Aura grants +(22 - 41) % to Cold Resistance"
+  ],
+  "quality_bonus": [],
+  "description": "Emit an Aura that boosts the Cold Resistance of you and Allies in your Presence ."
+}

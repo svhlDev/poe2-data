@@ -1,0 +1,21 @@
+{
+  "id": "tenebrous-crown",
+  "name": "Tenebrous Crown",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 59,
+    "int": 59
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "179",
+    "Energy Shield": "50"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Tenebrous_Crown",
+  "patch": "0.5.2"
+}

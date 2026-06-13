@@ -1,0 +1,20 @@
+{
+  "id": "the-devouring-diadem",
+  "name": "The Devouring Diadem",
+  "base": "wicker-tiara",
+  "base_name": "Wicker Tiara",
+  "item_class": "Helmets",
+  "required_level": 10,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Energy Shield",
+    "+(40 - 60) to maximum Life",
+    "+(10 - 20) to Intelligence",
+    "+(13 - 19) % to Chaos Resistance",
+    "Every 3 seconds, Consume a nearby Corpse to Recover 20 % of maximum Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Devouring_Diadem",
+  "patch": "0.5.2"
+}

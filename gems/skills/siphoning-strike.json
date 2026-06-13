@@ -1,0 +1,39 @@
+{
+  "id": "siphoning-strike",
+  "name": "Siphoning Strike",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Lightning",
+    "Payoff"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Siphoning_Strike",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 47.0,
+    "text": "(7 - 47) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "+0.6 metres to Melee Strike Range",
+    "50 % more Stun buildup",
+    "Knocks Back Enemies",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "50 % more Stun buildup",
+    "Shockwave radius is 3 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % chance to gain an additional Charge",
+    "(0 - 50) % chance to gain an additional Charge"
+  ],
+  "description": "Dash to a target and Strike them with your Quarterstaff . If the target is Shocked , Consume their Shock to release a Lightning shockwave around the target and grant you a Power Charge . This skill cannot be Ancestrally Boosted ."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "reflecting-staff",
+  "name": "Reflecting Staff",
+  "item_class": "Staves",
+  "subtype": "",
+  "required_level": 70,
+  "requirements": {
+    "int": 123
+  },
+  "implicit": [
+    "Grants Skill: Mirror of Refraction"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Staves"
+  ],
+  "source": "https://poe2db.tw/us/Reflecting_Staff",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "decorated-helm",
+  "name": "Decorated Helm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "str": 41,
+    "dex": 41
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "146",
+    "Evasion Rating": "132"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Decorated_Helm",
+  "patch": "0.5.2"
+}

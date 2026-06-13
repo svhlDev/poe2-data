@@ -1,0 +1,22 @@
+{
+  "id": "atziris-rule",
+  "name": "Atziri's Rule",
+  "base": "reflecting-staff",
+  "base_name": "Reflecting Staff",
+  "item_class": "Vaal Staves",
+  "required_level": 70,
+  "implicit": [
+    "Grants Skill: Mirror of Refraction"
+  ],
+  "explicit": [
+    "(10 - 20) % increased maximum Life",
+    "+(3 - 5) to Level of all Corrupted Spell Skill Gems",
+    "(10 - 20) % increased Cast Speed",
+    "+(20 - 30) to Intelligence",
+    "Spells which cost Life Gain (80 - 120) % of Damage as Extra Physical Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Atziris_Rule",
+  "patch": "0.5.2"
+}

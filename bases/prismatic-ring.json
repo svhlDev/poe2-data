@@ -1,0 +1,17 @@
+{
+  "id": "prismatic-ring",
+  "name": "Prismatic Ring",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": 35,
+  "requirements": {},
+  "implicit": [
+    "+(7 - 10) % to all Elemental Resistances"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Prismatic_Ring",
+  "patch": "0.5.2"
+}

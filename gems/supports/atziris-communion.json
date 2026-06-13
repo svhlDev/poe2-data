@@ -1,0 +1,18 @@
+{
+  "id": "atziris-communion",
+  "name": "Atziri's Communion",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Persistent"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Atziri's_Communion",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Reserve a percentage of your maximum Life equal to 66 % of base Spirit Reservation"
+  ],
+  "description": "Supports Persistent Skills, making them Reserve Life instead of Spirit . Cannot Support Skills which create Minions ."
+}

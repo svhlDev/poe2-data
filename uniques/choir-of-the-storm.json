@@ -1,0 +1,21 @@
+{
+  "id": "choir-of-the-storm",
+  "name": "Choir of the Storm",
+  "base": "jade-amulet",
+  "base_name": "Jade Amulet",
+  "item_class": "Amulets",
+  "required_level": 52,
+  "implicit": [
+    "Grants Skill: Level 13 Lightning Bolt",
+    "+(10 - 15) to Dexterity"
+  ],
+  "explicit": [
+    "+(50 - 100) % to Lightning Resistance",
+    "Critical Hits Ignore Enemy Monster Lightning Resistance",
+    "Trigger Lightning Bolt Skill on Critical Hit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Choir_of_the_Storm",
+  "patch": "0.5.2"
+}

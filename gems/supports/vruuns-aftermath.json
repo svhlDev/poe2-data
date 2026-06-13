@@ -1,0 +1,20 @@
+{
+  "id": "vruuns-aftermath",
+  "name": "Vruun's Aftermath",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Warcry"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Vruun's_Aftermath",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Warcries cause Ice Crystals to explode",
+    "Supported Warcries Detonate your Ice Fragments",
+    "Supported Warcries Empower 3 additional Attacks if they destroy at least 5 total Ice Crystals and Ice Fragments"
+  ],
+  "description": "Supports Warcries , causing them to destroy Ice Crystals and Ice Fragments . Supported Skills empower additional Attacks if they destroy enough Ice Crystals and Ice Fragments ."
+}

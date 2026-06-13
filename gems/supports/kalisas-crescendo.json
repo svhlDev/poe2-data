@@ -1,0 +1,18 @@
+{
+  "id": "kalisas-crescendo",
+  "name": "Kalisa's Crescendo",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Kalisa's_Crescendo",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Enemies affected by Curses from Supported Skills are Pacified for the final 30 % of Supported Curse's duration",
+    "Enemies Pacified this way cannot be Pacified again for 8 seconds"
+  ],
+  "description": "Supports Curse Skills. Enemies Cursed by Supported Skills are Pacified for the final portion of the Supported Curse's duration."
+}

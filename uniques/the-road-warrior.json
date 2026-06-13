@@ -1,0 +1,20 @@
+{
+  "id": "the-road-warrior",
+  "name": "The Road Warrior",
+  "base": "raider-plate",
+  "base_name": "Raider Plate",
+  "item_class": "Body Armours",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "+(10 - 15) to all Attributes",
+    "+(15 - 30) % to Fire Resistance",
+    "+(15 - 30) % to Lightning Resistance",
+    "(10 - 15) Life Regeneration per second",
+    "Moving while Bleeding doesn't cause you to take extra damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Road_Warrior",
+  "patch": "0.5.2"
+}

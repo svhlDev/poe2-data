@@ -1,0 +1,37 @@
+{
+  "id": "poisonburst-arrow",
+  "name": "Poisonburst Arrow",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Chaos",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Poisonburst_Arrow",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 38.0,
+    "text": "(5 - 38) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Projectile Speed": "32.6 metres per Second"
+  },
+  "stats": [
+    "Poison inflicted by this Skill is affected by Modifiers to Skill Effect Duration",
+    "Does not Hit , but Poisons enemies as though Hitting them",
+    "Poison duration is 3 seconds",
+    "Burst radius is (1.5 - 2.4) metres"
+  ],
+  "quality_bonus": [
+    "Break Armour equal to (0 - 20) % of Poison damage"
+  ],
+  "description": "Fire a virulent arrow that creates a burst of Poison on hit, affecting all enemies in an area."
+}

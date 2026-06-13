@@ -1,0 +1,15 @@
+{
+  "id": "diamond",
+  "name": "Diamond",
+  "item_class": "Jewels",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Jewels"
+  ],
+  "source": "https://poe2db.tw/us/Diamond",
+  "patch": "0.5.2"
+}

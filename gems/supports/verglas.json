@@ -1,0 +1,18 @@
+{
+  "id": "verglas",
+  "name": "Verglas",
+  "tags": [
+    "Support",
+    "Cold"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Verglas",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Destroying an Ice Crystal grants Supported Skills 1 % of Damage Gained as extra Cold for 6 seconds, per two thousand maximum Life of the destroyed Ice Crystal"
+  ],
+  "description": "Supports Skills you use yourself which can Hit Enemies. Supported Skills Gain a percentage of their Damage as Cold Damage when you destroy Ice Crystals ."
+}

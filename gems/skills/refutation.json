@@ -1,0 +1,36 @@
+{
+  "id": "refutation",
+  "name": "Refutation",
+  "tags": [
+    "Buff",
+    "Spell",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Refutation",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 3.0,
+    "amount_max": 13.0,
+    "text": "(3 - 13) Ward"
+  },
+  "cast_time": 0.65,
+  "base_stats": {},
+  "stats": [
+    "Cooldown does not recover during Buff effect",
+    "While the Buff is active, automatically Block from all directions and inflict Parried to Blocked enemies",
+    "Buff duration is 4 seconds",
+    "50 % less Stun Threshold while Buff is active",
+    "5 % more Stun Threshold while Buff is active per 10 Runic Ward spent",
+    "Parried Debuff makes targets take 50 % more Attack Damage",
+    "Parried Debuff duration is (2 - 3.9) seconds"
+  ],
+  "quality_bonus": [
+    "Buff duration is (0 - 1) second"
+  ],
+  "description": "Spends all your Ward to gain a short-duration Buff that causes you to Block all Blockable Hits and apply Parried to enemies from which you've Blocked a Hit . This Buff is removed if you are Heavy Stunned . While this Buff is active, you cannot be Light Stunned , but Blocking too much damage may Heavy Stun you."
+}

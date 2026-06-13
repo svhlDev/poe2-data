@@ -1,0 +1,20 @@
+{
+  "id": "pursuit-iii",
+  "name": "Pursuit III",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Pursuit_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 30 % more Melee Damage if you have Damaged an Enemy with a Projectile Attack Hit in the last two seconds",
+    "Supported Skills deal no Projectile damage"
+  ],
+  "description": "Supports Melee Attacks . Supported Skills deal more Melee damage if you have struck with a Projectile Attack Hit in the last two seconds, but cannot themselves deal Projectile Damage."
+}

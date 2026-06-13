@@ -1,0 +1,24 @@
+{
+  "id": "corvus-mantle",
+  "name": "Corvus Mantle",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 68,
+  "requirements": {
+    "str": 67,
+    "int": 67
+  },
+  "implicit": [
+    "+(20 - 30) to Spirit"
+  ],
+  "base_stats": {
+    "Armour": "273",
+    "Energy Shield": "76",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Corvus_Mantle",
+  "patch": "0.5.2"
+}

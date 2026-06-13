@@ -1,0 +1,21 @@
+{
+  "id": "infernal-legion-ii",
+  "name": "Infernal Legion II",
+  "tags": [
+    "Support",
+    "Minion",
+    "AoE",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Infernal_Legion_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Minions from Supported Skills take 10 % of their maximum Life as Fire Damage per second",
+    "Minions from Supported Skills have +20 % to Fire Resistance",
+    "Minions from Supported Skills Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to 10 % of Minion's Maximum Life"
+  ],
+  "description": "Supports skills which create Minions which can be damaged, causing them and enemies near them to Ignite . The damage of the Ignite is based on the Life of the supported Minion ."
+}

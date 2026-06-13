@@ -1,0 +1,22 @@
+{
+  "id": "heartbound-loop",
+  "name": "Heartbound Loop",
+  "base": "pearl-ring",
+  "base_name": "Pearl Ring",
+  "item_class": "Rings",
+  "required_level": 32,
+  "implicit": [
+    "(7 - 10) % increased Cast Speed"
+  ],
+  "explicit": [
+    "Minions have (10 - 15) % increased maximum Life",
+    "(10 - 15) Life Regeneration per second",
+    "(20 - 40) % increased Mana Regeneration Rate",
+    "300 Physical Damage taken on Minion Death",
+    "Minions Revive (10 - 15) % faster"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Heartbound_Loop",
+  "patch": "0.5.2"
+}

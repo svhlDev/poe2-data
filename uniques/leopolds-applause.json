@@ -1,0 +1,20 @@
+{
+  "id": "leopolds-applause",
+  "name": "Leopold's Applause",
+  "base": "embroidered-gloves",
+  "base_name": "Embroidered Gloves",
+  "item_class": "Gloves",
+  "required_level": 52,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Energy Shield",
+    "+(60 - 100) to maximum Mana",
+    "(10 - 15) % increased Rarity of Items found",
+    "Damage Penetrates 10 % Elemental Resistances",
+    "Your Hits can Penetrate Elemental Resistances down to a minimum of -50%"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Leopolds_Applause",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "zealot-bow",
+  "name": "Zealot Bow",
+  "item_class": "Bows",
+  "subtype": "",
+  "required_level": 39,
+  "requirements": {
+    "dex": 70
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "31-47",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.2"
+  },
+  "tags": [
+    "Bows"
+  ],
+  "source": "https://poe2db.tw/us/Zealot_Bow",
+  "patch": "0.5.2"
+}

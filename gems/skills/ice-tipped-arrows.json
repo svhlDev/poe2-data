@@ -1,0 +1,42 @@
+{
+  "id": "ice-tipped-arrows",
+  "name": "Ice-Tipped Arrows",
+  "tags": [
+    "Spell",
+    "Attack",
+    "Buff",
+    "AoE",
+    "Projectile",
+    "Trigger",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ice-Tipped_Arrows",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 63.0,
+    "text": "(14 - 63) Mana"
+  },
+  "cast_time": 0.7,
+  "base_stats": {
+    "Tier": "5"
+  },
+  "stats": [
+    "Maximum Buff duration is 20 seconds",
+    "Empowers 4 Attacks",
+    "Detonation Time is 2.5 seconds",
+    "50 % more Projectile Speed",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Fires 5 Projectiles",
+    "Explosion radius is 1.8 metres"
+  ],
+  "quality_bonus": [
+    "Empowers + (0 - 2) Attacks"
+  ],
+  "description": "Ready your active Bow or Spear , Empowering your next Repeatable Bow or Projectile Spear Attacks to Convert Physical Damage to Cold Damage and Trigger Ice Fragments on Hit . This Skill's cooldown can be bypassed by expending a Frenzy Charge . Cannot Empower Sustained Skills."
+}

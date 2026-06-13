@@ -1,0 +1,19 @@
+{
+  "id": "cold-exposure",
+  "name": "Cold Exposure",
+  "tags": [
+    "Support",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Cold_Exposure",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills inflict Exposure for 8 seconds on Critical Hit with Cold Damage"
+  ],
+  "description": "Supports any skill that Hits enemies, causing it to inflict Exposure when it Critically Hits an enemy."
+}

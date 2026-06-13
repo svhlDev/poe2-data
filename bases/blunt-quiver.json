@@ -1,0 +1,17 @@
+{
+  "id": "blunt-quiver",
+  "name": "Blunt Quiver",
+  "item_class": "Quivers",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {},
+  "implicit": [
+    "(25 - 40) % increased Stun Buildup"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Quivers"
+  ],
+  "source": "https://poe2db.tw/us/Blunt_Quiver",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "forge-hammer",
+  "name": "Forge Hammer",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Fire",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Forge_Hammer",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 60.0,
+    "text": "(9 - 60) Mana"
+  },
+  "base_stats": {
+    "Tier": "9",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "Converts 30 % of Physical damage to Fire damage",
+    "Creates 5 fissures",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Impact radius is 1.8 metres",
+    "Hammer duration is 12 seconds",
+    "Cooldown does not recover while the hammer is lodged",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Creates 5 fissures",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Cooldown does not recover during Buff effect",
+    "Fissure duration is 8 seconds",
+    "Limit 10 Fissures",
+    "70 % more Attack Speed",
+    "Converts 30 % of Physical damage to Fire damage",
+    "Creates 5 fissures",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Impact radius is 1.8 metres",
+    "Hammer duration is 12 seconds",
+    "Cooldown does not recover while the hammer is lodged"
+  ],
+  "quality_bonus": [
+    "Gain (0 - 20) % damage as Extra Fire Damage"
+  ],
+  "description": "Hurl a fiery hammer that Slams into the ground and lodges there. While the hammer is lodged in the ground, reusing this Skill recalls the hammer and resets the Skill's cooldown. Alternatively, using a Warcry near the lodged hammer causes it to shatter, releasing a number of Molten Fissures in a spiral."
+}

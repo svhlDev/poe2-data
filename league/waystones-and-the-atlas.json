@@ -1,0 +1,19 @@
+{
+  "id": "waystones-and-the-atlas",
+  "name": "Waystones and the Atlas",
+  "type": "endgame system",
+  "summary": "Endgame map progression. Waystones open Maps on the Atlas; the Atlas passive (endgame) tree shapes which content and rewards appear.",
+  "rules": [
+    "Run Waystones to open and clear Maps, which can drop higher-tier Waystones.",
+    "Allocate Atlas passive points to weight league content, rewards and difficulty."
+  ],
+  "rewards": [
+    "Higher-tier Waystones, currency, and access to pinnacle content"
+  ],
+  "interactions": [
+    "0.5.2 added an 'On the Wind' multichoice Keystone Atlas passive for Azmeri Spirits.",
+    "Atlas weighting affects how often Runes of Aldur and other mechanics appear."
+  ],
+  "source": "https://poe2db.tw/us/EndGame",
+  "patch": "0.5.2"
+}

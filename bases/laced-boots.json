@@ -1,0 +1,19 @@
+{
+  "id": "laced-boots",
+  "name": "Laced Boots",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "dex": 17
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "47"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Laced_Boots",
+  "patch": "0.5.2"
+}

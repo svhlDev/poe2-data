@@ -1,0 +1,21 @@
+{
+  "id": "rondel-of-fragility",
+  "name": "Rondel of Fragility",
+  "base": "lunar-amulet",
+  "base_name": "Lunar Amulet",
+  "item_class": "Amulets",
+  "required_level": 14,
+  "implicit": [
+    "+(20 - 30) to maximum Energy Shield"
+  ],
+  "explicit": [
+    "(15 - 30) % increased Skill Speed",
+    "(20 - 30) % increased Critical Hit Chance",
+    "-30 % to all Elemental Resistances",
+    "(30 - 50) % increased Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Rondel_of_Fragility",
+  "patch": "0.5.2"
+}

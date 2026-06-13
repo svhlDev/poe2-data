@@ -1,0 +1,24 @@
+{
+  "id": "long-quarterstaff",
+  "name": "Long Quarterstaff",
+  "item_class": "Quarterstaves",
+  "subtype": "",
+  "required_level": 4,
+  "requirements": {
+    "dex": 9
+  },
+  "implicit": [
+    "16 % increased Melee Strike Range with this weapon"
+  ],
+  "base_stats": {
+    "Physical Damage": "9-18",
+    "Critical Hit Chance": "10%",
+    "Attacks per Second": "1.4",
+    "Weapon Range": "1.4"
+  },
+  "tags": [
+    "Quarterstaves"
+  ],
+  "source": "https://poe2db.tw/us/Long_Quarterstaff",
+  "patch": "0.5.2"
+}

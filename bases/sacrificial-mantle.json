@@ -1,0 +1,22 @@
+{
+  "id": "sacrificial-mantle",
+  "name": "Sacrificial Mantle",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 36,
+  "requirements": {
+    "str": 33,
+    "int": 33
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "160",
+    "Energy Shield": "48",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Sacrificial_Mantle",
+  "patch": "0.5.2"
+}

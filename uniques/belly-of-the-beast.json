@@ -1,0 +1,20 @@
+{
+  "id": "belly-of-the-beast",
+  "name": "Belly of the Beast",
+  "base": "explorer-armour",
+  "base_name": "Explorer Armour",
+  "item_class": "Body Armours",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(100 - 150) % increased Armour and Evasion",
+    "+(100 - 150) to maximum Life",
+    "+(100 - 150) to Stun Threshold",
+    "Life Recovery from Flasks is instant",
+    "(25 - 30) to (35 - 40) Physical Thorns damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Belly_of_the_Beast",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,667 @@
+[
+  {
+    "id": "body-rune",
+    "name": "Body Rune",
+    "slug": "body-rune",
+    "type": "rune",
+    "path": "socketables/body-rune.json"
+  },
+  {
+    "id": "charging-rune",
+    "name": "Charging Rune",
+    "slug": "charging-rune",
+    "type": "rune",
+    "path": "socketables/charging-rune.json"
+  },
+  {
+    "id": "citaqualotls-soul-core-of-foulness",
+    "name": "Citaqualotl's Soul Core of Foulness",
+    "slug": "citaqualotls-soul-core-of-foulness",
+    "type": "soul-core",
+    "path": "socketables/citaqualotls-soul-core-of-foulness.json"
+  },
+  {
+    "id": "desert-rune",
+    "name": "Desert Rune",
+    "slug": "desert-rune",
+    "type": "rune",
+    "path": "socketables/desert-rune.json"
+  },
+  {
+    "id": "farruls-rune-of-the-hunt",
+    "name": "Farrul's Rune of the Hunt",
+    "slug": "farruls-rune-of-the-hunt",
+    "type": "rune",
+    "path": "socketables/farruls-rune-of-the-hunt.json"
+  },
+  {
+    "id": "fenumus-rune-of-agony",
+    "name": "Fenumus' Rune of Agony",
+    "slug": "fenumus-rune-of-agony",
+    "type": "rune",
+    "path": "socketables/fenumus-rune-of-agony.json"
+  },
+  {
+    "id": "glacial-rune",
+    "name": "Glacial Rune",
+    "slug": "glacial-rune",
+    "type": "rune",
+    "path": "socketables/glacial-rune.json"
+  },
+  {
+    "id": "greater-body-rune",
+    "name": "Greater Body Rune",
+    "slug": "greater-body-rune",
+    "type": "rune",
+    "path": "socketables/greater-body-rune.json"
+  },
+  {
+    "id": "greater-charging-rune",
+    "name": "Greater Charging Rune",
+    "slug": "greater-charging-rune",
+    "type": "rune",
+    "path": "socketables/greater-charging-rune.json"
+  },
+  {
+    "id": "greater-desert-rune",
+    "name": "Greater Desert Rune",
+    "slug": "greater-desert-rune",
+    "type": "rune",
+    "path": "socketables/greater-desert-rune.json"
+  },
+  {
+    "id": "greater-glacial-rune",
+    "name": "Greater Glacial Rune",
+    "slug": "greater-glacial-rune",
+    "type": "rune",
+    "path": "socketables/greater-glacial-rune.json"
+  },
+  {
+    "id": "greater-inspiration-rune",
+    "name": "Greater Inspiration Rune",
+    "slug": "greater-inspiration-rune",
+    "type": "rune",
+    "path": "socketables/greater-inspiration-rune.json"
+  },
+  {
+    "id": "greater-iron-rune",
+    "name": "Greater Iron Rune",
+    "slug": "greater-iron-rune",
+    "type": "rune",
+    "path": "socketables/greater-iron-rune.json"
+  },
+  {
+    "id": "greater-mind-rune",
+    "name": "Greater Mind Rune",
+    "slug": "greater-mind-rune",
+    "type": "rune",
+    "path": "socketables/greater-mind-rune.json"
+  },
+  {
+    "id": "greater-rebirth-rune",
+    "name": "Greater Rebirth Rune",
+    "slug": "greater-rebirth-rune",
+    "type": "rune",
+    "path": "socketables/greater-rebirth-rune.json"
+  },
+  {
+    "id": "greater-rune-of-alacrity",
+    "name": "Greater Rune of Alacrity",
+    "slug": "greater-rune-of-alacrity",
+    "type": "rune",
+    "path": "socketables/greater-rune-of-alacrity.json"
+  },
+  {
+    "id": "greater-rune-of-leadership",
+    "name": "Greater Rune of Leadership",
+    "slug": "greater-rune-of-leadership",
+    "type": "rune",
+    "path": "socketables/greater-rune-of-leadership.json"
+  },
+  {
+    "id": "greater-rune-of-nobility",
+    "name": "Greater Rune of Nobility",
+    "slug": "greater-rune-of-nobility",
+    "type": "rune",
+    "path": "socketables/greater-rune-of-nobility.json"
+  },
+  {
+    "id": "greater-rune-of-tithing",
+    "name": "Greater Rune of Tithing",
+    "slug": "greater-rune-of-tithing",
+    "type": "rune",
+    "path": "socketables/greater-rune-of-tithing.json"
+  },
+  {
+    "id": "greater-stone-rune",
+    "name": "Greater Stone Rune",
+    "slug": "greater-stone-rune",
+    "type": "rune",
+    "path": "socketables/greater-stone-rune.json"
+  },
+  {
+    "id": "greater-storm-rune",
+    "name": "Greater Storm Rune",
+    "slug": "greater-storm-rune",
+    "type": "rune",
+    "path": "socketables/greater-storm-rune.json"
+  },
+  {
+    "id": "greater-tempered-rune",
+    "name": "Greater Tempered Rune",
+    "slug": "greater-tempered-rune",
+    "type": "rune",
+    "path": "socketables/greater-tempered-rune.json"
+  },
+  {
+    "id": "greater-vision-rune",
+    "name": "Greater Vision Rune",
+    "slug": "greater-vision-rune",
+    "type": "rune",
+    "path": "socketables/greater-vision-rune.json"
+  },
+  {
+    "id": "greater-ward-rune",
+    "name": "Greater Ward Rune",
+    "slug": "greater-ward-rune",
+    "type": "rune",
+    "path": "socketables/greater-ward-rune.json"
+  },
+  {
+    "id": "guatelitzis-soul-core-of-endurance",
+    "name": "Guatelitzi's Soul Core of Endurance",
+    "slug": "guatelitzis-soul-core-of-endurance",
+    "type": "soul-core",
+    "path": "socketables/guatelitzis-soul-core-of-endurance.json"
+  },
+  {
+    "id": "hedgewitch-assandras-rune-of-wisdom",
+    "name": "Hedgewitch Assandra's Rune of Wisdom",
+    "slug": "hedgewitch-assandras-rune-of-wisdom",
+    "type": "rune",
+    "path": "socketables/hedgewitch-assandras-rune-of-wisdom.json"
+  },
+  {
+    "id": "inspiration-rune",
+    "name": "Inspiration Rune",
+    "slug": "inspiration-rune",
+    "type": "rune",
+    "path": "socketables/inspiration-rune.json"
+  },
+  {
+    "id": "iron-rune",
+    "name": "Iron Rune",
+    "slug": "iron-rune",
+    "type": "rune",
+    "path": "socketables/iron-rune.json"
+  },
+  {
+    "id": "lady-hestras-rune-of-winter",
+    "name": "Lady Hestra's Rune of Winter",
+    "slug": "lady-hestras-rune-of-winter",
+    "type": "rune",
+    "path": "socketables/lady-hestras-rune-of-winter.json"
+  },
+  {
+    "id": "lesser-body-rune",
+    "name": "Lesser Body Rune",
+    "slug": "lesser-body-rune",
+    "type": "rune",
+    "path": "socketables/lesser-body-rune.json"
+  },
+  {
+    "id": "lesser-charging-rune",
+    "name": "Lesser Charging Rune",
+    "slug": "lesser-charging-rune",
+    "type": "rune",
+    "path": "socketables/lesser-charging-rune.json"
+  },
+  {
+    "id": "lesser-desert-rune",
+    "name": "Lesser Desert Rune",
+    "slug": "lesser-desert-rune",
+    "type": "rune",
+    "path": "socketables/lesser-desert-rune.json"
+  },
+  {
+    "id": "lesser-glacial-rune",
+    "name": "Lesser Glacial Rune",
+    "slug": "lesser-glacial-rune",
+    "type": "rune",
+    "path": "socketables/lesser-glacial-rune.json"
+  },
+  {
+    "id": "lesser-inspiration-rune",
+    "name": "Lesser Inspiration Rune",
+    "slug": "lesser-inspiration-rune",
+    "type": "rune",
+    "path": "socketables/lesser-inspiration-rune.json"
+  },
+  {
+    "id": "lesser-iron-rune",
+    "name": "Lesser Iron Rune",
+    "slug": "lesser-iron-rune",
+    "type": "rune",
+    "path": "socketables/lesser-iron-rune.json"
+  },
+  {
+    "id": "lesser-mind-rune",
+    "name": "Lesser Mind Rune",
+    "slug": "lesser-mind-rune",
+    "type": "rune",
+    "path": "socketables/lesser-mind-rune.json"
+  },
+  {
+    "id": "lesser-rebirth-rune",
+    "name": "Lesser Rebirth Rune",
+    "slug": "lesser-rebirth-rune",
+    "type": "rune",
+    "path": "socketables/lesser-rebirth-rune.json"
+  },
+  {
+    "id": "lesser-stone-rune",
+    "name": "Lesser Stone Rune",
+    "slug": "lesser-stone-rune",
+    "type": "rune",
+    "path": "socketables/lesser-stone-rune.json"
+  },
+  {
+    "id": "lesser-storm-rune",
+    "name": "Lesser Storm Rune",
+    "slug": "lesser-storm-rune",
+    "type": "rune",
+    "path": "socketables/lesser-storm-rune.json"
+  },
+  {
+    "id": "lesser-tempered-rune",
+    "name": "Lesser Tempered Rune",
+    "slug": "lesser-tempered-rune",
+    "type": "rune",
+    "path": "socketables/lesser-tempered-rune.json"
+  },
+  {
+    "id": "lesser-vision-rune",
+    "name": "Lesser Vision Rune",
+    "slug": "lesser-vision-rune",
+    "type": "rune",
+    "path": "socketables/lesser-vision-rune.json"
+  },
+  {
+    "id": "lesser-ward-rune",
+    "name": "Lesser Ward Rune",
+    "slug": "lesser-ward-rune",
+    "type": "rune",
+    "path": "socketables/lesser-ward-rune.json"
+  },
+  {
+    "id": "mind-rune",
+    "name": "Mind Rune",
+    "slug": "mind-rune",
+    "type": "rune",
+    "path": "socketables/mind-rune.json"
+  },
+  {
+    "id": "opilotis-soul-core-of-assault",
+    "name": "Opiloti's Soul Core of Assault",
+    "slug": "opilotis-soul-core-of-assault",
+    "type": "soul-core",
+    "path": "socketables/opilotis-soul-core-of-assault.json"
+  },
+  {
+    "id": "perfect-body-rune",
+    "name": "Perfect Body Rune",
+    "slug": "perfect-body-rune",
+    "type": "rune",
+    "path": "socketables/perfect-body-rune.json"
+  },
+  {
+    "id": "perfect-charging-rune",
+    "name": "Perfect Charging Rune",
+    "slug": "perfect-charging-rune",
+    "type": "rune",
+    "path": "socketables/perfect-charging-rune.json"
+  },
+  {
+    "id": "perfect-glacial-rune",
+    "name": "Perfect Glacial Rune",
+    "slug": "perfect-glacial-rune",
+    "type": "rune",
+    "path": "socketables/perfect-glacial-rune.json"
+  },
+  {
+    "id": "perfect-inspiration-rune",
+    "name": "Perfect Inspiration Rune",
+    "slug": "perfect-inspiration-rune",
+    "type": "rune",
+    "path": "socketables/perfect-inspiration-rune.json"
+  },
+  {
+    "id": "perfect-iron-rune",
+    "name": "Perfect Iron Rune",
+    "slug": "perfect-iron-rune",
+    "type": "rune",
+    "path": "socketables/perfect-iron-rune.json"
+  },
+  {
+    "id": "perfect-mind-rune",
+    "name": "Perfect Mind Rune",
+    "slug": "perfect-mind-rune",
+    "type": "rune",
+    "path": "socketables/perfect-mind-rune.json"
+  },
+  {
+    "id": "perfect-rebirth-rune",
+    "name": "Perfect Rebirth Rune",
+    "slug": "perfect-rebirth-rune",
+    "type": "rune",
+    "path": "socketables/perfect-rebirth-rune.json"
+  },
+  {
+    "id": "perfect-stone-rune",
+    "name": "Perfect Stone Rune",
+    "slug": "perfect-stone-rune",
+    "type": "rune",
+    "path": "socketables/perfect-stone-rune.json"
+  },
+  {
+    "id": "perfect-storm-rune",
+    "name": "Perfect Storm Rune",
+    "slug": "perfect-storm-rune",
+    "type": "rune",
+    "path": "socketables/perfect-storm-rune.json"
+  },
+  {
+    "id": "perfect-vision-rune",
+    "name": "Perfect Vision Rune",
+    "slug": "perfect-vision-rune",
+    "type": "rune",
+    "path": "socketables/perfect-vision-rune.json"
+  },
+  {
+    "id": "perfect-ward-rune",
+    "name": "Perfect Ward Rune",
+    "slug": "perfect-ward-rune",
+    "type": "rune",
+    "path": "socketables/perfect-ward-rune.json"
+  },
+  {
+    "id": "rebirth-rune",
+    "name": "Rebirth Rune",
+    "slug": "rebirth-rune",
+    "type": "rune",
+    "path": "socketables/rebirth-rune.json"
+  },
+  {
+    "id": "rune-of-acrobatics",
+    "name": "Rune of Acrobatics",
+    "slug": "rune-of-acrobatics",
+    "type": "rune",
+    "path": "socketables/rune-of-acrobatics.json"
+  },
+  {
+    "id": "rune-of-consistency",
+    "name": "Rune of Consistency",
+    "slug": "rune-of-consistency",
+    "type": "rune",
+    "path": "socketables/rune-of-consistency.json"
+  },
+  {
+    "id": "rune-of-reach",
+    "name": "Rune of Reach",
+    "slug": "rune-of-reach",
+    "type": "rune",
+    "path": "socketables/rune-of-reach.json"
+  },
+  {
+    "id": "rune-of-renown",
+    "name": "Rune of Renown",
+    "slug": "rune-of-renown",
+    "type": "rune",
+    "path": "socketables/rune-of-renown.json"
+  },
+  {
+    "id": "rune-of-vitality",
+    "name": "Rune of Vitality",
+    "slug": "rune-of-vitality",
+    "type": "rune",
+    "path": "socketables/rune-of-vitality.json"
+  },
+  {
+    "id": "saqawals-rune-of-the-sky",
+    "name": "Saqawal's Rune of the Sky",
+    "slug": "saqawals-rune-of-the-sky",
+    "type": "rune",
+    "path": "socketables/saqawals-rune-of-the-sky.json"
+  },
+  {
+    "id": "soul-core-of-azcapa",
+    "name": "Soul Core of Azcapa",
+    "slug": "soul-core-of-azcapa",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-azcapa.json"
+  },
+  {
+    "id": "soul-core-of-cholotl",
+    "name": "Soul Core of Cholotl",
+    "slug": "soul-core-of-cholotl",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-cholotl.json"
+  },
+  {
+    "id": "soul-core-of-citaqualotl",
+    "name": "Soul Core of Citaqualotl",
+    "slug": "soul-core-of-citaqualotl",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-citaqualotl.json"
+  },
+  {
+    "id": "soul-core-of-jiquani",
+    "name": "Soul Core of Jiquani",
+    "slug": "soul-core-of-jiquani",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-jiquani.json"
+  },
+  {
+    "id": "soul-core-of-opiloti",
+    "name": "Soul Core of Opiloti",
+    "slug": "soul-core-of-opiloti",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-opiloti.json"
+  },
+  {
+    "id": "soul-core-of-puhuarte",
+    "name": "Soul Core of Puhuarte",
+    "slug": "soul-core-of-puhuarte",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-puhuarte.json"
+  },
+  {
+    "id": "soul-core-of-quipolatl",
+    "name": "Soul Core of Quipolatl",
+    "slug": "soul-core-of-quipolatl",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-quipolatl.json"
+  },
+  {
+    "id": "soul-core-of-tacati",
+    "name": "Soul Core of Tacati",
+    "slug": "soul-core-of-tacati",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-tacati.json"
+  },
+  {
+    "id": "soul-core-of-ticaba",
+    "name": "Soul Core of Ticaba",
+    "slug": "soul-core-of-ticaba",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-ticaba.json"
+  },
+  {
+    "id": "soul-core-of-topotante",
+    "name": "Soul Core of Topotante",
+    "slug": "soul-core-of-topotante",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-topotante.json"
+  },
+  {
+    "id": "soul-core-of-tzamoto",
+    "name": "Soul Core of Tzamoto",
+    "slug": "soul-core-of-tzamoto",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-tzamoto.json"
+  },
+  {
+    "id": "soul-core-of-xopec",
+    "name": "Soul Core of Xopec",
+    "slug": "soul-core-of-xopec",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-xopec.json"
+  },
+  {
+    "id": "soul-core-of-zalatl",
+    "name": "Soul Core of Zalatl",
+    "slug": "soul-core-of-zalatl",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-zalatl.json"
+  },
+  {
+    "id": "soul-core-of-zantipi",
+    "name": "Soul Core of Zantipi",
+    "slug": "soul-core-of-zantipi",
+    "type": "soul-core",
+    "path": "socketables/soul-core-of-zantipi.json"
+  },
+  {
+    "id": "stone-rune",
+    "name": "Stone Rune",
+    "slug": "stone-rune",
+    "type": "rune",
+    "path": "socketables/stone-rune.json"
+  },
+  {
+    "id": "storm-rune",
+    "name": "Storm Rune",
+    "slug": "storm-rune",
+    "type": "rune",
+    "path": "socketables/storm-rune.json"
+  },
+  {
+    "id": "tempered-rune",
+    "name": "Tempered Rune",
+    "slug": "tempered-rune",
+    "type": "rune",
+    "path": "socketables/tempered-rune.json"
+  },
+  {
+    "id": "thane-girts-rune-of-wildness",
+    "name": "Thane Girt's Rune of Wildness",
+    "slug": "thane-girts-rune-of-wildness",
+    "type": "rune",
+    "path": "socketables/thane-girts-rune-of-wildness.json"
+  },
+  {
+    "id": "thane-lelds-rune-of-spring",
+    "name": "Thane Leld's Rune of Spring",
+    "slug": "thane-lelds-rune-of-spring",
+    "type": "rune",
+    "path": "socketables/thane-lelds-rune-of-spring.json"
+  },
+  {
+    "id": "thane-myrks-rune-of-summer",
+    "name": "Thane Myrk's Rune of Summer",
+    "slug": "thane-myrks-rune-of-summer",
+    "type": "rune",
+    "path": "socketables/thane-myrks-rune-of-summer.json"
+  },
+  {
+    "id": "vision-rune",
+    "name": "Vision Rune",
+    "slug": "vision-rune",
+    "type": "rune",
+    "path": "socketables/vision-rune.json"
+  },
+  {
+    "id": "ward-rune",
+    "name": "Ward Rune",
+    "slug": "ward-rune",
+    "type": "rune",
+    "path": "socketables/ward-rune.json"
+  },
+  {
+    "id": "warding-rune-of-annihilation",
+    "name": "Warding Rune of Annihilation",
+    "slug": "warding-rune-of-annihilation",
+    "type": "rune",
+    "path": "socketables/warding-rune-of-annihilation.json"
+  },
+  {
+    "id": "warding-rune-of-armature",
+    "name": "Warding Rune of Armature",
+    "slug": "warding-rune-of-armature",
+    "type": "rune",
+    "path": "socketables/warding-rune-of-armature.json"
+  },
+  {
+    "id": "warding-rune-of-desperation",
+    "name": "Warding Rune of Desperation",
+    "slug": "warding-rune-of-desperation",
+    "type": "rune",
+    "path": "socketables/warding-rune-of-desperation.json"
+  },
+  {
+    "id": "warding-rune-of-disintegration",
+    "name": "Warding Rune of Disintegration",
+    "slug": "warding-rune-of-disintegration",
+    "type": "rune",
+    "path": "socketables/warding-rune-of-disintegration.json"
+  },
+  {
+    "id": "warding-rune-of-equinox",
+    "name": "Warding Rune of Equinox",
+    "slug": "warding-rune-of-equinox",
+    "type": "rune",
+    "path": "socketables/warding-rune-of-equinox.json"
+  },
+  {
+    "id": "warding-rune-of-hollowing",
+    "name": "Warding Rune of Hollowing",
+    "slug": "warding-rune-of-hollowing",
+    "type": "rune",
+    "path": "socketables/warding-rune-of-hollowing.json"
+  },
+  {
+    "id": "warding-rune-of-nourishment",
+    "name": "Warding Rune of Nourishment",
+    "slug": "warding-rune-of-nourishment",
+    "type": "rune",
+    "path": "socketables/warding-rune-of-nourishment.json"
+  },
+  {
+    "id": "warding-rune-of-protection",
+    "name": "Warding Rune of Protection",
+    "slug": "warding-rune-of-protection",
+    "type": "rune",
+    "path": "socketables/warding-rune-of-protection.json"
+  },
+  {
+    "id": "warding-rune-of-reinforcement",
+    "name": "Warding Rune of Reinforcement",
+    "slug": "warding-rune-of-reinforcement",
+    "type": "rune",
+    "path": "socketables/warding-rune-of-reinforcement.json"
+  },
+  {
+    "id": "xipocados-soul-core-of-dominion",
+    "name": "Xipocado's Soul Core of Dominion",
+    "slug": "xipocados-soul-core-of-dominion",
+    "type": "soul-core",
+    "path": "socketables/xipocados-soul-core-of-dominion.json"
+  },
+  {
+    "id": "xopecs-soul-core-of-power",
+    "name": "Xopec's Soul Core of Power",
+    "slug": "xopecs-soul-core-of-power",
+    "type": "soul-core",
+    "path": "socketables/xopecs-soul-core-of-power.json"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "id": "sands-of-silk",
+  "name": "Sands of Silk",
+  "base": "shrouded-vest",
+  "base_name": "Shrouded Vest",
+  "item_class": "Body Armours",
+  "required_level": 16,
+  "implicit": [
+    "Grants Skill: Level 5 Blink"
+  ],
+  "explicit": [
+    "(50 - 100) % increased Evasion Rating",
+    "+(50 - 80) to maximum Mana",
+    "+(10 - 20) to Dexterity",
+    "+(10 - 20) to Intelligence",
+    "+(10 - 15) % to Fire Resistance",
+    "(15 - 30) % increased Cooldown Recovery Rate",
+    "unique blink sand [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Sands_of_Silk",
+  "patch": "0.5.2"
+}

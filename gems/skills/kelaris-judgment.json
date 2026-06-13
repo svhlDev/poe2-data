@@ -1,0 +1,33 @@
+{
+  "id": "kelaris-judgment",
+  "name": "Kelari's Judgment",
+  "tags": [
+    "Command",
+    "AoE",
+    "Physical",
+    "Channelling"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Kelari's_Judgment",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 3.87,
+    "amount_max": 39.52,
+    "text": "(3.87 - 39.52) Mana per second"
+  },
+  "base_stats": {},
+  "stats": [
+    "Deals 15 to 23 Physical Damage",
+    "100 % more Stun buildup",
+    "Shockwave length is 3.5 metres",
+    "Inflicts 4 additional Critical Weakness on Hit",
+    "25 % more area of effect per stage",
+    "125 % more Damage with Hits for each stage",
+    "4 maximum stages"
+  ],
+  "quality_bonus": [],
+  "description": "Channel and Command Kelari to Channel alongside you, creating blades that hang over the target location. The longer you Channel , the more blades Kelari will create. Upon release, his blades plunge into the ground and create shockwaves that deal Spell damage."
+}

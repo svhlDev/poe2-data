@@ -1,0 +1,21 @@
+{
+  "id": "mask-of-the-sanguimancer",
+  "name": "Mask of the Sanguimancer",
+  "base": "face-mask",
+  "base_name": "Face Mask",
+  "item_class": "Helmets",
+  "required_level": 10,
+  "implicit": [],
+  "explicit": [
+    "+(20 - 25) to Evasion Rating",
+    "+(10 - 15) to maximum Energy Shield",
+    "(20 - 40) % increased Critical Hit Chance for Spells",
+    "+(10 - 20) to Strength",
+    "+(10 - 20) to Intelligence",
+    "Blood Magic"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Mask_of_the_Sanguimancer",
+  "patch": "0.5.2"
+}

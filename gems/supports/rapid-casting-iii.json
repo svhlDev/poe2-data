@@ -1,0 +1,17 @@
+{
+  "id": "rapid-casting-iii",
+  "name": "Rapid Casting III",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rapid_Casting_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 10 % increased Cast Speed for each different Spell you've Cast in the last eight seconds"
+  ],
+  "description": "Supports Spells , causing them to cast faster for each different Spell you've cast in the last eight seconds."
+}

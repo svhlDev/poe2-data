@@ -1,0 +1,21 @@
+{
+  "id": "horrors-flight",
+  "name": "Horror's Flight",
+  "base": "engraved-bracers",
+  "base_name": "Engraved Bracers",
+  "item_class": "Gloves",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Level 15 Crushing Fear"
+  ],
+  "explicit": [
+    "(200 - 300) % increased Evasion Rating",
+    "+(13 - 23) to Dexterity",
+    "Adds (19 - 23) to (31 - 37) Chaos Damage to Attacks",
+    "Gain 1 Fear Incarnate when you Cull a target"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Horrors_Flight",
+  "patch": "0.5.2"
+}

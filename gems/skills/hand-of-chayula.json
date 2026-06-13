@@ -1,0 +1,38 @@
+{
+  "id": "hand-of-chayula",
+  "name": "Hand of Chayula",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Chaos",
+    "Meta"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Hand_of_Chayula",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 11.0,
+    "amount_max": 79.0,
+    "text": "(11 - 79) Mana"
+  },
+  "base_stats": {
+    "Tier": "9",
+    "Attack Speed": "89% of base"
+  },
+  "stats": [
+    "Converts 73 % of Physical damage to Chaos damage",
+    "+0.35 seconds to Total Attack Time",
+    "Can't be Evaded",
+    "100 % increased duration of socketed Curses",
+    "(20 - 29) % increased Effect of Socketed Marks"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % reduced Mana Cost"
+  ],
+  "description": "Dash to an enemy and Strike them, triggering socketed Marks with increased effect and applying socketed Curses with increased duration."
+}

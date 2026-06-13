@@ -1,0 +1,22 @@
+{
+  "id": "marching-mace",
+  "name": "Marching Mace",
+  "item_class": "One Hand Maces",
+  "subtype": "",
+  "required_level": 54,
+  "requirements": {
+    "str": 96
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "33-69",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.4",
+    "Weapon Range": "1.3"
+  },
+  "tags": [
+    "One Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Marching_Mace",
+  "patch": "0.5.2"
+}

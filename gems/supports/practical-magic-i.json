@@ -1,0 +1,18 @@
+{
+  "id": "practical-magic-i",
+  "name": "Practical Magic I",
+  "tags": [
+    "Support",
+    "Spell",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Practical_Magic_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gain 30 % increased Spell damage for 8 seconds on Heavy Stunning an enemy with Supported Skills"
+  ],
+  "description": "Supports Skills which Hit enemies. Heavy Stunning an enemy with Supported Skills increases your Spell damage for a duration."
+}

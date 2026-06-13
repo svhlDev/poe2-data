@@ -1,0 +1,19 @@
+{
+  "id": "eternal-flame-i",
+  "name": "Eternal Flame I",
+  "tags": [
+    "Support",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Eternal_Flame_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills have 100 % increased Ignite Duration on Enemies",
+    "Supported Skills have 25 % less Flammability Magnitude"
+  ],
+  "description": "Supports any skill that Hits enemies, causing its Ignites to be inflicted less often but last longer."
+}

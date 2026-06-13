@@ -1,0 +1,20 @@
+{
+  "id": "deathblow",
+  "name": "Deathblow",
+  "base": "doubled-gauntlets",
+  "base_name": "Doubled Gauntlets",
+  "item_class": "Ezomyte Gloves",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(100 - 150) % increased Armour and Evasion",
+    "(5 - 10) % increased Attack Speed",
+    "Gain (20 - 30) Life per enemy killed",
+    "Gain (20 - 30) Mana per enemy killed",
+    "Culling Strike"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Deathblow",
+  "patch": "0.5.2"
+}

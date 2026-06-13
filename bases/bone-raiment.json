@@ -1,0 +1,20 @@
+{
+  "id": "bone-raiment",
+  "name": "Bone Raiment",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "int": 28
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "54",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Bone_Raiment",
+  "patch": "0.5.2"
+}

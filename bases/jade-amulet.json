@@ -1,0 +1,17 @@
+{
+  "id": "jade-amulet",
+  "name": "Jade Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": 8,
+  "requirements": {},
+  "implicit": [
+    "+(10 - 15) to Dexterity"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Jade_Amulet",
+  "patch": "0.5.2"
+}

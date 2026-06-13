@@ -1,0 +1,23 @@
+{
+  "id": "braced-tower-shield",
+  "name": "Braced Tower Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 12,
+  "requirements": {
+    "str": 19
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "26%",
+    "Armour": "50",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Braced_Tower_Shield",
+  "patch": "0.5.2"
+}

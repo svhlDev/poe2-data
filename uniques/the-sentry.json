@@ -1,0 +1,21 @@
+{
+  "id": "the-sentry",
+  "name": "The Sentry",
+  "base": "gothic-quarterstaff",
+  "base_name": "Gothic Quarterstaff",
+  "item_class": "Ezomyte Quarterstaves",
+  "required_level": 11,
+  "implicit": [],
+  "explicit": [
+    "No Physical Damage",
+    "Adds (25 - 32) to (40 - 50) Fire Damage",
+    "+(30 - 50) to Accuracy Rating",
+    "+20 % to Fire Resistance",
+    "100 % increased Flammability Magnitude",
+    "30 % increased Light Radius"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Sentry",
+  "patch": "0.5.2"
+}

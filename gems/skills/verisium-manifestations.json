@@ -1,0 +1,27 @@
+{
+  "id": "verisium-manifestations",
+  "name": "Verisium Manifestations",
+  "tags": [
+    "Buff",
+    "Minion",
+    "Persistent",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Verisium_Manifestations",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Trigger Manifest Rune on Hitting with an Attack",
+    "Limit 10 Summoned Verisium Manifestations",
+    "Manifestation duration is 8 seconds"
+  ],
+  "quality_bonus": [
+    "+(0 - 2) to Verisium Manifestation Limit"
+  ],
+  "description": "While active, Hitting with an Attack will spend Runic Ward to summon a Verisium Manifestation, a short-lived Temporary Minion that rapidly Attacks nearby enemies, ignoring commands. Enemies will not directly engage these Minions , and can pass through them."
+}

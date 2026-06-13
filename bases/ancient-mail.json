@@ -1,0 +1,22 @@
+{
+  "id": "ancient-mail",
+  "name": "Ancient Mail",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 70,
+  "requirements": {
+    "str": 67,
+    "int": 67
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "273",
+    "Energy Shield": "76",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Ancient_Mail",
+  "patch": "0.5.2"
+}

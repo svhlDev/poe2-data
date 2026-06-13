@@ -1,0 +1,21 @@
+{
+  "id": "threaded-shoes",
+  "name": "Threaded Shoes",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "dex": 14,
+    "int": 14
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "35",
+    "Energy Shield": "15"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Threaded_Shoes",
+  "patch": "0.5.2"
+}

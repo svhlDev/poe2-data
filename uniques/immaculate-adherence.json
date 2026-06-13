@@ -1,0 +1,23 @@
+{
+  "id": "immaculate-adherence",
+  "name": "Immaculate Adherence",
+  "base": "solar-amulet",
+  "base_name": "Solar Amulet",
+  "item_class": "Amulets",
+  "required_level": 30,
+  "implicit": [
+    "+(10 - 15) to Spirit"
+  ],
+  "explicit": [
+    "100 % of Damage is taken from Mana before Life",
+    "Cannot have Energy Shield",
+    "Convert 100% of maximum Energy Shield to maximum Divinity",
+    "(0 - 100) % increased maximum Divinity",
+    "20 % reduced maximum Divinity per Corrupted Item Equipped",
+    "Skills Cost Divinity instead of Mana or Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Immaculate_Adherence",
+  "patch": "0.5.2"
+}

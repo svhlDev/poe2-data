@@ -1,0 +1,35 @@
+{
+  "id": "dread-banner",
+  "name": "Dread Banner",
+  "tags": [
+    "Banner",
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Aura",
+    "Duration",
+    "Conditional"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Dread_Banner",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "14",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Generates 100 % of Monster Power as Glory for this Skill on Hitting with an Attack",
+    "Requires 200 Glory to use",
+    "Banner Aura radius is 6 metres",
+    "Aura grants +4 % to all Maximum Elemental Resistances",
+    "Aura grants 60 % more Elemental Ailment Threshold",
+    "Aura grants 0.5 Flask charges per second",
+    "Banner duration is (6 - 9.8) seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % more Area of Effect"
+  ],
+  "description": "While active, Attacking enemies builds Glory . When you have maximum Glory , you can place an inspiring Banner for a duration with an Aura that grants you and nearby Allies Elemental Ailment Threshold , Maximum Elemental Resistances and Flask charges."
+}

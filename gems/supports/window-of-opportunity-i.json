@@ -1,0 +1,18 @@
+{
+  "id": "window-of-opportunity-i",
+  "name": "Window of Opportunity I",
+  "tags": [
+    "Support",
+    "Channelling"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Window_of_Opportunity_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have a 35 % shorter Perfect Timing window",
+    "Supported Skills deal 35 % more Damage when released with Perfect Timing"
+  ],
+  "description": "Supports Channelling skills that have special effects if released with Perfect Timing , causing them to deal much more damage if released with Perfect Timing but reducing the Perfect Timing window."
+}

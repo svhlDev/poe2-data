@@ -1,0 +1,18 @@
+{
+  "id": "overabundance-iii",
+  "name": "Overabundance III",
+  "tags": [
+    "Support",
+    "Curse"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Overabundance_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Inflicts a random Curse on you when you use Supported Skills, ignoring Curse limit",
+    "Limits of Supported Skills are doubled"
+  ],
+  "description": "Supports Skills which have a Limit , doubling that Limit , but Cursing yourself on Supported Skill use. Only applies to restrictions that use the word \" Limit \". Cannot support Persistent Skills."
+}

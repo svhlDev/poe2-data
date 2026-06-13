@@ -1,0 +1,22 @@
+{
+  "id": "shrine-sceptre",
+  "name": "Shrine Sceptre",
+  "item_class": "Sceptres",
+  "subtype": "",
+  "required_level": 26,
+  "requirements": {
+    "str": 17,
+    "int": 38
+  },
+  "implicit": [
+    "Grants Skill: Purity of Fire"
+  ],
+  "base_stats": {
+    "Spirit": "100"
+  },
+  "tags": [
+    "Sceptres"
+  ],
+  "source": "https://poe2db.tw/us/Shrine_Sceptre",
+  "patch": "0.5.2"
+}

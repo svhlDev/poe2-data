@@ -1,0 +1,17 @@
+{
+  "id": "elemental-focus",
+  "name": "Elemental Focus",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Elemental_Focus",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 25 % more Elemental Damage",
+    "Supported Skills cannot inflict Elemental Ailments"
+  ],
+  "description": "Supports any skill that Hits enemies, causing it to deal more Elemental Damage but be unable to inflict Elemental Ailments ."
+}

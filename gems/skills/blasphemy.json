@@ -1,0 +1,29 @@
+{
+  "id": "blasphemy",
+  "name": "Blasphemy",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Aura",
+    "Meta"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Blasphemy",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8"
+  },
+  "stats": [
+    "Socketed Curse Skills apply in an Aura around you",
+    "Reserves 60 Spirit per socketed Curse",
+    "Supported Curses have (41 - 50) % less Magnitudes",
+    "Socketed Skills have +1 metres to base radius"
+  ],
+  "quality_bonus": [
+    "Socketed Curses have (0 - 20) % increased Magnitudes"
+  ],
+  "description": "Turn socketed Curse skills into vile Auras , applying their effects to all nearby enemies."
+}

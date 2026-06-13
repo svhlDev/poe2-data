@@ -1,0 +1,17 @@
+{
+  "id": "gorge",
+  "name": "Gorge",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Gorge",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills grant 10 Life Flask Charges for each Corpse Consumed",
+    "Supported Skills grant 10 Mana Flask Charges for each Corpse Consumed"
+  ],
+  "description": "Supports skills that consume Corpses . Consuming Corpses with supported skills grants Flask charges."
+}

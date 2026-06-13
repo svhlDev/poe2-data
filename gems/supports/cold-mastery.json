@@ -1,0 +1,17 @@
+{
+  "id": "cold-mastery",
+  "name": "Cold Mastery",
+  "tags": [
+    "Support",
+    "Cold"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Cold_Mastery",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "+1 to Level of Supported Cold Skills"
+  ],
+  "description": "Supports Cold skills, granting them an additional level. Does not support skills which do not have levels."
+}

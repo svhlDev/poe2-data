@@ -1,0 +1,19 @@
+{
+  "id": "warrior-greathelm",
+  "name": "Warrior Greathelm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 36,
+  "requirements": {
+    "str": 52
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "191"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Warrior_Greathelm",
+  "patch": "0.5.2"
+}

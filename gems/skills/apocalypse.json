@@ -1,0 +1,49 @@
+{
+  "id": "apocalypse",
+  "name": "Apocalypse",
+  "tags": [
+    "Buff",
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Lightning",
+    "Cold",
+    "Fire",
+    "Duration",
+    "Conditional",
+    "Storm"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Apocalypse",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 55.0,
+    "text": "(8 - 55) Mana"
+  },
+  "cast_time": 1.0,
+  "base_stats": {},
+  "stats": [
+    "Requires 100 Glory to use",
+    "Duration of the Apocalypse is 12 seconds",
+    "Triggers one of three disasters every 0.75 seconds",
+    "Deals (3 - 128) to (4 - 192) Cold Damage",
+    "Hailstorm radius is 2 metres",
+    "Hail impact radius is 0.8 metres",
+    "Hailstorm creates 9 chunks of ice",
+    "Deals (19 - 902) to (28 - 1352) Fire Damage",
+    "Explosion radius is 1.6 metres",
+    "Meteor lands after 2 seconds",
+    "Deals (1 - 59) to (7 - 335) Lightning Damage",
+    "Crash Lightning radius is 1.6 metres",
+    "Pulses 3 times before final strike",
+    "Final strike occurs after 3 seconds",
+    "Crash Lightning radius is 1.6 metres",
+    "Deals (3 - 169) to (20 - 958) Lightning Damage"
+  ],
+  "quality_bonus": [],
+  "description": "Build Glory by Hitting enemies with Elemental damage. When you have maximum Glory , you may become the walking Apocalypse for a duration, Triggering one of multiple powerful Elemental Skills at an interval while this Buff lasts."
+}

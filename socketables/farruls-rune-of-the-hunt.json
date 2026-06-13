@@ -1,0 +1,17 @@
+{
+  "id": "farruls-rune-of-the-hunt",
+  "name": "Farrul's Rune of the Hunt",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "50 % increased Attack Damage against Rare or Unique Enemies"
+  },
+  "stats": [
+    "50 % increased Attack Damage against Rare or Unique Enemies"
+  ],
+  "source": "https://poe2db.tw/us/Farrul's_Rune_of_the_Hunt",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "+1 to Level of all Attack Skills"
+  }
+}

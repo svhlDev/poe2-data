@@ -1,0 +1,27 @@
+{
+  "id": "unbound-avatar",
+  "name": "Unbound Avatar",
+  "tags": [
+    "Buff",
+    "Lightning",
+    "Cold",
+    "Fire",
+    "Duration",
+    "Conditional"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Unbound_Avatar",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Gain Unbound Fury when you inflict an Elemental Ailment with a Hit on an Enemy Maximum 100 Unbound Fury Cannot gain Unbound Fury while Unbound",
+    "40 % more Elemental Damage while Unbound",
+    "80 % more chance to inflict Elemental Ailments while Unbound",
+    "40 % more Elemental Ailment Buildup while Unbound",
+    "Unbound duration is (8 - 9.9) seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Gain Unbound Fury by inflicting Elemental Ailments with Hits on enemies. Once you reach maximum Unbound Fury, consume it to become Unbound for a duration, vastly augmenting your Elemental prowess."
+}

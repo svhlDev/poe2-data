@@ -1,0 +1,20 @@
+{
+  "id": "doryanis-prototype",
+  "name": "Doryani's Prototype",
+  "base": "scale-mail",
+  "base_name": "Scale Mail",
+  "item_class": "Vaal Body Armours",
+  "required_level": 37,
+  "implicit": [],
+  "explicit": [
+    "(50 - 100) % increased Armour and Evasion",
+    "+(60 - 80) to maximum Life",
+    "+100% of Armour also applies to Lightning Damage",
+    "Enemies in your Presence have Lightning Resistance equal to yours",
+    "Lightning Resistance does not affect Lightning damage taken"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Doryanis_Prototype",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "summon-infernal-hound",
+  "name": "Summon Infernal Hound",
+  "tags": [
+    "Minion",
+    "Companion",
+    "Persistent",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Summon_Infernal_Hound",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Minions Ignite Enemies within a radius of 2.5 metres as though dealt Base Fire Damage equal to 20 % of Minion's Maximum Life"
+  ],
+  "quality_bonus": [],
+  "description": "Activate to summon a Reviving Infernal Hound which Ignites enemies near it."
+}

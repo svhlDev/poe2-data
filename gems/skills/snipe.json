@@ -1,0 +1,41 @@
+{
+  "id": "snipe",
+  "name": "Snipe",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Cold",
+    "Channelling",
+    "Payoff",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Snipe",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 17.55,
+    "amount_max": 118.57,
+    "text": "(17.55 - 118.57) Mana per second"
+  },
+  "base_stats": {
+    "Tier": "3",
+    "Projectile Speed": "32.6 metres per Second",
+    "Attack Speed": "45% of base"
+  },
+  "stats": [
+    "Modifers to Attack speed also affect this skill's cost",
+    "Explosion radius is 2.5 metres",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Explosion radius is 3 metres",
+    "(31 - 50) % more damage with Hits for explosions originating from a Unique enemy"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % longer Perfect Timing window (0 - 20) % more Attack Speed",
+    "(0 - 20) % longer Perfect Timing window (0 - 20) % more Attack Speed"
+  ],
+  "description": "Channel to charge up your bow before releasing a powerful shot. Releasing with Perfect Timing causes the arrow to explode on impact and Consume Freeze on directly Hitting . Consuming Freeze enhances the explosion."
+}

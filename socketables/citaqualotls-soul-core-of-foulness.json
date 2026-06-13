@@ -1,0 +1,14 @@
+{
+  "id": "citaqualotls-soul-core-of-foulness",
+  "name": "Citaqualotl's Soul Core of Foulness",
+  "type": "soul-core",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 19 to 29 Chaos damage"
+  },
+  "stats": [
+    "Adds 19 to 29 Chaos damage"
+  ],
+  "source": "https://poe2db.tw/us/Citaqualotl's_Soul_Core_of_Foulness",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "abyssal-signet",
+  "name": "Abyssal Signet",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": 40,
+  "requirements": {},
+  "implicit": [
+    "Inflict Abyssal Wasting on Hit"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Abyssal_Signet",
+  "patch": "0.5.2"
+}

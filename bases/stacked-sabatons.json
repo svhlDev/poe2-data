@@ -1,0 +1,21 @@
+{
+  "id": "stacked-sabatons",
+  "name": "Stacked Sabatons",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 26,
+    "dex": 26
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "73",
+    "Evasion Rating": "65"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Stacked_Sabatons",
+  "patch": "0.5.2"
+}

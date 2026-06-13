@@ -1,0 +1,22 @@
+{
+  "id": "align-fate",
+  "name": "Align Fate",
+  "tags": [
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Align_Fate",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "(9.15 - 12) second delay between Visages",
+    "Modifiers to Cooldown Recovery Rate also apply to Visage appearance frequency",
+    "25 % more Visage frequency per Spell Visages could cast",
+    "Casting the matching Spell before the next Visage appears Empowers that Spell Empowered Spells deal 30 % more damage"
+  ],
+  "quality_bonus": [],
+  "description": "While active, visages of yourself from alternate timelines will occasionally appear and cast one of your Spells from your first valid Weapon Set . Until the next visage appears, your next cast of the same Spell aligns your fate, Empowering that Spell . Visages can only cast damaging, non- Channelling , non- Buff Spells you could cast that have no cooldown."
+}

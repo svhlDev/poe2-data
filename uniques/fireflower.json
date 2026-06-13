@@ -1,0 +1,21 @@
+{
+  "id": "fireflower",
+  "name": "Fireflower",
+  "base": "solar-amulet",
+  "base_name": "Solar Amulet",
+  "item_class": "Amulets",
+  "required_level": 52,
+  "implicit": [
+    "+(10 - 15) to Spirit"
+  ],
+  "explicit": [
+    "(10 - 15) % increased Rarity of Items found",
+    "+(1 - 4) to Level of all Fire Skills",
+    "(30 - 40) % increased Mana Regeneration Rate",
+    "Take 100 Fire Damage when you Ignite an Enemy"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Fireflower",
+  "patch": "0.5.2"
+}

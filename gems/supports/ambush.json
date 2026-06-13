@@ -1,0 +1,16 @@
+{
+  "id": "ambush",
+  "name": "Ambush",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Ambush",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skill has 100 % more Critical Hit Chance against Enemies that are on Full Life"
+  ],
+  "description": "Supports any skill that Hits enemies, making it more likely to Critically Hit enemies on full life."
+}

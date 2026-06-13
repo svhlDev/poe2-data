@@ -1,0 +1,37 @@
+{
+  "id": "blood-hunt",
+  "name": "Blood Hunt",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical",
+    "Payoff"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Blood_Hunt",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 36.0,
+    "text": "(5 - 36) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "+0.15 seconds to Total Attack Time",
+    "Explosion radius is 1.3 metres",
+    "Enemies lose Life equal to 25 % of Consumed Blood Loss",
+    "10 % more area of effect per Blood Loss Consumed , up to 500%",
+    "% more area of effect per (1 - 381) Blood Loss Consumed , up to 500%"
+  ],
+  "quality_bonus": [
+    "Enemies lose Life equal to + (0 - 4) % of Consumed Blood Loss"
+  ],
+  "description": "Lunge at a target and skewers them. Hitting an enemy that has suffered Blood Loss will cause a blood explosion and also Consume Bleeding . This skill cannot be Ancestrally Boosted ."
+}

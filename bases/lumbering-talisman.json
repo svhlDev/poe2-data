@@ -1,0 +1,23 @@
+{
+  "id": "lumbering-talisman",
+  "name": "Lumbering Talisman",
+  "item_class": "Talismans",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "str": 60,
+    "int": 43
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "71-107",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.1",
+    "Weapon Range": "1.2"
+  },
+  "tags": [
+    "Talismans"
+  ],
+  "source": "https://poe2db.tw/us/Lumbering_Talisman",
+  "patch": "0.5.2"
+}

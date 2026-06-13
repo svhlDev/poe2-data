@@ -1,0 +1,26 @@
+{
+  "id": "sacrifice",
+  "name": "Sacrifice",
+  "tags": [
+    "Buff",
+    "Minion",
+    "Persistent"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Sacrifice",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "14",
+    "Reservation": "60 Spirit"
+  },
+  "stats": [
+    "Must be active in both Weapon Sets",
+    "Skills can use your undead Reviving Minions in place of Corpses Minions Revive (40 - 59) % more slowly"
+  ],
+  "quality_bonus": [
+    "Minions have (0 - 40) % increased maximum Life"
+  ],
+  "description": "While active, your undead Reviving Minions can be used in place of Corpses by your skills, but your Minions Revive more slowly."
+}

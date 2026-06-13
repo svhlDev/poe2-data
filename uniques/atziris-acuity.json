@@ -1,0 +1,22 @@
+{
+  "id": "atziris-acuity",
+  "name": "Atziri's Acuity",
+  "base": "moulded-mitts",
+  "base_name": "Moulded Mitts",
+  "item_class": "Vaal Gloves",
+  "required_level": 33,
+  "implicit": [
+    "Grants Skill: Level 9 Herald of the Royal Queen"
+  ],
+  "explicit": [
+    "(150 - 200) % increased Armour",
+    "+(100 - 150) to maximum Life",
+    "Leech 10 % of Physical Attack Damage as Life",
+    "10 % of Physical damage dealt by your Hits causes Blood Loss",
+    "Vaal Pact"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Atziris_Acuity",
+  "patch": "0.5.2"
+}

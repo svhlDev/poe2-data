@@ -1,0 +1,22 @@
+{
+  "id": "opportunity",
+  "name": "Opportunity",
+  "base": "ultimate-life-flask",
+  "base_name": "Ultimate Life Flask",
+  "item_class": "Life Flasks",
+  "required_level": 60,
+  "implicit": [],
+  "explicit": [
+    "Effect is not removed when Unreserved Life is Filled",
+    "Cannot be Used manually",
+    "Used when you release a skill with Perfect Timing",
+    "Skills have (80 - 120) % longer Perfect Timing window during effect",
+    "(100 - 150) % increased Amount Recovered",
+    "(25 - 50) % reduced Recovery rate",
+    "(50 - 75) % reduced Charges per use"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Opportunity",
+  "patch": "0.5.2"
+}

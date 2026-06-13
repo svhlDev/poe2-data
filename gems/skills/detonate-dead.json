@@ -1,0 +1,37 @@
+{
+  "id": "detonate-dead",
+  "name": "Detonate Dead",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Physical",
+    "Fire",
+    "Detonator",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Detonate_Dead",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 99.0,
+    "text": "(9 - 99) Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 8.0,
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "Deals (19 - 145) to (28 - 218) Fire Damage",
+    "Deals Physical damage equal to (5 - 10.7) % of Corpse's maximum Life",
+    "Explosion radius is 2.6 metres"
+  ],
+  "quality_bonus": [
+    "Converts (0 - 60) % of Physical damage to Fire damage"
+  ],
+  "description": "Cause a Corpse to violently explode, damaging surrounding enemies."
+}

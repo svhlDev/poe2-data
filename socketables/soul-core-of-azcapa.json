@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-azcapa",
+  "name": "Soul Core of Azcapa",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "+15 to Spirit Gloves : 10 % increased Quantity of Gold Dropped by Slain Enemies"
+  },
+  "stats": [
+    "+15 to Spirit Gloves : 10 % increased Quantity of Gold Dropped by Slain Enemies"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Azcapa",
+  "patch": "0.5.2"
+}

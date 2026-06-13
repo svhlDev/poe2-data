@@ -1,0 +1,21 @@
+{
+  "id": "beyond-reach",
+  "name": "Beyond Reach",
+  "base": "visceral-quiver",
+  "base_name": "Visceral Quiver",
+  "item_class": "Quivers",
+  "required_level": 65,
+  "implicit": [
+    "(20 - 30) % increased Critical Hit Chance for Attacks"
+  ],
+  "explicit": [
+    "(10 - 15) % reduced Attack Speed",
+    "Attacks Gain (10 - 20) % of Physical Damage as extra Chaos Damage",
+    "Chaos Damage from Hits also Contributes to Freeze Buildup",
+    "Chaos Damage from Hits also Contributes to Electrocute Buildup"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Beyond_Reach",
+  "patch": "0.5.2"
+}

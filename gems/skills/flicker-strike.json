@@ -1,0 +1,33 @@
+{
+  "id": "flicker-strike",
+  "name": "Flicker Strike",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Flicker_Strike",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 85.0,
+    "text": "(12 - 85) Mana"
+  },
+  "base_stats": {
+    "Tier": "13",
+    "Attack Speed": "50% of base"
+  },
+  "stats": [
+    "Teleports and Strikes 2 additional times per Power Charge , with 285% more Attack Speed",
+    "You cannot gain Power Charges while using this Skill"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % chance to not remove Charges on use"
+  ],
+  "description": "Teleport to a enemy and Strike them. Consumes Power Charges to perform additional teleporting Strikes on nearby enemies."
+}

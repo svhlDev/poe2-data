@@ -1,0 +1,37 @@
+{
+  "id": "hexblast",
+  "name": "Hexblast",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Chaos",
+    "Payoff",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Hexblast",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 127.0,
+    "text": "(12 - 127) Mana"
+  },
+  "cast_time": 1.0,
+  "critical_chance": 7.0,
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "Deals (21 - 725) to (39 - 1347) Chaos Damage",
+    "Explosion radius is 2 metres",
+    "Explodes a Curse on enemies in a 2.8 metre radius",
+    "Maximum 10 Explosions per cast"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % more Critical Hit Chance"
+  ],
+  "description": "Detonate a Curse on every enemy in an area, causing explosions of Chaos damage but removing the Curse . Can only detonate Curses for which at least half of the duration has expired."
+}

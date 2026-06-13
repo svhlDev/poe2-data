@@ -1,0 +1,24 @@
+{
+  "id": "atziris-splendour",
+  "name": "Atziri's Splendour",
+  "base": "sacrificial-regalia",
+  "base_name": "Sacrificial Regalia",
+  "item_class": "Vaal Body Armours",
+  "required_level": 65,
+  "implicit": [
+    "+1 to Level of all Corrupted Skill Gems"
+  ],
+  "explicit": [
+    "Only Soul Cores can be Socketed in this item",
+    "Has no Attribute Requirements",
+    "(80 - 120) % increased Armour , Evasion and Energy Shield",
+    "+(10 - 20) % to all Elemental Resistances",
+    "Skills from Corrupted Gems have 50 % of Mana Costs Converted to Life Costs",
+    "This item gains bonuses from Socketed Soul Cores as though it was also a [Random socketable equipment type]",
+    "Has 6 Augment Sockets (Hidden)"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Atziris_Splendour",
+  "patch": "0.5.2"
+}

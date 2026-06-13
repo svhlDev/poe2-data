@@ -1,0 +1,18 @@
+{
+  "id": "the-changing-seasons",
+  "name": "The Changing Seasons",
+  "base": "seal-relic",
+  "base_name": "Seal Relic",
+  "item_class": "Relics",
+  "required_level": 64,
+  "implicit": [],
+  "explicit": [
+    "Zarokh, the Temporal drops Sandstorm Visage",
+    "Cannot restore Honour",
+    "This item is destroyed when applied to a Trial"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Changing_Seasons",
+  "patch": "0.5.2"
+}

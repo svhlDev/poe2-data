@@ -1,0 +1,22 @@
+{
+  "id": "the-prisoners-manacles",
+  "name": "The Prisoner's Manacles",
+  "base": "kalguuran-cuffs",
+  "base_name": "Kalguuran Cuffs",
+  "item_class": "Gloves",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(200 - 300) % increased Armour and Energy Shield",
+    "+100 to maximum Life",
+    "100 % increased Attribute Requirements",
+    "+(20 - 40) % to Lightning Resistance",
+    "(15 - 30) Life Regeneration per second",
+    "Debuffs you inflict have (20 - 30) % increased Slow Magnitude",
+    "Cannot Immobilise enemies"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Prisoners_Manacles",
+  "patch": "0.5.2"
+}

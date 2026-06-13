@@ -1,0 +1,22 @@
+{
+  "id": "tecrods-revenge",
+  "name": "Tecrod's Revenge",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Minion",
+    "Persistent",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Tecrod's_Revenge",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Minions from Supported Skills die 20 seconds after their Life is reduced to 0",
+    "Minions from Supported Skills gain Soul Eater when their Life is reduced to 0",
+    "Minions from Supported Skills gain 40 % increased Attack and Cast Speed when their Life is reduced to 0"
+  ],
+  "description": "Supports Skills that create Persistent Minions , causing those Minions to fight on when they are fatally wounded, dying after a duration. Minions from Supported Skills gain Soul Eater and a burst of speed on entering this state."
+}

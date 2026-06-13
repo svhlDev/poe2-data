@@ -1,0 +1,23 @@
+{
+  "id": "the-auspex",
+  "name": "The Auspex",
+  "base": "exquisite-vest",
+  "base_name": "Exquisite Vest",
+  "item_class": "Body Armours",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Level 15 Mist Raven"
+  ],
+  "explicit": [
+    "(210 - 240) % increased Evasion Rating",
+    "+(70 - 120) to maximum Life",
+    "100 % increased Attribute Requirements",
+    "Chance to Deflect is Lucky while on Low Life",
+    "Enemies in your Presence gain 1 Gruelling Madness each second",
+    "Raven-Touched"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Auspex",
+  "patch": "0.5.2"
+}

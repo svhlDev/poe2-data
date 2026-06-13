@@ -1,0 +1,15 @@
+{
+  "id": "garment",
+  "name": "Garment",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Garment",
+  "patch": "0.5.2"
+}

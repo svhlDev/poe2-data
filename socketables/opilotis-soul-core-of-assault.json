@@ -1,0 +1,16 @@
+{
+  "id": "opilotis-soul-core-of-assault",
+  "name": "Opiloti's Soul Core of Assault",
+  "type": "soul-core",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "50 % chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+    "wand_or_staff": "50 % chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+  },
+  "stats": [
+    "50 % chance when you gain a Frenzy Charge to gain an additional Frenzy Charge",
+    "50 % chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+  ],
+  "source": "https://poe2db.tw/us/Opiloti's_Soul_Core_of_Assault",
+  "patch": "0.5.2"
+}

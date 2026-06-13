@@ -1,0 +1,18 @@
+{
+  "id": "cadiros-gambit",
+  "name": "Cadiro's Gambit",
+  "base": "primed-quiver",
+  "base_name": "Primed Quiver",
+  "item_class": "Quivers",
+  "required_level": 66,
+  "implicit": [
+    "(7 - 10) % increased Attack Speed"
+  ],
+  "explicit": [
+    "Each Arrow fired is a Crescendo , Splinter , Reversing , Diamond , Covetous , or Blunt Arrow"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Cadiros_Gambit",
+  "patch": "0.5.2"
+}

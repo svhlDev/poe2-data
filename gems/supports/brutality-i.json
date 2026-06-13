@@ -1,0 +1,20 @@
+{
+  "id": "brutality-i",
+  "name": "Brutality I",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Brutality_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 25 % more Physical Damage",
+    "Supported Skills deal no Chaos Damage",
+    "Supported Skills deal no Elemental Damage"
+  ],
+  "description": "Supports any skill that deals damage, boosting its Physical damage at the expense of all other Damage Types ."
+}

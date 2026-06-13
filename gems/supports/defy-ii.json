@@ -1,0 +1,18 @@
+{
+  "id": "defy-ii",
+  "name": "Defy II",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Defy_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Attack Damage with Hits with Supported Skills is Lucky while you are Surrounded",
+    "Insufficient Mana doesn't prevent the use of Supported Skills while Surrounded"
+  ],
+  "description": "Supports Attack Skills you use yourself. Hit Damage from Supported Skills is Lucky and Insufficient Mana doesn't prevent Supported Skills from being used if you are Surrounded ."
+}

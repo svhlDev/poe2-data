@@ -1,0 +1,20 @@
+{
+  "id": "grip-of-winter",
+  "name": "Grip of Winter",
+  "base": "firm-bracers",
+  "base_name": "Firm Bracers",
+  "item_class": "Gloves",
+  "required_level": 11,
+  "implicit": [],
+  "explicit": [
+    "(30 - 50) % increased Evasion Rating",
+    "Adds (3 - 5) to (6 - 8) Cold damage to Attacks",
+    "+(20 - 30) % to Cold Resistance",
+    "(40 - 50) % increased Freeze Buildup",
+    "(20 - 30) % increased Magnitude of Chill you inflict"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Grip_of_Winter",
+  "patch": "0.5.2"
+}

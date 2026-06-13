@@ -1,0 +1,23 @@
+{
+  "id": "inspiration-rune",
+  "name": "Inspiration Rune",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "martial_weapon": "Gain 20 Mana per enemy killed",
+    "wand_or_staff": "25 % increased Mana Regeneration Rate",
+    "armour": "15 % increased Mana Regeneration Rate"
+  },
+  "stats": [
+    "Gain 20 Mana per enemy killed",
+    "25 % increased Mana Regeneration Rate",
+    "15 % increased Mana Regeneration Rate"
+  ],
+  "source": "https://poe2db.tw/us/Inspiration_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "12 % of Skill Mana Costs Converted to Life Costs",
+    "wand_or_staff": "16 % increased Mana Cost Efficiency",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

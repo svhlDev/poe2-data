@@ -1,0 +1,20 @@
+{
+  "id": "pin-iii",
+  "name": "Pin III",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Pin_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Modifiers to Stun Buildup for Supported Skills instead apply to Pin Buildup Supported Skills cannot cause Stun Buildup",
+    "Physical Damage from Supported Skill is Pinning",
+    "Hits with Supported Skills cause 60 % less Pin buildup",
+    "Pin caused by Supported Skills has 30 % more duration"
+  ],
+  "description": "Supports any skill that Hits enemies, allowing its Physical damage to Pin enemies but making it unable to Stun . Pin buildup caused by Supported Skill is lessened, but Pin duration is significantly longer."
+}

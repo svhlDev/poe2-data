@@ -1,0 +1,21 @@
+{
+  "id": "face-mask",
+  "name": "Face Mask",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 10,
+  "requirements": {
+    "dex": 10,
+    "int": 10
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "32",
+    "Energy Shield": "16"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Face_Mask",
+  "patch": "0.5.2"
+}

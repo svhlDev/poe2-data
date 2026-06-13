@@ -1,0 +1,18 @@
+{
+  "id": "concentrated-area",
+  "name": "Concentrated Area",
+  "tags": [
+    "Support",
+    "AoE"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Concentrated_Area",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 30 % more Area Damage",
+    "Supported Skills have 50 % less Area of Effect"
+  ],
+  "description": "Supports any skill with an area of effect, causing that area to be smaller but any area damage it deals to be higher."
+}

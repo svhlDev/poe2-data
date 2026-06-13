@@ -1,0 +1,20 @@
+{
+  "id": "the-infinite-pursuit",
+  "name": "The Infinite Pursuit",
+  "base": "bronze-greaves",
+  "base_name": "Bronze Greaves",
+  "item_class": "Boots",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "10 % increased Movement Speed",
+    "(100 - 150) % increased Armour",
+    "+(80 - 100) to maximum Life",
+    "(80 - 100) % increased Chance to be afflicted by Ailments when Hit",
+    "25 % increased Movement Speed while affected by an Ailment"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Infinite_Pursuit",
+  "patch": "0.5.2"
+}

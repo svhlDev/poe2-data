@@ -1,0 +1,16 @@
+{
+  "id": "armour-demolisher-i",
+  "name": "Armour Demolisher I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Armour_Demolisher_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Break 50 % more Armour"
+  ],
+  "description": "Supports any skill, causing Armour Break it inflicts to be stronger."
+}

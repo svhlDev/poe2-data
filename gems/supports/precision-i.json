@@ -1,0 +1,18 @@
+{
+  "id": "precision-i",
+  "name": "Precision I",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Precision_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "30 % Increased Accuracy Rating while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing you to gain increased Accuracy while the Skill is active."
+}

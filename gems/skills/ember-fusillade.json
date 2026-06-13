@@ -1,0 +1,42 @@
+{
+  "id": "ember-fusillade",
+  "name": "Ember Fusillade",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Projectile",
+    "Fire",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ember_Fusillade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 3.0,
+    "amount_max": 37.0,
+    "text": "(3 - 37) Mana"
+  },
+  "cast_time": 0.4,
+  "critical_chance": 7.0,
+  "base_stats": {
+    "Tier": "5",
+    "Projectile Speed": "30 metres per Second"
+  },
+  "stats": [
+    "Hover duration is 1.3 seconds",
+    "Can accumulate up to (6 - 10) Embers Modifiers to number of Projectiles instead apply to number of Embers accumulated",
+    "5 % more Damage for each previous Ember fired in sequence",
+    "Explosion radius is 0.9 metres",
+    "Chains 4 times",
+    "Deals (1 - 16) to (10 - 309) Lightning Damage"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % reduced Skill Effect Duration (0 - 20) % less Cast Speed",
+    "(0 - 40) % reduced Skill Effect Duration (0 - 20) % less Cast Speed"
+  ],
+  "description": "Conjure a blazing Ember that hovers above you. After a short duration, the Ember launches at an enemy, dealing Fire damage in an area on impact and prioritising the last enemy targeted. Recasting this spell resets the duration for all active Embers. Multiple Embers fired in the same Fusillade will attempt to target different enemies. Consumes a Lightning Infusion if possible to cause the entire Fusillade to create beams that Chain to enemies."
+}

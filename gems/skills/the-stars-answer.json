@@ -1,0 +1,42 @@
+{
+  "id": "the-stars-answer",
+  "name": "The Stars Answer",
+  "tags": [
+    "Spell",
+    "Buff",
+    "AoE",
+    "Trigger",
+    "Physical",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/The_Stars_Answer",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10000.0,
+    "text": "10000 Mana"
+  },
+  "cast_time": 2.0,
+  "base_stats": {},
+  "stats": [
+    "Cannot be cast if you have less than 10000 Mana Cannot be cast if already active",
+    "Targeting radius is 8 metres",
+    "Triggers Starfall every 0.3 seconds, targeting enemies if able",
+    "50 % increased Starfall Trigger frequency per enemy in radius after the first, up to a maximum of 200 %",
+    "Starfall creates a large star every 15 times Triggered",
+    "Starfall cannot cannot target the same enemy with large stars more than once every 2 seconds",
+    "Deals (5 - 240) to (7 - 361) Physical Damage",
+    "Deals (5 - 240) to (7 - 361) Cold Damage",
+    "Impact radius is 0.8 metres",
+    "Impact radius is 1.4 metres",
+    "Chilled Ground duration is 5 seconds",
+    "Deals (7 - 361) to (11 - 541) Physical Damage",
+    "Deals (7 - 361) to (11 - 541) Cold Damage"
+  ],
+  "quality_bonus": [],
+  "description": "Leash the stars themselves by leveraging your vast magical power, repeatedly Triggering Starfall targeting an enemy in an area around you, or a random location in that area if no enemies can be targeted."
+}

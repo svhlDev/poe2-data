@@ -1,0 +1,18 @@
+{
+  "id": "deep-cuts-i",
+  "name": "Deep Cuts I",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Deep_Cuts_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "75 % more Magnitude of Bleeding inflicted with Supported Skills",
+    "Supported Skills deal 25 % less Damage with Hits"
+  ],
+  "description": "Supports any skill that Hits enemies, causing it to deal less damage but inflict more potent Bleeding ."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "purity-of-lightning",
+  "name": "Purity of Lightning",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Aura",
+    "Lightning"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Purity_of_Lightning",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Aura grants +(22 - 41) % to Lightning Resistance"
+  ],
+  "quality_bonus": [],
+  "description": "Emit an Aura that boosts the Lightning Resistance of you and Allies in your Presence ."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "linen-wraps",
+  "name": "Linen Wraps",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "dex": 13,
+    "int": 13
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "23",
+    "Energy Shield": "10"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Linen_Wraps",
+  "patch": "0.5.2"
+}

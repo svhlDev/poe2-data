@@ -1,0 +1,21 @@
+{
+  "id": "briskwrap",
+  "name": "Briskwrap",
+  "base": "rhoahide-coat",
+  "base_name": "Rhoahide Coat",
+  "item_class": "Ezomyte Body Armours",
+  "required_level": 22,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Evasion Rating",
+    "(40 - 60) % increased Flask Life Recovery rate",
+    "(40 - 60) % increased Flask Mana Recovery rate",
+    "+(20 - 30) to Dexterity",
+    "+(20 - 30) % to Cold Resistance",
+    "Gain Deflection Rating equal to (20 - 30) % of Evasion Rating"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Briskwrap",
+  "patch": "0.5.2"
+}

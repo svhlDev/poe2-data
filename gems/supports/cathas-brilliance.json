@@ -1,0 +1,21 @@
+{
+  "id": "cathas-brilliance",
+  "name": "Catha's Brilliance",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Minion",
+    "AoE",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Catha's_Brilliance",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Minions from Supported Skills Blind Enemies within a 2 metre radius",
+    "Minions from Supported Skills Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to 10 % of Minion's Maximum Life"
+  ],
+  "description": "Supports skills which create Companions , causing enemies near them to be Blinded and Ignited . The damage of the Ignite is based on the Life of the supported Minion ."
+}

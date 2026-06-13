@@ -1,0 +1,18 @@
+{
+  "id": "goldrim",
+  "name": "Goldrim",
+  "base": "felt-cap",
+  "base_name": "Felt Cap",
+  "item_class": "Helmets",
+  "required_level": 10,
+  "implicit": [],
+  "explicit": [
+    "+(30 - 50) to Evasion Rating",
+    "10 % increased Rarity of Items found",
+    "+(25 - 35) % to all Elemental Resistances"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Goldrim",
+  "patch": "0.5.2"
+}

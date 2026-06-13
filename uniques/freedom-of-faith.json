@@ -1,0 +1,19 @@
+{
+  "id": "freedom-of-faith",
+  "name": "Freedom of Faith",
+  "base": "ritual-tablet",
+  "base_name": "Ritual Tablet",
+  "item_class": "Tablet",
+  "required_level": 65,
+  "implicit": [
+    "Adds Ritual Altars to a Map 10 uses remaining"
+  ],
+  "explicit": [
+    "Can Reroll Favours at Ritual Altars in your Maps twice as many times",
+    "Favours at Ritual Altars in Area costs (10 - 15) % increased Tribute"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Freedom_of_Faith",
+  "patch": "0.5.2"
+}

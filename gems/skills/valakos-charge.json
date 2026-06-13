@@ -1,0 +1,33 @@
+{
+  "id": "valakos-charge",
+  "name": "Valako's Charge",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Trigger",
+    "Lightning",
+    "Chaining"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Valako's_Charge",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": null,
+  "critical_chance": 9.0,
+  "base_stats": {},
+  "stats": [
+    "Can target Enemies within 3 metres",
+    "Lightning damage from this skill Contributes to Electrocution Buildup",
+    "Cannot Shock",
+    "Deals (3 - 102) to (65 - 1942) Lightning Damage",
+    "Chains (4 - 5) times"
+  ],
+  "quality_bonus": [],
+  "description": "While active, taking Lightning damage builds up charge on you. Reaching full charge expends all charge to Trigger this skill, creating a Chaining lightning bolt that arcs to nearby enemies."
+}

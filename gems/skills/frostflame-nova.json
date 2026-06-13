@@ -1,0 +1,35 @@
+{
+  "id": "frostflame-nova",
+  "name": "Frostflame Nova",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Cold",
+    "Fire",
+    "Nova",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Frostflame_Nova",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 11.0,
+    "amount_max": 59.0,
+    "text": "(11 - 59) Ward"
+  },
+  "cast_time": 0.7,
+  "base_stats": {},
+  "stats": [
+    "Wave radius is 3.5 metres",
+    "10 % more Freeze Buildup for each 1% of enemy's Ailment Threshold dealt by the affected Ignite per second",
+    "Hits enemies every 0.5 seconds until affected Ignite expires",
+    "Deals (2 - 81) to (3 - 122) Cold Damage"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % increased Damage with Hits against Frozen Enemies"
+  ],
+  "description": "Unleash a wave of volatile ice that feeds on flames. While the wave doesn't deal damage, the ice latches onto Ignited enemies, refreshing the duration of their active Ignite and rapidly Freezing them but preventing them from being Ignited further until the Ignite expires."
+}

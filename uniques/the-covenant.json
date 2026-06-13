@@ -1,0 +1,21 @@
+{
+  "id": "the-covenant",
+  "name": "The Covenant",
+  "base": "altar-robe",
+  "base_name": "Altar Robe",
+  "item_class": "Vaal Body Armours",
+  "required_level": 40,
+  "implicit": [
+    "Grants Skill: Level 10 Life Remnants"
+  ],
+  "explicit": [
+    "(100 - 150) % increased Energy Shield",
+    "+(100 - 150) to maximum Life",
+    "10 % of Spell Damage Leeched as Life",
+    "Skills Gain 100 % of Mana Cost as Extra Life Cost"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Covenant",
+  "patch": "0.5.2"
+}

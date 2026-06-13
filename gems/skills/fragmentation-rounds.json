@@ -1,0 +1,42 @@
+{
+  "id": "fragmentation-rounds",
+  "name": "Fragmentation Rounds",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Payoff",
+    "Merging"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Fragmentation_Rounds",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 53.0,
+    "text": "(7 - 53) Mana"
+  },
+  "base_stats": {
+    "Tier": "1"
+  },
+  "stats": [
+    "+1 Bolt loaded per clip",
+    "Consume Freeze on Hit",
+    "Overwhelm % Physical Damage Reduction",
+    "Fires 10 fragments per shot",
+    "Bolts Pierce (2 - 4) Targets",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Overwhelm % Physical Damage Reduction",
+    "Explosion radius is 2 metres",
+    "50 % more damage with Hits for explosions originating from a Unique enemy",
+    "Consumes Freeze on enemies Hit to trigger a secondary explosion at their location Secondary explosions cannot Consume Freeze"
+  ],
+  "quality_bonus": [
+    "(0 - 100) % more reload speed"
+  ],
+  "description": "Load your Crossbow with Piercing bolts that fragment in flight. Bolts that hit a Frozen enemy Consume the Freeze and cause an explosion of shrapnel. Bolts that hit an Ice Crystal cause it to explode. These fragments can Merge ."
+}

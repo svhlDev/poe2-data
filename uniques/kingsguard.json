@@ -1,0 +1,20 @@
+{
+  "id": "kingsguard",
+  "name": "Kingsguard",
+  "base": "full-plate",
+  "base_name": "Full Plate",
+  "item_class": "Ezomyte Body Armours",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "+(60 - 80) to maximum Life",
+    "+(40 - 60) to maximum Mana",
+    "+(5 - 10) % to all Elemental Resistances",
+    "25 % reduced Endurance Charge Duration",
+    "Recover 5 % of maximum Life for each Endurance Charge consumed"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Kingsguard",
+  "patch": "0.5.2"
+}

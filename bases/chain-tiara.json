@@ -1,0 +1,19 @@
+{
+  "id": "chain-tiara",
+  "name": "Chain Tiara",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 26,
+  "requirements": {
+    "int": 38
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "47"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Chain_Tiara",
+  "patch": "0.5.2"
+}

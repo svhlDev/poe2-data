@@ -1,0 +1,41 @@
+{
+  "id": "fangs-of-frost",
+  "name": "Fangs of Frost",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Cold"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Fangs_of_Frost",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 4.0,
+    "amount_max": 32.0,
+    "text": "(4 - 32) Mana"
+  },
+  "base_stats": {
+    "Tier": "3",
+    "Projectile Speed": "32.6 metres per Second",
+    "Attack Speed": "85% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Cold damage",
+    "(100 - 157) % more Magnitude of Chill inflicted",
+    "+0.4 metres to Melee Strike Range",
+    "(100 - 157) % more Freeze Buildup",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Explosion and Chilled Ground radius are 2.2 metres",
+    "(100 - 157) % more Magnitude of Chill inflicted",
+    "(100 - 157) % more Freeze Buildup"
+  ],
+  "quality_bonus": [
+    "+(0 - 1) metres to Melee Strike Range"
+  ],
+  "description": "Perform an icy stab that exploits enemies who are already off balance. Hitting a Parried target Consumes the Debuff to cause an explosion of frost and leave Chilled Ground ."
+}

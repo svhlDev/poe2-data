@@ -1,0 +1,23 @@
+{
+  "id": "painted-tower-shield",
+  "name": "Painted Tower Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 6,
+  "requirements": {
+    "str": 11
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "26%",
+    "Armour": "33",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Painted_Tower_Shield",
+  "patch": "0.5.2"
+}

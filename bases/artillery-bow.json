@@ -1,0 +1,23 @@
+{
+  "id": "artillery-bow",
+  "name": "Artillery Bow",
+  "item_class": "Bows",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "dex": 80
+  },
+  "implicit": [
+    "50 % reduced Projectile Range"
+  ],
+  "base_stats": {
+    "Physical Damage": "39-72",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.1"
+  },
+  "tags": [
+    "Bows"
+  ],
+  "source": "https://poe2db.tw/us/Artillery_Bow",
+  "patch": "0.5.2"
+}

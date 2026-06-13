@@ -1,0 +1,40 @@
+{
+  "id": "vaulting-impact",
+  "name": "Vaulting Impact",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Physical",
+    "Duration",
+    "Travel",
+    "Payoff"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Vaulting_Impact",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 83.0,
+    "text": "(12 - 83) Mana"
+  },
+  "base_stats": {
+    "Tier": "5"
+  },
+  "stats": [
+    "+1 second to Total Attack Time",
+    "Cannot inflict Daze",
+    "Impact radius is 2.4 metres",
+    "Applies Broken Stance on Hit against Dazed enemies",
+    "Broken Stance has 60 second duration, or until Daze is removed",
+    "Broken Stance is removed after the affected enemy takes 10 Hits"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % more Damage against Heavy Stunned Enemies"
+  ],
+  "description": "Leap forward and Slam the ground, sending out a shockwave. The shockwave applies Broken Stance to Dazed enemies, causing any Hits against those enemies to deal extra damage."
+}

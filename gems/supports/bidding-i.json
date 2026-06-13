@@ -1,0 +1,20 @@
+{
+  "id": "bidding-i",
+  "name": "Bidding I",
+  "tags": [
+    "Support",
+    "Minion",
+    "Command"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Bidding_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Supported Minions have 20 % increased Cooldown Recovery Rate for Command Skills",
+    "Supported Minions' Command Skills deal 20 % more Damage"
+  ],
+  "description": "Supports Minion Skills. Supported Minions deal more damage and have increased Cooldown Recovery Rate with Command Skills."
+}

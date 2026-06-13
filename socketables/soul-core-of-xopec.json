@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-xopec",
+  "name": "Soul Core of Xopec",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "30 % increased chance to Shock Boots : +1 % to Maximum Lightning Resistance"
+  },
+  "stats": [
+    "30 % increased chance to Shock Boots : +1 % to Maximum Lightning Resistance"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Xopec",
+  "patch": "0.5.2"
+}

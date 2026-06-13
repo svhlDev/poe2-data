@@ -1,0 +1,19 @@
+{
+  "id": "ataluis-bloodletting",
+  "name": "Atalui's Bloodletting",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Physical"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Atalui's_Bloodletting",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have Mana Costs Converted to Life Costs",
+    "Supported Skills Gain 2 % of Damage as extra Physical Damage per 20 Life cost, up to 40%"
+  ],
+  "description": "Supports any Skill, turning a portion of its Mana cost into a Life cost. Does not support Skills which reserve Spirit . Supported Skills Gain a portion of their Life cost as extra Physical Damage."
+}

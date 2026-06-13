@@ -1,0 +1,19 @@
+{
+  "id": "edyrns-tusks",
+  "name": "Edyrn's Tusks",
+  "base": "iron-cuirass",
+  "base_name": "Iron Cuirass",
+  "item_class": "Ezomyte Body Armours",
+  "required_level": 11,
+  "implicit": [],
+  "explicit": [
+    "(120 - 160) % increased Armour",
+    "50 % chance to inflict Bleeding on Hit",
+    "50 % reduced Slowing Potency of Debuffs on You",
+    "(15 - 20) to (25 - 30) Physical Thorns damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Edyrns_Tusks",
+  "patch": "0.5.2"
+}

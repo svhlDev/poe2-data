@@ -1,0 +1,21 @@
+{
+  "id": "the-burrower",
+  "name": "The Burrower",
+  "base": "topaz-ring",
+  "base_name": "Topaz Ring",
+  "item_class": "Rings",
+  "required_level": 16,
+  "implicit": [
+    "+(20 - 30) % to Lightning Resistance"
+  ],
+  "explicit": [
+    "-10 % to Cold Resistance",
+    "+(20 - 30) % to Lightning Resistance",
+    "(30 - 50) % increased Mana Regeneration Rate",
+    "Lightning Damage of Enemies Hitting you is Unlucky"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Burrower",
+  "patch": "0.5.2"
+}

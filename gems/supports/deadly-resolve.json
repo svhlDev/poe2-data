@@ -1,0 +1,28 @@
+{
+  "id": "deadly-resolve",
+  "name": "Deadly Resolve",
+  "tags": [
+    "Support",
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Physical",
+    "Channelling",
+    "Staged"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Deadly_Resolve",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Can Trigger Deadly Resolve once every 0.3 seconds",
+    "Stage duration is 10 seconds",
+    "Gain a stage every 1 second",
+    "3 maximum stages",
+    "1% more damage per (5 - 108) of your Armour , up to 200%",
+    "(7 - 196) to (11 - 294) base Physical Damage",
+    "Slash radius is 3 metres"
+  ],
+  "description": "Supports Channelling Skills you use yourself. While Channelling Supported Skills, periodically gain stages of Deadly Resolve. Expend a stage of Deadly Resolve when an enemy Hits you to Trigger a deadly slash towards that enemy, dealing more damage based on your Armour ."
+}

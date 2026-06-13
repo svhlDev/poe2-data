@@ -1,0 +1,22 @@
+{
+  "id": "earthbound",
+  "name": "Earthbound",
+  "base": "voltaic-staff",
+  "base_name": "Voltaic Staff",
+  "item_class": "Staves",
+  "required_level": 2,
+  "implicit": [
+    "Grants Skill: Lightning Bolt",
+    "Grants Skill: Level 1 Spark"
+  ],
+  "explicit": [
+    "(80 - 120) % increased Spell Damage",
+    "(10 - 20) % increased Cast Speed",
+    "(20 - 30) % increased Mana Regeneration Rate",
+    "Trigger Spark Skill on killing a Shocked Enemy"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Earthbound",
+  "patch": "0.5.2"
+}

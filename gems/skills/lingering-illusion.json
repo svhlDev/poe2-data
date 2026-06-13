@@ -1,0 +1,29 @@
+{
+  "id": "lingering-illusion",
+  "name": "Lingering Illusion",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Duration",
+    "Remnant"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Lingering_Illusion",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Illusions have 1 % of your maximum Life",
+    "Remnants last for 5 seconds",
+    "Illusion duration is 3 seconds",
+    "(0 - 76) % chance to create an additional Remnant"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % increased Spirit Reservation Efficiency"
+  ],
+  "description": "While active, creates a short-lived illusory copy of yourself whenever you dodge roll. The copy can be damaged by enemies, and copies that are destroyed by an enemy will drop a Remnant that grants you a Power Charge on pickup."
+}

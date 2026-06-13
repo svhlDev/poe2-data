@@ -1,0 +1,20 @@
+{
+  "id": "votive-raiment",
+  "name": "Votive Raiment",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "int": 54
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "83",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Votive_Raiment",
+  "patch": "0.5.2"
+}

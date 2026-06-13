@@ -1,0 +1,21 @@
+{
+  "id": "rathpith-globe",
+  "name": "Rathpith Globe",
+  "base": "sacred-focus",
+  "base_name": "Sacred Focus",
+  "item_class": "Vaal Foci",
+  "required_level": 75,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Energy Shield",
+    "+(60 - 100) to maximum Life",
+    "Non- Channelling Spells cost an additional 6 % of your maximum Life",
+    "Non- Channelling Spells have 3 % increased Critical Hit Chance per 100 maximum Life",
+    "Non- Channelling Spells deal 6 % increased Damage per 100 maximum Life",
+    "rathpith surge [3]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Rathpith_Globe",
+  "patch": "0.5.2"
+}

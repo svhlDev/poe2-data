@@ -1,0 +1,19 @@
+{
+  "id": "last-gasp",
+  "name": "Last Gasp",
+  "tags": [
+    "Support",
+    "Minion",
+    "Persistent",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Last_Gasp",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Minions from Supported Skills die 4 seconds after their Life is reduced to 0"
+  ],
+  "description": "Supports Skills that create Persistent Minions , causing those Minions to fight on when they are fatally wounded, dying after a short duration."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "molten-blast",
+  "name": "Molten Blast",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Molten_Blast",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 40.0,
+    "text": "(6 - 40) Mana"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Projectile Speed": "16 metres per Second",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Converts 60 % of Physical damage to Fire damage",
+    "Inflicts 200 % more Flammability Magnitude",
+    "100 % more Ignite duration",
+    "Fires +1 Projectiles",
+    "While Dual Wielding , fires twice as many Projectiles with 15 % less attack speed",
+    "Explosion radius is 1.6 metres",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Number of Projectiles cannot be modified",
+    "Inflicts 200 % more Flammability Magnitude",
+    "100 % more Ignite duration",
+    "Fires 8 Projectiles"
+  ],
+  "quality_bonus": [
+    "Fires +(0 - 2) Projectiles"
+  ],
+  "description": "Gouge molten rock from the ground and fling it at the target. The Projectile explodes on collision, damaging enemies and scattering shrapnel in a cone behind it."
+}

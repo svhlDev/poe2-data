@@ -1,0 +1,19 @@
+{
+  "id": "arjuns-medal",
+  "name": "Arjun's Medal",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Arjun's_Medal",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "25 % chance to load a bolt into all Crossbow skills on dealing a Killing Blow with Supported Skill"
+  ],
+  "description": "Supports Crossbow Skills, causing them to load a bolt into all Crossbow Ammunition on kill."
+}

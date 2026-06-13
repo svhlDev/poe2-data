@@ -1,0 +1,19 @@
+{
+  "id": "amanamus-tithe",
+  "name": "Amanamu's Tithe",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Minion",
+    "Persistent"
+  ],
+  "attribute": "none",
+  "required_level": 25,
+  "source": "https://poe2db.tw/us/Amanamu's_Tithe",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "50 % chance to gain an Abyssal Monster Modifier for 20 seconds when a Minion from Supported Skills dies Maximum 3 Abyssal Monster Modifiers gained this way"
+  ],
+  "description": "Supports Persistent Minion Skills, granting a chance when Supported Minions die for you to gain an Abyssal Monster Modifier."
+}

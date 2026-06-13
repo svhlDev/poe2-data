@@ -1,0 +1,20 @@
+{
+  "id": "ashrend",
+  "name": "Ashrend",
+  "base": "pathfinder-coat",
+  "base_name": "Pathfinder Coat",
+  "item_class": "Ezomyte Body Armours",
+  "required_level": 11,
+  "implicit": [],
+  "explicit": [
+    "+(40 - 60) to maximum Life",
+    "+(10 - 20) to Strength",
+    "+(30 - 40) % to Fire Resistance",
+    "Cannot be Ignited",
+    "-10 Physical Damage taken from Attack Hits"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Ashrend",
+  "patch": "0.5.2"
+}

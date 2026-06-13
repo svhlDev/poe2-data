@@ -1,0 +1,21 @@
+{
+  "id": "layered-gauntlets",
+  "name": "Layered Gauntlets",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 13,
+    "dex": 13
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "27",
+    "Evasion Rating": "23"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Layered_Gauntlets",
+  "patch": "0.5.2"
+}

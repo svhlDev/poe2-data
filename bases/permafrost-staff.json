@@ -1,0 +1,19 @@
+{
+  "id": "permafrost-staff",
+  "name": "Permafrost Staff",
+  "item_class": "Staves",
+  "subtype": "",
+  "required_level": 75,
+  "requirements": {
+    "int": 131
+  },
+  "implicit": [
+    "Grants Skill: Heart of Ice"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Staves"
+  ],
+  "source": "https://poe2db.tw/us/Permafrost_Staff",
+  "patch": "0.5.2"
+}

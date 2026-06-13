@@ -1,0 +1,18 @@
+{
+  "id": "rapid-attacks-iii",
+  "name": "Rapid Attacks III",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rapid_Attacks_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 35 % increased Attack Speed",
+    "Supported Skills deal 50 % less Damage"
+  ],
+  "description": "Supports Attacks , causing them to Attack faster at the cost of Damage."
+}

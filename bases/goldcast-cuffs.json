@@ -1,0 +1,21 @@
+{
+  "id": "goldcast-cuffs",
+  "name": "Goldcast Cuffs",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 24,
+    "int": 24
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "49",
+    "Energy Shield": "15"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Goldcast_Cuffs",
+  "patch": "0.5.2"
+}

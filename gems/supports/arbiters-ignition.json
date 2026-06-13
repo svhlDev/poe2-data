@@ -1,0 +1,19 @@
+{
+  "id": "arbiters-ignition",
+  "name": "Arbiter's Ignition",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Spell",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Arbiter's_Ignition",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gain Elemental Archon when you Ignite an Enemy"
+  ],
+  "description": "Supports Fire Spell Skills causing you to gain Elemental Archon when Igniting with them."
+}

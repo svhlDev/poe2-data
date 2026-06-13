@@ -1,0 +1,21 @@
+{
+  "id": "cracklecreep",
+  "name": "Cracklecreep",
+  "base": "ruby-ring",
+  "base_name": "Ruby Ring",
+  "item_class": "Rings",
+  "required_level": 8,
+  "implicit": [
+    "+(20 - 30) % to Fire Resistance"
+  ],
+  "explicit": [
+    "(20 - 30) % increased Fire Damage",
+    "(3.1 - 6) Life Regeneration per second",
+    "(20 - 30) % increased Mana Regeneration Rate",
+    "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Cracklecreep",
+  "patch": "0.5.2"
+}

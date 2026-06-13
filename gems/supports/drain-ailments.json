@@ -1,0 +1,17 @@
+{
+  "id": "drain-ailments",
+  "name": "Drain Ailments",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Drain_Ailments",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Consume all Ailments of a random type on the target when inflicting damage over time Debuffs , causing the Debuff to deal 35 % more damage if any Ailments were consumed"
+  ],
+  "description": "Supports Spells that deal non- Ailment damage over time, causing them to consume Ailments on enemies it applies damage over time Debuffs to in order to deal substantially more damage over time."
+}

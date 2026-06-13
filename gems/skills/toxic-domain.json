@@ -1,0 +1,42 @@
+{
+  "id": "toxic-domain",
+  "name": "Toxic Domain",
+  "tags": [
+    "Buff",
+    "Attack",
+    "AoE",
+    "Physical",
+    "Chaos",
+    "Duration",
+    "Plant"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Toxic_Domain",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 24.0,
+    "amount_max": 106.0,
+    "text": "(24 - 106) Mana"
+  },
+  "base_stats": {
+    "Tier": "13"
+  },
+  "stats": [
+    "Toxic Bloom duration is 8 seconds",
+    "Each enemy can have up to 1 Pustule attached",
+    "Regenerate (5.67 - 41.67) life per second",
+    "Skill costs are increased by 25 %",
+    "Projectile Hits attach a Pustule",
+    "Always Poisons on Hit",
+    "Pustule Detonates after 15 seconds",
+    "Pustules store expected damage of Poisons inflicted on them",
+    "Overgrown Pustules grow as though dealt (0.4 - 194.2) Poison damage per second"
+  ],
+  "quality_bonus": [
+    "Effects of Toxic Bloom Linger on you for (0 - 2) seconds"
+  ],
+  "description": "Create an area of Toxic Bloom on the ground around you. While in the Bloom, you have increased Skill costs, Regenerate Life, and your Projectile Attacks attach a Toxic Pustule, which can be Poisoned . Pustules will Detonate after a duration or when enough Poison has been applied, dealing more damage based on the stored Poison damage and applying Poison in an area around it."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "blood-price",
+  "name": "Blood Price",
+  "base": "fierce-greathelm",
+  "base_name": "Fierce Greathelm",
+  "item_class": "Helmets",
+  "required_level": 51,
+  "implicit": [],
+  "explicit": [
+    "(80 - 120) % increased Armour",
+    "(10 - 15) Life Regeneration per second",
+    "+(100 - 150) to Stun Threshold",
+    "(30 - 60) % increased Presence Area of Effect",
+    "Enemies in your Presence have at least 10 % of Life Reserved"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Blood_Price",
+  "patch": "0.5.2"
+}

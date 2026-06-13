@@ -1,0 +1,21 @@
+{
+  "id": "velour-shoes",
+  "name": "Velour Shoes",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "dex": 38,
+    "int": 38
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "99",
+    "Energy Shield": "31"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Velour_Shoes",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-puhuarte",
+  "name": "Soul Core of Puhuarte",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "30 % increased Flammability Magnitude Gloves : +1 % to Maximum Fire Resistance"
+  },
+  "stats": [
+    "30 % increased Flammability Magnitude Gloves : +1 % to Maximum Fire Resistance"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Puhuarte",
+  "patch": "0.5.2"
+}

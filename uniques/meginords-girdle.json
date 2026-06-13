@@ -1,0 +1,22 @@
+{
+  "id": "meginords-girdle",
+  "name": "Meginord's Girdle",
+  "base": "rawhide-belt",
+  "base_name": "Rawhide Belt",
+  "item_class": "Belts",
+  "required_level": 1,
+  "implicit": [
+    "Has (1 - 3) Charm Slots",
+    "(20 - 30) % increased Life Recovery from Flasks"
+  ],
+  "explicit": [
+    "+(40 - 50) to Strength",
+    "+(10 - 15) % to Cold Resistance",
+    "50 % increased Flask Charges used",
+    "100 % increased Flask Charges gained"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Meginords_Girdle",
+  "patch": "0.5.2"
+}

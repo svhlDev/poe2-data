@@ -1,0 +1,22 @@
+{
+  "id": "morganas-tempest",
+  "name": "Morgana's Tempest",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Storm"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Morgana's_Tempest",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Storm Skills have + 1 to Limit",
+    "Supported Skills have 25 % less area of effect",
+    "Supported Skills have 35 % less damage",
+    "Supported Skills have 60 % more Storm travel speed",
+    "Supported Skills originate from the player and move towards the target location"
+  ],
+  "description": "Supports Storm skills, increasing their Limit and causing them to move quickly from the user to the target location, but become less effective. Cannot Support Triggered Skills."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "malice",
+  "name": "Malice",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Aura",
+    "Duration"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Malice",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Critical Weakness duration is 4 seconds",
+    "Applies Critical Weakness to enemies every (0.51 - 0.7) seconds"
+  ],
+  "quality_bonus": [],
+  "description": "While active, emits an Aura that continuously inflicts Critical Weakness on enemies in your Presence ."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "viper-cap",
+  "name": "Viper Cap",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 38,
+  "requirements": {
+    "dex": 54
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "179"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Viper_Cap",
+  "patch": "0.5.2"
+}

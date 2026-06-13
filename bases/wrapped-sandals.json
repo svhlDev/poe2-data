@@ -1,0 +1,19 @@
+{
+  "id": "wrapped-sandals",
+  "name": "Wrapped Sandals",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "int": 17
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "22"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Wrapped_Sandals",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "time-of-need",
+  "name": "Time of Need",
+  "tags": [
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Time_of_Need",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "(8.1 - 10) seconds between Blessings",
+    "Modifiers to Cooldown Recovery Rate also apply to Blessing frequency",
+    "Blessing recovers (17 - 628) Life and removes Curses and Elemental Ailments"
+  ],
+  "quality_bonus": [
+    "Buff grants (0 - 20) % increased Life Regeneration Rate"
+  ],
+  "description": "While active, periodically invokes divine blessings to heal you and remove Curses and Elemental Ailments from you."
+}

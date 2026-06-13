@@ -1,0 +1,22 @@
+{
+  "id": "rogue-armour",
+  "name": "Rogue Armour",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "str": 13,
+    "dex": 13
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "63",
+    "Evasion Rating": "53",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Rogue_Armour",
+  "patch": "0.5.2"
+}

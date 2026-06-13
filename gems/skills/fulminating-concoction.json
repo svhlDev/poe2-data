@@ -1,0 +1,35 @@
+{
+  "id": "fulminating-concoction",
+  "name": "Fulminating Concoction",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Lightning"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Fulminating_Concoction",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "critical_chance": 8.0,
+  "base_stats": {
+    "Projectile Speed": "12 metres per Second",
+    "Attack Speed": "85% of base"
+  },
+  "stats": [
+    "(8 - 224) to (24 - 672) base Lightning Damage",
+    "200 % more chance to Shock",
+    "50 % more Magnitude of Shock inflicted",
+    "Fires +1 Projectiles",
+    "Consumes 5 Charges from your Mana Flask",
+    "Explosion radius is 1.8 metres"
+  ],
+  "quality_bonus": [],
+  "description": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Lightning Attack damage in an area with high chance to Shock . This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack"
+}

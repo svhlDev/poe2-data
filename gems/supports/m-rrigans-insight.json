@@ -1,0 +1,26 @@
+{
+  "id": "m-rrigans-insight",
+  "name": "Mórrigan's Insight",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Trigger",
+    "Cold",
+    "Duration",
+    "Payoff"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Mórrigan's_Insight",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills trigger Nature's Exchange when Consuming Freeze",
+    "Supported Skills cannot cause Freeze buildup",
+    "Supported Skills Consume Freeze on enemies to deal 50 % more Damage",
+    "Buff duration is 8 seconds",
+    "Grants (16 - 531) Guard",
+    "Grants (3 - 106) to (5 - 159) Cold Thorns damage"
+  ],
+  "description": "Supports any skill that Hits enemies, causing them to deal more damage and trigger Nature's Exchange when consuming Freeze on enemies. Cannot support skills that Consume Freeze ."
+}

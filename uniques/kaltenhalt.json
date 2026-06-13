@@ -1,0 +1,23 @@
+{
+  "id": "kaltenhalt",
+  "name": "Kaltenhalt",
+  "base": "ridged-buckler",
+  "base_name": "Ridged Buckler",
+  "item_class": "Bucklers",
+  "required_level": 22,
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "explicit": [
+    "(80 - 120) % increased Evasion Rating",
+    "+5 % to Maximum Cold Resistance",
+    "+40 % to Cold Resistance",
+    "Modifiers to Stun Buildup apply to Freeze Buildup instead for Parry",
+    "100 % of Parry Physical Damage Converted to Cold Damage",
+    "25 to 35 Cold Thorns damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Kaltenhalt",
+  "patch": "0.5.2"
+}

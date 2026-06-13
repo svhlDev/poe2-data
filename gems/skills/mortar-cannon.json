@@ -1,0 +1,37 @@
+{
+  "id": "mortar-cannon",
+  "name": "Mortar Cannon",
+  "tags": [
+    "Totem",
+    "Grenade",
+    "Duration",
+    "Meta"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Mortar_Cannon",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 18.0,
+    "amount_max": 121.0,
+    "text": "(18 - 121) Mana"
+  },
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "Totem duration is 8 seconds",
+    "Limit 1 Totems",
+    "Totem gains +(0 - 75) % to all Elemental Resistances",
+    "Totem gains + (0 - 35) % to Chaos Resistance",
+    "Supported Grenade Skills have 100 % increased Cooldown Recovery Rate",
+    "Supported Skills have 50 % less Attack speed",
+    "Supported Grenade Skills deal 50 % less Damage"
+  ],
+  "quality_bonus": [
+    "Limit (0 - 1) Totems"
+  ],
+  "description": "Raise a cannon Ballista Totem which uses socketed Grenade Skills, with significantly improved Cooldown Recovery Rate ."
+}

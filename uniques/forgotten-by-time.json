@@ -1,0 +1,19 @@
+{
+  "id": "forgotten-by-time",
+  "name": "Forgotten By Time",
+  "base": "expedition-tablet",
+  "base_name": "Expedition Tablet",
+  "item_class": "Tablet",
+  "required_level": 65,
+  "implicit": [
+    "Adds a Kalguuran Expedition to a Map 10 uses remaining"
+  ],
+  "explicit": [
+    "Expedition Monsters in your Maps spawn with half of their Life missing",
+    "Runic Monsters in your Maps are Duplicated"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Forgotten_By_Time",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "nettle-talisman",
+  "name": "Nettle Talisman",
+  "item_class": "Talismans",
+  "subtype": "",
+  "required_level": 5,
+  "requirements": {
+    "str": 9,
+    "int": 8
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "12-20",
+    "Critical Hit Chance": "11%",
+    "Attacks per Second": "1.25",
+    "Weapon Range": "1.2"
+  },
+  "tags": [
+    "Talismans"
+  ],
+  "source": "https://poe2db.tw/us/Nettle_Talisman",
+  "patch": "0.5.2"
+}

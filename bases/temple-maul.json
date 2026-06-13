@@ -1,0 +1,22 @@
+{
+  "id": "temple-maul",
+  "name": "Temple Maul",
+  "item_class": "Two Hand Maces",
+  "subtype": "",
+  "required_level": 28,
+  "requirements": {
+    "str": 52
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "35-72",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.2",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Two Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Temple_Maul",
+  "patch": "0.5.2"
+}

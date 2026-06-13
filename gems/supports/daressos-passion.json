@@ -1,0 +1,18 @@
+{
+  "id": "daressos-passion",
+  "name": "Daresso's Passion",
+  "tags": [
+    "Support",
+    "Banner",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Daresso's_Passion",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills require 50 % less Glory to use"
+  ],
+  "description": "Supports Banner Skills, causing them to require significantly less Glory to use."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jewelled-gloves",
+  "name": "Jewelled Gloves",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 26,
+  "requirements": {
+    "int": 34
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "23"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Jewelled_Gloves",
+  "patch": "0.5.2"
+}

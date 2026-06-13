@@ -1,0 +1,39 @@
+{
+  "id": "detonating-arrow",
+  "name": "Detonating Arrow",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Fire",
+    "Channelling",
+    "Detonator",
+    "Staged",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Detonating_Arrow",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.82,
+    "amount_max": 46.07,
+    "text": "(6.82 - 46.07) Mana per second"
+  },
+  "base_stats": {
+    "Tier": "9",
+    "Attack Speed": "45% of base"
+  },
+  "stats": [
+    "Modifers to Attack speed also affect this skill's cost",
+    "Gain 120 % of Damage as extra Fire Damage per Stage Maximum 4 Stages",
+    "Modifers to Attack speed also affect this skill's cost",
+    "Explosion radius is 2.4 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % more Ignite Magnitude"
+  ],
+  "description": "Channel to charge up before firing off a burning arrow. At maximum stages, the arrow will create a Detonating explosion at the end of its flight."
+}

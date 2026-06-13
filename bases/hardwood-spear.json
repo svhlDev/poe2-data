@@ -1,0 +1,22 @@
+{
+  "id": "hardwood-spear",
+  "name": "Hardwood Spear",
+  "item_class": "Spears",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [
+    "Grants Skill: Spear Throw"
+  ],
+  "base_stats": {
+    "Physical Damage": "5-9",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.6",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Spears"
+  ],
+  "source": "https://poe2db.tw/us/Hardwood_Spear",
+  "patch": "0.5.2"
+}

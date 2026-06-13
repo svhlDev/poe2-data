@@ -1,0 +1,18 @@
+{
+  "id": "feeding-frenzy-i",
+  "name": "Feeding Frenzy I",
+  "tags": [
+    "Support",
+    "Minion"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Feeding_Frenzy_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Minions from Supported Skills deal 30 % more Damage",
+    "Minions from Supported Skills take 20 % more Damage"
+  ],
+  "description": "Supports skills which create Minions , making them deal and take more damage. Cannot support skills which create undamageable Minions ."
+}

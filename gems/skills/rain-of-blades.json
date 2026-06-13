@@ -1,0 +1,32 @@
+{
+  "id": "rain-of-blades",
+  "name": "Rain of Blades",
+  "tags": [
+    "Attack",
+    "Buff",
+    "AoE",
+    "Trigger",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Rain_of_Blades",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 11.0,
+    "amount_max": 59.0,
+    "text": "(11 - 59) Ward"
+  },
+  "base_stats": {},
+  "stats": [
+    "Buff duration is 5 seconds",
+    "Hits are Pinning",
+    "Impact radius is 1.2 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % increased Immobilisation buildup"
+  ],
+  "description": "Pour your Runic Ward into conjuring blades. For the duration of the Buff , these blades fall on enemies Hit by your Projectile Attacks ."
+}

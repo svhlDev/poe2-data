@@ -1,0 +1,18 @@
+{
+  "id": "rakiatas-flow",
+  "name": "Rakiata's Flow",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Rakiata's_Flow",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Hits with Supported Skills treat Enemy Monster Elemental Resistance values as inverted"
+  ],
+  "description": "Supports Skills that can cause Damaging Hits , causing those Hits to treat Enemy Elemental Resistances as inverted."
+}

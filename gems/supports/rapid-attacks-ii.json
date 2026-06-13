@@ -1,0 +1,17 @@
+{
+  "id": "rapid-attacks-ii",
+  "name": "Rapid Attacks II",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rapid_Attacks_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 25 % increased Attack Speed"
+  ],
+  "description": "Supports Attacks , causing them to Attack faster."
+}

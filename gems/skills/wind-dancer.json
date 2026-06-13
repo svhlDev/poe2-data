@@ -1,0 +1,36 @@
+{
+  "id": "wind-dancer",
+  "name": "Wind Dancer",
+  "tags": [
+    "Buff",
+    "Attack",
+    "Persistent",
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Staged"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Wind_Dancer",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "3 maximum stages",
+    "Gain a stage every (1.12 - 1.5) seconds",
+    "10 % more Evasion Rating per stage On being Hit by an Enemy, consume all stages to trigger Gale Force",
+    "Knocks Back Enemies",
+    "Explosion radius is 1.6 metres",
+    "100 % more area of effect per stage",
+    "50 % more damage per stage",
+    "25 % more Knockback distance per stage"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % more damage per stage"
+  ],
+  "description": "While active, periodically grants stages of a buff that gives you more Evasion per stage. Being Hit by an Enemy while you have this buff consumes all stages to damage and Knock Back enemies around you."
+}

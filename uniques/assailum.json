@@ -1,0 +1,19 @@
+{
+  "id": "assailum",
+  "name": "Assailum",
+  "base": "closed-helm",
+  "base_name": "Closed Helm",
+  "item_class": "Helmets",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(200 - 300) % increased Armour and Evasion",
+    "+(200 - 400) to Accuracy Rating",
+    "(30 - 50) % increased Critical Hit Chance",
+    "Skills have a (100 - 150) % longer Perfect Timing window"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Assailum",
+  "patch": "0.5.2"
+}

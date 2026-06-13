@@ -1,0 +1,28 @@
+{
+  "id": "living-lightning",
+  "name": "Living Lightning",
+  "tags": [
+    "Support",
+    "Minion",
+    "Trigger",
+    "Lightning",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Living_Lightning",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Trigger Living Lightning on dealing Lightning Damage with Supported Skill",
+    "Chains 3 times",
+    "This Skill is Triggered on dealing Lightning Damage with Supported Skill",
+    "Creates 1 Minion Level of Minions is based on Level of Triggering Skill",
+    "Minion duration is 30 seconds",
+    "Limit 5 Minions",
+    "Minions convert 100 % of Physical damage to Lightning damage",
+    "Minions Attack every 0.14 seconds",
+    "Minions disperse after 3 Attacks"
+  ],
+  "description": "Supports Skills which cause Damaging Hits . Living Lightning Minions are created when dealing Lightning damage with Supported Skills - bundles of living electricity that target nearby enemies with Chaining Attacks . Enemies will not directly engage these Minions , and can pass through them. Does not modify skills used by Minions ."
+}

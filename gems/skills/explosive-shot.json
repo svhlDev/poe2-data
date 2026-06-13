@@ -1,0 +1,37 @@
+{
+  "id": "explosive-shot",
+  "name": "Explosive Shot",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Fire",
+    "Detonator"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Explosive_Shot",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 64.0,
+    "text": "(9 - 64) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "30 % less reload speed",
+    "+1 Bolt loaded per clip",
+    "Converts 30 % of Physical damage to Fire damage",
+    "Converts 80 % of Physical damage to Fire damage",
+    "Explosion radius is (2.4 - 3) metres"
+  ],
+  "quality_bonus": [
+    "+(0 - 2) Bolts loaded per clip"
+  ],
+  "description": "Load your Crossbow with flaming bolts that explode on impact. The explosion will cause any Grenades in its area of effect to also explode."
+}

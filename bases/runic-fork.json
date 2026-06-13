@@ -1,0 +1,17 @@
+{
+  "id": "runic-fork",
+  "name": "Runic Fork",
+  "item_class": "Wands",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "int": 114
+  },
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Wands"
+  ],
+  "source": "https://poe2db.tw/us/Runic_Fork",
+  "patch": "0.5.2"
+}

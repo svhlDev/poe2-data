@@ -1,0 +1,43 @@
+{
+  "id": "grim-pillars",
+  "name": "Grim Pillars",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Cold",
+    "Duration",
+    "Nova"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Grim_Pillars",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 15.0,
+    "amount_max": 81.0,
+    "text": "(15 - 81) Ward"
+  },
+  "cast_time": 0.7,
+  "critical_chance": 12.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (3 - 99) to (5 - 149) Cold Damage",
+    "80 % less damage if destroyed within 0.5 seconds by something other than you",
+    "Creation radius is 4 metres",
+    "Creates 8 Grim Pillars",
+    "Eruption radius is 1.2 metres",
+    "Grim Pillar duration is 10 seconds",
+    "Grim Pillars have (27 - 9536) maximum Life",
+    "Limit 20 Grim Pillars",
+    "50 % more Freeze Buildup",
+    "80 % less damage if destroyed within 0.5 seconds by something other than you",
+    "Explosion radius is 2 metres",
+    "Deals (5 - 159) to (7 - 239) Cold Damage"
+  ],
+  "quality_bonus": [
+    "+(0 - 0.4) metres to eruption radius"
+  ],
+  "description": "Spend Runic Ward to cause damaging Ice-Crystal spears to erupt from the ground around you. These spears can be destroyed for an explosion of Cold damage."
+}

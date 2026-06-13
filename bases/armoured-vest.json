@@ -1,0 +1,22 @@
+{
+  "id": "armoured-vest",
+  "name": "Armoured Vest",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 73,
+  "requirements": {
+    "dex": 121
+  },
+  "implicit": [
+    "(30 - 40) % increased Elemental Ailment Threshold"
+  ],
+  "base_stats": {
+    "Evasion Rating": "451",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Armoured_Vest",
+  "patch": "0.5.2"
+}

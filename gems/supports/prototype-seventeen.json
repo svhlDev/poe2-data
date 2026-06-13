@@ -1,0 +1,18 @@
+{
+  "id": "prototype-seventeen",
+  "name": "Prototype Seventeen",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Prototype_Seventeen",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills get 20 % increased Critical Hit chance per 5 Rage",
+    "Lose all Rage when you deal a Critical Hit with Supported Skills"
+  ],
+  "description": "Supports non- Channelling skill you use yourself that Hits enemies, causing it to gain Critical Hit chance based on Rage , but also remove all Rage upon Critically Hitting ."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "cast-on-freeze",
+  "name": "Cast on Freeze",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Trigger",
+    "Cold",
+    "Meta"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Cast_on_Freeze",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gains 10 Energy per Power of enemies you Freeze with Hits from Skills",
+    "(0 - 57) % increased Energy gained",
+    "Triggers all Socketed Spells and loses all Energy on reaching maximum Energy",
+    "Has 10 maximum Energy per 0.1 seconds of base cast time of Socketed Spells"
+  ],
+  "description": "While active, gains Energy when you Freeze enemies and triggers socketed spells on reaching maximum Energy ."
+}

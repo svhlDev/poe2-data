@@ -1,0 +1,17 @@
+{
+  "id": "lesser-charging-rune",
+  "name": "Lesser Charging Rune",
+  "type": "rune",
+  "required_level": null,
+  "effects_by_slot": {
+    "armour": "8 % increased Runic Ward Regeneration Rate"
+  },
+  "stats": [
+    "8 % increased Runic Ward Regeneration Rate"
+  ],
+  "source": "https://poe2db.tw/us/Lesser_Charging_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "armour": "Regenerate 10 Runic Ward per second"
+  }
+}

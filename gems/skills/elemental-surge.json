@@ -1,0 +1,36 @@
+{
+  "id": "elemental-surge",
+  "name": "Elemental Surge",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Lightning",
+    "Cold",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Elemental_Surge",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Converts 100 % of Physical damage to Cold damage",
+    "Cannot Consume Charges",
+    "Explosion radius is 1.8 metres",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Cannot Consume Charges",
+    "Explosion radius is 1.8 metres",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Cannot Consume Charges",
+    "Explosion radius is 1.8 metres"
+  ],
+  "quality_bonus": [],
+  "description": "Grants your weapon Surges . Non- Melee Projectile Attacks with that weapon Consume Surges to cause the Projectiles fired to explode at the end of their flight."
+}

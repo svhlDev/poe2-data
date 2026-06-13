@@ -1,0 +1,22 @@
+{
+  "id": "ungils-harmony",
+  "name": "Ungil's Harmony",
+  "base": "azure-amulet",
+  "base_name": "Azure Amulet",
+  "item_class": "Amulets",
+  "required_level": 25,
+  "implicit": [
+    "(20 - 30) % increased Mana Regeneration Rate"
+  ],
+  "explicit": [
+    "+(30 - 50) to maximum Life",
+    "+(30 - 50) to maximum Mana",
+    "(100 - 200) % increased Critical Hit Chance",
+    "+(60 - 100) to Stun Threshold",
+    "You have no Critical Damage Bonus"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Ungils_Harmony",
+  "patch": "0.5.2"
+}

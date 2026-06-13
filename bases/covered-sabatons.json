@@ -1,0 +1,21 @@
+{
+  "id": "covered-sabatons",
+  "name": "Covered Sabatons",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 34,
+    "dex": 34
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "96",
+    "Evasion Rating": "86"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Covered_Sabatons",
+  "patch": "0.5.2"
+}

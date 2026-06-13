@@ -1,0 +1,19 @@
+{
+  "id": "pragmatism",
+  "name": "Pragmatism",
+  "base": "explorer-armour",
+  "base_name": "Explorer Armour",
+  "item_class": "Body Armours",
+  "required_level": 52,
+  "implicit": [],
+  "explicit": [
+    "(200 - 300) % increased Armour and Evasion",
+    "+(10 - 20) % to all Elemental Resistances",
+    "-17 % to Chaos Resistance",
+    "Charms use no Charges"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Pragmatism",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "veiled-mask",
+  "name": "Veiled Mask",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 28,
+  "requirements": {
+    "dex": 23,
+    "int": 23
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "75",
+    "Energy Shield": "27"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Veiled_Mask",
+  "patch": "0.5.2"
+}

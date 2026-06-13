@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-zalatl",
+  "name": "Soul Core of Zalatl",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "Recover 2 % of maximum Mana on Kill Helmets : 3 % increased maximum Mana"
+  },
+  "stats": [
+    "Recover 2 % of maximum Mana on Kill Helmets : 3 % increased maximum Mana"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Zalatl",
+  "patch": "0.5.2"
+}

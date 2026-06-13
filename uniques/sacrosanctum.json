@@ -1,0 +1,23 @@
+{
+  "id": "sacrosanctum",
+  "name": "Sacrosanctum",
+  "base": "corvus-mantle",
+  "base_name": "Corvus Mantle",
+  "item_class": "Body Armours",
+  "required_level": 68,
+  "implicit": [
+    "+(20 - 30) to Spirit"
+  ],
+  "explicit": [
+    "(80 - 120) % increased Armour and Energy Shield",
+    "+(20 - 30) to Strength",
+    "+(20 - 30) to Intelligence",
+    "+(17 - 23) % to Chaos Resistance",
+    "(10 - 20) % of Damage taken Recouped as Life",
+    "Damage taken Recouped as Life is also Recouped as Energy Shield"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Sacrosanctum",
+  "patch": "0.5.2"
+}

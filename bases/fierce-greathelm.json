@@ -1,0 +1,19 @@
+{
+  "id": "fierce-greathelm",
+  "name": "Fierce Greathelm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 51,
+  "requirements": {
+    "str": 73
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "260"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Fierce_Greathelm",
+  "patch": "0.5.2"
+}

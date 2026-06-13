@@ -1,0 +1,17 @@
+{
+  "id": "warding-rune-of-reinforcement",
+  "name": "Warding Rune of Reinforcement",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "armour": "20 % increased Runic Ward"
+  },
+  "stats": [
+    "20 % increased Runic Ward"
+  ],
+  "source": "https://poe2db.tw/us/Warding_Rune_of_Reinforcement",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "armour": "Gain 2 % of maximum Life as Extra maximum Runic Ward"
+  }
+}

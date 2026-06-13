@@ -1,0 +1,38 @@
+{
+  "id": "frozen-locus",
+  "name": "Frozen Locus",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Frozen_Locus",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 12.0,
+    "amount_max": 81.0,
+    "text": "(12 - 81) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "Limit 1 Ice Crystals",
+    "Ice Crystal duration is 10 seconds",
+    "Ice Crystal has (27 - 9536) maximum Life",
+    "Converts 100 % of Physical damage to Cold damage",
+    "50 % more Freeze Buildup",
+    "Explosion radius is 3.4 metres"
+  ],
+  "quality_bonus": [
+    "base number of frozen locus allowed [0,1]"
+  ],
+  "description": "Leap backward and crack the ground with your staff to call forth an Ice Crystal which can be damaged by you and enemies. If the Crystal is destroyed it causes an icy explosion. This skill can be used while using other skills."
+}

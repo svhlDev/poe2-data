@@ -1,0 +1,22 @@
+{
+  "id": "doomgate",
+  "name": "Doomgate",
+  "base": "braced-tower-shield",
+  "base_name": "Braced Tower Shield",
+  "item_class": "Shields",
+  "required_level": 12,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(80 - 100) % increased Block chance",
+    "(100 - 150) % increased Armour",
+    "+(13 - 17) % to Chaos Resistance",
+    "You take (25 - 40) % of damage from Blocked Hits",
+    "Enemies are Culled on Block"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Doomgate",
+  "patch": "0.5.2"
+}

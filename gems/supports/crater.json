@@ -1,0 +1,27 @@
+{
+  "id": "crater",
+  "name": "Crater",
+  "tags": [
+    "Support",
+    "Attack",
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Fire",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Crater",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills create 3 Fissures on landing",
+    "Converts 80 % of Physical damage to Fire damage",
+    "Attack Damage of this skill is 35 % of Default Attack Damage",
+    "Fissure length is 1.5 metres",
+    "Fissure duration is 6 seconds",
+    "Limit 9 Fissures allowed"
+  ],
+  "description": "Supports Melee Skills that leap into the air, causing them to create Fissures when you land. Cannot Support Totem Skills, and does not modify Skills used by Minions ."
+}

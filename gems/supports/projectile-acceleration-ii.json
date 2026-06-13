@@ -1,0 +1,19 @@
+{
+  "id": "projectile-acceleration-ii",
+  "name": "Projectile Acceleration II",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Projectile_Acceleration_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Projectiles from Supported Skills have 40 % chance to Pierce an Enemy",
+    "Supported Skills have 40 % more Projectile Speed"
+  ],
+  "description": "Supports Projectile skills, making those Projectiles travel faster, and granting them a chance to Pierce Enemies."
+}

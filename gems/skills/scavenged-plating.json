@@ -1,0 +1,29 @@
+{
+  "id": "scavenged-plating",
+  "name": "Scavenged Plating",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Scavenged_Plating",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Scavenged Plating duration is 8 seconds",
+    "4 % more Armour per Scavenged Plating",
+    "Maximum 10 Scavenged Plating",
+    "(2 - 43) to (2 - 64) Thorns per Scavenged Plating"
+  ],
+  "quality_bonus": [
+    "(0 - 1) % more Armour per Scavenged Plating"
+  ],
+  "description": "While active, uses fragments of armour scavenged from enemies to bolster your own. Fully Breaking an enemy's Armour grants you stacks of Scavenged Plating for a duration based on the enemy's Rarity , and you gain Armour and Thorns per stack. Normal enemies grant 1 stack, Magic enemies grant 2 stacks, Rare enemies grant 5 stacks and Unique enemies grant 10 stacks."
+}

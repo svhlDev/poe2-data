@@ -1,0 +1,23 @@
+{
+  "id": "forgotten-warden",
+  "name": "Forgotten Warden",
+  "base": "primal-markings",
+  "base_name": "Primal Markings",
+  "item_class": "Body Armours",
+  "required_level": 70,
+  "implicit": [
+    "Grants Skill: Level 16 Spirit Vessel"
+  ],
+  "explicit": [
+    "+(70 - 100) to Deflection Rating per 50 missing Energy Shield",
+    "(200 - 300) % increased Evasion and Energy Shield",
+    "+(20 - 30) to Dexterity",
+    "Companions have (30 - 50) % increased maximum Life",
+    "(10 - 15) % of Damage from Deflected Hits is taken from Damageable Companion 's Life before you",
+    "enable ancient order task [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Forgotten_Warden",
+  "patch": "0.5.2"
+}

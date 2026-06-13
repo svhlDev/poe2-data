@@ -1,0 +1,22 @@
+{
+  "id": "pointed-maul",
+  "name": "Pointed Maul",
+  "item_class": "Two Hand Maces",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 80
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "68-102",
+    "Critical Hit Chance": "6.5%",
+    "Attacks per Second": "1.1",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Two Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Pointed_Maul",
+  "patch": "0.5.2"
+}

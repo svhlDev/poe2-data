@@ -1,0 +1,19 @@
+{
+  "id": "fine-bracers",
+  "name": "Fine Bracers",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "dex": 56
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "105"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Fine_Bracers",
+  "patch": "0.5.2"
+}

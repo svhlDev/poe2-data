@@ -1,0 +1,19 @@
+{
+  "id": "freezefork",
+  "name": "Freezefork",
+  "tags": [
+    "Support",
+    "Projectile",
+    "Cold"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Freezefork",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Fork when hitting Frozen Enemies",
+    "Supported Skills cannot cause Freeze buildup"
+  ],
+  "description": "Supports Skills which can fire Projectiles . Projectiles from Supported Skills always Fork when the initial Projectile Hits Frozen Enemies, but Supported Skills cannot build up Freeze themselves."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "brambleslam",
+  "name": "Brambleslam",
+  "tags": [
+    "Support",
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Trigger",
+    "Physical",
+    "Hazard",
+    "Plant"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Brambleslam",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Slams create 3 Brambles",
+    "Attack Damage of this skill is 35 % of Default Attack Damage",
+    "Increases and reductions to Thorns Damage apply to Hit Damage with this skill",
+    "Maim on Hit",
+    "80 % less damage if destroyed within 0.5 seconds by something other than you",
+    "50 % more damage when Overgrown",
+    "Bramble radius is 1 metre",
+    "Bramble duration is 8 seconds"
+  ],
+  "description": "Supports Slam Skills. Supported Skills create Hazardous Brambles on the ground that activate after a duration. Enemies which come in contact with these thorns take damage and are Maimed . A maximum of 20 Brambles are allowed at one time. Does not modify Skills used by Minions or Totems ."
+}

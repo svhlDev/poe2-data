@@ -1,0 +1,21 @@
+{
+  "id": "syzygy",
+  "name": "Syzygy",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Slam",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Syzygy",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Hits from Supported Skills are considered Crushing Blows against Ignited and Fully Armour Broken Enemies",
+    "Heavily Stunning Enemies which are Ignited and Fully Armour Broken with Supported Skills will permanently Intimidate them"
+  ],
+  "description": "Supports Slam Skills you use yourself. Hits from Supported Skills are considered Crushing Blows against Enemies which are both Ignited and Fully Armour Broken . Hits with Supported Skills that Heavily Stun Ignited and Fully Armour Broken Enemies will Intimidate them."
+}

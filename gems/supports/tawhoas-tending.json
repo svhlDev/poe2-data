@@ -1,0 +1,25 @@
+{
+  "id": "tawhoas-tending",
+  "name": "Tawhoa's Tending",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Totem",
+    "AoE",
+    "Trigger",
+    "Physical"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Tawhoa's_Tending",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Totems created by Supported Skills have 25 % more maximum Life",
+    "Totems created by Supported Skills trigger Tawhoa's Vengeance on death",
+    "Explosion radius is 3 metres",
+    "Explosion deals base Physical Damage equal to 20 % of Totem's maximum Life"
+  ],
+  "description": "Supports Skills which create Totems , causing those Totems to have more Life. Totems created by Supported Skills explode on death, dealing Physical damage based on their Life."
+}

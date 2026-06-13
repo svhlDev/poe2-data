@@ -1,0 +1,17 @@
+{
+  "id": "lunar-amulet",
+  "name": "Lunar Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": 14,
+  "requirements": {},
+  "implicit": [
+    "+(20 - 30) to maximum Energy Shield"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Lunar_Amulet",
+  "patch": "0.5.2"
+}

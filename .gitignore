@@ -1,0 +1,5 @@
+# local scrape cache (HTML pages) — not redistributed
+scrape/_cache/
+.cache/
+__pycache__/
+*.pyc

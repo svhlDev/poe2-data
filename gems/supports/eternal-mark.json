@@ -1,0 +1,18 @@
+{
+  "id": "eternal-mark",
+  "name": "Eternal Mark",
+  "tags": [
+    "Support",
+    "Mark"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Eternal_Mark",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Marks from Supported Skills are not Consumed the first time they Activate"
+  ],
+  "description": "Supports Mark Skills, causing them to not be Consumed the first time they are Activated ."
+}

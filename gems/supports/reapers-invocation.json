@@ -1,0 +1,26 @@
+{
+  "id": "reapers-invocation",
+  "name": "Reaper's Invocation",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Trigger",
+    "Invocation",
+    "Meta"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Reaper's_Invocation",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "(0 - 57) % increased Energy gained",
+    "Maximum Energy is 500",
+    "Gains 30 Energy per Power of enemies you kill with Melee Attacks",
+    "Socketed Spells consume 10 Energy per 0.1 seconds of base cast time when Triggered"
+  ],
+  "description": "While active, gains Energy when you kill an enemy with a Melee Attack . Using the Invocation once sufficient Energy is gathered will consume the Energy to trigger socketed Spells , and can trigger them multiple times if it has enough Energy .",
+  "quality_bonus": [
+    "Socketed Spells deal (0 - 20) % increased Damage when triggered"
+  ]
+}

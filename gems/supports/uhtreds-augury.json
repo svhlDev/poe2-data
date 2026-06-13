@@ -1,0 +1,17 @@
+{
+  "id": "uhtreds-augury",
+  "name": "Uhtred's Augury",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Uhtred's_Augury",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "+2 to level of Supported Skills if exactly two other Supports are modifying them"
+  ],
+  "description": "Supports Skills which can gain levels, granting them additional levels provided exactly two other supports are used with the supported Skill. Does not support skills which do not have levels."
+}

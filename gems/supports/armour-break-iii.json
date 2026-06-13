@@ -1,0 +1,18 @@
+{
+  "id": "armour-break-iii",
+  "name": "Armour Break III",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Armour_Break_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Break Armour equal to 20 % of Physical Damage dealt by Supported Skill",
+    "20 % chance to gain an Endurance Charge when Supported Skills Fully Break Armour"
+  ],
+  "description": "Supports Skills that Hit Enemies, causing those Hits to Break Armour based on a portion of Physical Damage dealt. On Fully Breaking Armour with Supported Skills, you have a chance to gain an Endurance Charge ."
+}

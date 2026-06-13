@@ -1,0 +1,40 @@
+{
+  "id": "rain-of-arrows",
+  "name": "Rain of Arrows",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Sustained"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Rain_of_Arrows",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 15.0,
+    "amount_max": 103.0,
+    "text": "(15 - 103) Mana"
+  },
+  "base_stats": {
+    "Tier": "9",
+    "Projectile Speed": "32.6 metres per Second",
+    "Attack Speed": "80% of base"
+  },
+  "stats": [
+    "Fires (30 - 39) Arrows",
+    "Can Hit each enemy only once every 0.12 seconds",
+    "Rain radius is 3.6 metres",
+    "Arrow impact radius is 0.7 metres",
+    "Maximum 1 arrow rains",
+    "One arrow lands every 0.08 seconds",
+    "Fires 150 % more Arrows if a Frenzy Charge was consumed",
+    "Modifiers to Projectile speed apply to arrow landing frequency"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more damage"
+  ],
+  "description": "Fire a hail of arrows into the air, causing them to rain from above. Consumes a Frenzy Charge to fire more arrows."
+}

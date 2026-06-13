@@ -1,0 +1,19 @@
+{
+  "id": "attuned-wand",
+  "name": "Attuned Wand",
+  "item_class": "Wands",
+  "subtype": "",
+  "required_level": 2,
+  "requirements": {
+    "int": 7
+  },
+  "implicit": [
+    "Grants Skill: Mana Drain"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Wands"
+  ],
+  "source": "https://poe2db.tw/us/Attuned_Wand",
+  "patch": "0.5.2"
+}

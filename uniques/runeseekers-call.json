@@ -1,0 +1,20 @@
+{
+  "id": "runeseekers-call",
+  "name": "Runeseeker's Call",
+  "base": "runic-fork",
+  "base_name": "Runic Fork",
+  "item_class": "Ezomyte Wands",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Level 15 The Stars Answer"
+  ],
+  "explicit": [
+    "Only Runes can be Socketed in this item",
+    "200 % increased effect of Socketed Runes",
+    "Has 5 Augment Sockets (Hidden)"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Runeseekers_Call",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "poison-spores",
+  "name": "Poison Spores",
+  "tags": [
+    "Support",
+    "Attack",
+    "Buff",
+    "AoE",
+    "Trigger",
+    "Physical",
+    "Chaos",
+    "Duration",
+    "Plant"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Poison_Spores",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Trigger Toxic Pustule on Hitting an enemy",
+    "Overgrown Pustules grow as though dealt (0.4 - 194.2) Poison damage per second",
+    "Each enemy can have up to 1 Pustule attached",
+    "Detonation Time is 15 seconds",
+    "Always Poisons on Hit",
+    "Explosion radius is 1 metre",
+    "Pustules store expected damage of Poisons inflicted on them"
+  ],
+  "description": "Supports Plant Skills which Hit enemies. Supported Skills Trigger Toxic Pustule on Hitting an enemy."
+}

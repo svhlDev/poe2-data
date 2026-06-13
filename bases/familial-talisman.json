@@ -1,0 +1,25 @@
+{
+  "id": "familial-talisman",
+  "name": "Familial Talisman",
+  "item_class": "Talismans",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 21,
+    "int": 16
+  },
+  "implicit": [
+    "Minions deal (30 - 50) % increased Damage"
+  ],
+  "base_stats": {
+    "Physical Damage": "20-34",
+    "Critical Hit Chance": "8%",
+    "Attacks per Second": "1.25",
+    "Weapon Range": "1.2"
+  },
+  "tags": [
+    "Talismans"
+  ],
+  "source": "https://poe2db.tw/us/Familial_Talisman",
+  "patch": "0.5.2"
+}

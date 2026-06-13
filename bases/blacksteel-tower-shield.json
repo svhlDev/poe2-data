@@ -1,0 +1,23 @@
+{
+  "id": "blacksteel-tower-shield",
+  "name": "Blacksteel Tower Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "str": 91
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "26%",
+    "Armour": "203",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Blacksteel_Tower_Shield",
+  "patch": "0.5.2"
+}

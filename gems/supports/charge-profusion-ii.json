@@ -1,0 +1,18 @@
+{
+  "id": "charge-profusion-ii",
+  "name": "Charge Profusion II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Charge_Profusion_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills have 30 % chance to grant an additional Charge",
+    "Supported Skills have 15 % chance to grant an additional random Charge"
+  ],
+  "description": "Supports skills that can generate Charges , giving them a chance to generate an additional Charge when they do so, as well as a chance to generate an additional Charge of a random type."
+}

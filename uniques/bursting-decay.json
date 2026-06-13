@@ -1,0 +1,21 @@
+{
+  "id": "bursting-decay",
+  "name": "Bursting Decay",
+  "base": "unset-ring",
+  "base_name": "Unset Ring",
+  "item_class": "Rings",
+  "required_level": 60,
+  "implicit": [
+    "Grants 1 additional Skill Slots"
+  ],
+  "explicit": [
+    "(15 - 25) % increased Rarity of Items found",
+    "+(17 - 23) % to Chaos Resistance",
+    "Lose 5 % of maximum Life per second",
+    "Attacks have added Physical damage equal to 3 % of maximum Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Bursting_Decay",
+  "patch": "0.5.2"
+}

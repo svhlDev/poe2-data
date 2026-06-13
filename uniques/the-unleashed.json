@@ -1,0 +1,21 @@
+{
+  "id": "the-unleashed",
+  "name": "The Unleashed",
+  "base": "revered-vestments",
+  "base_name": "Revered Vestments",
+  "item_class": "Kalguuran Body Armours",
+  "required_level": 65,
+  "implicit": [
+    "+1 % to all Maximum Elemental Resistances"
+  ],
+  "explicit": [
+    "(150 - 250) % increased Armour and Energy Shield",
+    "+(10 - 20) to Strength and Intelligence",
+    "(15 - 25) % of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
+    "Gain 1 Runic Binding on Hit with Spells, no more than once every 0.5 seconds Lose all Runic Bindings when you Shapeshift to gain that much Unbound Potential"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Unleashed",
+  "patch": "0.5.2"
+}

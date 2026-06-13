@@ -1,0 +1,28 @@
+{
+  "id": "leylines",
+  "name": "Leylines",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Leylines",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Deal (10 - 29) % more Spell damage while on a Leyline",
+    "Lose (3.43 - 93.03) Runic Ward per second while on a Leyline Cannot Recover Runic Ward while on a Leyline",
+    "Leyline radius is 1.6 metres",
+    "Leylines reappear 8 seconds after dissipating"
+  ],
+  "quality_bonus": [
+    "Leyline radius is (0 - 1) metre"
+  ],
+  "description": "While active, areas of intense runic energy are revealed to you. Standing over them grants you a powerful Spell damage boost but constantly drains your Runic Ward . Running out of Runic Ward causes the energy to temporarily dissipate."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "chaos-attunement",
+  "name": "Chaos Attunement",
+  "tags": [
+    "Support",
+    "Chaos"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Chaos_Attunement",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills Gain 25 % of Damage as extra Chaos Damage",
+    "Supported Attacks deal 50 % less non- Chaos Damage"
+  ],
+  "description": "Supports any skill that deals damage, causing them to Gain Chaos Damage but deal less Damage of other Types ."
+}

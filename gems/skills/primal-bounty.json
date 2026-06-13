@@ -1,0 +1,20 @@
+{
+  "id": "primal-bounty",
+  "name": "Primal Bounty",
+  "tags": [
+    "Buff",
+    "Trigger"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Primal_Bounty",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Empowered Skills fire 2 additional Projectiles Empowered Skills have (30 - 68) % increased Projectile speed",
+    "This Skill is Triggered by consuming a Primal Owl Feather when you Dodge Roll"
+  ],
+  "quality_bonus": [],
+  "description": "Empowers the next Projectile Skill you use, causing it to create additional Projectiles and fly faster."
+}

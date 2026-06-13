@@ -1,0 +1,21 @@
+{
+  "id": "tangmazus-thurible",
+  "name": "Tangmazu's Thurible",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Minion",
+    "Persistent"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Tangmazu's_Thurible",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Companions from Supported Skills are Gigantic",
+    "Companions from Supported Skills have +4 to Evasion Rating per 10 Evasion Rating you have",
+    "Companions from Supported Skills have +4 to Deflection Rating per 10 Deflection Rating you have"
+  ],
+  "description": "Supports Skills which summon Companions causing them to be Gigantic and gain Evasion and Deflection based on your own."
+}

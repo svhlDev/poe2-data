@@ -1,0 +1,17 @@
+{
+  "id": "frenzied-riposte",
+  "name": "Frenzied Riposte",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Frenzied_Riposte",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Consume Parried Debuff on Hit to grant a Frenzy Charge"
+  ],
+  "description": "Supports Attacks you use or Trigger yourself, causing them to Consume the Parried Debuff on Hit to grant you a Frenzy Charge . Cannot support Skills which already Consume the Parried Debuff ."
+}

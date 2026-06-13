@@ -1,0 +1,17 @@
+{
+  "id": "thane-myrks-rune-of-summer",
+  "name": "Thane Myrk's Rune of Summer",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 23 to 34 Fire Damage to Attacks against Ignited Enemies"
+  },
+  "stats": [
+    "Adds 23 to 34 Fire Damage to Attacks against Ignited Enemies"
+  ],
+  "source": "https://poe2db.tw/us/Thane_Myrk's_Rune_of_Summer",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "+2 % to Maximum Fire Resistance"
+  }
+}

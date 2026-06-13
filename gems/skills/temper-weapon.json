@@ -1,0 +1,35 @@
+{
+  "id": "temper-weapon",
+  "name": "Temper Weapon",
+  "tags": [
+    "Attack",
+    "Buff",
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Fire",
+    "Channelling"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Temper_Weapon",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 2.9,
+    "amount_max": 19.65,
+    "text": "(2.9 - 19.65) Mana per second"
+  },
+  "base_stats": {},
+  "stats": [
+    "Maximum of 12 Empowered Attacks",
+    "Supported Skills Cost nothing",
+    "While Channelling each strike of the anvil Empowers your next 3 Melee Attacks Empowered Attacks Trigger Combust on Hit",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Can't be Evaded",
+    "Explosion radius is 3 metres"
+  ],
+  "quality_bonus": [],
+  "description": "Channel to temper your main hand Melee Martial Weapon . Each hit of the hammer against the anvil Empowers subsequent Attacks to Combust when Hitting enemies."
+}

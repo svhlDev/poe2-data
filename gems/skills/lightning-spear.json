@@ -1,0 +1,44 @@
+{
+  "id": "lightning-spear",
+  "name": "Lightning Spear",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Lightning",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Lightning_Spear",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 46.0,
+    "text": "(6 - 46) Mana"
+  },
+  "base_stats": {
+    "Tier": "3",
+    "Projectile Speed": "30 metres per Second",
+    "Attack Speed": "60% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Lightning damage",
+    "100 % more chance to Shock",
+    "Fires Projectiles",
+    "Projectiles can Split from hitting terrain",
+    "Projectiles cannot Fork",
+    "Spear cannot Pierce , Fork , Chain or Return Modifiers to the number of Projectiles fired only affect the maximum number of lightning bolt Projectiles",
+    "Splits towards 3 targets when Consuming a Frenzy Charge",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "200 % more chance to Shock",
+    "Fires 5 Projectiles",
+    "Fires lightning bolts at targets within 5 metre radius"
+  ],
+  "quality_bonus": [
+    "Benefits from consuming Charges have (0 - 20) % chance to be doubled"
+  ],
+  "description": "Throw a single copy of your spear. When it hits an enemy it bursts, firing secondary lightning bolt Projectiles at multiple other enemies within a large area around it. Consumes a Frenzy Charge if possible to cause the main spear to split into multiple copies on impact, each of which then bursts."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rising-tempest",
+  "name": "Rising Tempest",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rising_Tempest",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 12 % more Elemental Damage for each Skill used Recently of a different Elemental type"
+  ],
+  "description": "Supports Skills which deal Damage, raising Elemental Damage dealt for each Skill used Recently of a different Elemental type. Cannot support Minion Skills."
+}

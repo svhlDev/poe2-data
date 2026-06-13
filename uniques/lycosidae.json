@@ -1,0 +1,21 @@
+{
+  "id": "lycosidae",
+  "name": "Lycosidae",
+  "base": "rampart-tower-shield",
+  "base_name": "Rampart Tower Shield",
+  "item_class": "Shields",
+  "required_level": 28,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(15 - 20) % increased Block chance",
+    "(60 - 100) % increased Armour",
+    "Accuracy Rating is Doubled",
+    "Blocking Damage Poisons the Enemy as though dealing 200 Base Chaos Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Lycosidae",
+  "patch": "0.5.2"
+}

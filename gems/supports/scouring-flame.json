@@ -1,0 +1,18 @@
+{
+  "id": "scouring-flame",
+  "name": "Scouring Flame",
+  "tags": [
+    "Support",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Scouring_Flame",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Gain 25 % of Life and Mana Cost as Extra Runic Ward Cost",
+    "50 % more Magnitude of Ignite inflicted with Supported Skills"
+  ],
+  "description": "Supports any skill that Hits enemies, causing inflicted Ignites to deal more damage but the skill to gain a Runic Ward cost."
+}

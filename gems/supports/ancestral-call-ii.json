@@ -1,0 +1,20 @@
+{
+  "id": "ancestral-call-ii",
+  "name": "Ancestral Call II",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Ancestral_Call_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills are Ancestrally Boosted once every 3 seconds"
+  ],
+  "description": "Supports Strikes you use yourself, providing a powerful Ancestral Boost every few seconds. Cannot Support Channelled Skills and does not modify Skills used by Minions ."
+}

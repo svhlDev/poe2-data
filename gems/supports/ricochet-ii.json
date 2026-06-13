@@ -1,0 +1,17 @@
+{
+  "id": "ricochet-ii",
+  "name": "Ricochet II",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Ricochet_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Projectiles from Supported Skills have 50 % chance to Chain an additional time from terrain"
+  ],
+  "description": "Supports any Skill which creates Projectiles , giving those Projectiles a chance to Chain when impacting terrain."
+}

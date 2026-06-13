@@ -1,0 +1,20 @@
+{
+  "id": "saqawals-rune-of-the-sky",
+  "name": "Saqawal's Rune of the Sky",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "Gain 5 % of Damage as Extra Damage of all Elements",
+    "wand_or_staff": "Gain 5 % of Damage as Extra Damage of all Elements"
+  },
+  "stats": [
+    "Gain 5 % of Damage as Extra Damage of all Elements",
+    "Gain 5 % of Damage as Extra Damage of all Elements"
+  ],
+  "source": "https://poe2db.tw/us/Saqawal's_Rune_of_the_Sky",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "8 % chance to gain an additional random Charge when you gain a Charge",
+    "wand_or_staff": "12 % chance when collecting an Elemental Infusion to gain an additional Elemental Infusion of the same type"
+  }
+}

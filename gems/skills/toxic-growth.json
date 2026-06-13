@@ -1,0 +1,41 @@
+{
+  "id": "toxic-growth",
+  "name": "Toxic Growth",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Chaos",
+    "Repeatable",
+    "Plant"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Toxic_Growth",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 98.0,
+    "text": "(14 - 98) Mana"
+  },
+  "base_stats": {
+    "Tier": "5",
+    "Projectile Speed": "32.6 metres per Second"
+  },
+  "stats": [
+    "Detonation Time is 15 seconds",
+    "Stored Poison grants up to 300 % more explosion Damage",
+    "Stored Poison adds up to 1.5 metres to base explosion radius",
+    "Fires 5 Pustules",
+    "Limit 5 pustules",
+    "Always Poisons on Hit",
+    "Explosion radius is 0.8 metres",
+    "Pustules store expected damage of Poisons inflicted on them"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % increased Poison Duration"
+  ],
+  "description": "Fire a rain of Toxic Pustules into the air. The Pustules deal damage on impact, then Detonate after a delay. They can also be Poisoned , causing them to Detonate faster and more violently."
+}

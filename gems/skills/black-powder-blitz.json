@@ -1,0 +1,28 @@
+{
+  "id": "black-powder-blitz",
+  "name": "Black Powder Blitz",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Physical",
+    "Fire",
+    "Detonator",
+    "Travel"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Black_Powder_Blitz",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Deals (15 - 521) to (28 - 967) Physical Damage",
+    "Converts 60 % of Physical damage to Fire damage",
+    "Blind enemies on Hit",
+    "100 % increased Stun Threshold while using Skill",
+    "Always Ignites"
+  ],
+  "quality_bonus": [],
+  "description": "Replaces your dodge roll with an explosive-assisted leap, firing off a round from your prosthetic cannon leg that Blinds and Ignites enemies in the area you escape from. The explosion will cause any Grenades in its area of effect to also explode."
+}

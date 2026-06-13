@@ -1,0 +1,17 @@
+{
+  "id": "golden-charm",
+  "name": "Golden Charm",
+  "item_class": "Charms",
+  "subtype": "",
+  "required_level": 50,
+  "requirements": {},
+  "implicit": [
+    "Used when you kill a Rare or Unique enemy"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Charms"
+  ],
+  "source": "https://poe2db.tw/us/Golden_Charm",
+  "patch": "0.5.2"
+}

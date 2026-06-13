@@ -1,0 +1,23 @@
+{
+  "id": "lightning-coil",
+  "name": "Lightning Coil",
+  "base": "ancestral-mail",
+  "base_name": "Ancestral Mail",
+  "item_class": "Body Armours",
+  "required_level": 50,
+  "implicit": [
+    "Grants Skill: Level 12 Valako's Charge"
+  ],
+  "explicit": [
+    "(80 - 120) % increased Armour and Evasion",
+    "+(80 - 100) to maximum Life",
+    "+(20 - 30) to Dexterity",
+    "(-40 - -30) % to Lightning Resistance",
+    "(30 - 50) % of Physical damage from Hits taken as Lightning damage",
+    "lightning coil replace damage hit effect index [110]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Lightning_Coil",
+  "patch": "0.5.2"
+}

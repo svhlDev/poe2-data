@@ -1,0 +1,17 @@
+{
+  "id": "cooldown-recovery-i",
+  "name": "Cooldown Recovery I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Cooldown_Recovery_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Supported Skills have 25 % increased cooldown recovery rate"
+  ],
+  "description": "Supports skills with Cooldowns, increasing the rate at which those Cooldowns Recover . Cannot modify the skills of minions."
+}

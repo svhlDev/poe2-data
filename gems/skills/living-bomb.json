@@ -1,0 +1,38 @@
+{
+  "id": "living-bomb",
+  "name": "Living Bomb",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Fire",
+    "Duration",
+    "Remnant"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Living_Bomb",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 85.0,
+    "text": "(8 - 85) Mana"
+  },
+  "cast_time": 0.6,
+  "critical_chance": 7.0,
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "Deals (10 - 481) to (15 - 721) Fire Damage",
+    "Explosion radius is 2.5 metres",
+    "Seed duration is 15 seconds",
+    "Limit 1 active Seeds",
+    "Explodes after enemy is dealt damage equal to 200 % of its Ailment Threshold"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 50) % more Fire Damage Explodes after enemy is dealt damage equal to (0 - 200) % of its Ailment Threshold"
+  ],
+  "description": "Plant a seed of Fire inside an enemy. Dealing enough damage to the enemy, or killing it outright, causes the seed to explode, dealing damage in an area and leaving behind a Fire Infusion Remnant ."
+}

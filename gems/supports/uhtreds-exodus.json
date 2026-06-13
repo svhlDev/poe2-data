@@ -1,0 +1,17 @@
+{
+  "id": "uhtreds-exodus",
+  "name": "Uhtred's Exodus",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Uhtred's_Exodus",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "+3 to level of Supported Skills if no other Supports are modifying them"
+  ],
+  "description": "Supports Skills which can gain levels, granting them many additional levels provided no other supports are used with the supported Skill. Does not support skills which do not have levels."
+}

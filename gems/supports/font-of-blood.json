@@ -1,0 +1,17 @@
+{
+  "id": "font-of-blood",
+  "name": "Font of Blood",
+  "tags": [
+    "Support",
+    "Totem"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Font_of_Blood",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Totems created by Supported Skills create a Blood Font with a radius of 4 metres Allies in Blood Fonts Leech Life equal to 12 % of Physical Damage dealt by Supported Totem"
+  ],
+  "description": "Supports Skills which create Totems . Totems created by supported Skills generate a Font of Blood which will Leech Life to Allies within it."
+}

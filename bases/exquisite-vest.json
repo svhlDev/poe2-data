@@ -1,0 +1,20 @@
+{
+  "id": "exquisite-vest",
+  "name": "Exquisite Vest",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 65,
+  "requirements": {
+    "dex": 121
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "451",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Exquisite_Vest",
+  "patch": "0.5.2"
+}

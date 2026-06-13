@@ -1,0 +1,17 @@
+{
+  "id": "gold-amulet",
+  "name": "Gold Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": 35,
+  "requirements": {},
+  "implicit": [
+    "(12 - 20) % increased Rarity of Items found"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Gold_Amulet",
+  "patch": "0.5.2"
+}

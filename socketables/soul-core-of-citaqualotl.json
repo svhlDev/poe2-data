@@ -1,0 +1,16 @@
+{
+  "id": "soul-core-of-citaqualotl",
+  "name": "Soul Core of Citaqualotl",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "30 % increased Elemental Damage with Attacks",
+    "armour": "+5 % to all Elemental Resistances"
+  },
+  "stats": [
+    "30 % increased Elemental Damage with Attacks",
+    "+5 % to all Elemental Resistances"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Citaqualotl",
+  "patch": "0.5.2"
+}

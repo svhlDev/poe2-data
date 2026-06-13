@@ -1,0 +1,38 @@
+{
+  "id": "ancestral-warrior-totem",
+  "name": "Ancestral Warrior Totem",
+  "tags": [
+    "Totem",
+    "Attack",
+    "AoE",
+    "Melee",
+    "Duration",
+    "Conditional",
+    "Meta"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ancestral_Warrior_Totem",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 13.0,
+    "amount_max": 91.0,
+    "text": "(13 - 91) Mana"
+  },
+  "base_stats": {
+    "Tier": "13"
+  },
+  "stats": [
+    "Totem duration is 8 seconds",
+    "Conjures a spirit warrior every 150 % of socketed Attack time",
+    "Totem gains +(0 - 75) % to all Elemental Resistances",
+    "Totem gains + (0 - 35) % to Chaos Resistance",
+    "Cannot have more than 10 Ancestral Warrior Totems active"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % increased totem life"
+  ],
+  "description": "Consume 3 Endurance Charges to Raise a Totem that conjures spirit warriors. Each warrior uses a socketed Mace Skill once, then disappears. Cannot use Channelling Skills or Skills with Cooldowns."
+}

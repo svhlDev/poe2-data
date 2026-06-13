@@ -1,0 +1,17 @@
+{
+  "id": "rune-of-reach",
+  "name": "Rune of Reach",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "wand_or_staff": "Remnants you create have 25 % reduced effect, Remnants can be collected from 50 % further away"
+  },
+  "stats": [
+    "Remnants you create have 25 % reduced effect, Remnants can be collected from 50 % further away"
+  ],
+  "source": "https://poe2db.tw/us/Rune_of_Reach",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "wand_or_staff": "20 % increased Exposure Effect"
+  }
+}

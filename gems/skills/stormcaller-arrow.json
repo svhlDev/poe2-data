@@ -1,0 +1,41 @@
+{
+  "id": "stormcaller-arrow",
+  "name": "Stormcaller Arrow",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Lightning",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Stormcaller_Arrow",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 50.0,
+    "text": "(7 - 50) Mana"
+  },
+  "base_stats": {
+    "Tier": "3",
+    "Projectile Speed": "54 metres per Second",
+    "Attack Speed": "80% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Lightning damage",
+    "Arrow duration is 1.5 seconds",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Shocks Enemies as though dealing 50 % more Damage",
+    "500 % more chance to Shock",
+    "Arrow duration is 1.5 seconds",
+    "Impact radius is (1.5 - 2.4) metres"
+  ],
+  "quality_bonus": [
+    "Fires +(0 - 2) Projectiles"
+  ],
+  "description": "Fire an arrow that embeds where it lands for a short duration. At the end of the duration, a Lightning Bolt strikes the arrow, disintegrating it and damaging enemies, with a high chance to Shock . Shocking any enemy with the Bolt also applies Shock to all enemies near the impact."
+}

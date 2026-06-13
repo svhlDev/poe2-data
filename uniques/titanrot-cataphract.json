@@ -1,0 +1,20 @@
+{
+  "id": "titanrot-cataphract",
+  "name": "Titanrot Cataphract",
+  "base": "maraketh-cuirass",
+  "base_name": "Maraketh Cuirass",
+  "item_class": "Body Armours",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "(400 - 500) % increased Armour",
+    "(15 - 30) % increased Strength",
+    "10 % reduced Dexterity",
+    "10 % reduced Intelligence",
+    "You have no Life Regeneration"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Titanrot_Cataphract",
+  "patch": "0.5.2"
+}

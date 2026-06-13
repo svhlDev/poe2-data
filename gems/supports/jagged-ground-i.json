@@ -1,0 +1,24 @@
+{
+  "id": "jagged-ground-i",
+  "name": "Jagged Ground I",
+  "tags": [
+    "Support",
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Jagged_Ground_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills consume 1 Endurance Charges on Use",
+    "Supported Skills create Jagged Ground when consuming an Endurance Charge",
+    "Jagged Ground lasts 4 seconds"
+  ],
+  "description": "Supports Slam skills. Supported Skills will consume Endurance Charges on use to create Jagged Ground . Cannot Support Skills which consume Endurance Charges ."
+}

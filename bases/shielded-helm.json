@@ -1,0 +1,21 @@
+{
+  "id": "shielded-helm",
+  "name": "Shielded Helm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 27,
+    "dex": 27
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "97",
+    "Evasion Rating": "87"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Shielded_Helm",
+  "patch": "0.5.2"
+}

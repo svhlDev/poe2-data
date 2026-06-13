@@ -1,0 +1,23 @@
+{
+  "id": "arvils-wheel",
+  "name": "Arvil's Wheel",
+  "base": "hardwood-targe",
+  "base_name": "Hardwood Targe",
+  "item_class": "Shields",
+  "required_level": 1,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(60 - 100) % increased Armour and Evasion",
+    "+(40 - 60) to maximum Life",
+    "+(40 - 60) to maximum Mana",
+    "Lose 1 % of maximum Life on Kill",
+    "Lose 1 % of maximum Mana on Kill",
+    "(30 - 50) % increased Skill Effect Duration"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Arvils_Wheel",
+  "patch": "0.5.2"
+}

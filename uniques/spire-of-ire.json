@@ -1,0 +1,23 @@
+{
+  "id": "spire-of-ire",
+  "name": "Spire of Ire",
+  "base": "helix-spear",
+  "base_name": "Helix Spear",
+  "item_class": "Spears",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Spear Throw",
+    "Grants Skill: Level 15 Chaotic Surge"
+  ],
+  "explicit": [
+    "(15 - 20) % increased Attack Speed",
+    "Leeches (10 - 20) % of Physical Damage as Life",
+    "Adds (167 - 201) to (267 - 333) Chaos damage",
+    "When you Consume a Charge Trigger Chaotic Surge to gain 2 Chaos Surges",
+    "Life Leech recovers based on your Chaos damage instead of Physical damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Spire_of_Ire",
+  "patch": "0.5.2"
+}

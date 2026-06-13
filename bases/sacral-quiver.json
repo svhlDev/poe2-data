@@ -1,0 +1,17 @@
+{
+  "id": "sacral-quiver",
+  "name": "Sacral Quiver",
+  "item_class": "Quivers",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {},
+  "implicit": [
+    "Gain (2 - 3) Life per Enemy Hit with Attacks"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Quivers"
+  ],
+  "source": "https://poe2db.tw/us/Sacral_Quiver",
+  "patch": "0.5.2"
+}

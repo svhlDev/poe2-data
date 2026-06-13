@@ -1,0 +1,17 @@
+{
+  "id": "iron-ring",
+  "name": "Iron Ring",
+  "item_class": "Rings",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [
+    "Adds 1 to 4 Physical Damage to Attacks"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Rings"
+  ],
+  "source": "https://poe2db.tw/us/Iron_Ring",
+  "patch": "0.5.2"
+}

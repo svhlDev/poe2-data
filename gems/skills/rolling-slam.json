@@ -1,0 +1,43 @@
+{
+  "id": "rolling-slam",
+  "name": "Rolling Slam",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Rolling_Slam",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 96.0,
+    "text": "(14 - 96) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Projectile Speed": "32.6 metres per Second"
+  },
+  "stats": [
+    "+1 second to Total Attack Time",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "+1 second to Total Attack Time",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "50 % more Stun buildup",
+    "Impact radius is 1.4 metres",
+    "+1 second to Total Attack Time",
+    "50 % more Damage against Heavy Stunned Enemies",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Impact radius is 1.8 metres"
+  ],
+  "quality_bonus": [
+    "Break Armour equal to (0 - 40) % of Physical damage dealt",
+    "Break Armour equal to (0 - 40) % of Physical damage dealt",
+    "Break Armour equal to (0 - 40) % of Physical damage dealt"
+  ],
+  "description": "Slam the ground to Stun enemies and knock them away , then continue forward and perform a devastating second Slam ."
+}

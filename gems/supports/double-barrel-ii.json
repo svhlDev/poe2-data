@@ -1,0 +1,20 @@
+{
+  "id": "double-barrel-ii",
+  "name": "Double Barrel II",
+  "tags": [
+    "Support",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Double_Barrel_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Supported Skills have 20 % less Reload Speed",
+    "Supported Skills load 1 additional bolts"
+  ],
+  "description": "Supports Crossbow Ammunition Skills, causing them to load an extra bolt at the cost of reload speed."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "naviras-fracturing",
+  "name": "Navira's Fracturing",
+  "tags": [
+    "Command",
+    "AoE",
+    "Cold"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Navira's_Fracturing",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 3.0,
+    "amount_max": 35.0,
+    "text": "(3 - 35) Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Deals 44 to 66 Cold Damage",
+    "Chills Enemies as though dealing 200 % more damage",
+    "200 % more Freeze Buildup",
+    "Fractures Chilled Ground within 6 metres"
+  ],
+  "quality_bonus": [],
+  "description": "Command Navira to fracture all nearby areas of Chilled Ground that have enemies standing on them, doing high Spell damage with extreme Freeze potential."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "splintered-tower-shield",
+  "name": "Splintered Tower Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "26%",
+    "Armour": "18",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Splintered_Tower_Shield",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "starborn-onslaught",
+  "name": "Starborn Onslaught",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Physical",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Starborn_Onslaught",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Converts 70 % of Physical damage to Cold damage",
+    "Creates 3 fissures",
+    "+1.2 seconds to Total Attack Time",
+    "Requires 20 Glory to use",
+    "Fissures branch 2 times",
+    "Impact radius is 2.5 metres",
+    "+8 seconds to Fissure duration",
+    "Calls down 20 Stars",
+    "Limit 8 Fissures",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Impact radius is 2 metres"
+  ],
+  "quality_bonus": [],
+  "description": "Build up Glory by Freezing or Chilling enemies. When you have maximum Glory you may jump backwards loosing your Mace with the force of a falling comet onto your target. The impact releases Fissures and causes stars to fall in the area for a brief period."
+}

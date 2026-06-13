@@ -1,0 +1,32 @@
+{
+  "id": "bone-blast",
+  "name": "Bone Blast",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Physical",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Bone_Blast",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.75,
+  "critical_chance": 14.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (5 - 226) to (8 - 339) Physical Damage",
+    "40 % chance to inflict Bleeding on Hit",
+    "Ritual radius is 1 metre",
+    "Ritual duration is 1 second"
+  ],
+  "quality_bonus": [],
+  "description": "Conjure a circle of ritual inscriptions that last for a short duration. When the duration ends, spikes of bone erupt from enemies in the area, damaging them and potentially causing Bleeding ."
+}

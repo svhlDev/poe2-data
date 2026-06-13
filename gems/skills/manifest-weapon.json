@@ -1,0 +1,21 @@
+{
+  "id": "manifest-weapon",
+  "name": "Manifest Weapon",
+  "tags": [
+    "Minion",
+    "Companion",
+    "Persistent"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Manifest_Weapon",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Minions from this skill have 1% increased Attack Speed per 3 of your Dexterity",
+    "Minions from this skill have 1% increased Damage per 1 of your Strength"
+  ],
+  "quality_bonus": [],
+  "description": "Manifest a copy of your main hand Melee Martial Weapon as an immortal Companion to fight by your side. In addition to its standard Strikes , the Manifested Weapon gains an additional Attack depending on its weapon type."
+}

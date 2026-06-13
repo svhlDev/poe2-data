@@ -1,0 +1,19 @@
+{
+  "id": "withered-wand",
+  "name": "Withered Wand",
+  "item_class": "Wands",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {
+    "int": 6
+  },
+  "implicit": [
+    "Grants Skill: Chaos Bolt"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Wands"
+  ],
+  "source": "https://poe2db.tw/us/Withered_Wand",
+  "patch": "0.5.2"
+}

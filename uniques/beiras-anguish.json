@@ -1,0 +1,19 @@
+{
+  "id": "beiras-anguish",
+  "name": "Beira's Anguish",
+  "base": "dousing-charm",
+  "base_name": "Dousing Charm",
+  "item_class": "Ezomyte Charms",
+  "required_level": 32,
+  "implicit": [
+    "Used when you become Ignited"
+  ],
+  "explicit": [
+    "(20 - 25) % Chance to gain a Charge when you kill an enemy",
+    "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500 % of your maximum Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Beiras_Anguish",
+  "patch": "0.5.2"
+}

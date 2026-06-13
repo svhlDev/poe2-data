@@ -1,0 +1,15 @@
+{
+  "id": "incense-relic",
+  "name": "Incense Relic",
+  "item_class": "Relics",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Relics"
+  ],
+  "source": "https://poe2db.tw/us/Incense_Relic",
+  "patch": "0.5.2"
+}

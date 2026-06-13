@@ -1,0 +1,18 @@
+{
+  "id": "payload",
+  "name": "Payload",
+  "tags": [
+    "Support",
+    "Grenade"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Payload",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 70 % reduced Cooldown Recovery Rate",
+    "Grenades fired by Supported Skills have 50 % chance to activate a second time"
+  ],
+  "description": "Supports Skills which fire Grenades , giving fired Grenades a chance to activate again, but lengthening their cooldowns."
+}

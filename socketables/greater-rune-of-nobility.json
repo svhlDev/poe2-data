@@ -1,0 +1,20 @@
+{
+  "id": "greater-rune-of-nobility",
+  "name": "Greater Rune of Nobility",
+  "type": "rune",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "Attacks with this Weapon have 10 % chance to inflict Exposure",
+    "armour": "10 % reduced effect of Shock on you"
+  },
+  "stats": [
+    "Attacks with this Weapon have 10 % chance to inflict Exposure",
+    "10 % reduced effect of Shock on you"
+  ],
+  "source": "https://poe2db.tw/us/Greater_Rune_of_Nobility",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "20 % increased Exposure Effect",
+    "armour": "10 % reduced Shock duration on you"
+  }
+}

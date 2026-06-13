@@ -1,0 +1,36 @@
+{
+  "id": "incinerate",
+  "name": "Incinerate",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Sustained",
+    "Fire",
+    "Duration",
+    "Channelling"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Incinerate",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cast_time": 0.25,
+  "critical_chance": 6.0,
+  "base_stats": {
+    "Tier": "9"
+  },
+  "stats": [
+    "Cone length is 5.8 metres",
+    "Ignites from a single use of this Skill Compound if not from Ignited Ground",
+    "Deals (1.7 - 57.6) Fire Damage per second",
+    "Gains (2 - 7) milliseconds of fuel per Mana spent",
+    "Can store up to 5 seconds of fuel",
+    "Ignites as though dealing (2 - 83) to (4 - 124) Fire damage, every 0.075 seconds",
+    "Ignited Ground duration is 8 seconds",
+    "Ignites as though dealing (24 - 829) to (36 - 1243) Fire damage"
+  ],
+  "quality_bonus": [
+    "+ (0 - 2) seconds of Maximum fuel"
+  ],
+  "description": "Gain fuel by spending Mana on any Skill, then use the accumulated fuel to conjure a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel . Consumes a Fire Infusion if possible to also create Ignited Ground . Cannot gain fuel while using this skill."
+}

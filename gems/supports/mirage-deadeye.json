@@ -1,0 +1,22 @@
+{
+  "id": "mirage-deadeye",
+  "name": "Mirage Deadeye",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Trigger",
+    "Duration",
+    "Meta"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Mirage_Deadeye",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Mirages deal 50 % less Damage",
+    "Socketed Skills cannot consume Charges",
+    "Mirage duration is (4.05 - 5) seconds"
+  ],
+  "description": "While active, firing a ranged Projectile Attack will create a Mirage that uses socketed ranged Attacks for a short duration, then vanish."
+}

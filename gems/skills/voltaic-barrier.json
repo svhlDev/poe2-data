@@ -1,0 +1,41 @@
+{
+  "id": "voltaic-barrier",
+  "name": "Voltaic Barrier",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Lightning",
+    "Chaining"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Voltaic_Barrier",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 20.0,
+    "amount_max": 108.0,
+    "text": "(20 - 108) Ward"
+  },
+  "cast_time": 0.75,
+  "base_stats": {},
+  "stats": [
+    "Converts 100 % of Physical damage to Lightning damage",
+    "300 % more Electrocution buildup",
+    "Lightning damage from this skill Contributes to Electrocution Buildup",
+    "Cannot Shock",
+    "Wall length is 6 metres",
+    "Wall duration is 6 seconds",
+    "Wall Hits enemies every 0.25 seconds",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Chains 3 times",
+    "Beam targeting radius is 2 metres",
+    "Fires beams at up to 3 additional Enemies near the target"
+  ],
+  "quality_bonus": [
+    "Chains +(0 - 2) times"
+  ],
+  "description": "Raise a pair of electrified pylons in front of you which project a wall of electricity between them, damaging and Electrocuting enemies caught between them. Projectiles you fire through the wall become energised, and discharge that energy on Hit as Chaining Lightning beams."
+}

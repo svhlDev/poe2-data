@@ -1,0 +1,38 @@
+{
+  "id": "cross-slash",
+  "name": "Cross Slash",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Werewolf",
+    "AoE",
+    "Melee"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Cross_Slash",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 67.0,
+    "text": "(10 - 67) Mana"
+  },
+  "base_stats": {
+    "Tier": "7",
+    "Attack Speed": "110% of base"
+  },
+  "stats": [
+    "Gouge length is 4.7 metres",
+    "Gouge width is 1.6 metres",
+    "Flings Ice Fragments within 7 metres",
+    "Gouge length is 2.4 metres",
+    "Gouge width is 1.6 metres",
+    "Flings Ice Fragments within 7 metres"
+  ],
+  "quality_bonus": [
+    "Converts (0 - 40) % of Physical damage to Cold damage"
+  ],
+  "description": "Shapeshift into a Werewolf and leap backwards as you gouge the ground with both claws. Enemies can be Hit separately by both gouges. Hitting a Marked enemy with both gouges will Activate the Mark and cause an additional shockwave. Ice Fragments will be pulled into the location where the gouges cross and explode immediately. This skill can be used while using other skills to interrupt them."
+}

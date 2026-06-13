@@ -1,0 +1,23 @@
+{
+  "id": "perfect-vision-rune",
+  "name": "Perfect Vision Rune",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "+150 to Accuracy Rating",
+    "wand_or_staff": "28 % increased Critical Hit Chance for Spells",
+    "armour": "20 % increased Life and Mana Recovery from Flasks"
+  },
+  "stats": [
+    "+150 to Accuracy Rating",
+    "28 % increased Critical Hit Chance for Spells",
+    "20 % increased Life and Mana Recovery from Flasks"
+  ],
+  "source": "https://poe2db.tw/us/Perfect_Vision_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "Attacks have +1 % to Critical Hit Chance",
+    "wand_or_staff": "25 % increased Critical Damage Bonus",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

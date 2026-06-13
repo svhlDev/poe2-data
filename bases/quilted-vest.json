@@ -1,0 +1,20 @@
+{
+  "id": "quilted-vest",
+  "name": "Quilted Vest",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 4,
+  "requirements": {
+    "dex": 10
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "49",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Quilted_Vest",
+  "patch": "0.5.2"
+}

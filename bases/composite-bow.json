@@ -1,0 +1,21 @@
+{
+  "id": "composite-bow",
+  "name": "Composite Bow",
+  "item_class": "Bows",
+  "subtype": "",
+  "required_level": 22,
+  "requirements": {
+    "dex": 41
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "19-31",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.2"
+  },
+  "tags": [
+    "Bows"
+  ],
+  "source": "https://poe2db.tw/us/Composite_Bow",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ultimate-mana-flask",
+  "name": "Ultimate Mana Flask",
+  "item_class": "Mana Flasks",
+  "subtype": "",
+  "required_level": 60,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {},
+  "tags": [
+    "Mana Flasks"
+  ],
+  "source": "https://poe2db.tw/us/Ultimate_Mana_Flask",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "runes-of-aldur",
+  "name": "Runes of Aldur",
+  "type": "league mechanic",
+  "summary": "The 0.5.0 league mechanic, centred on Kalguuran runesmithing. Ancient Ezomyte Remnants appear in areas; the player inscribes symbols and chooses runes/currency, which spawns Rune-empowered enemies that must be defeated to claim the reward.",
+  "rules": [
+    "Each area can contain Ezomyte Remnants offering a choice between runes and currency items.",
+    "Inscribing a Remnant lets you pick from a set of crafting rooms / reward options.",
+    "A Remnant has between 2 and 7 slots; more slots make the encounter harder but the reward selection richer.",
+    "Selecting rewards spawns enemies empowered by the chosen Runes; defeat them to collect."
+  ],
+  "rewards": [
+    "Over 150 new Runes",
+    "Runic Alloys and Runeforging crafting materials",
+    "New Unique items, monsters (30+ types), bosses and Pinnacle Bosses",
+    "League Challenges award pieces of the Knight of Aldur cosmetic armour set"
+  ],
+  "interactions": [
+    "Feeds the Runeforging crafting system.",
+    "Runes obtained socket into the Augment sockets on weapons and armour (see socketables)."
+  ],
+  "source": "https://pathofexile2.wiki.fextralife.com/Runes+of+Aldur",
+  "patch": "0.5.2"
+}

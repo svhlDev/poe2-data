@@ -1,0 +1,19 @@
+{
+  "id": "extraction",
+  "name": "Extraction",
+  "tags": [
+    "Support",
+    "Spell",
+    "Chaos"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Extraction",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Gain 35 % of Damage as extra Chaos Damage",
+    "Supported Skills Sacrifice 10 % of Life on use"
+  ],
+  "description": "Supports Spell Skills which cause Damaging Hits . Using supported Spells will cause you to Sacrifice a portion of your Life on use, gaining extra Chaos Damage in exchange. Does not support Persistent Skills, Minion Skills, or Triggered Skills."
+}

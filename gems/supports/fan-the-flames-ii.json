@@ -1,0 +1,24 @@
+{
+  "id": "fan-the-flames-ii",
+  "name": "Fan The Flames II",
+  "tags": [
+    "Support",
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Fan_The_Flames_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Trigger Fan the Flames when Hitting an Ignited enemy with Supported Skills",
+    "Hitting an enemy with Fan the Flames Spreads that enemy's Ignite to all enemies Hit",
+    "(7 - 196) to (11 - 294) base Fire Damage",
+    "Explosion radius is 3.5 metres",
+    "Cannot Ignite"
+  ],
+  "description": "Supports Wind Skills which Hit enemies. Hits with Supported Skills against Ignited enemies Trigger a fiery explosion, dealing damage to that enemy and enemies in a cone behind them. The explosion Spreads the initial enemy's Ignite to other enemies Hit ."
+}

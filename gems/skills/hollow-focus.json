@@ -1,0 +1,30 @@
+{
+  "id": "hollow-focus",
+  "name": "Hollow Focus",
+  "tags": [
+    "Attack",
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Hollow_Focus",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Tempest Bells are destroyed after an additional 1 Hits",
+    "Bells appear within 3 metre radius of you",
+    "A bell appears every (2.05 - 3) seconds",
+    "Bell duration is 21 seconds",
+    "Modifiers to Cooldown Recovery Rate also apply to bell appearance frequency",
+    "Limit 3 active Bells",
+    "Tempest Bells are destroyed after an additional 1 Hits",
+    "Cannot cause Stun buildup",
+    "Shockwave radius is 2.3 metres"
+  ],
+  "quality_bonus": [],
+  "description": "While active, ethereal bells periodically appear near you. Your Hits immediately destroy the bells, creating a shockwave that damages nearby enemies and causes a Heavy Stun on enemies that are Primed for Stun . The bells are themselves always Primed for Stun , they can be Culled , and Hits against them are always Critical Hits ."
+}

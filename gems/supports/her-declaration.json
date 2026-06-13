@@ -1,0 +1,19 @@
+{
+  "id": "her-declaration",
+  "name": "Her Declaration",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Her_Declaration",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Enemies entering your Presence while a Supported Skill is active are Intimidated for 4 seconds"
+  ],
+  "description": "Supports Persistent Buff Skills, causing enemies that enter your Presence to become Intimidated while the Skill is active."
+}

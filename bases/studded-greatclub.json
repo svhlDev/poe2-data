@@ -1,0 +1,22 @@
+{
+  "id": "studded-greatclub",
+  "name": "Studded Greatclub",
+  "item_class": "Two Hand Maces",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 31
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "32-48",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.1",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Two Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Studded_Greatclub",
+  "patch": "0.5.2"
+}

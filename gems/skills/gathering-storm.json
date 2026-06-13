@@ -1,0 +1,41 @@
+{
+  "id": "gathering-storm",
+  "name": "Gathering Storm",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Lightning",
+    "Duration",
+    "Channelling",
+    "Travel"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Gathering_Storm",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.9,
+    "amount_max": 53.38,
+    "text": "(7.9 - 53.38) Mana per second"
+  },
+  "base_stats": {
+    "Tier": "13"
+  },
+  "stats": [
+    "Converts 20 % of Physical damage to Lightning damage",
+    "+0.8 seconds to Total Attack Time",
+    "+1 metres to Melee Strike Range",
+    "+1 metres to Melee Strike Range",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Shockwave radius is 2.2 metres",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Shockwave radius is 3.2 metres Shocked Ground radius is 3.2 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % chance for Lightning Damage with Hits to be Lucky"
+  ],
+  "description": "Flip backward and Channel to charge your Quarterstaff with Lightning . Releasing dashes towards the target location, damaging enemies along the way. Releasing with Perfect Timing performs a Lightning -assisted dash that releases shockwaves from enemies you dash through. Perfectly Timed dash also explodes Tempest Bells on hit creating a shockwave that deals more damage and has a larger area, leaving Shocked Ground in its wake. This skill cannot be Ancestrally Boosted ."
+}

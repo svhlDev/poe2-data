@@ -1,0 +1,26 @@
+{
+  "id": "bursting-plague",
+  "name": "Bursting Plague",
+  "tags": [
+    "Support",
+    "AoE",
+    "Trigger",
+    "Physical",
+    "Chaos"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Bursting_Plague",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Poison from Supported Skills also adds 100 % of Damage per Second to Enemy as Plague, up to a maximum of 20 % of Enemy's maximum Life",
+    "+5 % to Critical Hit Chance",
+    "Deals Physical Damage equal to 100 % of Plague on Triggering Enemy",
+    "This Skill is Triggered when an Enemy Dies with Plague on it",
+    "Has up to 100 % more Area of Effect at maximum Plague",
+    "Burst radius is 1.8 metres"
+  ],
+  "description": "Supports skills that can Poison enemies, causing Poisoned enemies to gain Plague over time and explode in a Plague Burst on death. Cannot support the skills of Minions ."
+}

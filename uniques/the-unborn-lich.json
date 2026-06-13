@@ -1,0 +1,22 @@
+{
+  "id": "the-unborn-lich",
+  "name": "The Unborn Lich",
+  "base": "ravenous-staff",
+  "base_name": "Ravenous Staff",
+  "item_class": "Staves",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Feast of Flesh"
+  ],
+  "explicit": [
+    "(60 - 80) % increased Desecrated Modifier magnitudes",
+    "[Custom Desecrated prefix]",
+    "[Lich's Desecrated prefix]",
+    "[Lich's Desecrated suffix]",
+    "[Lich's Desecrated suffix]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Unborn_Lich",
+  "patch": "0.5.2"
+}

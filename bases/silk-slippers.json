@@ -1,0 +1,19 @@
+{
+  "id": "silk-slippers",
+  "name": "Silk Slippers",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 27,
+  "requirements": {
+    "int": 38
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "36"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Silk_Slippers",
+  "patch": "0.5.2"
+}

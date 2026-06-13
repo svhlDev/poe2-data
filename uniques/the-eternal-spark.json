@@ -1,0 +1,20 @@
+{
+  "id": "the-eternal-spark",
+  "name": "The Eternal Spark",
+  "base": "crystal-focus",
+  "base_name": "Crystal Focus",
+  "item_class": "Foci",
+  "required_level": 26,
+  "implicit": [],
+  "explicit": [
+    "(50 - 70) % increased Energy Shield",
+    "+5 % to Maximum Lightning Resistance",
+    "+(20 - 30) % to Lightning Resistance",
+    "40 % increased Mana Regeneration Rate",
+    "40 % increased Mana Regeneration Rate while stationary"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Eternal_Spark",
+  "patch": "0.5.2"
+}

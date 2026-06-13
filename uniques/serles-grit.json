@@ -1,0 +1,23 @@
+{
+  "id": "serles-grit",
+  "name": "Serle's Grit",
+  "base": "kalguuran-forgehammer",
+  "base_name": "Kalguuran Forgehammer",
+  "item_class": "Kalguuran One Hand Maces",
+  "required_level": 47,
+  "implicit": [
+    "Grants Skill: Level 12 Runic Tempering",
+    "Has 3 Sockets"
+  ],
+  "explicit": [
+    "Maximum Quality is 40 %",
+    "Adds (23 - 30) to (35 - 55) Physical Damage",
+    "+(20 - 30) to Strength",
+    "Skills which Empower an Attack have (10 - 20) % chance to not count that Attack",
+    "(40 - 50) to (80 - 100) added Physical Thorns damage per Runic Plate"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Serles_Grit",
+  "patch": "0.5.2"
+}

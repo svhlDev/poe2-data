@@ -1,0 +1,25 @@
+{
+  "id": "echoing-cry",
+  "name": "Echoing Cry",
+  "tags": [
+    "Support",
+    "Warcry",
+    "AoE",
+    "Conditional"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Echoing_Cry",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "150%",
+  "stat_modifiers": [
+    "Supported Skills become usable after you have moved 10 metres Supported Skills become unusable again after use",
+    "Supported Skills count enemies as having 50 % less Power",
+    "Supported Skills have 50 % less Area of Effect",
+    "Supported Skills deal 40 % less Damage",
+    "Supported Skills Echo 2 times, with a 1.3 second delay",
+    "Supported Skills have 100 % more area of effect per time they have Echoed"
+  ],
+  "description": "Supports Warcries . Supported Skills Echo twice, and their area grows larger each time, but are less effective and require you to have travelled a certain distance before use."
+}

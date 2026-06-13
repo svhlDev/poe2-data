@@ -1,0 +1,39 @@
+{
+  "id": "supercharged-slam",
+  "name": "Supercharged Slam",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Channelling",
+    "Staged"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Supercharged_Slam",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.9,
+    "amount_max": 53.38,
+    "text": "(7.9 - 53.38) Mana per second"
+  },
+  "cast_time": 0.85,
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "Impact radius is 1.6 metres",
+    "40 % more Damage with Hits for each stage",
+    "Maximum 3 Stages Channelling ends 1 second after reaching maximum Stages Releases 1 Aftershock per Stage",
+    "Aftershock radius is 2.8 metres",
+    "Each successive aftershock gains +0.4 metres to radius, up to 3 metres",
+    "40 % more damage with Hits for each stage"
+  ],
+  "quality_bonus": [
+    "(0 - 300) % more Stun buildup"
+  ],
+  "description": "Channel to charge up a heavy swing, drawing earth from the ground to enlarge your mace. Release to Slam the ground, dealing damage in an area around the impact, followed by Aftershocks dealing damage in a larger area. This Skill has its own Attack time, which is not affected by your weapon's attack speed and cannot be modified."
+}

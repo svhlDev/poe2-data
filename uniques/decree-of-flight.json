@@ -1,0 +1,22 @@
+{
+  "id": "decree-of-flight",
+  "name": "Decree of Flight",
+  "base": "ancient-leggings",
+  "base_name": "Ancient Leggings",
+  "item_class": "Boots",
+  "required_level": 65,
+  "implicit": [],
+  "explicit": [
+    "30 % increased Movement Speed",
+    "(150 - 200) % increased Armour and Energy Shield",
+    "(20 - 30) % faster Dodge Roll",
+    "Gain Guard equal to (10 - 20) % of missing Energy Shield for 4 seconds when you Dodge Roll",
+    "Maximum amount of Guard is based on maximum Energy Shield instead",
+    "Divine Flight",
+    "base is floating [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Decree_of_Flight",
+  "patch": "0.5.2"
+}

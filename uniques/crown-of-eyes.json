@@ -1,0 +1,20 @@
+{
+  "id": "crown-of-eyes",
+  "name": "Crown of Eyes",
+  "base": "vermeil-circlet",
+  "base_name": "Vermeil Circlet",
+  "item_class": "Helmets",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(100 - 140) % increased Energy Shield",
+    "+(150 - 200) to Accuracy Rating",
+    "+(10 - 15) to all Attributes",
+    "-10 % to Fire Resistance",
+    "Increases and Reductions to Spell damage also apply to Attacks"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Crown_of_Eyes",
+  "patch": "0.5.2"
+}

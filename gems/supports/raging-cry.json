@@ -1,0 +1,17 @@
+{
+  "id": "raging-cry",
+  "name": "Raging Cry",
+  "tags": [
+    "Support",
+    "Warcry"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Raging_Cry",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills grant 4 Rage per 5 Power of counted Enemies in range"
+  ],
+  "description": "Supports Warcry skills, causing them to grant you Rage on use depending on counted monster Power ."
+}

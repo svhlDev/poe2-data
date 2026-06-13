@@ -1,0 +1,2536 @@
+[
+  {
+    "id": "aberrant-sledge",
+    "name": "Aberrant Sledge",
+    "slug": "aberrant-sledge",
+    "item_class": "Two Hand Maces",
+    "path": "bases/aberrant-sledge.json"
+  },
+  {
+    "id": "abyss-tablet",
+    "name": "Abyss Tablet",
+    "slug": "abyss-tablet",
+    "item_class": "Tablet",
+    "path": "bases/abyss-tablet.json"
+  },
+  {
+    "id": "abyssal-signet",
+    "name": "Abyssal Signet",
+    "slug": "abyssal-signet",
+    "item_class": "Rings",
+    "path": "bases/abyssal-signet.json"
+  },
+  {
+    "id": "acrid-wand",
+    "name": "Acrid Wand",
+    "slug": "acrid-wand",
+    "item_class": "Wands",
+    "path": "bases/acrid-wand.json"
+  },
+  {
+    "id": "aged-cuffs",
+    "name": "Aged Cuffs",
+    "slug": "aged-cuffs",
+    "item_class": "Gloves",
+    "path": "bases/aged-cuffs.json"
+  },
+  {
+    "id": "altar-robe",
+    "name": "Altar Robe",
+    "slug": "altar-robe",
+    "item_class": "Body Armours",
+    "path": "bases/altar-robe.json"
+  },
+  {
+    "id": "amber-amulet",
+    "name": "Amber Amulet",
+    "slug": "amber-amulet",
+    "item_class": "Amulets",
+    "path": "bases/amber-amulet.json"
+  },
+  {
+    "id": "amethyst-ring",
+    "name": "Amethyst Ring",
+    "slug": "amethyst-ring",
+    "item_class": "Rings",
+    "path": "bases/amethyst-ring.json"
+  },
+  {
+    "id": "amphora-relic",
+    "name": "Amphora Relic",
+    "slug": "amphora-relic",
+    "item_class": "Relics",
+    "path": "bases/amphora-relic.json"
+  },
+  {
+    "id": "ancestral-mail",
+    "name": "Ancestral Mail",
+    "slug": "ancestral-mail",
+    "item_class": "Body Armours",
+    "path": "bases/ancestral-mail.json"
+  },
+  {
+    "id": "anchorite-garb",
+    "name": "Anchorite Garb",
+    "slug": "anchorite-garb",
+    "item_class": "Body Armours",
+    "path": "bases/anchorite-garb.json"
+  },
+  {
+    "id": "ancient-leggings",
+    "name": "Ancient Leggings",
+    "slug": "ancient-leggings",
+    "item_class": "Boots",
+    "path": "bases/ancient-leggings.json"
+  },
+  {
+    "id": "ancient-mail",
+    "name": "Ancient Mail",
+    "slug": "ancient-mail",
+    "item_class": "Body Armours",
+    "path": "bases/ancient-mail.json"
+  },
+  {
+    "id": "ancient-visor",
+    "name": "Ancient Visor",
+    "slug": "ancient-visor",
+    "item_class": "Helmets",
+    "path": "bases/ancient-visor.json"
+  },
+  {
+    "id": "antidote-charm",
+    "name": "Antidote Charm",
+    "slug": "antidote-charm",
+    "item_class": "Charms",
+    "path": "bases/antidote-charm.json"
+  },
+  {
+    "id": "antler-focus",
+    "name": "Antler Focus",
+    "slug": "antler-focus",
+    "item_class": "Foci",
+    "path": "bases/antler-focus.json"
+  },
+  {
+    "id": "armoured-cap",
+    "name": "Armoured Cap",
+    "slug": "armoured-cap",
+    "item_class": "Helmets",
+    "path": "bases/armoured-cap.json"
+  },
+  {
+    "id": "armoured-vest",
+    "name": "Armoured Vest",
+    "slug": "armoured-vest",
+    "item_class": "Body Armours",
+    "path": "bases/armoured-vest.json"
+  },
+  {
+    "id": "array-buckler",
+    "name": "Array Buckler",
+    "slug": "array-buckler",
+    "item_class": "Bucklers",
+    "path": "bases/array-buckler.json"
+  },
+  {
+    "id": "artillery-bow",
+    "name": "Artillery Bow",
+    "slug": "artillery-bow",
+    "item_class": "Bows",
+    "path": "bases/artillery-bow.json"
+  },
+  {
+    "id": "ashbark-talisman",
+    "name": "Ashbark Talisman",
+    "slug": "ashbark-talisman",
+    "item_class": "Talismans",
+    "path": "bases/ashbark-talisman.json"
+  },
+  {
+    "id": "ashen-staff",
+    "name": "Ashen Staff",
+    "slug": "ashen-staff",
+    "item_class": "Staves",
+    "path": "bases/ashen-staff.json"
+  },
+  {
+    "id": "assassin-garb",
+    "name": "Assassin Garb",
+    "slug": "assassin-garb",
+    "item_class": "Body Armours",
+    "path": "bases/assassin-garb.json"
+  },
+  {
+    "id": "attuned-wand",
+    "name": "Attuned Wand",
+    "slug": "attuned-wand",
+    "item_class": "Wands",
+    "path": "bases/attuned-wand.json"
+  },
+  {
+    "id": "azure-amulet",
+    "name": "Azure Amulet",
+    "slug": "azure-amulet",
+    "item_class": "Amulets",
+    "path": "bases/azure-amulet.json"
+  },
+  {
+    "id": "barbed-spear",
+    "name": "Barbed Spear",
+    "slug": "barbed-spear",
+    "item_class": "Spears",
+    "path": "bases/barbed-spear.json"
+  },
+  {
+    "id": "barricade-tower-shield",
+    "name": "Barricade Tower Shield",
+    "slug": "barricade-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/barricade-tower-shield.json"
+  },
+  {
+    "id": "beaded-circlet",
+    "name": "Beaded Circlet",
+    "slug": "beaded-circlet",
+    "item_class": "Helmets",
+    "path": "bases/beaded-circlet.json"
+  },
+  {
+    "id": "blacksteel-tower-shield",
+    "name": "Blacksteel Tower Shield",
+    "slug": "blacksteel-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/blacksteel-tower-shield.json"
+  },
+  {
+    "id": "blazon-crest-shield",
+    "name": "Blazon Crest Shield",
+    "slug": "blazon-crest-shield",
+    "item_class": "Shields",
+    "path": "bases/blazon-crest-shield.json"
+  },
+  {
+    "id": "bloodstone-amulet",
+    "name": "Bloodstone Amulet",
+    "slug": "bloodstone-amulet",
+    "item_class": "Amulets",
+    "path": "bases/bloodstone-amulet.json"
+  },
+  {
+    "id": "blunt-quiver",
+    "name": "Blunt Quiver",
+    "slug": "blunt-quiver",
+    "item_class": "Quivers",
+    "path": "bases/blunt-quiver.json"
+  },
+  {
+    "id": "bolstered-mitts",
+    "name": "Bolstered Mitts",
+    "slug": "bolstered-mitts",
+    "item_class": "Gloves",
+    "path": "bases/bolstered-mitts.json"
+  },
+  {
+    "id": "bombard-crossbow",
+    "name": "Bombard Crossbow",
+    "slug": "bombard-crossbow",
+    "item_class": "Crossbows",
+    "path": "bases/bombard-crossbow.json"
+  },
+  {
+    "id": "bone-raiment",
+    "name": "Bone Raiment",
+    "slug": "bone-raiment",
+    "item_class": "Body Armours",
+    "path": "bases/bone-raiment.json"
+  },
+  {
+    "id": "bone-wand",
+    "name": "Bone Wand",
+    "slug": "bone-wand",
+    "item_class": "Wands",
+    "path": "bases/bone-wand.json"
+  },
+  {
+    "id": "braced-sabatons",
+    "name": "Braced Sabatons",
+    "slug": "braced-sabatons",
+    "item_class": "Boots",
+    "path": "bases/braced-sabatons.json"
+  },
+  {
+    "id": "braced-tower-shield",
+    "name": "Braced Tower Shield",
+    "slug": "braced-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/braced-tower-shield.json"
+  },
+  {
+    "id": "breach-tablet",
+    "name": "Breach Tablet",
+    "slug": "breach-tablet",
+    "item_class": "Tablet",
+    "path": "bases/breach-tablet.json"
+  },
+  {
+    "id": "brimmed-helm",
+    "name": "Brimmed Helm",
+    "slug": "brimmed-helm",
+    "item_class": "Helmets",
+    "path": "bases/brimmed-helm.json"
+  },
+  {
+    "id": "broadhead-quiver",
+    "name": "Broadhead Quiver",
+    "slug": "broadhead-quiver",
+    "item_class": "Quivers",
+    "path": "bases/broadhead-quiver.json"
+  },
+  {
+    "id": "bronze-greaves",
+    "name": "Bronze Greaves",
+    "slug": "bronze-greaves",
+    "item_class": "Boots",
+    "path": "bases/bronze-greaves.json"
+  },
+  {
+    "id": "burnished-gauntlets",
+    "name": "Burnished Gauntlets",
+    "slug": "burnished-gauntlets",
+    "item_class": "Gloves",
+    "path": "bases/burnished-gauntlets.json"
+  },
+  {
+    "id": "chain-mail",
+    "name": "Chain Mail",
+    "slug": "chain-mail",
+    "item_class": "Body Armours",
+    "path": "bases/chain-mail.json"
+  },
+  {
+    "id": "chain-tiara",
+    "name": "Chain Tiara",
+    "slug": "chain-tiara",
+    "item_class": "Helmets",
+    "path": "bases/chain-tiara.json"
+  },
+  {
+    "id": "champion-cuirass",
+    "name": "Champion Cuirass",
+    "slug": "champion-cuirass",
+    "item_class": "Body Armours",
+    "path": "bases/champion-cuirass.json"
+  },
+  {
+    "id": "changeling-talisman",
+    "name": "Changeling Talisman",
+    "slug": "changeling-talisman",
+    "item_class": "Talismans",
+    "path": "bases/changeling-talisman.json"
+  },
+  {
+    "id": "chiming-staff",
+    "name": "Chiming Staff",
+    "slug": "chiming-staff",
+    "item_class": "Staves",
+    "path": "bases/chiming-staff.json"
+  },
+  {
+    "id": "cinched-boots",
+    "name": "Cinched Boots",
+    "slug": "cinched-boots",
+    "item_class": "Boots",
+    "path": "bases/cinched-boots.json"
+  },
+  {
+    "id": "cleric-vestments",
+    "name": "Cleric Vestments",
+    "slug": "cleric-vestments",
+    "item_class": "Body Armours",
+    "path": "bases/cleric-vestments.json"
+  },
+  {
+    "id": "cloaked-mail",
+    "name": "Cloaked Mail",
+    "slug": "cloaked-mail",
+    "item_class": "Body Armours",
+    "path": "bases/cloaked-mail.json"
+  },
+  {
+    "id": "closed-helm",
+    "name": "Closed Helm",
+    "slug": "closed-helm",
+    "item_class": "Helmets",
+    "path": "bases/closed-helm.json"
+  },
+  {
+    "id": "composite-bow",
+    "name": "Composite Bow",
+    "slug": "composite-bow",
+    "item_class": "Bows",
+    "path": "bases/composite-bow.json"
+  },
+  {
+    "id": "conqueror-plate",
+    "name": "Conqueror Plate",
+    "slug": "conqueror-plate",
+    "item_class": "Body Armours",
+    "path": "bases/conqueror-plate.json"
+  },
+  {
+    "id": "corsair-cap",
+    "name": "Corsair Cap",
+    "slug": "corsair-cap",
+    "item_class": "Helmets",
+    "path": "bases/corsair-cap.json"
+  },
+  {
+    "id": "corvus-mantle",
+    "name": "Corvus Mantle",
+    "slug": "corvus-mantle",
+    "item_class": "Body Armours",
+    "path": "bases/corvus-mantle.json"
+  },
+  {
+    "id": "covered-sabatons",
+    "name": "Covered Sabatons",
+    "slug": "covered-sabatons",
+    "item_class": "Boots",
+    "path": "bases/covered-sabatons.json"
+  },
+  {
+    "id": "covert-hood",
+    "name": "Covert Hood",
+    "slug": "covert-hood",
+    "item_class": "Helmets",
+    "path": "bases/covert-hood.json"
+  },
+  {
+    "id": "cowled-helm",
+    "name": "Cowled Helm",
+    "slug": "cowled-helm",
+    "item_class": "Helmets",
+    "path": "bases/cowled-helm.json"
+  },
+  {
+    "id": "crackling-quarterstaff",
+    "name": "Crackling Quarterstaff",
+    "slug": "crackling-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "bases/crackling-quarterstaff.json"
+  },
+  {
+    "id": "crescent-quarterstaff",
+    "name": "Crescent Quarterstaff",
+    "slug": "crescent-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "bases/crescent-quarterstaff.json"
+  },
+  {
+    "id": "crescent-targe",
+    "name": "Crescent Targe",
+    "slug": "crescent-targe",
+    "item_class": "Shields",
+    "path": "bases/crescent-targe.json"
+  },
+  {
+    "id": "crimson-amulet",
+    "name": "Crimson Amulet",
+    "slug": "crimson-amulet",
+    "item_class": "Amulets",
+    "path": "bases/crimson-amulet.json"
+  },
+  {
+    "id": "crucible-tower-shield",
+    "name": "Crucible Tower Shield",
+    "slug": "crucible-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/crucible-tower-shield.json"
+  },
+  {
+    "id": "crude-bow",
+    "name": "Crude Bow",
+    "slug": "crude-bow",
+    "item_class": "Bows",
+    "path": "bases/crude-bow.json"
+  },
+  {
+    "id": "crumbling-maul",
+    "name": "Crumbling Maul",
+    "slug": "crumbling-maul",
+    "item_class": "Two Hand Maces",
+    "path": "bases/crumbling-maul.json"
+  },
+  {
+    "id": "crystal-focus",
+    "name": "Crystal Focus",
+    "slug": "crystal-focus",
+    "item_class": "Foci",
+    "path": "bases/crystal-focus.json"
+  },
+  {
+    "id": "cultist-crown",
+    "name": "Cultist Crown",
+    "slug": "cultist-crown",
+    "item_class": "Helmets",
+    "path": "bases/cultist-crown.json"
+  },
+  {
+    "id": "cultist-greathammer",
+    "name": "Cultist Greathammer",
+    "slug": "cultist-greathammer",
+    "item_class": "Two Hand Maces",
+    "path": "bases/cultist-greathammer.json"
+  },
+  {
+    "id": "death-mask",
+    "name": "Death Mask",
+    "slug": "death-mask",
+    "item_class": "Helmets",
+    "path": "bases/death-mask.json"
+  },
+  {
+    "id": "decorated-helm",
+    "name": "Decorated Helm",
+    "slug": "decorated-helm",
+    "item_class": "Helmets",
+    "path": "bases/decorated-helm.json"
+  },
+  {
+    "id": "delirium-tablet",
+    "name": "Delirium Tablet",
+    "slug": "delirium-tablet",
+    "item_class": "Tablet",
+    "path": "bases/delirium-tablet.json"
+  },
+  {
+    "id": "desolate-crossbow",
+    "name": "Desolate Crossbow",
+    "slug": "desolate-crossbow",
+    "item_class": "Crossbows",
+    "path": "bases/desolate-crossbow.json"
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond",
+    "slug": "diamond",
+    "item_class": "Jewels",
+    "path": "bases/diamond.json"
+  },
+  {
+    "id": "double-belt",
+    "name": "Double Belt",
+    "slug": "double-belt",
+    "item_class": "Belts",
+    "path": "bases/double-belt.json"
+  },
+  {
+    "id": "doubled-gauntlets",
+    "name": "Doubled Gauntlets",
+    "slug": "doubled-gauntlets",
+    "item_class": "Gloves",
+    "path": "bases/doubled-gauntlets.json"
+  },
+  {
+    "id": "dousing-charm",
+    "name": "Dousing Charm",
+    "slug": "dousing-charm",
+    "item_class": "Charms",
+    "path": "bases/dousing-charm.json"
+  },
+  {
+    "id": "dyad-crossbow",
+    "name": "Dyad Crossbow",
+    "slug": "dyad-crossbow",
+    "item_class": "Crossbows",
+    "path": "bases/dyad-crossbow.json"
+  },
+  {
+    "id": "elementalist-robe",
+    "name": "Elementalist Robe",
+    "slug": "elementalist-robe",
+    "item_class": "Body Armours",
+    "path": "bases/elementalist-robe.json"
+  },
+  {
+    "id": "elite-greathelm",
+    "name": "Elite Greathelm",
+    "slug": "elite-greathelm",
+    "item_class": "Helmets",
+    "path": "bases/elite-greathelm.json"
+  },
+  {
+    "id": "emblem-crest-shield",
+    "name": "Emblem Crest Shield",
+    "slug": "emblem-crest-shield",
+    "item_class": "Shields",
+    "path": "bases/emblem-crest-shield.json"
+  },
+  {
+    "id": "embossed-boots",
+    "name": "Embossed Boots",
+    "slug": "embossed-boots",
+    "item_class": "Boots",
+    "path": "bases/embossed-boots.json"
+  },
+  {
+    "id": "embroidered-gloves",
+    "name": "Embroidered Gloves",
+    "slug": "embroidered-gloves",
+    "item_class": "Gloves",
+    "path": "bases/embroidered-gloves.json"
+  },
+  {
+    "id": "emerald-ring",
+    "name": "Emerald Ring",
+    "slug": "emerald-ring",
+    "item_class": "Rings",
+    "path": "bases/emerald-ring.json"
+  },
+  {
+    "id": "engraved-bracers",
+    "name": "Engraved Bracers",
+    "slug": "engraved-bracers",
+    "item_class": "Gloves",
+    "path": "bases/engraved-bracers.json"
+  },
+  {
+    "id": "engraved-focus",
+    "name": "Engraved Focus",
+    "slug": "engraved-focus",
+    "item_class": "Foci",
+    "path": "bases/engraved-focus.json"
+  },
+  {
+    "id": "enlightened-robe",
+    "name": "Enlightened Robe",
+    "slug": "enlightened-robe",
+    "item_class": "Body Armours",
+    "path": "bases/enlightened-robe.json"
+  },
+  {
+    "id": "execratus-hammer",
+    "name": "Execratus Hammer",
+    "slug": "execratus-hammer",
+    "item_class": "One Hand Maces",
+    "path": "bases/execratus-hammer.json"
+  },
+  {
+    "id": "expedition-tablet",
+    "name": "Expedition Tablet",
+    "slug": "expedition-tablet",
+    "item_class": "Tablet",
+    "path": "bases/expedition-tablet.json"
+  },
+  {
+    "id": "explorer-armour",
+    "name": "Explorer Armour",
+    "slug": "explorer-armour",
+    "item_class": "Body Armours",
+    "path": "bases/explorer-armour.json"
+  },
+  {
+    "id": "exquisite-vest",
+    "name": "Exquisite Vest",
+    "slug": "exquisite-vest",
+    "item_class": "Body Armours",
+    "path": "bases/exquisite-vest.json"
+  },
+  {
+    "id": "face-mask",
+    "name": "Face Mask",
+    "slug": "face-mask",
+    "item_class": "Helmets",
+    "path": "bases/face-mask.json"
+  },
+  {
+    "id": "familial-talisman",
+    "name": "Familial Talisman",
+    "slug": "familial-talisman",
+    "item_class": "Talismans",
+    "path": "bases/familial-talisman.json"
+  },
+  {
+    "id": "fanatic-bow",
+    "name": "Fanatic Bow",
+    "slug": "fanatic-bow",
+    "item_class": "Bows",
+    "path": "bases/fanatic-bow.json"
+  },
+  {
+    "id": "feathered-robe",
+    "name": "Feathered Robe",
+    "slug": "feathered-robe",
+    "item_class": "Body Armours",
+    "path": "bases/feathered-robe.json"
+  },
+  {
+    "id": "feathered-sandals",
+    "name": "Feathered Sandals",
+    "slug": "feathered-sandals",
+    "item_class": "Boots",
+    "path": "bases/feathered-sandals.json"
+  },
+  {
+    "id": "feathered-tiara",
+    "name": "Feathered Tiara",
+    "slug": "feathered-tiara",
+    "item_class": "Helmets",
+    "path": "bases/feathered-tiara.json"
+  },
+  {
+    "id": "felled-greatclub",
+    "name": "Felled Greatclub",
+    "slug": "felled-greatclub",
+    "item_class": "Two Hand Maces",
+    "path": "bases/felled-greatclub.json"
+  },
+  {
+    "id": "felt-cap",
+    "name": "Felt Cap",
+    "slug": "felt-cap",
+    "item_class": "Helmets",
+    "path": "bases/felt-cap.json"
+  },
+  {
+    "id": "fierce-greathelm",
+    "name": "Fierce Greathelm",
+    "slug": "fierce-greathelm",
+    "item_class": "Helmets",
+    "path": "bases/fierce-greathelm.json"
+  },
+  {
+    "id": "fine-belt",
+    "name": "Fine Belt",
+    "slug": "fine-belt",
+    "item_class": "Belts",
+    "path": "bases/fine-belt.json"
+  },
+  {
+    "id": "fine-bracers",
+    "name": "Fine Bracers",
+    "slug": "fine-bracers",
+    "item_class": "Gloves",
+    "path": "bases/fine-bracers.json"
+  },
+  {
+    "id": "fire-quiver",
+    "name": "Fire Quiver",
+    "slug": "fire-quiver",
+    "item_class": "Quivers",
+    "path": "bases/fire-quiver.json"
+  },
+  {
+    "id": "firm-bracers",
+    "name": "Firm Bracers",
+    "slug": "firm-bracers",
+    "item_class": "Gloves",
+    "path": "bases/firm-bracers.json"
+  },
+  {
+    "id": "flanged-mace",
+    "name": "Flanged Mace",
+    "slug": "flanged-mace",
+    "item_class": "One Hand Maces",
+    "path": "bases/flanged-mace.json"
+  },
+  {
+    "id": "forge-maul",
+    "name": "Forge Maul",
+    "slug": "forge-maul",
+    "item_class": "Two Hand Maces",
+    "path": "bases/forge-maul.json"
+  },
+  {
+    "id": "forked-spear",
+    "name": "Forked Spear",
+    "slug": "forked-spear",
+    "item_class": "Spears",
+    "path": "bases/forked-spear.json"
+  },
+  {
+    "id": "fortress-tower-shield",
+    "name": "Fortress Tower Shield",
+    "slug": "fortress-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/fortress-tower-shield.json"
+  },
+  {
+    "id": "full-plate",
+    "name": "Full Plate",
+    "slug": "full-plate",
+    "item_class": "Body Armours",
+    "path": "bases/full-plate.json"
+  },
+  {
+    "id": "fur-plate",
+    "name": "Fur Plate",
+    "slug": "fur-plate",
+    "item_class": "Body Armours",
+    "path": "bases/fur-plate.json"
+  },
+  {
+    "id": "furtive-wraps",
+    "name": "Furtive Wraps",
+    "slug": "furtive-wraps",
+    "item_class": "Gloves",
+    "path": "bases/furtive-wraps.json"
+  },
+  {
+    "id": "gargantuan-life-flask",
+    "name": "Gargantuan Life Flask",
+    "slug": "gargantuan-life-flask",
+    "item_class": "Life Flasks",
+    "path": "bases/gargantuan-life-flask.json"
+  },
+  {
+    "id": "gargantuan-mana-flask",
+    "name": "Gargantuan Mana Flask",
+    "slug": "gargantuan-mana-flask",
+    "item_class": "Mana Flasks",
+    "path": "bases/gargantuan-mana-flask.json"
+  },
+  {
+    "id": "garment",
+    "name": "Garment",
+    "slug": "garment",
+    "item_class": "Body Armours",
+    "path": "bases/garment.json"
+  },
+  {
+    "id": "gauze-wraps",
+    "name": "Gauze Wraps",
+    "slug": "gauze-wraps",
+    "item_class": "Gloves",
+    "path": "bases/gauze-wraps.json"
+  },
+  {
+    "id": "gelid-staff",
+    "name": "Gelid Staff",
+    "slug": "gelid-staff",
+    "item_class": "Staves",
+    "path": "bases/gelid-staff.json"
+  },
+  {
+    "id": "giant-maul",
+    "name": "Giant Maul",
+    "slug": "giant-maul",
+    "item_class": "Two Hand Maces",
+    "path": "bases/giant-maul.json"
+  },
+  {
+    "id": "gilded-vestments",
+    "name": "Gilded Vestments",
+    "slug": "gilded-vestments",
+    "item_class": "Body Armours",
+    "path": "bases/gilded-vestments.json"
+  },
+  {
+    "id": "gold-amulet",
+    "name": "Gold Amulet",
+    "slug": "gold-amulet",
+    "item_class": "Amulets",
+    "path": "bases/gold-amulet.json"
+  },
+  {
+    "id": "gold-circlet",
+    "name": "Gold Circlet",
+    "slug": "gold-circlet",
+    "item_class": "Helmets",
+    "path": "bases/gold-circlet.json"
+  },
+  {
+    "id": "gold-ring",
+    "name": "Gold Ring",
+    "slug": "gold-ring",
+    "item_class": "Rings",
+    "path": "bases/gold-ring.json"
+  },
+  {
+    "id": "goldcast-cuffs",
+    "name": "Goldcast Cuffs",
+    "slug": "goldcast-cuffs",
+    "item_class": "Gloves",
+    "path": "bases/goldcast-cuffs.json"
+  },
+  {
+    "id": "golden-charm",
+    "name": "Golden Charm",
+    "slug": "golden-charm",
+    "item_class": "Charms",
+    "path": "bases/golden-charm.json"
+  },
+  {
+    "id": "golden-visage",
+    "name": "Golden Visage",
+    "slug": "golden-visage",
+    "item_class": "Helmets",
+    "path": "bases/golden-visage.json"
+  },
+  {
+    "id": "gothic-quarterstaff",
+    "name": "Gothic Quarterstaff",
+    "slug": "gothic-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "bases/gothic-quarterstaff.json"
+  },
+  {
+    "id": "grand-cuisses",
+    "name": "Grand Cuisses",
+    "slug": "grand-cuisses",
+    "item_class": "Boots",
+    "path": "bases/grand-cuisses.json"
+  },
+  {
+    "id": "grand-manchettes",
+    "name": "Grand Manchettes",
+    "slug": "grand-manchettes",
+    "item_class": "Gloves",
+    "path": "bases/grand-manchettes.json"
+  },
+  {
+    "id": "grand-regalia",
+    "name": "Grand Regalia",
+    "slug": "grand-regalia",
+    "item_class": "Body Armours",
+    "path": "bases/grand-regalia.json"
+  },
+  {
+    "id": "grand-spear",
+    "name": "Grand Spear",
+    "slug": "grand-spear",
+    "item_class": "Spears",
+    "path": "bases/grand-spear.json"
+  },
+  {
+    "id": "grand-visage",
+    "name": "Grand Visage",
+    "slug": "grand-visage",
+    "item_class": "Helmets",
+    "path": "bases/grand-visage.json"
+  },
+  {
+    "id": "grounding-charm",
+    "name": "Grounding Charm",
+    "slug": "grounding-charm",
+    "item_class": "Charms",
+    "path": "bases/grounding-charm.json"
+  },
+  {
+    "id": "guarded-helm",
+    "name": "Guarded Helm",
+    "slug": "guarded-helm",
+    "item_class": "Helmets",
+    "path": "bases/guarded-helm.json"
+  },
+  {
+    "id": "hardwood-spear",
+    "name": "Hardwood Spear",
+    "slug": "hardwood-spear",
+    "item_class": "Spears",
+    "path": "bases/hardwood-spear.json"
+  },
+  {
+    "id": "hardwood-targe",
+    "name": "Hardwood Targe",
+    "slug": "hardwood-targe",
+    "item_class": "Shields",
+    "path": "bases/hardwood-targe.json"
+  },
+  {
+    "id": "havoc-raiment",
+    "name": "Havoc Raiment",
+    "slug": "havoc-raiment",
+    "item_class": "Body Armours",
+    "path": "bases/havoc-raiment.json"
+  },
+  {
+    "id": "heartwood-shortbow",
+    "name": "Heartwood Shortbow",
+    "slug": "heartwood-shortbow",
+    "item_class": "Bows",
+    "path": "bases/heartwood-shortbow.json"
+  },
+  {
+    "id": "heavy-belt",
+    "name": "Heavy Belt",
+    "slug": "heavy-belt",
+    "item_class": "Belts",
+    "path": "bases/heavy-belt.json"
+  },
+  {
+    "id": "heavy-bow",
+    "name": "Heavy Bow",
+    "slug": "heavy-bow",
+    "item_class": "Bows",
+    "path": "bases/heavy-bow.json"
+  },
+  {
+    "id": "heavy-crown",
+    "name": "Heavy Crown",
+    "slug": "heavy-crown",
+    "item_class": "Helmets",
+    "path": "bases/heavy-crown.json"
+  },
+  {
+    "id": "helix-spear",
+    "name": "Helix Spear",
+    "slug": "helix-spear",
+    "item_class": "Spears",
+    "path": "bases/helix-spear.json"
+  },
+  {
+    "id": "heraldric-tower-shield",
+    "name": "Heraldric Tower Shield",
+    "slug": "heraldric-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/heraldric-tower-shield.json"
+  },
+  {
+    "id": "hermit-garb",
+    "name": "Hermit Garb",
+    "slug": "hermit-garb",
+    "item_class": "Body Armours",
+    "path": "bases/hermit-garb.json"
+  },
+  {
+    "id": "heroic-armour",
+    "name": "Heroic Armour",
+    "slug": "heroic-armour",
+    "item_class": "Body Armours",
+    "path": "bases/heroic-armour.json"
+  },
+  {
+    "id": "hewn-mask",
+    "name": "Hewn Mask",
+    "slug": "hewn-mask",
+    "item_class": "Helmets",
+    "path": "bases/hewn-mask.json"
+  },
+  {
+    "id": "hexers-robe",
+    "name": "Hexer's Robe",
+    "slug": "hexers-robe",
+    "item_class": "Body Armours",
+    "path": "bases/hexers-robe.json"
+  },
+  {
+    "id": "hooded-mask",
+    "name": "Hooded Mask",
+    "slug": "hooded-mask",
+    "item_class": "Helmets",
+    "path": "bases/hooded-mask.json"
+  },
+  {
+    "id": "horned-crown",
+    "name": "Horned Crown",
+    "slug": "horned-crown",
+    "item_class": "Helmets",
+    "path": "bases/horned-crown.json"
+  },
+  {
+    "id": "hunter-hood",
+    "name": "Hunter Hood",
+    "slug": "hunter-hood",
+    "item_class": "Helmets",
+    "path": "bases/hunter-hood.json"
+  },
+  {
+    "id": "hunting-shoes",
+    "name": "Hunting Shoes",
+    "slug": "hunting-shoes",
+    "item_class": "Boots",
+    "path": "bases/hunting-shoes.json"
+  },
+  {
+    "id": "hunting-spear",
+    "name": "Hunting Spear",
+    "slug": "hunting-spear",
+    "item_class": "Spears",
+    "path": "bases/hunting-spear.json"
+  },
+  {
+    "id": "incense-relic",
+    "name": "Incense Relic",
+    "slug": "incense-relic",
+    "item_class": "Relics",
+    "path": "bases/incense-relic.json"
+  },
+  {
+    "id": "intricate-crest-shield",
+    "name": "Intricate Crest Shield",
+    "slug": "intricate-crest-shield",
+    "item_class": "Shields",
+    "path": "bases/intricate-crest-shield.json"
+  },
+  {
+    "id": "intricate-gloves",
+    "name": "Intricate Gloves",
+    "slug": "intricate-gloves",
+    "item_class": "Gloves",
+    "path": "bases/intricate-gloves.json"
+  },
+  {
+    "id": "iron-buckler",
+    "name": "Iron Buckler",
+    "slug": "iron-buckler",
+    "item_class": "Bucklers",
+    "path": "bases/iron-buckler.json"
+  },
+  {
+    "id": "iron-crown",
+    "name": "Iron Crown",
+    "slug": "iron-crown",
+    "item_class": "Helmets",
+    "path": "bases/iron-crown.json"
+  },
+  {
+    "id": "iron-cuirass",
+    "name": "Iron Cuirass",
+    "slug": "iron-cuirass",
+    "item_class": "Body Armours",
+    "path": "bases/iron-cuirass.json"
+  },
+  {
+    "id": "iron-greaves",
+    "name": "Iron Greaves",
+    "slug": "iron-greaves",
+    "item_class": "Boots",
+    "path": "bases/iron-greaves.json"
+  },
+  {
+    "id": "iron-ring",
+    "name": "Iron Ring",
+    "slug": "iron-ring",
+    "item_class": "Rings",
+    "path": "bases/iron-ring.json"
+  },
+  {
+    "id": "ironhead-spear",
+    "name": "Ironhead Spear",
+    "slug": "ironhead-spear",
+    "item_class": "Spears",
+    "path": "bases/ironhead-spear.json"
+  },
+  {
+    "id": "irradiated-tablet",
+    "name": "Irradiated Tablet",
+    "slug": "irradiated-tablet",
+    "item_class": "Tablet",
+    "path": "bases/irradiated-tablet.json"
+  },
+  {
+    "id": "jade-amulet",
+    "name": "Jade Amulet",
+    "slug": "jade-amulet",
+    "item_class": "Amulets",
+    "path": "bases/jade-amulet.json"
+  },
+  {
+    "id": "jade-tiara",
+    "name": "Jade Tiara",
+    "slug": "jade-tiara",
+    "item_class": "Helmets",
+    "path": "bases/jade-tiara.json"
+  },
+  {
+    "id": "jewelled-gloves",
+    "name": "Jewelled Gloves",
+    "slug": "jewelled-gloves",
+    "item_class": "Gloves",
+    "path": "bases/jewelled-gloves.json"
+  },
+  {
+    "id": "jingling-crest-shield",
+    "name": "Jingling Crest Shield",
+    "slug": "jingling-crest-shield",
+    "item_class": "Shields",
+    "path": "bases/jingling-crest-shield.json"
+  },
+  {
+    "id": "kalguuran-cuffs",
+    "name": "Kalguuran Cuffs",
+    "slug": "kalguuran-cuffs",
+    "item_class": "Gloves",
+    "path": "bases/kalguuran-cuffs.json"
+  },
+  {
+    "id": "kalguuran-forgehammer",
+    "name": "Kalguuran Forgehammer",
+    "slug": "kalguuran-forgehammer",
+    "item_class": "One Hand Maces",
+    "path": "bases/kalguuran-forgehammer.json"
+  },
+  {
+    "id": "keth-raiment",
+    "name": "Keth Raiment",
+    "slug": "keth-raiment",
+    "item_class": "Body Armours",
+    "path": "bases/keth-raiment.json"
+  },
+  {
+    "id": "knight-armour",
+    "name": "Knight Armour",
+    "slug": "knight-armour",
+    "item_class": "Body Armours",
+    "path": "bases/knight-armour.json"
+  },
+  {
+    "id": "lace-hood",
+    "name": "Lace Hood",
+    "slug": "lace-hood",
+    "item_class": "Helmets",
+    "path": "bases/lace-hood.json"
+  },
+  {
+    "id": "laced-boots",
+    "name": "Laced Boots",
+    "slug": "laced-boots",
+    "item_class": "Boots",
+    "path": "bases/laced-boots.json"
+  },
+  {
+    "id": "lapis-amulet",
+    "name": "Lapis Amulet",
+    "slug": "lapis-amulet",
+    "item_class": "Amulets",
+    "path": "bases/lapis-amulet.json"
+  },
+  {
+    "id": "lattice-sandals",
+    "name": "Lattice Sandals",
+    "slug": "lattice-sandals",
+    "item_class": "Boots",
+    "path": "bases/lattice-sandals.json"
+  },
+  {
+    "id": "layered-gauntlets",
+    "name": "Layered Gauntlets",
+    "slug": "layered-gauntlets",
+    "item_class": "Gloves",
+    "path": "bases/layered-gauntlets.json"
+  },
+  {
+    "id": "lazuli-ring",
+    "name": "Lazuli Ring",
+    "slug": "lazuli-ring",
+    "item_class": "Rings",
+    "path": "bases/lazuli-ring.json"
+  },
+  {
+    "id": "leaden-greathammer",
+    "name": "Leaden Greathammer",
+    "slug": "leaden-greathammer",
+    "item_class": "Two Hand Maces",
+    "path": "bases/leaden-greathammer.json"
+  },
+  {
+    "id": "leather-buckler",
+    "name": "Leather Buckler",
+    "slug": "leather-buckler",
+    "item_class": "Bucklers",
+    "path": "bases/leather-buckler.json"
+  },
+  {
+    "id": "leather-vest",
+    "name": "Leather Vest",
+    "slug": "leather-vest",
+    "item_class": "Body Armours",
+    "path": "bases/leather-vest.json"
+  },
+  {
+    "id": "linen-belt",
+    "name": "Linen Belt",
+    "slug": "linen-belt",
+    "item_class": "Belts",
+    "path": "bases/linen-belt.json"
+  },
+  {
+    "id": "linen-wraps",
+    "name": "Linen Wraps",
+    "slug": "linen-wraps",
+    "item_class": "Gloves",
+    "path": "bases/linen-wraps.json"
+  },
+  {
+    "id": "lizardscale-boots",
+    "name": "Lizardscale Boots",
+    "slug": "lizardscale-boots",
+    "item_class": "Boots",
+    "path": "bases/lizardscale-boots.json"
+  },
+  {
+    "id": "long-belt",
+    "name": "Long Belt",
+    "slug": "long-belt",
+    "item_class": "Belts",
+    "path": "bases/long-belt.json"
+  },
+  {
+    "id": "long-quarterstaff",
+    "name": "Long Quarterstaff",
+    "slug": "long-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "bases/long-quarterstaff.json"
+  },
+  {
+    "id": "lumbering-talisman",
+    "name": "Lumbering Talisman",
+    "slug": "lumbering-talisman",
+    "item_class": "Talismans",
+    "path": "bases/lumbering-talisman.json"
+  },
+  {
+    "id": "lunar-amulet",
+    "name": "Lunar Amulet",
+    "slug": "lunar-amulet",
+    "item_class": "Amulets",
+    "path": "bases/lunar-amulet.json"
+  },
+  {
+    "id": "magus-tiara",
+    "name": "Magus Tiara",
+    "slug": "magus-tiara",
+    "item_class": "Helmets",
+    "path": "bases/magus-tiara.json"
+  },
+  {
+    "id": "mail-belt",
+    "name": "Mail Belt",
+    "slug": "mail-belt",
+    "item_class": "Belts",
+    "path": "bases/mail-belt.json"
+  },
+  {
+    "id": "mail-sabatons",
+    "name": "Mail Sabatons",
+    "slug": "mail-sabatons",
+    "item_class": "Boots",
+    "path": "bases/mail-sabatons.json"
+  },
+  {
+    "id": "mail-vestments",
+    "name": "Mail Vestments",
+    "slug": "mail-vestments",
+    "item_class": "Body Armours",
+    "path": "bases/mail-vestments.json"
+  },
+  {
+    "id": "makeshift-crossbow",
+    "name": "Makeshift Crossbow",
+    "slug": "makeshift-crossbow",
+    "item_class": "Crossbows",
+    "path": "bases/makeshift-crossbow.json"
+  },
+  {
+    "id": "marabout-garb",
+    "name": "Marabout Garb",
+    "slug": "marabout-garb",
+    "item_class": "Body Armours",
+    "path": "bases/marabout-garb.json"
+  },
+  {
+    "id": "maraketh-cuirass",
+    "name": "Maraketh Cuirass",
+    "slug": "maraketh-cuirass",
+    "item_class": "Body Armours",
+    "path": "bases/maraketh-cuirass.json"
+  },
+  {
+    "id": "marching-mace",
+    "name": "Marching Mace",
+    "slug": "marching-mace",
+    "item_class": "One Hand Maces",
+    "path": "bases/marching-mace.json"
+  },
+  {
+    "id": "martyr-crown",
+    "name": "Martyr Crown",
+    "slug": "martyr-crown",
+    "item_class": "Helmets",
+    "path": "bases/martyr-crown.json"
+  },
+  {
+    "id": "morning-star",
+    "name": "Morning Star",
+    "slug": "morning-star",
+    "item_class": "One Hand Maces",
+    "path": "bases/morning-star.json"
+  },
+  {
+    "id": "moulded-mitts",
+    "name": "Moulded Mitts",
+    "slug": "moulded-mitts",
+    "item_class": "Gloves",
+    "path": "bases/moulded-mitts.json"
+  },
+  {
+    "id": "nettle-talisman",
+    "name": "Nettle Talisman",
+    "slug": "nettle-talisman",
+    "item_class": "Talismans",
+    "path": "bases/nettle-talisman.json"
+  },
+  {
+    "id": "oak-greathammer",
+    "name": "Oak Greathammer",
+    "slug": "oak-greathammer",
+    "item_class": "Two Hand Maces",
+    "path": "bases/oak-greathammer.json"
+  },
+  {
+    "id": "omen-crest-shield",
+    "name": "Omen Crest Shield",
+    "slug": "omen-crest-shield",
+    "item_class": "Shields",
+    "path": "bases/omen-crest-shield.json"
+  },
+  {
+    "id": "omen-sceptre",
+    "name": "Omen Sceptre",
+    "slug": "omen-sceptre",
+    "item_class": "Sceptres",
+    "path": "bases/omen-sceptre.json"
+  },
+  {
+    "id": "ornate-belt",
+    "name": "Ornate Belt",
+    "slug": "ornate-belt",
+    "item_class": "Belts",
+    "path": "bases/ornate-belt.json"
+  },
+  {
+    "id": "ornate-buckler",
+    "name": "Ornate Buckler",
+    "slug": "ornate-buckler",
+    "item_class": "Bucklers",
+    "path": "bases/ornate-buckler.json"
+  },
+  {
+    "id": "ornate-gauntlets",
+    "name": "Ornate Gauntlets",
+    "slug": "ornate-gauntlets",
+    "item_class": "Gloves",
+    "path": "bases/ornate-gauntlets.json"
+  },
+  {
+    "id": "ornate-ringmail",
+    "name": "Ornate Ringmail",
+    "slug": "ornate-ringmail",
+    "item_class": "Body Armours",
+    "path": "bases/ornate-ringmail.json"
+  },
+  {
+    "id": "overseer-tablet",
+    "name": "Overseer Tablet",
+    "slug": "overseer-tablet",
+    "item_class": "Tablet",
+    "path": "bases/overseer-tablet.json"
+  },
+  {
+    "id": "painted-tower-shield",
+    "name": "Painted Tower Shield",
+    "slug": "painted-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/painted-tower-shield.json"
+  },
+  {
+    "id": "pathfinder-coat",
+    "name": "Pathfinder Coat",
+    "slug": "pathfinder-coat",
+    "item_class": "Body Armours",
+    "path": "bases/pathfinder-coat.json"
+  },
+  {
+    "id": "pauascale-gloves",
+    "name": "Pauascale Gloves",
+    "slug": "pauascale-gloves",
+    "item_class": "Gloves",
+    "path": "bases/pauascale-gloves.json"
+  },
+  {
+    "id": "pearl-ring",
+    "name": "Pearl Ring",
+    "slug": "pearl-ring",
+    "item_class": "Rings",
+    "path": "bases/pearl-ring.json"
+  },
+  {
+    "id": "penetrating-quiver",
+    "name": "Penetrating Quiver",
+    "slug": "penetrating-quiver",
+    "item_class": "Quivers",
+    "path": "bases/penetrating-quiver.json"
+  },
+  {
+    "id": "perching-staff",
+    "name": "Perching Staff",
+    "slug": "perching-staff",
+    "item_class": "Staves",
+    "path": "bases/perching-staff.json"
+  },
+  {
+    "id": "permafrost-staff",
+    "name": "Permafrost Staff",
+    "slug": "permafrost-staff",
+    "item_class": "Staves",
+    "path": "bases/permafrost-staff.json"
+  },
+  {
+    "id": "pilgrim-vestments",
+    "name": "Pilgrim Vestments",
+    "slug": "pilgrim-vestments",
+    "item_class": "Body Armours",
+    "path": "bases/pilgrim-vestments.json"
+  },
+  {
+    "id": "plate-belt",
+    "name": "Plate Belt",
+    "slug": "plate-belt",
+    "item_class": "Belts",
+    "path": "bases/plate-belt.json"
+  },
+  {
+    "id": "plate-gauntlets",
+    "name": "Plate Gauntlets",
+    "slug": "plate-gauntlets",
+    "item_class": "Gloves",
+    "path": "bases/plate-gauntlets.json"
+  },
+  {
+    "id": "plated-buckler",
+    "name": "Plated Buckler",
+    "slug": "plated-buckler",
+    "item_class": "Bucklers",
+    "path": "bases/plated-buckler.json"
+  },
+  {
+    "id": "plated-vestments",
+    "name": "Plated Vestments",
+    "slug": "plated-vestments",
+    "item_class": "Body Armours",
+    "path": "bases/plated-vestments.json"
+  },
+  {
+    "id": "pointed-maul",
+    "name": "Pointed Maul",
+    "slug": "pointed-maul",
+    "item_class": "Two Hand Maces",
+    "path": "bases/pointed-maul.json"
+  },
+  {
+    "id": "primal-markings",
+    "name": "Primal Markings",
+    "slug": "primal-markings",
+    "item_class": "Body Armours",
+    "path": "bases/primal-markings.json"
+  },
+  {
+    "id": "primed-quiver",
+    "name": "Primed Quiver",
+    "slug": "primed-quiver",
+    "item_class": "Quivers",
+    "path": "bases/primed-quiver.json"
+  },
+  {
+    "id": "prismatic-ring",
+    "name": "Prismatic Ring",
+    "slug": "prismatic-ring",
+    "item_class": "Rings",
+    "path": "bases/prismatic-ring.json"
+  },
+  {
+    "id": "pronged-spear",
+    "name": "Pronged Spear",
+    "slug": "pronged-spear",
+    "item_class": "Spears",
+    "path": "bases/pronged-spear.json"
+  },
+  {
+    "id": "pyrophyte-staff",
+    "name": "Pyrophyte Staff",
+    "slug": "pyrophyte-staff",
+    "item_class": "Staves",
+    "path": "bases/pyrophyte-staff.json"
+  },
+  {
+    "id": "quilted-vest",
+    "name": "Quilted Vest",
+    "slug": "quilted-vest",
+    "item_class": "Body Armours",
+    "path": "bases/quilted-vest.json"
+  },
+  {
+    "id": "raider-plate",
+    "name": "Raider Plate",
+    "slug": "raider-plate",
+    "item_class": "Body Armours",
+    "path": "bases/raider-plate.json"
+  },
+  {
+    "id": "rampart-tower-shield",
+    "name": "Rampart Tower Shield",
+    "slug": "rampart-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/rampart-tower-shield.json"
+  },
+  {
+    "id": "rattling-sceptre",
+    "name": "Rattling Sceptre",
+    "slug": "rattling-sceptre",
+    "item_class": "Sceptres",
+    "path": "bases/rattling-sceptre.json"
+  },
+  {
+    "id": "ravenous-staff",
+    "name": "Ravenous Staff",
+    "slug": "ravenous-staff",
+    "item_class": "Staves",
+    "path": "bases/ravenous-staff.json"
+  },
+  {
+    "id": "rawhide-belt",
+    "name": "Rawhide Belt",
+    "slug": "rawhide-belt",
+    "item_class": "Belts",
+    "path": "bases/rawhide-belt.json"
+  },
+  {
+    "id": "recurve-bow",
+    "name": "Recurve Bow",
+    "slug": "recurve-bow",
+    "item_class": "Bows",
+    "path": "bases/recurve-bow.json"
+  },
+  {
+    "id": "reflecting-staff",
+    "name": "Reflecting Staff",
+    "slug": "reflecting-staff",
+    "item_class": "Staves",
+    "path": "bases/reflecting-staff.json"
+  },
+  {
+    "id": "revered-vestments",
+    "name": "Revered Vestments",
+    "slug": "revered-vestments",
+    "item_class": "Body Armours",
+    "path": "bases/revered-vestments.json"
+  },
+  {
+    "id": "rhoahide-coat",
+    "name": "Rhoahide Coat",
+    "slug": "rhoahide-coat",
+    "item_class": "Body Armours",
+    "path": "bases/rhoahide-coat.json"
+  },
+  {
+    "id": "ridged-buckler",
+    "name": "Ridged Buckler",
+    "slug": "ridged-buckler",
+    "item_class": "Bucklers",
+    "path": "bases/ridged-buckler.json"
+  },
+  {
+    "id": "ring",
+    "name": "Ring",
+    "slug": "ring",
+    "item_class": "Rings",
+    "path": "bases/ring.json"
+  },
+  {
+    "id": "ringmail-gauntlets",
+    "name": "Ringmail Gauntlets",
+    "slug": "ringmail-gauntlets",
+    "item_class": "Gloves",
+    "path": "bases/ringmail-gauntlets.json"
+  },
+  {
+    "id": "ritual-tablet",
+    "name": "Ritual Tablet",
+    "slug": "ritual-tablet",
+    "item_class": "Tablet",
+    "path": "bases/ritual-tablet.json"
+  },
+  {
+    "id": "riveted-mitts",
+    "name": "Riveted Mitts",
+    "slug": "riveted-mitts",
+    "item_class": "Gloves",
+    "path": "bases/riveted-mitts.json"
+  },
+  {
+    "id": "rogue-armour",
+    "name": "Rogue Armour",
+    "slug": "rogue-armour",
+    "item_class": "Body Armours",
+    "path": "bases/rogue-armour.json"
+  },
+  {
+    "id": "rope-cuffs",
+    "name": "Rope Cuffs",
+    "slug": "rope-cuffs",
+    "item_class": "Gloves",
+    "path": "bases/rope-cuffs.json"
+  },
+  {
+    "id": "rough-greaves",
+    "name": "Rough Greaves",
+    "slug": "rough-greaves",
+    "item_class": "Boots",
+    "path": "bases/rough-greaves.json"
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "slug": "ruby",
+    "item_class": "Jewels",
+    "path": "bases/ruby.json"
+  },
+  {
+    "id": "ruby-charm",
+    "name": "Ruby Charm",
+    "slug": "ruby-charm",
+    "item_class": "Charms",
+    "path": "bases/ruby-charm.json"
+  },
+  {
+    "id": "ruby-ring",
+    "name": "Ruby Ring",
+    "slug": "ruby-ring",
+    "item_class": "Rings",
+    "path": "bases/ruby-ring.json"
+  },
+  {
+    "id": "runic-fork",
+    "name": "Runic Fork",
+    "slug": "runic-fork",
+    "item_class": "Wands",
+    "path": "bases/runic-fork.json"
+  },
+  {
+    "id": "rusted-cuirass",
+    "name": "Rusted Cuirass",
+    "slug": "rusted-cuirass",
+    "item_class": "Body Armours",
+    "path": "bases/rusted-cuirass.json"
+  },
+  {
+    "id": "rusted-greathelm",
+    "name": "Rusted Greathelm",
+    "slug": "rusted-greathelm",
+    "item_class": "Helmets",
+    "path": "bases/rusted-greathelm.json"
+  },
+  {
+    "id": "sacral-quiver",
+    "name": "Sacral Quiver",
+    "slug": "sacral-quiver",
+    "item_class": "Quivers",
+    "path": "bases/sacral-quiver.json"
+  },
+  {
+    "id": "sacred-focus",
+    "name": "Sacred Focus",
+    "slug": "sacred-focus",
+    "item_class": "Foci",
+    "path": "bases/sacred-focus.json"
+  },
+  {
+    "id": "sacrificial-mantle",
+    "name": "Sacrificial Mantle",
+    "slug": "sacrificial-mantle",
+    "item_class": "Body Armours",
+    "path": "bases/sacrificial-mantle.json"
+  },
+  {
+    "id": "sacrificial-regalia",
+    "name": "Sacrificial Regalia",
+    "slug": "sacrificial-regalia",
+    "item_class": "Body Armours",
+    "path": "bases/sacrificial-regalia.json"
+  },
+  {
+    "id": "sapphire",
+    "name": "Sapphire",
+    "slug": "sapphire",
+    "item_class": "Jewels",
+    "path": "bases/sapphire.json"
+  },
+  {
+    "id": "sapphire-charm",
+    "name": "Sapphire Charm",
+    "slug": "sapphire-charm",
+    "item_class": "Charms",
+    "path": "bases/sapphire-charm.json"
+  },
+  {
+    "id": "sapphire-ring",
+    "name": "Sapphire Ring",
+    "slug": "sapphire-ring",
+    "item_class": "Rings",
+    "path": "bases/sapphire-ring.json"
+  },
+  {
+    "id": "scale-mail",
+    "name": "Scale Mail",
+    "slug": "scale-mail",
+    "item_class": "Body Armours",
+    "path": "bases/scale-mail.json"
+  },
+  {
+    "id": "scalpers-jacket",
+    "name": "Scalper's Jacket",
+    "slug": "scalpers-jacket",
+    "item_class": "Body Armours",
+    "path": "bases/scalpers-jacket.json"
+  },
+  {
+    "id": "scouts-vest",
+    "name": "Scout's Vest",
+    "slug": "scouts-vest",
+    "item_class": "Body Armours",
+    "path": "bases/scouts-vest.json"
+  },
+  {
+    "id": "seal-relic",
+    "name": "Seal Relic",
+    "slug": "seal-relic",
+    "item_class": "Relics",
+    "path": "bases/seal-relic.json"
+  },
+  {
+    "id": "sectioned-bracers",
+    "name": "Sectioned Bracers",
+    "slug": "sectioned-bracers",
+    "item_class": "Gloves",
+    "path": "bases/sectioned-bracers.json"
+  },
+  {
+    "id": "secured-leggings",
+    "name": "Secured Leggings",
+    "slug": "secured-leggings",
+    "item_class": "Boots",
+    "path": "bases/secured-leggings.json"
+  },
+  {
+    "id": "serpentscale-coat",
+    "name": "Serpentscale Coat",
+    "slug": "serpentscale-coat",
+    "item_class": "Body Armours",
+    "path": "bases/serpentscale-coat.json"
+  },
+  {
+    "id": "shabby-hood",
+    "name": "Shabby Hood",
+    "slug": "shabby-hood",
+    "item_class": "Helmets",
+    "path": "bases/shabby-hood.json"
+  },
+  {
+    "id": "shaman-mantle",
+    "name": "Shaman Mantle",
+    "slug": "shaman-mantle",
+    "item_class": "Body Armours",
+    "path": "bases/shaman-mantle.json"
+  },
+  {
+    "id": "shielded-helm",
+    "name": "Shielded Helm",
+    "slug": "shielded-helm",
+    "item_class": "Helmets",
+    "path": "bases/shielded-helm.json"
+  },
+  {
+    "id": "shortbow",
+    "name": "Shortbow",
+    "slug": "shortbow",
+    "item_class": "Bows",
+    "path": "bases/shortbow.json"
+  },
+  {
+    "id": "shrine-sceptre",
+    "name": "Shrine Sceptre",
+    "slug": "shrine-sceptre",
+    "item_class": "Sceptres",
+    "path": "bases/shrine-sceptre.json"
+  },
+  {
+    "id": "shrouded-vest",
+    "name": "Shrouded Vest",
+    "slug": "shrouded-vest",
+    "item_class": "Body Armours",
+    "path": "bases/shrouded-vest.json"
+  },
+  {
+    "id": "sigil-crest-shield",
+    "name": "Sigil Crest Shield",
+    "slug": "sigil-crest-shield",
+    "item_class": "Shields",
+    "path": "bases/sigil-crest-shield.json"
+  },
+  {
+    "id": "silk-robe",
+    "name": "Silk Robe",
+    "slug": "silk-robe",
+    "item_class": "Body Armours",
+    "path": "bases/silk-robe.json"
+  },
+  {
+    "id": "silk-slippers",
+    "name": "Silk Slippers",
+    "slug": "silk-slippers",
+    "item_class": "Boots",
+    "path": "bases/silk-slippers.json"
+  },
+  {
+    "id": "silver-charm",
+    "name": "Silver Charm",
+    "slug": "silver-charm",
+    "item_class": "Charms",
+    "path": "bases/silver-charm.json"
+  },
+  {
+    "id": "siphoning-wand",
+    "name": "Siphoning Wand",
+    "slug": "siphoning-wand",
+    "item_class": "Wands",
+    "path": "bases/siphoning-wand.json"
+  },
+  {
+    "id": "smuggler-coat",
+    "name": "Smuggler Coat",
+    "slug": "smuggler-coat",
+    "item_class": "Body Armours",
+    "path": "bases/smuggler-coat.json"
+  },
+  {
+    "id": "solar-amulet",
+    "name": "Solar Amulet",
+    "slug": "solar-amulet",
+    "item_class": "Amulets",
+    "path": "bases/solar-amulet.json"
+  },
+  {
+    "id": "soldier-greathelm",
+    "name": "Soldier Greathelm",
+    "slug": "soldier-greathelm",
+    "item_class": "Helmets",
+    "path": "bases/soldier-greathelm.json"
+  },
+  {
+    "id": "solid-mask",
+    "name": "Solid Mask",
+    "slug": "solid-mask",
+    "item_class": "Helmets",
+    "path": "bases/solid-mask.json"
+  },
+  {
+    "id": "sombre-gloves",
+    "name": "Sombre Gloves",
+    "slug": "sombre-gloves",
+    "item_class": "Gloves",
+    "path": "bases/sombre-gloves.json"
+  },
+  {
+    "id": "spiked-buckler",
+    "name": "Spiked Buckler",
+    "slug": "spiked-buckler",
+    "item_class": "Bucklers",
+    "path": "bases/spiked-buckler.json"
+  },
+  {
+    "id": "spiked-club",
+    "name": "Spiked Club",
+    "slug": "spiked-club",
+    "item_class": "One Hand Maces",
+    "path": "bases/spiked-club.json"
+  },
+  {
+    "id": "spined-bracers",
+    "name": "Spined Bracers",
+    "slug": "spined-bracers",
+    "item_class": "Gloves",
+    "path": "bases/spined-bracers.json"
+  },
+  {
+    "id": "spiral-wraps",
+    "name": "Spiral Wraps",
+    "slug": "spiral-wraps",
+    "item_class": "Gloves",
+    "path": "bases/spiral-wraps.json"
+  },
+  {
+    "id": "spired-greathelm",
+    "name": "Spired Greathelm",
+    "slug": "spired-greathelm",
+    "item_class": "Helmets",
+    "path": "bases/spired-greathelm.json"
+  },
+  {
+    "id": "spiritbone-crown",
+    "name": "Spiritbone Crown",
+    "slug": "spiritbone-crown",
+    "item_class": "Helmets",
+    "path": "bases/spiritbone-crown.json"
+  },
+  {
+    "id": "splintered-tower-shield",
+    "name": "Splintered Tower Shield",
+    "slug": "splintered-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/splintered-tower-shield.json"
+  },
+  {
+    "id": "stacked-sabatons",
+    "name": "Stacked Sabatons",
+    "slug": "stacked-sabatons",
+    "item_class": "Boots",
+    "path": "bases/stacked-sabatons.json"
+  },
+  {
+    "id": "staunching-charm",
+    "name": "Staunching Charm",
+    "slug": "staunching-charm",
+    "item_class": "Charms",
+    "path": "bases/staunching-charm.json"
+  },
+  {
+    "id": "steel-plate",
+    "name": "Steel Plate",
+    "slug": "steel-plate",
+    "item_class": "Body Armours",
+    "path": "bases/steel-plate.json"
+  },
+  {
+    "id": "steelpoint-quarterstaff",
+    "name": "Steelpoint Quarterstaff",
+    "slug": "steelpoint-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "bases/steelpoint-quarterstaff.json"
+  },
+  {
+    "id": "stellar-amulet",
+    "name": "Stellar Amulet",
+    "slug": "stellar-amulet",
+    "item_class": "Amulets",
+    "path": "bases/stellar-amulet.json"
+  },
+  {
+    "id": "stitched-gloves",
+    "name": "Stitched Gloves",
+    "slug": "stitched-gloves",
+    "item_class": "Gloves",
+    "path": "bases/stitched-gloves.json"
+  },
+  {
+    "id": "stocky-mitts",
+    "name": "Stocky Mitts",
+    "slug": "stocky-mitts",
+    "item_class": "Gloves",
+    "path": "bases/stocky-mitts.json"
+  },
+  {
+    "id": "stoic-sceptre",
+    "name": "Stoic Sceptre",
+    "slug": "stoic-sceptre",
+    "item_class": "Sceptres",
+    "path": "bases/stoic-sceptre.json"
+  },
+  {
+    "id": "stone-charm",
+    "name": "Stone Charm",
+    "slug": "stone-charm",
+    "item_class": "Charms",
+    "path": "bases/stone-charm.json"
+  },
+  {
+    "id": "stone-greaves",
+    "name": "Stone Greaves",
+    "slug": "stone-greaves",
+    "item_class": "Boots",
+    "path": "bases/stone-greaves.json"
+  },
+  {
+    "id": "straw-sandals",
+    "name": "Straw Sandals",
+    "slug": "straw-sandals",
+    "item_class": "Boots",
+    "path": "bases/straw-sandals.json"
+  },
+  {
+    "id": "strider-vest",
+    "name": "Strider Vest",
+    "slug": "strider-vest",
+    "item_class": "Body Armours",
+    "path": "bases/strider-vest.json"
+  },
+  {
+    "id": "studded-greatclub",
+    "name": "Studded Greatclub",
+    "slug": "studded-greatclub",
+    "item_class": "Two Hand Maces",
+    "path": "bases/studded-greatclub.json"
+  },
+  {
+    "id": "studded-vest",
+    "name": "Studded Vest",
+    "slug": "studded-vest",
+    "item_class": "Body Armours",
+    "path": "bases/studded-vest.json"
+  },
+  {
+    "id": "suede-bracers",
+    "name": "Suede Bracers",
+    "slug": "suede-bracers",
+    "item_class": "Gloves",
+    "path": "bases/suede-bracers.json"
+  },
+  {
+    "id": "tapestry-relic",
+    "name": "Tapestry Relic",
+    "slug": "tapestry-relic",
+    "item_class": "Relics",
+    "path": "bases/tapestry-relic.json"
+  },
+  {
+    "id": "tattered-robe",
+    "name": "Tattered Robe",
+    "slug": "tattered-robe",
+    "item_class": "Body Armours",
+    "path": "bases/tattered-robe.json"
+  },
+  {
+    "id": "temple-maul",
+    "name": "Temple Maul",
+    "slug": "temple-maul",
+    "item_class": "Two Hand Maces",
+    "path": "bases/temple-maul.json"
+  },
+  {
+    "id": "tenebrous-crown",
+    "name": "Tenebrous Crown",
+    "slug": "tenebrous-crown",
+    "item_class": "Helmets",
+    "path": "bases/tenebrous-crown.json"
+  },
+  {
+    "id": "tense-crossbow",
+    "name": "Tense Crossbow",
+    "slug": "tense-crossbow",
+    "item_class": "Crossbows",
+    "path": "bases/tense-crossbow.json"
+  },
+  {
+    "id": "thawing-charm",
+    "name": "Thawing Charm",
+    "slug": "thawing-charm",
+    "item_class": "Charms",
+    "path": "bases/thawing-charm.json"
+  },
+  {
+    "id": "threaded-shoes",
+    "name": "Threaded Shoes",
+    "slug": "threaded-shoes",
+    "item_class": "Boots",
+    "path": "bases/threaded-shoes.json"
+  },
+  {
+    "id": "tideseer-mantle",
+    "name": "Tideseer Mantle",
+    "slug": "tideseer-mantle",
+    "item_class": "Body Armours",
+    "path": "bases/tideseer-mantle.json"
+  },
+  {
+    "id": "timeless-jewel",
+    "name": "Timeless Jewel",
+    "slug": "timeless-jewel",
+    "item_class": "Jewels",
+    "path": "bases/timeless-jewel.json"
+  },
+  {
+    "id": "titan-mitts",
+    "name": "Titan Mitts",
+    "slug": "titan-mitts",
+    "item_class": "Gloves",
+    "path": "bases/titan-mitts.json"
+  },
+  {
+    "id": "tonal-focus",
+    "name": "Tonal Focus",
+    "slug": "tonal-focus",
+    "item_class": "Foci",
+    "path": "bases/tonal-focus.json"
+  },
+  {
+    "id": "topaz-charm",
+    "name": "Topaz Charm",
+    "slug": "topaz-charm",
+    "item_class": "Charms",
+    "path": "bases/topaz-charm.json"
+  },
+  {
+    "id": "topaz-ring",
+    "name": "Topaz Ring",
+    "slug": "topaz-ring",
+    "item_class": "Rings",
+    "path": "bases/topaz-ring.json"
+  },
+  {
+    "id": "torment-club",
+    "name": "Torment Club",
+    "slug": "torment-club",
+    "item_class": "One Hand Maces",
+    "path": "bases/torment-club.json"
+  },
+  {
+    "id": "torn-gloves",
+    "name": "Torn Gloves",
+    "slug": "torn-gloves",
+    "item_class": "Gloves",
+    "path": "bases/torn-gloves.json"
+  },
+  {
+    "id": "totemic-greatclub",
+    "name": "Totemic Greatclub",
+    "slug": "totemic-greatclub",
+    "item_class": "Two Hand Maces",
+    "path": "bases/totemic-greatclub.json"
+  },
+  {
+    "id": "toxic-quiver",
+    "name": "Toxic Quiver",
+    "slug": "toxic-quiver",
+    "item_class": "Quivers",
+    "path": "bases/toxic-quiver.json"
+  },
+  {
+    "id": "transcendent-mana-flask",
+    "name": "Transcendent Mana Flask",
+    "slug": "transcendent-mana-flask",
+    "item_class": "Mana Flasks",
+    "path": "bases/transcendent-mana-flask.json"
+  },
+  {
+    "id": "tribal-mask",
+    "name": "Tribal Mask",
+    "slug": "tribal-mask",
+    "item_class": "Helmets",
+    "path": "bases/tribal-mask.json"
+  },
+  {
+    "id": "trimmed-greaves",
+    "name": "Trimmed Greaves",
+    "slug": "trimmed-greaves",
+    "item_class": "Boots",
+    "path": "bases/trimmed-greaves.json"
+  },
+  {
+    "id": "twig-circlet",
+    "name": "Twig Circlet",
+    "slug": "twig-circlet",
+    "item_class": "Helmets",
+    "path": "bases/twig-circlet.json"
+  },
+  {
+    "id": "twig-focus",
+    "name": "Twig Focus",
+    "slug": "twig-focus",
+    "item_class": "Foci",
+    "path": "bases/twig-focus.json"
+  },
+  {
+    "id": "twisted-wand",
+    "name": "Twisted Wand",
+    "slug": "twisted-wand",
+    "item_class": "Wands",
+    "path": "bases/twisted-wand.json"
+  },
+  {
+    "id": "two-stone-ring",
+    "name": "Two-Stone Ring",
+    "slug": "two-stone-ring",
+    "item_class": "Rings",
+    "path": "bases/two-stone-ring.json"
+  },
+  {
+    "id": "ultimate-life-flask",
+    "name": "Ultimate Life Flask",
+    "slug": "ultimate-life-flask",
+    "item_class": "Life Flasks",
+    "path": "bases/ultimate-life-flask.json"
+  },
+  {
+    "id": "ultimate-mana-flask",
+    "name": "Ultimate Mana Flask",
+    "slug": "ultimate-mana-flask",
+    "item_class": "Mana Flasks",
+    "path": "bases/ultimate-mana-flask.json"
+  },
+  {
+    "id": "unset-ring",
+    "name": "Unset Ring",
+    "slug": "unset-ring",
+    "item_class": "Rings",
+    "path": "bases/unset-ring.json"
+  },
+  {
+    "id": "utility-belt",
+    "name": "Utility Belt",
+    "slug": "utility-belt",
+    "item_class": "Belts",
+    "path": "bases/utility-belt.json"
+  },
+  {
+    "id": "vaal-cuirass",
+    "name": "Vaal Cuirass",
+    "slug": "vaal-cuirass",
+    "item_class": "Body Armours",
+    "path": "bases/vaal-cuirass.json"
+  },
+  {
+    "id": "vaal-tower-shield",
+    "name": "Vaal Tower Shield",
+    "slug": "vaal-tower-shield",
+    "item_class": "Shields",
+    "path": "bases/vaal-tower-shield.json"
+  },
+  {
+    "id": "vagabond-armour",
+    "name": "Vagabond Armour",
+    "slug": "vagabond-armour",
+    "item_class": "Body Armours",
+    "path": "bases/vagabond-armour.json"
+  },
+  {
+    "id": "vase-relic",
+    "name": "Vase Relic",
+    "slug": "vase-relic",
+    "item_class": "Relics",
+    "path": "bases/vase-relic.json"
+  },
+  {
+    "id": "veiled-mask",
+    "name": "Veiled Mask",
+    "slug": "veiled-mask",
+    "item_class": "Helmets",
+    "path": "bases/veiled-mask.json"
+  },
+  {
+    "id": "velour-shoes",
+    "name": "Velour Shoes",
+    "slug": "velour-shoes",
+    "item_class": "Boots",
+    "path": "bases/velour-shoes.json"
+  },
+  {
+    "id": "velvet-cap",
+    "name": "Velvet Cap",
+    "slug": "velvet-cap",
+    "item_class": "Helmets",
+    "path": "bases/velvet-cap.json"
+  },
+  {
+    "id": "venerable-defender",
+    "name": "Venerable Defender",
+    "slug": "venerable-defender",
+    "item_class": "Shields",
+    "path": "bases/venerable-defender.json"
+  },
+  {
+    "id": "veridical-chain",
+    "name": "Veridical Chain",
+    "slug": "veridical-chain",
+    "item_class": "Amulets",
+    "path": "bases/veridical-chain.json"
+  },
+  {
+    "id": "vermeil-circlet",
+    "name": "Vermeil Circlet",
+    "slug": "vermeil-circlet",
+    "item_class": "Helmets",
+    "path": "bases/vermeil-circlet.json"
+  },
+  {
+    "id": "vicious-talisman",
+    "name": "Vicious Talisman",
+    "slug": "vicious-talisman",
+    "item_class": "Talismans",
+    "path": "bases/vicious-talisman.json"
+  },
+  {
+    "id": "viper-cap",
+    "name": "Viper Cap",
+    "slug": "viper-cap",
+    "item_class": "Helmets",
+    "path": "bases/viper-cap.json"
+  },
+  {
+    "id": "visceral-quiver",
+    "name": "Visceral Quiver",
+    "slug": "visceral-quiver",
+    "item_class": "Quivers",
+    "path": "bases/visceral-quiver.json"
+  },
+  {
+    "id": "visored-helm",
+    "name": "Visored Helm",
+    "slug": "visored-helm",
+    "item_class": "Helmets",
+    "path": "bases/visored-helm.json"
+  },
+  {
+    "id": "volatile-wand",
+    "name": "Volatile Wand",
+    "slug": "volatile-wand",
+    "item_class": "Wands",
+    "path": "bases/volatile-wand.json"
+  },
+  {
+    "id": "voltaic-staff",
+    "name": "Voltaic Staff",
+    "slug": "voltaic-staff",
+    "item_class": "Staves",
+    "path": "bases/voltaic-staff.json"
+  },
+  {
+    "id": "voodoo-focus",
+    "name": "Voodoo Focus",
+    "slug": "voodoo-focus",
+    "item_class": "Foci",
+    "path": "bases/voodoo-focus.json"
+  },
+  {
+    "id": "votive-raiment",
+    "name": "Votive Raiment",
+    "slug": "votive-raiment",
+    "item_class": "Body Armours",
+    "path": "bases/votive-raiment.json"
+  },
+  {
+    "id": "war-spear",
+    "name": "War Spear",
+    "slug": "war-spear",
+    "item_class": "Spears",
+    "path": "bases/war-spear.json"
+  },
+  {
+    "id": "warden-bow",
+    "name": "Warden Bow",
+    "slug": "warden-bow",
+    "item_class": "Bows",
+    "path": "bases/warden-bow.json"
+  },
+  {
+    "id": "warding-quarterstaff",
+    "name": "Warding Quarterstaff",
+    "slug": "warding-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "bases/warding-quarterstaff.json"
+  },
+  {
+    "id": "warrior-greathelm",
+    "name": "Warrior Greathelm",
+    "slug": "warrior-greathelm",
+    "item_class": "Helmets",
+    "path": "bases/warrior-greathelm.json"
+  },
+  {
+    "id": "waxed-jacket",
+    "name": "Waxed Jacket",
+    "slug": "waxed-jacket",
+    "item_class": "Body Armours",
+    "path": "bases/waxed-jacket.json"
+  },
+  {
+    "id": "wayfarer-jacket",
+    "name": "Wayfarer Jacket",
+    "slug": "wayfarer-jacket",
+    "item_class": "Body Armours",
+    "path": "bases/wayfarer-jacket.json"
+  },
+  {
+    "id": "wicker-tiara",
+    "name": "Wicker Tiara",
+    "slug": "wicker-tiara",
+    "item_class": "Helmets",
+    "path": "bases/wicker-tiara.json"
+  },
+  {
+    "id": "wide-belt",
+    "name": "Wide Belt",
+    "slug": "wide-belt",
+    "item_class": "Belts",
+    "path": "bases/wide-belt.json"
+  },
+  {
+    "id": "winged-spear",
+    "name": "Winged Spear",
+    "slug": "winged-spear",
+    "item_class": "Spears",
+    "path": "bases/winged-spear.json"
+  },
+  {
+    "id": "withered-wand",
+    "name": "Withered Wand",
+    "slug": "withered-wand",
+    "item_class": "Wands",
+    "path": "bases/withered-wand.json"
+  },
+  {
+    "id": "wooden-buckler",
+    "name": "Wooden Buckler",
+    "slug": "wooden-buckler",
+    "item_class": "Bucklers",
+    "path": "bases/wooden-buckler.json"
+  },
+  {
+    "id": "wooden-club",
+    "name": "Wooden Club",
+    "slug": "wooden-club",
+    "item_class": "One Hand Maces",
+    "path": "bases/wooden-club.json"
+  },
+  {
+    "id": "woven-focus",
+    "name": "Woven Focus",
+    "slug": "woven-focus",
+    "item_class": "Foci",
+    "path": "bases/woven-focus.json"
+  },
+  {
+    "id": "wrapped-greathelm",
+    "name": "Wrapped Greathelm",
+    "slug": "wrapped-greathelm",
+    "item_class": "Helmets",
+    "path": "bases/wrapped-greathelm.json"
+  },
+  {
+    "id": "wrapped-quarterstaff",
+    "name": "Wrapped Quarterstaff",
+    "slug": "wrapped-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "bases/wrapped-quarterstaff.json"
+  },
+  {
+    "id": "wrapped-sandals",
+    "name": "Wrapped Sandals",
+    "slug": "wrapped-sandals",
+    "item_class": "Boots",
+    "path": "bases/wrapped-sandals.json"
+  },
+  {
+    "id": "wyrm-quarterstaff",
+    "name": "Wyrm Quarterstaff",
+    "slug": "wyrm-quarterstaff",
+    "item_class": "Quarterstaves",
+    "path": "bases/wyrm-quarterstaff.json"
+  },
+  {
+    "id": "zealot-bow",
+    "name": "Zealot Bow",
+    "slug": "zealot-bow",
+    "item_class": "Bows",
+    "path": "bases/zealot-bow.json"
+  }
+]

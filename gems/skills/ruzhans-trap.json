@@ -1,0 +1,40 @@
+{
+  "id": "ruzhans-trap",
+  "name": "Ruzhan's Trap",
+  "tags": [
+    "Command",
+    "AoE",
+    "Projectile",
+    "Fire",
+    "Duration",
+    "Hazard"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Ruzhan's_Trap",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 4.0,
+    "amount_max": 47.0,
+    "text": "(4 - 47) Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Deals 4 to 6 Fire Damage",
+    "Pierces all Targets",
+    "Creates runes within a 5 metre radius",
+    "Limit 21 Runes",
+    "Creates 8 Runes",
+    "Rune trigger radius is 0.8 metres",
+    "Rune duration is 6 seconds",
+    "Inflicts 400 % more Flammability Magnitude",
+    "Tornado radius is 1.2 metres",
+    "Tornado duration is 4 seconds",
+    "Deals ( - 5) to ( - 7) Fire Damage",
+    "Tornadoes Hit enemies every (0 - 0.7) seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Command Ruzhan to hurl his greatsword, spreading hazardous runes on the ground where it lands. If an enemy steps on a rune, it erupts in a fiery tornado that deals Spell damage."
+}

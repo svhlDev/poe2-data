@@ -1,0 +1,17 @@
+{
+  "id": "abiding-hex",
+  "name": "Abiding Hex",
+  "tags": [
+    "Support",
+    "Curse"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Abiding_Hex",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills consume a Power Charge on use Supported Skills have 80 % more duration when consuming a Power Charge"
+  ],
+  "description": "Supports Curse Skills you cast yourself. Supported Skills will consume Power Charges on use, gaining significant Curse duration if they do. Cannot Support Skills which consume Power Charges ."
+}

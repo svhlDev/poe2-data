@@ -1,0 +1,20 @@
+{
+  "id": "retaliate-ii",
+  "name": "Retaliate II",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Retaliate_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "Hits from Supported Skills Stun Enemies as though dealing more Damage equivalent to the current percentage of your Stun Bar",
+    "Supported Skills deal up to 40 % more Attack Damage, scaling up as your Stun Bar increases"
+  ],
+  "description": "Supports Melee Attack Skills you use yourself. Supported Skills gain much more damage and are more capable of Stunning Enemies the closer you are to being Heavily Stunned ."
+}

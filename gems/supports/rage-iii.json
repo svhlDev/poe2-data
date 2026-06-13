@@ -1,0 +1,19 @@
+{
+  "id": "rage-iii",
+  "name": "Rage III",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rage_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills grant 5 Rage on Melee Hit",
+    "Supported Skills have 15 % increased Attack speed while you are not at maximum Rage"
+  ],
+  "description": "Supports Melee Attacks , causing them to grant Rage on Hit . Supported Skills have signficantly higher Attack speed while you or supported minion are not at maximum Rage ."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pin-i",
+  "name": "Pin I",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Pin_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Modifiers to Stun Buildup for Supported Skills instead apply to Pin Buildup Supported Skills cannot cause Stun Buildup",
+    "Physical Damage from Supported Skill is Pinning"
+  ],
+  "description": "Supports any skill that Hits enemies, allowing its Physical damage to Pin enemies but making it unable to Stun ."
+}

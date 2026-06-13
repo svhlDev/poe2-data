@@ -1,0 +1,40 @@
+{
+  "id": "volcanic-fissure",
+  "name": "Volcanic Fissure",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Sustained",
+    "Fire",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Volcanic_Fissure",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 41.0,
+    "text": "(6 - 41) Mana"
+  },
+  "base_stats": {
+    "Tier": "7",
+    "Projectile Speed": "6 metres per Second",
+    "Attack Speed": "80% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Fire damage",
+    "While Dual Wielding , both weapons hit with 30 % less attack speed",
+    "Fissures branch 2 times",
+    "Fissure duration is 12 seconds",
+    "Limit 8 Fissures"
+  ],
+  "quality_bonus": [
+    "Deals (0 - 20) % more Fire Damage"
+  ],
+  "description": "Slam the ground, creating a branching Molten Fissure that deals damage as it travels and remains for a duration. Using a different Slam on a Molten Fissure creates a spreading Aftershock ."
+}

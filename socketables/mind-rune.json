@@ -1,0 +1,23 @@
+{
+  "id": "mind-rune",
+  "name": "Mind Rune",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "martial_weapon": "Leeches 3 % of Physical Damage as Mana",
+    "wand_or_staff": "+60 to maximum Mana",
+    "armour": "+30 to maximum Mana"
+  },
+  "stats": [
+    "Leeches 3 % of Physical Damage as Mana",
+    "+60 to maximum Mana",
+    "+30 to maximum Mana"
+  ],
+  "source": "https://poe2db.tw/us/Mind_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "5 % increased maximum Mana",
+    "wand_or_staff": "5 % increased maximum Mana",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "fresh-clip-i",
+  "name": "Fresh Clip I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Fresh_Clip_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Crossbow Skills deal 1 % more Damage for each bolt Reloaded by that skill in the past 6 seconds"
+  ],
+  "description": "Supports Crossbow Skills, granting them more damage for each bolt reloaded by that Skill in the last 6 seconds."
+}

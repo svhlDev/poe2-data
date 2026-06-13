@@ -1,0 +1,21 @@
+{
+  "id": "rearguard",
+  "name": "Rearguard",
+  "base": "blunt-quiver",
+  "base_name": "Blunt Quiver",
+  "item_class": "Vaal Quivers",
+  "required_level": 33,
+  "implicit": [
+    "(25 - 40) % increased Stun Buildup"
+  ],
+  "explicit": [
+    "Adds (7 - 11) to (14 - 20) Physical Damage to Attacks",
+    "+(150 - 200) to Armour",
+    "(20 - 30) % increased Projectile Speed",
+    "+(15 - 25) % to Block chance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Rearguard",
+  "patch": "0.5.2"
+}

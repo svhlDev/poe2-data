@@ -1,0 +1,16 @@
+{
+  "id": "rageforged-i",
+  "name": "Rageforged I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rageforged_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills spend 10 Rage if possible to deal 35 % more Damage"
+  ],
+  "description": "Supports any damaging skill that you use or Trigger yourself, causing it to spend Rage to deal more damage. If you don't have enough Rage to spend, the damage bonus will not apply."
+}

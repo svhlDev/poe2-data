@@ -1,0 +1,19 @@
+{
+  "id": "behead-i",
+  "name": "Behead I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Behead_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Killing Blows from Supported Strike Skills against Rare monsters grant one of their Modifiers for 20 seconds"
+  ],
+  "description": "Supports Strike skills, causing them to steal a Modifier from Rare monsters they kill."
+}

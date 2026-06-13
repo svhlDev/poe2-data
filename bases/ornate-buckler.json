@@ -1,0 +1,22 @@
+{
+  "id": "ornate-buckler",
+  "name": "Ornate Buckler",
+  "item_class": "Bucklers",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "dex": 74
+  },
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "base_stats": {
+    "Block chance": "20%",
+    "Evasion Rating": "120"
+  },
+  "tags": [
+    "Bucklers"
+  ],
+  "source": "https://poe2db.tw/us/Ornate_Buckler",
+  "patch": "0.5.2"
+}

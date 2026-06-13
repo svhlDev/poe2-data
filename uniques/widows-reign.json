@@ -1,0 +1,20 @@
+{
+  "id": "widows-reign",
+  "name": "Widow's Reign",
+  "base": "knight-armour",
+  "base_name": "Knight Armour",
+  "item_class": "Body Armours",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(100 - 150) % increased Armour and Evasion",
+    "+(120 - 200) to maximum Life",
+    "+(17 - 23) % to Chaos Resistance",
+    "+(200 - 300) to Ailment Threshold",
+    "Life that would be lost by taking Damage is instead Reserved until you take no Damage to Life for 3 seconds"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Widows_Reign",
+  "patch": "0.5.2"
+}

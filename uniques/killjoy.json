@@ -1,0 +1,20 @@
+{
+  "id": "killjoy",
+  "name": "Killjoy",
+  "base": "linen-wraps",
+  "base_name": "Linen Wraps",
+  "item_class": "Gloves",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "(30 - 60) % increased Evasion and Energy Shield",
+    "+(30 - 50) to maximum Life",
+    "(20 - 30) % increased Critical Damage Bonus",
+    "Flasks do not recover Life",
+    "On-Kill Effects happen twice"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Killjoy",
+  "patch": "0.5.2"
+}

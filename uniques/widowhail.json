@@ -1,0 +1,16 @@
+{
+  "id": "widowhail",
+  "name": "Widowhail",
+  "base": "crude-bow",
+  "base_name": "Crude Bow",
+  "item_class": "Bows",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "(150 - 250) % increased bonuses gained from Equipped Quiver"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Widowhail",
+  "patch": "0.5.2"
+}

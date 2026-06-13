@@ -1,0 +1,20 @@
+{
+  "id": "leather-buckler",
+  "name": "Leather Buckler",
+  "item_class": "Bucklers",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "base_stats": {
+    "Block chance": "20%",
+    "Evasion Rating": "10"
+  },
+  "tags": [
+    "Bucklers"
+  ],
+  "source": "https://poe2db.tw/us/Leather_Buckler",
+  "patch": "0.5.2"
+}

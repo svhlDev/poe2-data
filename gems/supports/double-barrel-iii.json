@@ -1,0 +1,21 @@
+{
+  "id": "double-barrel-iii",
+  "name": "Double Barrel III",
+  "tags": [
+    "Support",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Double_Barrel_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Supported Skills reload automatically when Heavy Stunning an enemy with them",
+    "Supported Skills have 20 % less Reload Speed",
+    "Supported Skills load 1 additional bolts"
+  ],
+  "description": "Supports Crossbow Ammunition Skills, causing them to load an extra bolt at the cost of reload speed. Supported Skills will also automatically reload when they Heavy Stun an enemy."
+}

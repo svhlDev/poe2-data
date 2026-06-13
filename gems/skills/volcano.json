@@ -1,0 +1,56 @@
+{
+  "id": "volcano",
+  "name": "Volcano",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Projectile",
+    "Sustained",
+    "Fire",
+    "Duration",
+    "Channelling"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Volcano",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 61.33,
+    "text": "(7 - 73) Mana (6 - 61.33) Mana per second"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 8.0,
+  "base_stats": {
+    "Tier": "1",
+    "Projectile Speed": "5 metres per Second"
+  },
+  "stats": [
+    "Deals (4 - 121) to (6 - 181) Fire Damage",
+    "Modifiers to cast speed also affect this skill's cost",
+    "Fires Projectiles every 0.5 seconds",
+    "Channelling ends when reaching 4 Stages",
+    "Eruption radius is 1.2 metres",
+    "Volcano duration is 8 seconds",
+    "Limit 1 Volcano",
+    "150 % more Eruption damage per additional Stage",
+    "Impact radius is 0.6 metres",
+    "Fires Projectiles every 0.5 seconds, or when Slammed",
+    "Initial eruption fires 4 additional Projectiles per additional Stage",
+    "Volcano is destroyed after 10 Slams",
+    "Deals (3 - 92) to (5 - 138) Fire Damage",
+    "Fires (3 - 5) Projectiles",
+    "Fires Projectiles every 0.5 seconds",
+    "Eruption radius is 0.8 metres",
+    "Volcano duration is 8 seconds",
+    "150 % more Eruption damage per additional Stage",
+    "Deals (3 - 92) to (5 - 138) Fire Damage",
+    "Fires (3 - 5) Projectiles"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Skill Effect Duration"
+  ],
+  "description": "Uplift a volcano from the earth, damaging enemies standing on it and releasing a spray of molten Projectiles . While the volcano persists, Slamming it will cause another Projectile spray. Channelling this Skill for longer makes the initial eruption more violent, but does not affect subsequent Projectile sprays."
+}

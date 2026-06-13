@@ -1,0 +1,19 @@
+{
+  "id": "guatelitzis-ablation",
+  "name": "Guatelitzi's Ablation",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Guatelitzi's_Ablation",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "When an Offering from Supported Skills dies, Regenerate 5 % of your Life and Mana per second, for as long as that Offering was alive",
+    "Supported Skills Sacrifice 25 % of Life on use",
+    "Offerings from Supported Skills grant you a Power Charge every 4 seconds"
+  ],
+  "description": "Supports Offering Skills. Supported Skills Sacrifice a portion of your life on use. While Offering spikes from Supported Skills persist, you are periodically granted a Power Charge . When spikes from Supported Skills die, Regenerate a percentage of your maximum Life and Mana per second based on the duration the Offering persisted."
+}

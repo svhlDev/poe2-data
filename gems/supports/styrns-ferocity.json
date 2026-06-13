@@ -1,0 +1,19 @@
+{
+  "id": "styrns-ferocity",
+  "name": "Styrn's Ferocity",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Physical"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Styrn's_Ferocity",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Crush targets they Hit for 8 seconds",
+    "Hits against targets Crushed by Supported Skills Break Armour equal to 10 % of Physical damage dealt"
+  ],
+  "description": "Supports Shield Skills that Hit enemies, causing those Hits to Crush their targets, additionally causing any Physical Damage Hits against those targets while Crushed to Break their Armour ."
+}

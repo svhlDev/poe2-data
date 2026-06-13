@@ -1,0 +1,16 @@
+{
+  "id": "greater-tempered-rune",
+  "name": "Greater Tempered Rune",
+  "type": "rune",
+  "required_level": 30,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 9 to 12 Physical Damage",
+    "armour": "31 to 52 Physical Thorns damage"
+  },
+  "stats": [
+    "Adds 9 to 12 Physical Damage",
+    "31 to 52 Physical Thorns damage"
+  ],
+  "source": "https://poe2db.tw/us/Greater_Tempered_Rune",
+  "patch": "0.5.2"
+}

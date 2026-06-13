@@ -1,0 +1,19 @@
+{
+  "id": "seeing-stars",
+  "name": "Seeing Stars",
+  "base": "marching-mace",
+  "base_name": "Marching Mace",
+  "item_class": "One Hand Maces",
+  "required_level": 54,
+  "implicit": [],
+  "explicit": [
+    "Adds (12 - 16) to (22 - 25) Cold Damage",
+    "Adds 1 to (40 - 45) Lightning Damage",
+    "(10 - 20) % increased Attack Speed",
+    "Energy Generation is doubled"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Seeing_Stars",
+  "patch": "0.5.2"
+}

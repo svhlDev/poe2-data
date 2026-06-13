@@ -1,0 +1,21 @@
+{
+  "id": "enezuns-charge",
+  "name": "Enezun's Charge",
+  "base": "volatile-wand",
+  "base_name": "Volatile Wand",
+  "item_class": "Wands",
+  "required_level": 16,
+  "implicit": [
+    "Grants Skill: Volatile Dead"
+  ],
+  "explicit": [
+    "(80 - 100) % increased Spell Damage",
+    "(30 - 50) % increased Critical Hit Chance for Spells",
+    "Gain (10 - 15) Mana per enemy killed",
+    "25 % chance to not destroy Corpses when Consuming Corpses"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Enezuns_Charge",
+  "patch": "0.5.2"
+}

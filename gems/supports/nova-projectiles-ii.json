@@ -1,0 +1,19 @@
+{
+  "id": "nova-projectiles-ii",
+  "name": "Nova Projectiles II",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Nova_Projectiles_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills fire 6 additional Projectiles",
+    "Supported Skills fire Projectiles in a circle",
+    "Supported Skills deal 50 % less Damage"
+  ],
+  "description": "Supports Projectile Skills, making them fire extra Projectiles in a circle, at the cost of Damage and gaining a cooldown. Does not Support Skills which rain down Projectiles from above. Cannot Support Skills which already have a cooldown."
+}

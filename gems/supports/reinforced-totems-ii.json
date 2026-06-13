@@ -1,0 +1,18 @@
+{
+  "id": "reinforced-totems-ii",
+  "name": "Reinforced Totems II",
+  "tags": [
+    "Support",
+    "Totem"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Reinforced_Totems_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Totems summoned by Supported Skills have +10 % to all Maximum Elemental Resistances",
+    "Totems summoned by Supported Skills have + 40 % to all Elemental Resistances"
+  ],
+  "description": "Supports Skills which create Totems . Totems created by Supported Skills have additional Elemental Resistances ."
+}

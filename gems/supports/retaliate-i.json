@@ -1,0 +1,19 @@
+{
+  "id": "retaliate-i",
+  "name": "Retaliate I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Retaliate_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "Supported Skills deal up to 40 % more Attack Damage, scaling up as your Stun Bar increases"
+  ],
+  "description": "Supports Melee Attack Skills you use yourself. Supported Skills gain much more damage the closer you are to being Heavily Stunned ."
+}

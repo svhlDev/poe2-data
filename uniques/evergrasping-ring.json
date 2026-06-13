@@ -1,0 +1,20 @@
+{
+  "id": "evergrasping-ring",
+  "name": "Evergrasping Ring",
+  "base": "pearl-ring",
+  "base_name": "Pearl Ring",
+  "item_class": "Rings",
+  "required_level": 32,
+  "implicit": [
+    "(7 - 10) % increased Cast Speed"
+  ],
+  "explicit": [
+    "+(60 - 100) to maximum Mana",
+    "Allies in your Presence Gain (15 - 25) % of Damage as Extra Chaos Damage",
+    "Enemies in your Presence Gain (6 - 12) % of Damage as Extra Chaos Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Evergrasping_Ring",
+  "patch": "0.5.2"
+}

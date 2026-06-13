@@ -1,0 +1,20 @@
+{
+  "id": "impale",
+  "name": "Impale",
+  "tags": [
+    "Support",
+    "Attack",
+    "Physical"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Impale",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills cannot Extract Impale",
+    "Supported Skills Impale Enemies on Hit"
+  ],
+  "description": "Supports Attacks , causing them to Impale on Hit but making them unable to Extract Impale themselves."
+}

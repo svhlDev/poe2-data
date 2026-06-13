@@ -1,0 +1,24 @@
+{
+  "id": "decaying-hex",
+  "name": "Decaying Hex",
+  "tags": [
+    "Support",
+    "Spell",
+    "Trigger",
+    "Chaos",
+    "Duration",
+    "Curse"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Decaying_Hex",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Supported Skills trigger Profane Decay on each target Cursed",
+    "Decay deals (5.9 - 287) Chaos damage per second",
+    "Decay duration is 8 seconds"
+  ],
+  "description": "Supports Curse skills. Supported skill Trigger Profane Decay on each target they curse to inflict a damaging Debuff ."
+}

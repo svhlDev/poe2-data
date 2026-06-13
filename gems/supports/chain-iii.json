@@ -1,0 +1,19 @@
+{
+  "id": "chain-iii",
+  "name": "Chain III",
+  "tags": [
+    "Support",
+    "Projectile",
+    "Chaining"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Chain_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Chain +2 times",
+    "Supported Skills deal 40 % less Damage with Hits"
+  ],
+  "description": "Supports Projectile skills and any other skills that Chain , causing them to Chain additional times."
+}

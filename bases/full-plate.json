@@ -1,0 +1,20 @@
+{
+  "id": "full-plate",
+  "name": "Full Plate",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 54
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "270",
+    "Base Movement Speed": "-0.05"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Full_Plate",
+  "patch": "0.5.2"
+}

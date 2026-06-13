@@ -1,0 +1,25 @@
+{
+  "id": "mana-drain",
+  "name": "Mana Drain",
+  "tags": [
+    "Spell"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Mana_Drain",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.85,
+  "base_stats": {},
+  "stats": [
+    "Leeches Mana 70 % slower",
+    "Leeches (30 - 408) Mana"
+  ],
+  "quality_bonus": [],
+  "description": "Leech Mana from an enemy over a prolonged period, as well as briefly Hindering them."
+}

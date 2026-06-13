@@ -1,0 +1,18 @@
+{
+  "id": "cannibalism-ii",
+  "name": "Cannibalism II",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Cannibalism_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "3 % of maximum Life recovered on kill while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing you to recover Life on kill while the Skill is active."
+}

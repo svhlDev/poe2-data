@@ -1,0 +1,19 @@
+{
+  "id": "dominus-grasp",
+  "name": "Dominus' Grasp",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Projectile",
+    "Chaining"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Dominus'_Grasp",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills Chain 100 % more times"
+  ],
+  "description": "Supports Projectile skills and any other skills that Chain , causing them to Chain more times."
+}

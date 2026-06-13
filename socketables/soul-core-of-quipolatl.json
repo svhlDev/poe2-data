@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-quipolatl",
+  "name": "Soul Core of Quipolatl",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "5 % increased Attack Speed Boots : 15 % reduced Slowing Potency of Debuffs on You"
+  },
+  "stats": [
+    "5 % increased Attack Speed Boots : 15 % reduced Slowing Potency of Debuffs on You"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Quipolatl",
+  "patch": "0.5.2"
+}

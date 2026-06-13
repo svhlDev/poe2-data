@@ -1,0 +1,18 @@
+{
+  "id": "heft",
+  "name": "Heft",
+  "tags": [
+    "Support",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Heft",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 30 % more Maximum Physical Hit Damage"
+  ],
+  "description": "Supports Skills which deal Damage, increasing the maximum Physical Damage of their Hits ."
+}

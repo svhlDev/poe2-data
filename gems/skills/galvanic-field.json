@@ -1,0 +1,38 @@
+{
+  "id": "galvanic-field",
+  "name": "Galvanic Field",
+  "tags": [
+    "Buff",
+    "Spell",
+    "AoE",
+    "Sustained",
+    "Lightning",
+    "Duration",
+    "Chaining",
+    "Orb"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Galvanic_Field",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.65,
+  "base_stats": {},
+  "stats": [
+    "Buff grants 30 % more Chance to Shock",
+    "Chains 3 times",
+    "Cannot Shock",
+    "Field radius is 1.9 metres",
+    "Fires a bolt every 0.6 seconds",
+    "Orb duration is 6 seconds",
+    "Limit 1 Galvanic Fields",
+    "Deals (1 - 7) to (3 - 139) Lightning Damage"
+  ],
+  "quality_bonus": [],
+  "description": "Gain a Buff that boosts your Shock chance. Shocking an enemy consumes the Buff to attach an Orb of electricity to that enemy. The Orb fires bolts of electricity at nearby enemies until it expires."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "uhtreds-chalice",
+  "name": "Uhtred's Chalice",
+  "base": "transcendent-mana-flask",
+  "base_name": "Transcendent Mana Flask",
+  "item_class": "Kalguuran Mana Flasks",
+  "required_level": 50,
+  "implicit": [],
+  "explicit": [
+    "(200 - 300) % increased Amount Recovered",
+    "70 % reduced Recovery rate",
+    "(50 - 60) % reduced Charges",
+    "Lose 5 % Life per second while you have no Runic Ward during Effect",
+    "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Uhtreds_Chalice",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "styrns-mountain",
+  "name": "Styrn's Mountain",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Styrn's_Mountain",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Melee Skills that don't raise a Shield deal 20 % more Damage if you've Blocked while using Supported Skills Recently",
+    "50 % more Stun Threshold for Heavy Stuns while using Supported Skills"
+  ],
+  "description": "Supports Skills that Raise your Shield causing your other melee skills to deal more damage if you block."
+}

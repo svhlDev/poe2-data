@@ -1,0 +1,16 @@
+{
+  "id": "lesser-tempered-rune",
+  "name": "Lesser Tempered Rune",
+  "type": "rune",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 3 to 4 Physical Damage",
+    "armour": "6 to 9 Physical Thorns damage"
+  },
+  "stats": [
+    "Adds 3 to 4 Physical Damage",
+    "6 to 9 Physical Thorns damage"
+  ],
+  "source": "https://poe2db.tw/us/Lesser_Tempered_Rune",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "soulrend",
+  "name": "Soulrend",
+  "tags": [
+    "Spell",
+    "Projectile",
+    "Chaos",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Soulrend",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 13.0,
+  "base_stats": {
+    "Projectile Speed": "8 metres per Second"
+  },
+  "stats": [
+    "Deals (3 - 130) to (6 - 242) Chaos Damage",
+    "Pierces all Targets",
+    "Modifiers to Spell Damage apply to Debuff 's Damage over Time",
+    "Debuff duration is 0.6 seconds",
+    "Deals (10.1 - 430.9) Chaos damage per second"
+  ],
+  "quality_bonus": [],
+  "description": "Fire a Piercing Projectile that seeks out enemies. Enemies hit are inflicted with a Debuff that Hinders them and deals Chaos damage over time for a short duration."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "unforeseen-consequences",
+  "name": "Unforeseen Consequences",
+  "base": "abyss-tablet",
+  "base_name": "Abyss Tablet",
+  "item_class": "Tablet",
+  "required_level": 65,
+  "implicit": [
+    "Adds Abysses to a Map 1 uses remaining"
+  ],
+  "explicit": [
+    "% more Waystones found in Area",
+    "additional Rare Monsters are spawned from Abysses in Map",
+    "Map contains (14 - 18) additional Abysses",
+    "Map is overrun by the Abyssal",
+    "map abyss tower augment quantity +% final from overrun unique tablet [-75]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Unforeseen_Consequences",
+  "patch": "0.5.2"
+}

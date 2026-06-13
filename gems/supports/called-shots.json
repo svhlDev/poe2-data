@@ -1,0 +1,21 @@
+{
+  "id": "called-shots",
+  "name": "Called Shots",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Meta"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Called_Shots",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Applies a socketed Mark to 1 Enemies every five seconds",
+    "Applies socketed Marks to Enemies within 10 metres",
+    "Supported Skills will Mark another Enemy within 3 Metres of Marked Enemy when Consumed"
+  ],
+  "description": "Applies a socketed Mark Skill to a nearby unmarked Enemy every few seconds. Consuming socketed Marks will cause them to be reapplied to an unmarked Enemy. This reapplication can happen at most once every few seconds."
+}

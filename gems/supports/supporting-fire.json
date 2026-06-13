@@ -1,0 +1,18 @@
+{
+  "id": "supporting-fire",
+  "name": "Supporting Fire",
+  "tags": [
+    "Minion",
+    "Persistent"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Supporting_Fire",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Minions from this skill have 1% increased Area of Effect per 3 of your Dexterity",
+    "Minions from this skill have 1% increased Damage per 1 of your Strength"
+  ],
+  "description": "Recruit artillery Minions that take up positions behind you. They will lie in wait for your Command , then fire volleys of arrows at the target location."
+}

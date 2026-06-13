@@ -1,0 +1,26 @@
+{
+  "id": "ashbark-talisman",
+  "name": "Ashbark Talisman",
+  "item_class": "Talismans",
+  "subtype": "",
+  "required_level": 72,
+  "requirements": {
+    "str": 94,
+    "int": 67
+  },
+  "implicit": [
+    "(50 - 80) % increased Flammability Magnitude local weapon implicit hidden % base damage is fire [30]"
+  ],
+  "base_stats": {
+    "Physical Damage": "50.4-105",
+    "Fire Damage": "21.6-45",
+    "Critical Hit Chance": "8%",
+    "Attacks per Second": "1.2",
+    "Weapon Range": "1.2"
+  },
+  "tags": [
+    "Talismans"
+  ],
+  "source": "https://poe2db.tw/us/Ashbark_Talisman",
+  "patch": "0.5.2"
+}

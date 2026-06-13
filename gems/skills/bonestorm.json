@@ -1,0 +1,47 @@
+{
+  "id": "bonestorm",
+  "name": "Bonestorm",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Projectile",
+    "Physical",
+    "Channelling"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Bonestorm",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.92,
+    "amount_max": 60.57,
+    "text": "(5.92 - 60.57) Mana per second"
+  },
+  "cast_time": 0.12,
+  "critical_chance": 15.0,
+  "base_stats": {
+    "Tier": "5",
+    "Projectile Speed": "27 metres per Second"
+  },
+  "stats": [
+    "Deals (4 - 116) to (7 - 175) Physical Damage",
+    "200 % more Impale Magnitude",
+    "Impale on Spell Hit",
+    "Fires +1 Projectiles",
+    "Modifiers to cast speed also affect this skill's cost",
+    "Can fire up to 20 Projectiles",
+    "200 % more Impale Magnitude",
+    "Impale on Spell Hit",
+    "Modifiers to cast speed also affect this skill's cost",
+    "Explosion radius is 0.5 metres",
+    "40 % more Area of Effect per Power Charge Consumed",
+    "+ 0.7 metres to explosion radius if a Power Charge was Consumed",
+    "Deals (3 - 89) to (5 - 134) Physical Damage"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % chance to not remove Charges on use"
+  ],
+  "description": "Channel to conjure a swarm of bone spikes in the air, then release to fire them at enemies and explode. Shrapnel Impales enemies Hit , causing subsequent Attack Hits against those targets to deal extra damage. Consumes your Power Charges to cause much larger explosions."
+}

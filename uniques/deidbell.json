@@ -1,0 +1,20 @@
+{
+  "id": "deidbell",
+  "name": "Deidbell",
+  "base": "elite-greathelm",
+  "base_name": "Elite Greathelm",
+  "item_class": "Ezomyte Helmets",
+  "required_level": 33,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Armour",
+    "+(10 - 20) to Strength",
+    "(20 - 30) % increased Warcry Speed",
+    "Warcries Explode Corpses dealing 10 % of their Life as Physical Damage",
+    "Warcry Skills have (20 - 30) % increased Area of Effect"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Deidbell",
+  "patch": "0.5.2"
+}

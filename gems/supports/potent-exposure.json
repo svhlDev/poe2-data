@@ -1,0 +1,17 @@
+{
+  "id": "potent-exposure",
+  "name": "Potent Exposure",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Potent_Exposure",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Exposure applied by Supported Skills has 20 % increased effect"
+  ],
+  "description": "Supports Skills which apply Exposure to Enemies, increasing the effect of applied Exposure ."
+}

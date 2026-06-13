@@ -1,0 +1,19 @@
+{
+  "id": "aerisvanes-wings",
+  "name": "Aerisvane's Wings",
+  "base": "burnished-gauntlets",
+  "base_name": "Burnished Gauntlets",
+  "item_class": "Gloves",
+  "required_level": 52,
+  "implicit": [],
+  "explicit": [
+    "(50 - 70) % increased Armour and Evasion",
+    "(5 - 10) % increased Attack Speed",
+    "+(20 - 30) to Intelligence",
+    "Decimating Strike"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Aerisvanes_Wings",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "xopecs-soul-core-of-power",
+  "name": "Xopec's Soul Core of Power",
+  "type": "soul-core",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "50 % chance when you gain a Power Charge to gain an additional Power Charge",
+    "wand_or_staff": "50 % chance when you gain a Power Charge to gain an additional Power Charge"
+  },
+  "stats": [
+    "50 % chance when you gain a Power Charge to gain an additional Power Charge",
+    "50 % chance when you gain a Power Charge to gain an additional Power Charge"
+  ],
+  "source": "https://poe2db.tw/us/Xopec's_Soul_Core_of_Power",
+  "patch": "0.5.2"
+}

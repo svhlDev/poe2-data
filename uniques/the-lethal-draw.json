@@ -1,0 +1,21 @@
+{
+  "id": "the-lethal-draw",
+  "name": "The Lethal Draw",
+  "base": "sacral-quiver",
+  "base_name": "Sacral Quiver",
+  "item_class": "Quivers",
+  "required_level": 16,
+  "implicit": [
+    "Gain (2 - 3) Life per Enemy Hit with Attacks"
+  ],
+  "explicit": [
+    "(5 - 10) % increased Attack Speed",
+    "Gain 5 Life per Enemy Hit with Attacks",
+    "(15 - 25) % chance to Pierce an Enemy",
+    "Bow Attacks consume 10 % of your maximum Life Flask Charges if possible to deal added Physical damage equal to (5 - 10) % of Flask 's Life Recovery amount"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Lethal_Draw",
+  "patch": "0.5.2"
+}

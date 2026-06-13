@@ -1,0 +1,19 @@
+{
+  "id": "felt-cap",
+  "name": "Felt Cap",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 10,
+  "requirements": {
+    "dex": 17
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "58"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Felt_Cap",
+  "patch": "0.5.2"
+}

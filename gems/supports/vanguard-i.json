@@ -1,0 +1,17 @@
+{
+  "id": "vanguard-i",
+  "name": "Vanguard I",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Vanguard_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Gain 2 Guard per ten Strength when you Stun an Enemy Gain an additional 4 Guard per ten Strength if Heavily Stunning Guard duration is 4 seconds"
+  ],
+  "description": "Supports Shield Skills, causing you to gain Guard on Stunning Enemies with the Supported Skill."
+}

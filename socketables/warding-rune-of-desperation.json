@@ -1,0 +1,17 @@
+{
+  "id": "warding-rune-of-desperation",
+  "name": "Warding Rune of Desperation",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "wand_or_staff": "Spell damage Penetrates 25 % of enemy Elemental Resistances while on Low Runic Ward"
+  },
+  "stats": [
+    "Spell damage Penetrates 25 % of enemy Elemental Resistances while on Low Runic Ward"
+  ],
+  "source": "https://poe2db.tw/us/Warding_Rune_of_Desperation",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "wand_or_staff": "12 % increased Elemental Damage"
+  }
+}

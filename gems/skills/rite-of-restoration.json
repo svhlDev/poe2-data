@@ -1,0 +1,32 @@
+{
+  "id": "rite-of-restoration",
+  "name": "Rite of Restoration",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Duration",
+    "Staged"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Rite_of_Restoration",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 0.6,
+  "base_stats": {},
+  "stats": [
+    "Minimum 1 second between gaining Stages",
+    "Sigil radius is 4.5 metres",
+    "Gains a Stage when you Spend a total of 35 % of your Maximum Mana while in Area",
+    "Maximum 4 Stages",
+    "Buff grants (10 - 14) % more Armour , Evasion and Energy Shield per Stage",
+    "Buff grants (1.1 - 21.7) Life Regenerated per second per Stage"
+  ],
+  "quality_bonus": [],
+  "description": "Place a Sigil on the ground, providing a powerful Buff to you and Allies standing in it which grants Life Regeneration and amplifies Armour , Evasion and Energy Shield . The Buff becomes more powerful the more mana you spend while standing in the Sigil."
+}

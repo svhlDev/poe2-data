@@ -1,0 +1,20 @@
+{
+  "id": "pathfinder-coat",
+  "name": "Pathfinder Coat",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "dex": 21
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "96",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Pathfinder_Coat",
+  "patch": "0.5.2"
+}

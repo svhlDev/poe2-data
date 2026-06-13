@@ -1,0 +1,23 @@
+{
+  "id": "runeforged-blades",
+  "name": "Runeforged Blades",
+  "tags": [
+    "Support",
+    "Attack",
+    "Projectile",
+    "Trigger",
+    "Payoff"
+  ],
+  "attribute": "none",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Runeforged_Blades",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills cannot Break Armour",
+    "Fires 7 Projectiles",
+    "Cannot Break Armour",
+    "Fires Projectiles in a circle"
+  ],
+  "description": "Supports Attacks you use yourself, causing them to Consume Fully Broken Armour on enemies to fire a nova of runic Projectiles at the cost of Runic Ward . The Projectiles cannot Hit the enemy from which they originated. Cannot support skills that Consume Broken Armour ."
+}

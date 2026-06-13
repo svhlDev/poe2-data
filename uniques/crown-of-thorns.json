@@ -1,0 +1,19 @@
+{
+  "id": "crown-of-thorns",
+  "name": "Crown of Thorns",
+  "base": "twig-circlet",
+  "base_name": "Twig Circlet",
+  "item_class": "Ezomyte Helmets",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "+(100 - 150) to maximum Energy Shield",
+    "Lose 5 Life when you use a Skill",
+    "(3 - 5) to (6 - 10) Physical Thorns damage",
+    "Pain Attunement"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Crown_of_Thorns",
+  "patch": "0.5.2"
+}

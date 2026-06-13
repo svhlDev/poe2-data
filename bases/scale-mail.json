@@ -1,0 +1,22 @@
+{
+  "id": "scale-mail",
+  "name": "Scale Mail",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 37,
+  "requirements": {
+    "str": 34,
+    "dex": 34
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "164",
+    "Evasion Rating": "147",
+    "Base Movement Speed": "-0.04"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Scale_Mail",
+  "patch": "0.5.2"
+}

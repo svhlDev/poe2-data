@@ -1,0 +1,18 @@
+{
+  "id": "danse-macabre",
+  "name": "Danse Macabre",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Danse_Macabre",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Offering Skills have 30 % increased Buff effect",
+    "Supported Offering Skills target an additional skeletal Minion Support Effects are only applied if an additional skeletal Minion is targeted",
+    "Supported Offering Skills deal 30 % more Damage"
+  ],
+  "description": "Supports Offering Skills. Supported Skills have increased Buff effect and deal more damage, but will target an additional skeletal Minion when cast. If there is not an additional skeletal Minion to target, no damage or Buff effect will be granted."
+}

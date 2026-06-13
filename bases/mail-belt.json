@@ -1,0 +1,18 @@
+{
+  "id": "mail-belt",
+  "name": "Mail Belt",
+  "item_class": "Belts",
+  "subtype": "",
+  "required_level": 40,
+  "requirements": {},
+  "implicit": [
+    "Has (1 - 3) Charm Slots",
+    "(10 - 15) % reduced Flask Charges used"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Belts"
+  ],
+  "source": "https://poe2db.tw/us/Mail_Belt",
+  "patch": "0.5.2"
+}

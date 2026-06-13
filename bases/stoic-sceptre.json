@@ -1,0 +1,22 @@
+{
+  "id": "stoic-sceptre",
+  "name": "Stoic Sceptre",
+  "item_class": "Sceptres",
+  "subtype": "",
+  "required_level": 6,
+  "requirements": {
+    "str": 7,
+    "int": 12
+  },
+  "implicit": [
+    "Grants Skill: Discipline"
+  ],
+  "base_stats": {
+    "Spirit": "100"
+  },
+  "tags": [
+    "Sceptres"
+  ],
+  "source": "https://poe2db.tw/us/Stoic_Sceptre",
+  "patch": "0.5.2"
+}

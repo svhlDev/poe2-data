@@ -1,0 +1,31 @@
+{
+  "id": "reap",
+  "name": "Reap",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Reap",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "cast_time": 1.2,
+  "critical_chance": 14.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (11 - 400) to (16 - 599) Physical Damage",
+    "Gain (5 - 188) Life on Culling Strike",
+    "Culling Strike",
+    "Critical Weakness duration is 6 seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Conjure a bloody scythe that sweeps across the targeted area, dealing Physical damage to enemies and applying Critical Weakness . Cannot be Triggered ."
+}

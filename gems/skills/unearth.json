@@ -1,0 +1,39 @@
+{
+  "id": "unearth",
+  "name": "Unearth",
+  "tags": [
+    "Spell",
+    "Minion",
+    "AoE",
+    "Physical",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Unearth",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 7.0,
+    "amount_max": 76.0,
+    "text": "(7 - 76) Mana"
+  },
+  "cast_time": 0.95,
+  "critical_chance": 15.0,
+  "base_stats": {
+    "Tier": "1"
+  },
+  "stats": [
+    "Deals (4 - 117) to (6 - 176) Physical Damage",
+    "Limit (8 - 20) Bone Constructs",
+    "Cone length is 6 metres",
+    "Bone Construct duration is 15 seconds",
+    "Reviving Minions can only create one Bone Construct per death"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % more Minion Attack Speed"
+  ],
+  "description": "Raise spikes of bone from the earth in front of you, damaging enemies. The bones of Corpses and dead Reviving Minions in the area are ripped out and reassembled into short-lived Bone Construct Minions that fight for you. Larger Corpses create more than one Bone Construct."
+}

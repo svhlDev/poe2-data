@@ -1,0 +1,31 @@
+{
+  "id": "midnight-zenith",
+  "name": "Midnight Zenith",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Midnight_Zenith",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "This Skill cannot cause Meta Skills to generate Energy",
+    "You cannot gain Arctic Petals from this Skill's Critical Hits",
+    "+1 Arctic Petal per Power of targets Killed with Critical Hits",
+    "+(2 - 4) Arctic Petals on Critically Hitting Rare or Unique targets",
+    "Consumes 10 Arctic Petals to create 5 Ice Crystals when able",
+    "Explosion radius is 2.2 metres",
+    "Ice Crystal duration is 10 seconds",
+    "Limit 10 Ice Crystals",
+    "Deals (2 - 47) to (3 - 70) Cold Damage",
+    "Ice Crystals have (14 - 4768) maximum Life"
+  ],
+  "quality_bonus": [],
+  "description": "While active, Critical Hits with other skills that kill targets, or hit powerful targets cause you to gain Arctic Petals. Once you have enough Arctic Petals they will be Consumed to create Ice Crystals near the most recent target."
+}

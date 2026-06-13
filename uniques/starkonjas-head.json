@@ -1,0 +1,21 @@
+{
+  "id": "starkonjas-head",
+  "name": "Starkonja's Head",
+  "base": "leatherbound-hood",
+  "base_name": "Leatherbound Hood",
+  "item_class": "Ezomyte Helmets",
+  "required_level": 50,
+  "implicit": [],
+  "explicit": [
+    "(100 - 200) % increased Evasion Rating",
+    "(15 - 25) % increased Critical Hit Chance",
+    "+(30 - 40) to Dexterity",
+    "150 % increased Global Evasion Rating when on Low Life",
+    "15 % of Damage from Hits is taken from your Damageable Companion 's Life before you"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Starkonjas_Head",
+  "patch": "0.5.2",
+  "base_absent": true
+}

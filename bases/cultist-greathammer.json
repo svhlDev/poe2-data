@@ -1,0 +1,24 @@
+{
+  "id": "cultist-greathammer",
+  "name": "Cultist Greathammer",
+  "item_class": "Two Hand Maces",
+  "subtype": "",
+  "required_level": 22,
+  "requirements": {
+    "str": 41
+  },
+  "implicit": [
+    "Strikes deal Splash Damage"
+  ],
+  "base_stats": {
+    "Physical Damage": "36-49",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.05",
+    "Weapon Range": "1.5"
+  },
+  "tags": [
+    "Two Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Cultist_Greathammer",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "greater-mind-rune",
+  "name": "Greater Mind Rune",
+  "type": "rune",
+  "required_level": 30,
+  "effects_by_slot": {
+    "martial_weapon": "Leeches 4 % of Physical Damage as Mana",
+    "wand_or_staff": "+75 to maximum Mana",
+    "armour": "+40 to maximum Mana"
+  },
+  "stats": [
+    "Leeches 4 % of Physical Damage as Mana",
+    "+75 to maximum Mana",
+    "+40 to maximum Mana"
+  ],
+  "source": "https://poe2db.tw/us/Greater_Mind_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "5 % increased maximum Mana",
+    "wand_or_staff": "5 % increased maximum Mana",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

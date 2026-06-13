@@ -1,0 +1,18 @@
+{
+  "id": "essence-harvest",
+  "name": "Essence Harvest",
+  "tags": [
+    "Support",
+    "Minion",
+    "Persistent"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Essence_Harvest",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Recoup 8 % of your maximum Mana when a Persistent Reviving Minion created by Supported Skill dies"
+  ],
+  "description": "Supports Skills which create Reviving Persistent Minions . When those Minions die, you Recoup a percentage of your maximum Mana."
+}

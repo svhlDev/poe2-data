@@ -1,0 +1,18 @@
+{
+  "id": "expanse",
+  "name": "Expanse",
+  "tags": [
+    "Support",
+    "AoE"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Expanse",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 50 % increased Area of Effect",
+    "Supported Skills have a Cooldown of 8 seconds"
+  ],
+  "description": "Supports any Skill that you use yourself, granting it significantly higher Area of Effect but causing it to gain a long cooldown. Cannot support Skills which already have a cooldown."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "shattering-spite",
+  "name": "Shattering Spite",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Physical",
+    "Lightning",
+    "Fire"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Shattering_Spite",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Converts 40 % of Physical damage to Fire damage",
+    "Converts 40 % of Physical damage to Lightning damage",
+    "+0.35 seconds to Total Attack Time",
+    "50 % less Magnitude of Damaging Ailments inflicted",
+    "Cannot inflict Bloodstone Lances",
+    "Life Leech recovers based on this Skill's Elemental damage as well as Physical damage",
+    "Explosion radius is 1.5 metres",
+    "Explosions deal 20 % more Damage per Bloodstone Lance",
+    "Explosions with at least 5 Bloodstone Lances have 5 % increased Area of Effect per Bloodstone Lance",
+    "Leech 10 % of Physical Attack Damage as Life from Explosions with at least 10 Bloodstone Lances",
+    "Bloodstone Lances are shattered based on 200 % of your Presence area"
+  ],
+  "quality_bonus": [],
+  "description": "Stamp your spear, destroying all Bloodstone Lances on each enemy in your Presence to cause a damaging explosion around that enemy. Each explosion gains new benefits when reaching higher thresholds of Bloodstone Lances removed from an enemy, causing them to deal more damage, have increased area of effect, and Leech Life from enemies caught in the blast."
+}

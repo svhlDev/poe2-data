@@ -1,0 +1,25 @@
+{
+  "id": "dyad-crossbow",
+  "name": "Dyad Crossbow",
+  "item_class": "Crossbows",
+  "subtype": "",
+  "required_level": 20,
+  "requirements": {
+    "str": 22,
+    "dex": 22
+  },
+  "implicit": [
+    "Loads an additional bolt"
+  ],
+  "base_stats": {
+    "Physical Damage": "9-37",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.6",
+    "Reload Time": "1.1"
+  },
+  "tags": [
+    "Crossbows"
+  ],
+  "source": "https://poe2db.tw/us/Dyad_Crossbow",
+  "patch": "0.5.2"
+}

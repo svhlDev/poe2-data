@@ -1,0 +1,24 @@
+{
+  "id": "void-illusion",
+  "name": "Void Illusion",
+  "tags": [
+    "Attack",
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Trigger",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Void_Illusion",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Explosion radius is 3 metres",
+    "Illusion duration is 2 seconds"
+  ],
+  "quality_bonus": [],
+  "description": "While active, creates a short-lived illusory copy of yourself whenever you dodge roll. The copy can be damaged by enemies, and copies that are destroyed by an enemy will cause damaging explosions. Copies created this way have 1 Life."
+}

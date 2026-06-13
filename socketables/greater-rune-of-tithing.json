@@ -1,0 +1,20 @@
+{
+  "id": "greater-rune-of-tithing",
+  "name": "Greater Rune of Tithing",
+  "type": "rune",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "Meta Skills gain 10 % increased Energy",
+    "armour": "1 to 100 Lightning Thorns damage"
+  },
+  "stats": [
+    "Meta Skills gain 10 % increased Energy",
+    "1 to 100 Lightning Thorns damage"
+  ],
+  "source": "https://poe2db.tw/us/Greater_Rune_of_Tithing",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "Invocated Spells have 25 % chance to consume half as much Energy",
+    "armour": "15 % increased Thorns damage"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "wayfarer-jacket",
+  "name": "Wayfarer Jacket",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 28,
+  "requirements": {
+    "dex": 26,
+    "int": 26
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "114",
+    "Energy Shield": "41",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Wayfarer_Jacket",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "kelaris-deception",
+  "name": "Kelari's Deception",
+  "tags": [
+    "Command",
+    "AoE",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Kelari's_Deception",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 58.0,
+    "text": "(5 - 58) Mana"
+  },
+  "base_stats": {},
+  "stats": [
+    "Deals 16 to 23 Physical Damage",
+    "Explosion radius is 2.5 metres",
+    "50 % more damage for each previous time this Skill has been used consecutively, up to 300%",
+    "Explosion radius is 2.5 metres",
+    "Clone explosions inflict 2 additional Critical Weakness on Hit",
+    "50 % more damage for each previous time this Skill has been used consecutively, up to 300%",
+    "Deals ( - 3) to ( - 5) Physical Damage"
+  ],
+  "quality_bonus": [],
+  "description": "Command Kelari to create a blast at the target location that deals Spell damage, and leave behind a clone that persists for a short duration. This skill can store multiple charges, and using it again while a clone from a previous use is still alive causes that clone to explode, dealing even more damage."
+}

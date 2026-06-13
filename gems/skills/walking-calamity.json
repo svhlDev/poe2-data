@@ -1,0 +1,51 @@
+{
+  "id": "walking-calamity",
+  "name": "Walking Calamity",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Buff",
+    "Bear",
+    "AoE",
+    "Trigger",
+    "Fire",
+    "Duration",
+    "Conditional"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Walking_Calamity",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 24.0,
+    "amount_max": 166.0,
+    "text": "(24 - 166) Mana"
+  },
+  "base_stats": {
+    "Tier": "13",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "Requires 50 Glory to use",
+    "+ 0.3 seconds to base attack time if not standing",
+    "Trigger a Meteor every 0.15 seconds",
+    "A large Meteor falls every 15 Meteors",
+    "Meteors fall in 8 metre radius",
+    "Meteors Trigger 50 % more frequently for each additional enemy in radius, up to 200 %",
+    "Large meteors can target a single enemy only once every 2 seconds",
+    "Buff duration is 10 seconds",
+    "Buff grants 5 Rage regenerated per second",
+    "Buff grants 30 % of damage Gained as Fire damage",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Impact radius is 0.8 metres",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Impact radius is 1.4 metres",
+    "Ignited Ground duration is 5 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % chance to not consume Glory"
+  ],
+  "description": "Build Glory by gaining Rage while already at maximum Rage . When you have maximum Glory , roar to the heavens to bring them down upon your enemies. For the duration of the Skill, meteors rain down around you and you Gain Fire damage and Rage regeneration. This Skill's effects are suppressed if you leave Bear form, but will resume if you return to Bear form before the duration expires."
+}

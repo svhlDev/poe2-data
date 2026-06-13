@@ -1,0 +1,21 @@
+{
+  "id": "seed-of-cataclysm",
+  "name": "Seed of Cataclysm",
+  "base": "lazuli-ring",
+  "base_name": "Lazuli Ring",
+  "item_class": "Rings",
+  "required_level": 1,
+  "implicit": [
+    "+(20 - 30) to maximum Mana"
+  ],
+  "explicit": [
+    "(30 - 50) % increased Critical Hit Chance for Spells",
+    "+(13 - 17) % to Chaos Resistance",
+    "10 % increased Mana Cost of Skills",
+    "(15 - 30) % chance for Spell Damage with Critical Hits to be Lucky"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Seed_of_Cataclysm",
+  "patch": "0.5.2"
+}

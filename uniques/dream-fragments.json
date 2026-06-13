@@ -1,0 +1,20 @@
+{
+  "id": "dream-fragments",
+  "name": "Dream Fragments",
+  "base": "sapphire-ring",
+  "base_name": "Sapphire Ring",
+  "item_class": "Vaal Rings",
+  "required_level": 12,
+  "implicit": [
+    "+(20 - 30) % to Cold Resistance"
+  ],
+  "explicit": [
+    "(10 - 15) % increased maximum Mana",
+    "(30 - 50) % increased Mana Regeneration Rate",
+    "You cannot be Chilled or Frozen"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Dream_Fragments",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "constricting-command",
+  "name": "Constricting Command",
+  "base": "viper-cap",
+  "base_name": "Viper Cap",
+  "item_class": "Vaal Helmets",
+  "required_level": 38,
+  "implicit": [],
+  "explicit": [
+    "+(80 - 120) to maximum Life",
+    "+(10 - 15) to all Attributes",
+    "(8 - 12) Life Regeneration per second",
+    "Require (2 - 4) fewer enemies to be Surrounded"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Constricting_Command",
+  "patch": "0.5.2"
+}

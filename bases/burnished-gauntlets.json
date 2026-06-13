@@ -1,0 +1,21 @@
+{
+  "id": "burnished-gauntlets",
+  "name": "Burnished Gauntlets",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "str": 36,
+    "dex": 36
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "73",
+    "Evasion Rating": "66"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Burnished_Gauntlets",
+  "patch": "0.5.2"
+}

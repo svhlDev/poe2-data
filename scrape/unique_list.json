@@ -1,0 +1,1794 @@
+[
+ {
+  "url": "https://poe2db.tw/us/Brynhands_Mark",
+  "name_hint": "Brynhand's Mark Wooden Club"
+ },
+ {
+  "url": "https://poe2db.tw/us/Frostbreath",
+  "name_hint": "Frostbreath Slim Mace"
+ },
+ {
+  "url": "https://poe2db.tw/us/Trenchtimbre",
+  "name_hint": "Trenchtimbre Spiked Club"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sculpted_Suffering",
+  "name_hint": "Sculpted Suffering Warpick"
+ },
+ {
+  "url": "https://poe2db.tw/us/Brutus_Lead_Sprinkler",
+  "name_hint": "Brutus' Lead Sprinkler Morning Star"
+ },
+ {
+  "url": "https://poe2db.tw/us/Nebuloch",
+  "name_hint": "Nebuloch Execratus Hammer"
+ },
+ {
+  "url": "https://poe2db.tw/us/Mj%C3%B6lner",
+  "name_hint": "Mjölner Torment Club"
+ },
+ {
+  "url": "https://poe2db.tw/us/Olrovasara",
+  "name_hint": "Olrovasara Torment Club"
+ },
+ {
+  "url": "https://poe2db.tw/us/Serles_Grit",
+  "name_hint": "Serle's Grit Kalguuran Forgehammer"
+ },
+ {
+  "url": "https://poe2db.tw/us/Hoghunt",
+  "name_hint": "Hoghunt Felled Greatclub"
+ },
+ {
+  "url": "https://poe2db.tw/us/Hrimnors_Hymn",
+  "name_hint": "Hrimnor's Hymn Oak Greathammer"
+ },
+ {
+  "url": "https://poe2db.tw/us/Trephina",
+  "name_hint": "Trephina Forge Maul"
+ },
+ {
+  "url": "https://poe2db.tw/us/Brain_Rattler",
+  "name_hint": "Brain Rattler Studded Greatclub"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Empty_Roar",
+  "name_hint": "The Empty Roar Cultist Greathammer"
+ },
+ {
+  "url": "https://poe2db.tw/us/Shyaba",
+  "name_hint": "Shyaba Temple Maul"
+ },
+ {
+  "url": "https://poe2db.tw/us/Chober_Chaber",
+  "name_hint": "Chober Chaber Leaden Greathammer"
+ },
+ {
+  "url": "https://poe2db.tw/us/Quecholli",
+  "name_hint": "Quecholli Crumbling Maul"
+ },
+ {
+  "url": "https://poe2db.tw/us/Tidebreaker",
+  "name_hint": "Tidebreaker Pointed Maul"
+ },
+ {
+  "url": "https://poe2db.tw/us/Marohi_Erqi",
+  "name_hint": "Marohi Erqi Totemic Greatclub"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Hammer_of_Faith",
+  "name_hint": "The Hammer of Faith Giant Maul"
+ },
+ {
+  "url": "https://poe2db.tw/us/Splinter_of_Lorrata",
+  "name_hint": "Splinter of Lorrata Hardwood Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/Tyrannys_Grip",
+  "name_hint": "Tyranny's Grip Ironhead Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/Chainsting",
+  "name_hint": "Chainsting Hunting Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/Skysliver",
+  "name_hint": "Skysliver Winged Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/Daevatas_Wind",
+  "name_hint": "Daevata's Wind War Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/Tangletongue",
+  "name_hint": "Tangletongue Forked Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/Saithas_Spear",
+  "name_hint": "Saitha's Spear Barbed Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/Spire_of_Ire",
+  "name_hint": "Spire of Ire Helix Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Blood_Thorn",
+  "name_hint": "The Blood Thorn Wrapped Quarterstaff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Pillar_of_the_Caged_God",
+  "name_hint": "Pillar of the Caged God Long Quarterstaff"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Sentry",
+  "name_hint": "The Sentry Gothic Quarterstaff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Matsya",
+  "name_hint": "Matsya Crescent Quarterstaff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Nazirs_Judgement",
+  "name_hint": "Nazir's Judgement Steelpoint Quarterstaff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Collapsing_Horizon",
+  "name_hint": "Collapsing Horizon Wyrm Quarterstaff"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Wicked_Quill",
+  "name_hint": "The Wicked Quill Withered Wand"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sanguine_Diviner",
+  "name_hint": "Sanguine Diviner Bone Wand"
+ },
+ {
+  "url": "https://poe2db.tw/us/Lifesprig",
+  "name_hint": "Lifesprig Attuned Wand"
+ },
+ {
+  "url": "https://poe2db.tw/us/Adonias_Ego",
+  "name_hint": "Adonia's Ego Siphoning Wand"
+ },
+ {
+  "url": "https://poe2db.tw/us/Enezuns_Charge",
+  "name_hint": "Enezun's Charge Volatile Wand"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cursecarver",
+  "name_hint": "Cursecarver Acrid Wand"
+ },
+ {
+  "url": "https://poe2db.tw/us/Liminal_Coil",
+  "name_hint": "Liminal Coil Twisted Wand"
+ },
+ {
+  "url": "https://poe2db.tw/us/Runeseekers_Call",
+  "name_hint": "Runeseeker's Call Runic Fork"
+ },
+ {
+  "url": "https://poe2db.tw/us/Dusk_Vigil",
+  "name_hint": "Dusk Vigil Ashen Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Taryns_Shiver",
+  "name_hint": "Taryn's Shiver Gelid Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Earthbound",
+  "name_hint": "Earthbound Voltaic Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Searing_Touch",
+  "name_hint": "The Searing Touch Pyrophyte Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sire_of_Shards",
+  "name_hint": "Sire of Shards Chiming Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Burden_of_Shadows",
+  "name_hint": "The Burden of Shadows Chiming Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Unborn_Lich",
+  "name_hint": "The Unborn Lich Ravenous Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Whispering_Ice",
+  "name_hint": "The Whispering Ice Permafrost Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Atziris_Rule",
+  "name_hint": "Atziri's Rule Reflecting Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Ravens_Flock",
+  "name_hint": "The Raven's Flock Perching Staff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Widowhail",
+  "name_hint": "Widowhail Crude Bow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Quill_Rain",
+  "name_hint": "Quill Rain Shortbow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ironbound",
+  "name_hint": "Ironbound Warden Bow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Splinterheart",
+  "name_hint": "Splinterheart Recurve Bow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Doomfletch",
+  "name_hint": "Doomfletch Composite Bow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Deaths_Harp",
+  "name_hint": "Death's Harp Dualstring Bow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Slivertongue",
+  "name_hint": "Slivertongue Zealot Bow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Fairgraves_Curse",
+  "name_hint": "Fairgraves' Curse Artillery Bow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Lioneyes_Glare",
+  "name_hint": "Lioneye's Glare Heavy Bow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Mist_Whisper",
+  "name_hint": "Mist Whisper Makeshift Crossbow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Rampart_Raptor",
+  "name_hint": "Rampart Raptor Tense Crossbow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Double_Vision",
+  "name_hint": "Double Vision Dyad Crossbow"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Dark_Defiler",
+  "name_hint": "The Dark Defiler Rattling Sceptre"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sylvans_Effigy",
+  "name_hint": "Sylvan's Effigy Stoic Sceptre"
+ },
+ {
+  "url": "https://poe2db.tw/us/Font_of_Power",
+  "name_hint": "Font of Power Omen Sceptre"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sacred_Flame",
+  "name_hint": "Sacred Flame Shrine Sceptre"
+ },
+ {
+  "url": "https://poe2db.tw/us/Guiding_Palm_of_the_Heart",
+  "name_hint": "Guiding Palm of the Heart Shrine Sceptre"
+ },
+ {
+  "url": "https://poe2db.tw/us/Guiding_Palm_of_the_Eye",
+  "name_hint": "Guiding Palm of the Eye Shrine Sceptre"
+ },
+ {
+  "url": "https://poe2db.tw/us/Guiding_Palm_of_the_Mind",
+  "name_hint": "Guiding Palm of the Mind Shrine Sceptre"
+ },
+ {
+  "url": "https://poe2db.tw/us/Palm_of_the_Dreamer",
+  "name_hint": "Palm of the Dreamer Shrine Sceptre"
+ },
+ {
+  "url": "https://poe2db.tw/us/Amor_Mandragora",
+  "name_hint": "Amor Mandragora Changeling Talisman"
+ },
+ {
+  "url": "https://poe2db.tw/us/Spiteful_Floret",
+  "name_hint": "Spiteful Floret Nettle Talisman"
+ },
+ {
+  "url": "https://poe2db.tw/us/Hyssegs_Claw",
+  "name_hint": "Hysseg's Claw Familial Talisman"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Flesh_Poppet",
+  "name_hint": "The Flesh Poppet Vicious Talisman"
+ },
+ {
+  "url": "https://poe2db.tw/us/Surge_of_the_Tide",
+  "name_hint": "Surge of the Tide Lumbering Talisman"
+ },
+ {
+  "url": "https://poe2db.tw/us/Seeing_Stars",
+  "name_hint": "Seeing Stars Marching Mace"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sadists_Mercy",
+  "name_hint": "Sadist's Mercy Flanged Mace"
+ },
+ {
+  "url": "https://poe2db.tw/us/Twisted_Empyrean",
+  "name_hint": "Twisted Empyrean Aberrant Sledge"
+ },
+ {
+  "url": "https://poe2db.tw/us/Duality",
+  "name_hint": "Duality Warding Quarterstaff"
+ },
+ {
+  "url": "https://poe2db.tw/us/Voltaxic_Rift",
+  "name_hint": "Voltaxic Rift Fanatic Bow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Periphery",
+  "name_hint": "Periphery Heartwood Shortbow"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Last_Lament",
+  "name_hint": "The Last Lament Desolate Crossbow"
+ },
+ {
+  "url": "https://poe2db.tw/us/Redemption",
+  "name_hint": "Redemption Trarthan Cannon"
+ },
+ {
+  "url": "https://poe2db.tw/us/Atziris_Contempt",
+  "name_hint": "Atziri's Contempt Pronged Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Ordained",
+  "name_hint": "The Ordained Grand Spear"
+ },
+ {
+  "url": "https://poe2db.tw/us/Fury_of_the_King",
+  "name_hint": "Fury of the King Ashbark Talisman"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bramblejack",
+  "name_hint": "Bramblejack Rusted Cuirass"
+ },
+ {
+  "url": "https://poe2db.tw/us/Blackbraid",
+  "name_hint": "Blackbraid Fur Plate"
+ },
+ {
+  "url": "https://poe2db.tw/us/Edyrns_Tusks",
+  "name_hint": "Edyrn's Tusks Iron Cuirass"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Road_Warrior",
+  "name_hint": "The Road Warrior Raider Plate"
+ },
+ {
+  "url": "https://poe2db.tw/us/Titanrot_Cataphract",
+  "name_hint": "Titanrot Cataphract Maraketh Cuirass"
+ },
+ {
+  "url": "https://poe2db.tw/us/Wandering_Reliquary",
+  "name_hint": "Wandering Reliquary Steel Plate"
+ },
+ {
+  "url": "https://poe2db.tw/us/Kingsguard",
+  "name_hint": "Kingsguard Full Plate"
+ },
+ {
+  "url": "https://poe2db.tw/us/Greeds_Embrace",
+  "name_hint": "Greed's Embrace Vaal Cuirass"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Brass_Dome",
+  "name_hint": "The Brass Dome Champion Cuirass"
+ },
+ {
+  "url": "https://poe2db.tw/us/Kaoms_Heart",
+  "name_hint": "Kaom's Heart Conqueror Plate"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bristleboar",
+  "name_hint": "Bristleboar Leather Vest"
+ },
+ {
+  "url": "https://poe2db.tw/us/Foxshade",
+  "name_hint": "Foxshade Quilted Vest"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ashrend",
+  "name_hint": "Ashrend Pathfinder Coat"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sands_of_Silk",
+  "name_hint": "Sands of Silk Shrouded Vest"
+ },
+ {
+  "url": "https://poe2db.tw/us/Briskwrap",
+  "name_hint": "Briskwrap Rhoahide Coat"
+ },
+ {
+  "url": "https://poe2db.tw/us/Dustbloom",
+  "name_hint": "Dustbloom Studded Vest"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Rat_Cage",
+  "name_hint": "The Rat Cage Scout's Vest"
+ },
+ {
+  "url": "https://poe2db.tw/us/Quatls_Molt",
+  "name_hint": "Quatl's Molt Serpentscale Coat"
+ },
+ {
+  "url": "https://poe2db.tw/us/Queen_of_the_Forest",
+  "name_hint": "Queen of the Forest Smuggler Coat"
+ },
+ {
+  "url": "https://poe2db.tw/us/Yriels_Fostering",
+  "name_hint": "Yriel's Fostering Strider Vest"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Auspex",
+  "name_hint": "The Auspex Exquisite Vest"
+ },
+ {
+  "url": "https://poe2db.tw/us/Hyrris_Ire",
+  "name_hint": "Hyrri's Ire Armoured Vest"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ghostwrithe",
+  "name_hint": "Ghostwrithe Tattered Robe"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bitterbloom",
+  "name_hint": "Bitterbloom Feathered Robe"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Black_Doubt",
+  "name_hint": "The Black Doubt Hexer's Robe"
+ },
+ {
+  "url": "https://poe2db.tw/us/Necromantle",
+  "name_hint": "Necromantle Bone Raiment"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cloak_of_Flame",
+  "name_hint": "Cloak of Flame Silk Robe"
+ },
+ {
+  "url": "https://poe2db.tw/us/Temporalis",
+  "name_hint": "Temporalis Silk Robe"
+ },
+ {
+  "url": "https://poe2db.tw/us/Prayers_for_Rain",
+  "name_hint": "Prayers for Rain Keth Raiment"
+ },
+ {
+  "url": "https://poe2db.tw/us/Tetzlapokals_Desire",
+  "name_hint": "Tetzlapokal's Desire Votive Raiment"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Covenant",
+  "name_hint": "The Covenant Altar Robe"
+ },
+ {
+  "url": "https://poe2db.tw/us/Gloamgown",
+  "name_hint": "Gloamgown Elementalist Robe"
+ },
+ {
+  "url": "https://poe2db.tw/us/Vis_Mortis",
+  "name_hint": "Vis Mortis Plated Raiment"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cloak_of_Defiance",
+  "name_hint": "Cloak of Defiance Havoc Raiment"
+ },
+ {
+  "url": "https://poe2db.tw/us/Silks_of_Veneration",
+  "name_hint": "Silks of Veneration Enlightened Robe"
+ },
+ {
+  "url": "https://poe2db.tw/us/Coat_of_Red",
+  "name_hint": "Coat of Red Chain Mail"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Barrow_Dweller",
+  "name_hint": "The Barrow Dweller Rogue Armour"
+ },
+ {
+  "url": "https://poe2db.tw/us/Irongrasp",
+  "name_hint": "Irongrasp Vagabond Armour"
+ },
+ {
+  "url": "https://poe2db.tw/us/Pariahs_Embrace",
+  "name_hint": "Pariah's Embrace Cloaked Mail"
+ },
+ {
+  "url": "https://poe2db.tw/us/Belly_of_the_Beast",
+  "name_hint": "Belly of the Beast Explorer Armour"
+ },
+ {
+  "url": "https://poe2db.tw/us/Pragmatism",
+  "name_hint": "Pragmatism Explorer Armour"
+ },
+ {
+  "url": "https://poe2db.tw/us/Doryanis_Prototype",
+  "name_hint": "Doryani's Prototype Scale Mail"
+ },
+ {
+  "url": "https://poe2db.tw/us/Widows_Reign",
+  "name_hint": "Widow's Reign Knight Armour"
+ },
+ {
+  "url": "https://poe2db.tw/us/Perfidy",
+  "name_hint": "Perfidy Knight Armour"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Sunken_Vessel",
+  "name_hint": "The Sunken Vessel Knight Armour"
+ },
+ {
+  "url": "https://poe2db.tw/us/Lightning_Coil",
+  "name_hint": "Lightning Coil Ancestral Mail"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Coming_Calamity",
+  "name_hint": "The Coming Calamity Heroic Armour"
+ },
+ {
+  "url": "https://poe2db.tw/us/Enfolding_Dawn",
+  "name_hint": "Enfolding Dawn Pilgrim Vestments"
+ },
+ {
+  "url": "https://poe2db.tw/us/Icetomb",
+  "name_hint": "Icetomb Mail Vestments"
+ },
+ {
+  "url": "https://poe2db.tw/us/Reverie",
+  "name_hint": "Reverie Shaman Mantle"
+ },
+ {
+  "url": "https://poe2db.tw/us/Soul_Mantle",
+  "name_hint": "Soul Mantle Sacrificial Mantle"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Mutable_Star",
+  "name_hint": "The Mutable Star Cleric Vestments"
+ },
+ {
+  "url": "https://poe2db.tw/us/Waveshaper",
+  "name_hint": "Waveshaper Tideseer Mantle"
+ },
+ {
+  "url": "https://poe2db.tw/us/Couture_of_Crimson",
+  "name_hint": "Couture of Crimson Gilded Vestments"
+ },
+ {
+  "url": "https://poe2db.tw/us/Geofris_Sanctuary",
+  "name_hint": "Geofri's Sanctuary Revered Vestments"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Unleashed",
+  "name_hint": "The Unleashed Revered Vestments"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sacrosanctum",
+  "name_hint": "Sacrosanctum Corvus Mantle"
+ },
+ {
+  "url": "https://poe2db.tw/us/Loreweave",
+  "name_hint": "Loreweave Ornate Ringmail"
+ },
+ {
+  "url": "https://poe2db.tw/us/Decree_of_Loyalty",
+  "name_hint": "Decree of Loyalty Ancient Mail"
+ },
+ {
+  "url": "https://poe2db.tw/us/Apron_of_Emiran",
+  "name_hint": "Apron of Emiran Hermit Garb"
+ },
+ {
+  "url": "https://poe2db.tw/us/Gloomform",
+  "name_hint": "Gloomform Waxed Jacket"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sierran_Inheritance",
+  "name_hint": "Sierran Inheritance Marabout Garb"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Dancing_Mirage",
+  "name_hint": "The Dancing Mirage Wayfarer Jacket"
+ },
+ {
+  "url": "https://poe2db.tw/us/Redflare_Conduit",
+  "name_hint": "Redflare Conduit Anchorite Garb"
+ },
+ {
+  "url": "https://poe2db.tw/us/Zerphis_Serape",
+  "name_hint": "Zerphi's Serape Scalper's Jacket"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cospris_Will",
+  "name_hint": "Cospri's Will Assassin Garb"
+ },
+ {
+  "url": "https://poe2db.tw/us/Wings_of_Caelyn",
+  "name_hint": "Wings of Caelyn Rusted Greathelm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Horns_of_Bynden",
+  "name_hint": "Horns of Bynden Rusted Greathelm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ezomyte_Peak",
+  "name_hint": "Ezomyte Peak Soldier Greathelm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Black_Sun_Crest",
+  "name_hint": "Black Sun Crest Wrapped Greathelm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Thrillsteel",
+  "name_hint": "Thrillsteel Spired Greathelm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Deidbell",
+  "name_hint": "Deidbell Elite Greathelm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Corona_of_the_Red_Sun",
+  "name_hint": "Corona of the Red Sun Warrior Greathelm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Blood_Price",
+  "name_hint": "Blood Price Fierce Greathelm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Innsmouth",
+  "name_hint": "Innsmouth Shabby Hood"
+ },
+ {
+  "url": "https://poe2db.tw/us/Goldrim",
+  "name_hint": "Goldrim Felt Cap"
+ },
+ {
+  "url": "https://poe2db.tw/us/Radiant_Grief",
+  "name_hint": "Radiant Grief Lace Hood"
+ },
+ {
+  "url": "https://poe2db.tw/us/Elevore",
+  "name_hint": "Elevore Hunter Hood"
+ },
+ {
+  "url": "https://poe2db.tw/us/Constricting_Command",
+  "name_hint": "Constricting Command Viper Cap"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Black_Insignia",
+  "name_hint": "The Black Insignia Corsair Cap"
+ },
+ {
+  "url": "https://poe2db.tw/us/Starkonjas_Head",
+  "name_hint": "Starkonja's Head Leatherbound Hood"
+ },
+ {
+  "url": "https://poe2db.tw/us/Heatshiver",
+  "name_hint": "Heatshiver Velvet Cap"
+ },
+ {
+  "url": "https://poe2db.tw/us/Myris_Uxor",
+  "name_hint": "Myris Uxor Covert Hood"
+ },
+ {
+  "url": "https://poe2db.tw/us/Alphas_Howl",
+  "name_hint": "Alpha's Howl Armoured Cap"
+ },
+ {
+  "url": "https://poe2db.tw/us/Crown_of_Thorns",
+  "name_hint": "Crown of Thorns Twig Circlet"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Devouring_Diadem",
+  "name_hint": "The Devouring Diadem Wicker Tiara"
+ },
+ {
+  "url": "https://poe2db.tw/us/Visage_of_Ayah",
+  "name_hint": "Visage of Ayah Beaded Circlet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sandstorm_Visage",
+  "name_hint": "Sandstorm Visage Chain Tiara"
+ },
+ {
+  "url": "https://poe2db.tw/us/Mask_of_the_Stitched_Demon",
+  "name_hint": "Mask of the Stitched Demon Feathered Tiara"
+ },
+ {
+  "url": "https://poe2db.tw/us/Atziris_Disdain",
+  "name_hint": "Atziri's Disdain Gold Circlet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Crown_of_Eyes",
+  "name_hint": "Crown of Eyes Vermeil Circlet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Scolds_Bridle",
+  "name_hint": "Scold's Bridle Jade Tiara"
+ },
+ {
+  "url": "https://poe2db.tw/us/Indigon",
+  "name_hint": "Indigon Magus Tiara"
+ },
+ {
+  "url": "https://poe2db.tw/us/Greymake",
+  "name_hint": "Greymake Brimmed Helm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Erians_Cobble",
+  "name_hint": "Erian's Cobble Guarded Helm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ironride",
+  "name_hint": "Ironride Visored Helm"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Smiling_Knight",
+  "name_hint": "The Smiling Knight Cowled Helm"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Vile_Knight",
+  "name_hint": "The Vile Knight Shielded Helm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Assailum",
+  "name_hint": "Assailum Closed Helm"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Bringer_of_Rain",
+  "name_hint": "The Bringer of Rain Decorated Helm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Decree_of_Acuity",
+  "name_hint": "Decree of Acuity Ancient Visor"
+ },
+ {
+  "url": "https://poe2db.tw/us/Crown_of_the_Victor",
+  "name_hint": "Crown of the Victor Iron Crown"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bronzebeard",
+  "name_hint": "Bronzebeard Horned Crown"
+ },
+ {
+  "url": "https://poe2db.tw/us/Crown_of_the_Pale_King",
+  "name_hint": "Crown of the Pale King Cultist Crown"
+ },
+ {
+  "url": "https://poe2db.tw/us/Veil_of_the_Night",
+  "name_hint": "Veil of the Night Martyr Crown"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cornathaum",
+  "name_hint": "Cornathaum Heavy Crown"
+ },
+ {
+  "url": "https://poe2db.tw/us/Keeper_of_the_Arc",
+  "name_hint": "Keeper of the Arc Spiritbone Crown"
+ },
+ {
+  "url": "https://poe2db.tw/us/Vestige_of_Darkness",
+  "name_hint": "Vestige of Darkness Tenebrous Crown"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Hollow_Mask",
+  "name_hint": "The Hollow Mask Hewn Mask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Mask_of_the_Sanguimancer",
+  "name_hint": "Mask of the Sanguimancer Face Mask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Leer_Cast",
+  "name_hint": "Leer Cast Hooded Mask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Atsaks_Sight",
+  "name_hint": "Atsak's Sight Veiled Mask"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Vertex",
+  "name_hint": "The Vertex Tribal Mask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Glimpse_of_Chaos",
+  "name_hint": "Glimpse of Chaos Tribal Mask"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Three_Dragons",
+  "name_hint": "The Three Dragons Solid Mask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Mind_of_the_Council",
+  "name_hint": "Mind of the Council Death Mask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Facebreaker",
+  "name_hint": "Facebreaker Stocky Mitts"
+ },
+ {
+  "url": "https://poe2db.tw/us/Treefingers",
+  "name_hint": "Treefingers Riveted Mitts"
+ },
+ {
+  "url": "https://poe2db.tw/us/Lochtonial_Caress",
+  "name_hint": "Lochtonial Caress Tempered Mitts"
+ },
+ {
+  "url": "https://poe2db.tw/us/Dreadfist",
+  "name_hint": "Dreadfist Bolstered Mitts"
+ },
+ {
+  "url": "https://poe2db.tw/us/Atziris_Acuity",
+  "name_hint": "Atziri's Acuity Moulded Mitts"
+ },
+ {
+  "url": "https://poe2db.tw/us/Hateforge",
+  "name_hint": "Hateforge Moulded Mitts"
+ },
+ {
+  "url": "https://poe2db.tw/us/Empires_Grasp",
+  "name_hint": "Empire's Grasp Titan Mitts"
+ },
+ {
+  "url": "https://poe2db.tw/us/Northpaw",
+  "name_hint": "Northpaw Suede Bracers"
+ },
+ {
+  "url": "https://poe2db.tw/us/Grip_of_Winter",
+  "name_hint": "Grip of Winter Firm Bracers"
+ },
+ {
+  "url": "https://poe2db.tw/us/Idle_Hands",
+  "name_hint": "Idle Hands Sectioned Bracers"
+ },
+ {
+  "url": "https://poe2db.tw/us/Snakebite",
+  "name_hint": "Snakebite Spined Bracers"
+ },
+ {
+  "url": "https://poe2db.tw/us/Maligaros_Virtuosity",
+  "name_hint": "Maligaro's Virtuosity Fine Bracers"
+ },
+ {
+  "url": "https://poe2db.tw/us/Horrors_Flight",
+  "name_hint": "Horror's Flight Engraved Bracers"
+ },
+ {
+  "url": "https://poe2db.tw/us/Painters_Servant",
+  "name_hint": "Painter's Servant Torn Gloves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Candlemaker",
+  "name_hint": "Candlemaker Sombre Gloves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Doedres_Tenure",
+  "name_hint": "Doedre's Tenure Stitched Gloves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Kitokos_Current",
+  "name_hint": "Kitoko's Current Jewelled Gloves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Demon_Stitcher",
+  "name_hint": "Demon Stitcher Intricate Gloves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Nightscale",
+  "name_hint": "Nightscale Pauascale Gloves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Leopolds_Applause",
+  "name_hint": "Leopold's Applause Embroidered Gloves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Jarngreipr",
+  "name_hint": "Jarngreipr Ringmail Gauntlets"
+ },
+ {
+  "url": "https://poe2db.tw/us/Aurseize",
+  "name_hint": "Aurseize Layered Gauntlets"
+ },
+ {
+  "url": "https://poe2db.tw/us/Deathblow",
+  "name_hint": "Deathblow Doubled Gauntlets"
+ },
+ {
+  "url": "https://poe2db.tw/us/Valakos_Vice",
+  "name_hint": "Valako's Vice Plate Gauntlets"
+ },
+ {
+  "url": "https://poe2db.tw/us/Aerisvanes_Wings",
+  "name_hint": "Aerisvane's Wings Burnished Gauntlets"
+ },
+ {
+  "url": "https://poe2db.tw/us/Death_Articulated",
+  "name_hint": "Death Articulated Ornate Gauntlets"
+ },
+ {
+  "url": "https://poe2db.tw/us/Gravebind",
+  "name_hint": "Gravebind Rope Cuffs"
+ },
+ {
+  "url": "https://poe2db.tw/us/Shackles_of_the_Wretched",
+  "name_hint": "Shackles of the Wretched Aged Cuffs"
+ },
+ {
+  "url": "https://poe2db.tw/us/Blueflame_Bracers",
+  "name_hint": "Blueflame Bracers Goldcast Cuffs"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Prisoners_Manacles",
+  "name_hint": "The Prisoner's Manacles Kalguuran Cuffs"
+ },
+ {
+  "url": "https://poe2db.tw/us/Plaguefinger",
+  "name_hint": "Plaguefinger Gauze Wraps"
+ },
+ {
+  "url": "https://poe2db.tw/us/Killjoy",
+  "name_hint": "Killjoy Linen Wraps"
+ },
+ {
+  "url": "https://poe2db.tw/us/Blessed_Bonds",
+  "name_hint": "Blessed Bonds Linen Wraps"
+ },
+ {
+  "url": "https://poe2db.tw/us/Hand_of_Wisdom_and_Action",
+  "name_hint": "Hand of Wisdom and Action Spiral Wraps"
+ },
+ {
+  "url": "https://poe2db.tw/us/Essentia_Sanguis",
+  "name_hint": "Essentia Sanguis Furtive Wraps"
+ },
+ {
+  "url": "https://poe2db.tw/us/Thunderfist",
+  "name_hint": "Thunderfist Utility Wraps"
+ },
+ {
+  "url": "https://poe2db.tw/us/Legionstride",
+  "name_hint": "Legionstride Rough Greaves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Corpsewade",
+  "name_hint": "Corpsewade Iron Greaves"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Infinite_Pursuit",
+  "name_hint": "The Infinite Pursuit Bronze Greaves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Trampletoe",
+  "name_hint": "Trampletoe Trimmed Greaves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Birth_of_Fury",
+  "name_hint": "Birth of Fury Stone Greaves"
+ },
+ {
+  "url": "https://poe2db.tw/us/Briarpatch",
+  "name_hint": "Briarpatch Laced Boots"
+ },
+ {
+  "url": "https://poe2db.tw/us/Gamblesprint",
+  "name_hint": "Gamblesprint Embossed Boots"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bushwhack",
+  "name_hint": "Bushwhack Lizardscale Boots"
+ },
+ {
+  "url": "https://poe2db.tw/us/Luminous_Pace",
+  "name_hint": "Luminous Pace Straw Sandals"
+ },
+ {
+  "url": "https://poe2db.tw/us/Wanderlust",
+  "name_hint": "Wanderlust Wrapped Sandals"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bones_of_Ullr",
+  "name_hint": "Bones of Ullr Lattice Sandals"
+ },
+ {
+  "url": "https://poe2db.tw/us/Wondertrap",
+  "name_hint": "Wondertrap Silk Slippers"
+ },
+ {
+  "url": "https://poe2db.tw/us/Windscream",
+  "name_hint": "Windscream Feathered Sandals"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Knight-errant",
+  "name_hint": "The Knight-errant Mail Sabatons"
+ },
+ {
+  "url": "https://poe2db.tw/us/Darkray_Vectors",
+  "name_hint": "Darkray Vectors Braced Sabatons"
+ },
+ {
+  "url": "https://poe2db.tw/us/Oberns_Bastion",
+  "name_hint": "Obern's Bastion Stacked Sabatons"
+ },
+ {
+  "url": "https://poe2db.tw/us/Shankgonne",
+  "name_hint": "Shankgonne Covered Sabatons"
+ },
+ {
+  "url": "https://poe2db.tw/us/Wake_of_Destruction",
+  "name_hint": "Wake of Destruction Secured Leggings"
+ },
+ {
+  "url": "https://poe2db.tw/us/Decree_of_Flight",
+  "name_hint": "Decree of Flight Ancient Leggings"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ghostmarch",
+  "name_hint": "Ghostmarch Threaded Shoes"
+ },
+ {
+  "url": "https://poe2db.tw/us/Powertread",
+  "name_hint": "Powertread Hunting Shoes"
+ },
+ {
+  "url": "https://poe2db.tw/us/Beetlebite",
+  "name_hint": "Beetlebite Velour Shoes"
+ },
+ {
+  "url": "https://poe2db.tw/us/Dionadair",
+  "name_hint": "Dionadair Splintered Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Wulfsbane",
+  "name_hint": "Wulfsbane Painted Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Doomgate",
+  "name_hint": "Doomgate Braced Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Window_to_Paradise",
+  "name_hint": "Window to Paradise Barricade Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Lycosidae",
+  "name_hint": "Lycosidae Rampart Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Redblade_Banner",
+  "name_hint": "Redblade Banner Heraldric Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Svalinn",
+  "name_hint": "Svalinn Crucible Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Chernobogs_Pillar",
+  "name_hint": "Chernobog's Pillar Blacksteel Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Arvils_Wheel",
+  "name_hint": "Arvil's Wheel Hardwood Targe"
+ },
+ {
+  "url": "https://poe2db.tw/us/Feathered_Fortress",
+  "name_hint": "Feathered Fortress Crescent Targe"
+ },
+ {
+  "url": "https://poe2db.tw/us/Alkem_Eira",
+  "name_hint": "Alkem Eira Blazon Crest Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Oaksworn",
+  "name_hint": "Oaksworn Sigil Crest Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Saffells_Frame",
+  "name_hint": "Saffell's Frame Emblem Crest Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Crest_of_Ardura",
+  "name_hint": "Crest of Ardura Jingling Crest Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Mahuxotls_Machination",
+  "name_hint": "Mahuxotl's Machination Omen Crest Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Rise_of_the_Phoenix",
+  "name_hint": "Rise of the Phoenix Omen Crest Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Dunkelhalt",
+  "name_hint": "Dunkelhalt Leather Buckler"
+ },
+ {
+  "url": "https://poe2db.tw/us/Nocturne",
+  "name_hint": "Nocturne Wooden Buckler"
+ },
+ {
+  "url": "https://poe2db.tw/us/Rondel_de_Ezo",
+  "name_hint": "Rondel de Ezo Plated Buckler"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bloodbarrier",
+  "name_hint": "Bloodbarrier Iron Buckler"
+ },
+ {
+  "url": "https://poe2db.tw/us/Kaltenhalt",
+  "name_hint": "Kaltenhalt Ridged Buckler"
+ },
+ {
+  "url": "https://poe2db.tw/us/Silverthorne",
+  "name_hint": "Silverthorne Spiked Buckler"
+ },
+ {
+  "url": "https://poe2db.tw/us/Calgyras_Arc",
+  "name_hint": "Calgyra's Arc Ornate Buckler"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sunsplinter",
+  "name_hint": "Sunsplinter Array Buckler"
+ },
+ {
+  "url": "https://poe2db.tw/us/Deathrattle",
+  "name_hint": "Deathrattle Twig Focus"
+ },
+ {
+  "url": "https://poe2db.tw/us/Threaded_Light",
+  "name_hint": "Threaded Light Woven Focus"
+ },
+ {
+  "url": "https://poe2db.tw/us/Effigy_of_Cruelty",
+  "name_hint": "Effigy of Cruelty Antler Focus"
+ },
+ {
+  "url": "https://poe2db.tw/us/Carrion_Call",
+  "name_hint": "Carrion Call Engraved Focus"
+ },
+ {
+  "url": "https://poe2db.tw/us/Serpents_Lesson",
+  "name_hint": "Serpent's Lesson Tonal Focus"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Eternal_Spark",
+  "name_hint": "The Eternal Spark Crystal Focus"
+ },
+ {
+  "url": "https://poe2db.tw/us/Apeps_Supremacy",
+  "name_hint": "Apep's Supremacy Voodoo Focus"
+ },
+ {
+  "url": "https://poe2db.tw/us/Tabula_Rasa",
+  "name_hint": "Tabula Rasa Garment"
+ },
+ {
+  "url": "https://poe2db.tw/us/Skin_of_the_Loyal",
+  "name_hint": "Skin of the Loyal Garment"
+ },
+ {
+  "url": "https://poe2db.tw/us/Morior_Invictus",
+  "name_hint": "Morior Invictus Grand Regalia"
+ },
+ {
+  "url": "https://poe2db.tw/us/Atziris_Splendour",
+  "name_hint": "Atziri's Splendour Sacrificial Regalia"
+ },
+ {
+  "url": "https://poe2db.tw/us/Solus_Ipse",
+  "name_hint": "Solus Ipse Grand Visage"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sine_Aequo",
+  "name_hint": "Sine Aequo Grand Manchettes"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ab_Aeterno",
+  "name_hint": "Ab Aeterno Grand Cuisses"
+ },
+ {
+  "url": "https://poe2db.tw/us/Demigods_Virtue",
+  "name_hint": "Demigod's Virtue Golden Visage"
+ },
+ {
+  "url": "https://poe2db.tw/us/Volls_Protector",
+  "name_hint": "Voll's Protector Plated Vestments"
+ },
+ {
+  "url": "https://poe2db.tw/us/Forgotten_Warden",
+  "name_hint": "Forgotten Warden Primal Markings"
+ },
+ {
+  "url": "https://poe2db.tw/us/Atziris_Step",
+  "name_hint": "Atziri's Step Cinched Boots"
+ },
+ {
+  "url": "https://poe2db.tw/us/Nightfall",
+  "name_hint": "Nightfall Fortress Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Surrender",
+  "name_hint": "The Surrender Vaal Tower Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Eyes_of_the_Runefather",
+  "name_hint": "Eyes of the Runefather Venerable Defender"
+ },
+ {
+  "url": "https://poe2db.tw/us/Prism_Guardian",
+  "name_hint": "Prism Guardian Intricate Crest Shield"
+ },
+ {
+  "url": "https://poe2db.tw/us/Rathpith_Globe",
+  "name_hint": "Rathpith Globe Sacred Focus"
+ },
+ {
+  "url": "https://poe2db.tw/us/Heroic_Tragedy",
+  "name_hint": "Heroic Tragedy Timeless Jewel"
+ },
+ {
+  "url": "https://poe2db.tw/us/Undying_Hate",
+  "name_hint": "Undying Hate Timeless Jewel"
+ },
+ {
+  "url": "https://poe2db.tw/us/Grand_Spectrum",
+  "name_hint": "Grand Spectrum Ruby"
+ },
+ {
+  "url": "https://poe2db.tw/us/Split_Personality",
+  "name_hint": "Split Personality Ruby"
+ },
+ {
+  "url": "https://poe2db.tw/us/Voices",
+  "name_hint": "Voices Sapphire"
+ },
+ {
+  "url": "https://poe2db.tw/us/Megalomaniac",
+  "name_hint": "Megalomaniac Diamond"
+ },
+ {
+  "url": "https://poe2db.tw/us/From_Nothing",
+  "name_hint": "From Nothing Diamond"
+ },
+ {
+  "url": "https://poe2db.tw/us/Controlled_Metamorphosis",
+  "name_hint": "Controlled Metamorphosis Diamond"
+ },
+ {
+  "url": "https://poe2db.tw/us/Prism_of_Belief",
+  "name_hint": "Prism of Belief Diamond"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Adorned",
+  "name_hint": "The Adorned Diamond"
+ },
+ {
+  "url": "https://poe2db.tw/us/Heart_of_the_Well",
+  "name_hint": "Heart of the Well Diamond"
+ },
+ {
+  "url": "https://poe2db.tw/us/Flesh_Crucible",
+  "name_hint": "Flesh Crucible Diamond"
+ },
+ {
+  "url": "https://poe2db.tw/us/Against_the_Darkness",
+  "name_hint": "Against the Darkness Time-Lost Diamond"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Peacemakers_Draught",
+  "name_hint": "The Peacemaker's Draught Amphora Relic"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Desperate_Alliance",
+  "name_hint": "The Desperate Alliance Vase Relic"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Changing_Seasons",
+  "name_hint": "The Changing Seasons Seal Relic"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Burden_of_Leadership",
+  "name_hint": "The Burden of Leadership Tapestry Relic"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Last_Flame",
+  "name_hint": "The Last Flame Incense Relic"
+ },
+ {
+  "url": "https://poe2db.tw/us/Asphyxias_Wrath",
+  "name_hint": "Asphyxia's Wrath Broadhead Quiver"
+ },
+ {
+  "url": "https://poe2db.tw/us/Blackgleam",
+  "name_hint": "Blackgleam Fire Quiver"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Lethal_Draw",
+  "name_hint": "The Lethal Draw Sacral Quiver"
+ },
+ {
+  "url": "https://poe2db.tw/us/Rearguard",
+  "name_hint": "Rearguard Blunt Quiver"
+ },
+ {
+  "url": "https://poe2db.tw/us/Murkshaft",
+  "name_hint": "Murkshaft Toxic Quiver"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cadiros_Gambit",
+  "name_hint": "Cadiro's Gambit Primed Quiver"
+ },
+ {
+  "url": "https://poe2db.tw/us/Drillneck",
+  "name_hint": "Drillneck Penetrating Quiver"
+ },
+ {
+  "url": "https://poe2db.tw/us/Beyond_Reach",
+  "name_hint": "Beyond Reach Visceral Quiver"
+ },
+ {
+  "url": "https://poe2db.tw/us/Igniferis",
+  "name_hint": "Igniferis Crimson Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Idol_of_Uldurn",
+  "name_hint": "Idol of Uldurn Crimson Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Everlasting_Gaze",
+  "name_hint": "The Everlasting Gaze Azure Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ungils_Harmony",
+  "name_hint": "Ungil's Harmony Azure Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Revered_Resin",
+  "name_hint": "Revered Resin Amber Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Carnage_Heart",
+  "name_hint": "Carnage Heart Amber Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Xophs_Blood",
+  "name_hint": "Xoph's Blood Amber Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Surefooted_Sigil",
+  "name_hint": "Surefooted Sigil Jade Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Choir_of_the_Storm",
+  "name_hint": "Choir of the Storm Jade Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Defiance_of_Destiny",
+  "name_hint": "Defiance of Destiny Jade Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ligurium_Talisman",
+  "name_hint": "Ligurium Talisman Lapis Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Pandemonius",
+  "name_hint": "The Pandemonius Lapis Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Stone_of_Lazhwar",
+  "name_hint": "Stone of Lazhwar Lapis Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Rondel_of_Fragility",
+  "name_hint": "Rondel of Fragility Lunar Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Anvil",
+  "name_hint": "The Anvil Bloodstone Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Yoke_of_Suffering",
+  "name_hint": "Yoke of Suffering Bloodstone Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Astramentis",
+  "name_hint": "Astramentis Stellar Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Fixation_of_Yix",
+  "name_hint": "Fixation of Yix Stellar Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Strugglescream",
+  "name_hint": "Strugglescream Stellar Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Hinekoras_Sight",
+  "name_hint": "Hinekora's Sight Stellar Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Beacon_of_Azis",
+  "name_hint": "Beacon of Azis Solar Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Fireflower",
+  "name_hint": "Fireflower Solar Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Immaculate_Adherence",
+  "name_hint": "Immaculate Adherence Solar Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Eye_of_Chayula",
+  "name_hint": "Eye of Chayula Gold Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Serpents_Egg",
+  "name_hint": "Serpent's Egg Gold Amulet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Eventide_Petals",
+  "name_hint": "Eventide Petals Veridical Chain"
+ },
+ {
+  "url": "https://poe2db.tw/us/Blackheart",
+  "name_hint": "Blackheart Iron Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Icefang_Orbit",
+  "name_hint": "Icefang Orbit Iron Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Prized_Pain",
+  "name_hint": "Prized Pain Iron Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Venopuncture",
+  "name_hint": "Venopuncture Iron Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Doedres_Damning",
+  "name_hint": "Doedre's Damning Lazuli Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Glowswarm",
+  "name_hint": "Glowswarm Lazuli Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Seed_of_Cataclysm",
+  "name_hint": "Seed of Cataclysm Lazuli Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cracklecreep",
+  "name_hint": "Cracklecreep Ruby Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Blistering_Bond",
+  "name_hint": "Blistering Bond Ruby Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Polcirkeln",
+  "name_hint": "Polcirkeln Sapphire Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Dream_Fragments",
+  "name_hint": "Dream Fragments Sapphire Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Whisper_of_the_Brotherhood",
+  "name_hint": "Whisper of the Brotherhood Sapphire Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Burrower",
+  "name_hint": "The Burrower Topaz Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Call_of_the_Brotherhood",
+  "name_hint": "Call of the Brotherhood Topaz Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Levinstone",
+  "name_hint": "Levinstone Topaz Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Mings_Heart",
+  "name_hint": "Ming's Heart Amethyst Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Original_Sin",
+  "name_hint": "Original Sin Amethyst Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Blackflame",
+  "name_hint": "Blackflame Amethyst Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Veilpiercer",
+  "name_hint": "Veilpiercer Amethyst Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Vigilant_View",
+  "name_hint": "Vigilant View Emerald Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Death_Rush",
+  "name_hint": "Death Rush Emerald Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Thiefs_Torment",
+  "name_hint": "Thief's Torment Emerald Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Evergrasping_Ring",
+  "name_hint": "Evergrasping Ring Pearl Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Snakepit",
+  "name_hint": "Snakepit Pearl Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Heartbound_Loop",
+  "name_hint": "Heartbound Loop Pearl Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Gifts_from_Above",
+  "name_hint": "Gifts from Above Prismatic Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Taming",
+  "name_hint": "The Taming Prismatic Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Perandus_Seal",
+  "name_hint": "Perandus Seal Gold Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Andvarius",
+  "name_hint": "Andvarius Gold Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ventors_Gamble",
+  "name_hint": "Ventor's Gamble Gold Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bursting_Decay",
+  "name_hint": "Bursting Decay Unset Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Grip_of_Kulemak",
+  "name_hint": "Grip of Kulemak Abyssal Signet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bereks_Pass",
+  "name_hint": "Berek's Pass Two-Stone Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bereks_Respite",
+  "name_hint": "Berek's Respite Two-Stone Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bereks_Grip",
+  "name_hint": "Berek's Grip Two-Stone Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Meginords_Girdle",
+  "name_hint": "Meginord's Girdle Rawhide Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Midnight_Braid",
+  "name_hint": "Midnight Braid Rawhide Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Keelhaul",
+  "name_hint": "Keelhaul Linen Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Umbilicus_Immortalis",
+  "name_hint": "Umbilicus Immortalis Linen Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Birthright_Buckle",
+  "name_hint": "Birthright Buckle Wide Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Byrnabas",
+  "name_hint": "Byrnabas Wide Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Gnashing_Sash",
+  "name_hint": "The Gnashing Sash Wide Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Soul_Tether",
+  "name_hint": "Soul Tether Long Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Goregirdle",
+  "name_hint": "Goregirdle Plate Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ryslathas_Coil",
+  "name_hint": "Ryslatha's Coil Ornate Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cowards_Legacy",
+  "name_hint": "Coward's Legacy Mail Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Bijouborne",
+  "name_hint": "Bijouborne Double Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Waistgate",
+  "name_hint": "Waistgate Heavy Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Headhunter",
+  "name_hint": "Headhunter Heavy Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Zerphis_Genesis",
+  "name_hint": "Zerphi's Genesis Heavy Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cat_O_Nine_Tails",
+  "name_hint": "Cat O' Nine Tails Utility Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ingenuity",
+  "name_hint": "Ingenuity Utility Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Mageblood",
+  "name_hint": "Mageblood Utility Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Shavronnes_Satchel",
+  "name_hint": "Shavronne's Satchel Fine Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Darkness_Enthroned",
+  "name_hint": "Darkness Enthroned Fine Belt"
+ },
+ {
+  "url": "https://poe2db.tw/us/Blood_of_the_Warrior",
+  "name_hint": "Blood of the Warrior Gargantuan Life Flask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Olroths_Resolve",
+  "name_hint": "Olroth's Resolve Ultimate Life Flask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Opportunity",
+  "name_hint": "Opportunity Ultimate Life Flask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Laviangas_Spirits",
+  "name_hint": "Lavianga's Spirits Gargantuan Mana Flask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Uhtreds_Chalice",
+  "name_hint": "Uhtred's Chalice Transcendent Mana Flask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Melting_Maelstrom",
+  "name_hint": "Melting Maelstrom Ultimate Mana Flask"
+ },
+ {
+  "url": "https://poe2db.tw/us/Nascent_Hope",
+  "name_hint": "Nascent Hope Thawing Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Sanguis_Heroum",
+  "name_hint": "Sanguis Heroum Staunching Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Arakaalis_Gift",
+  "name_hint": "Arakaali's Gift Antidote Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Beiras_Anguish",
+  "name_hint": "Beira's Anguish Dousing Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Black_Cat",
+  "name_hint": "The Black Cat Grounding Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/For_Utopia",
+  "name_hint": "For Utopia Stone Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Fall_of_the_Axe",
+  "name_hint": "The Fall of the Axe Silver Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Ngamahus_Chosen",
+  "name_hint": "Ngamahu's Chosen Ruby Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Breath_of_the_Mountains",
+  "name_hint": "Breath of the Mountains Sapphire Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Valakos_Roar",
+  "name_hint": "Valako's Roar Topaz Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Forsaken_Bangle",
+  "name_hint": "Forsaken Bangle Amethyst Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Rite_of_Passage",
+  "name_hint": "Rite of Passage Golden Charm"
+ },
+ {
+  "url": "https://poe2db.tw/us/Kalandras_Touch",
+  "name_hint": "Kalandra's Touch Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Safrins_Resolve",
+  "name_hint": "Safrin's Resolve Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Eshteras_Path",
+  "name_hint": "Eshtera's Path Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Zaidas_Longevity",
+  "name_hint": "Zaida's Longevity Ring"
+ },
+ {
+  "url": "https://poe2db.tw/us/Wraeclast_Besieged",
+  "name_hint": "Wraeclast Besieged Breach Tablet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Forgotten_By_Time",
+  "name_hint": "Forgotten By Time Expedition Tablet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Clear_Skies",
+  "name_hint": "Clear Skies Delirium Tablet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Freedom_of_Faith",
+  "name_hint": "Freedom of Faith Ritual Tablet"
+ },
+ {
+  "url": "https://poe2db.tw/us/The_Grand_Project",
+  "name_hint": "The Grand Project Irradiated Tablet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Visions_of_Paradise",
+  "name_hint": "Visions of Paradise Irradiated Tablet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Mastered_Domain",
+  "name_hint": "Mastered Domain Irradiated Tablet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Season_of_the_Hunt",
+  "name_hint": "Season of the Hunt Overseer Tablet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Cruel_Hegemony",
+  "name_hint": "Cruel Hegemony Overseer Tablet"
+ },
+ {
+  "url": "https://poe2db.tw/us/Unforeseen_Consequences",
+  "name_hint": "Unforeseen Consequences Abyss Tablet"
+ }
+]

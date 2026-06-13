@@ -1,0 +1,19 @@
+{
+  "id": "commandment",
+  "name": "Commandment",
+  "tags": [
+    "Support",
+    "Minion",
+    "Command"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Commandment",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Minions have 100 % increased Cooldown Recovery Rate for Command Skills",
+    "Supported Minions deal 100 % less Damage with non-command Skills"
+  ],
+  "description": "Supports Minions which have Command Skills. Supported Minions have massively increased cooldown recovery speed for Command Skills they use, but deal no damage with non- Command Skills."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "detonate-living",
+  "name": "Detonate Living",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Physical",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Detonate_Living",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 11.0,
+    "amount_max": 59.0,
+    "text": "(11 - 59) Ward"
+  },
+  "cast_time": 0.65,
+  "critical_chance": 12.0,
+  "base_stats": {},
+  "stats": [
+    "Deals (1 - 30) to (2 - 46) Physical Damage",
+    "Culling Strike",
+    "Explosion radius is 2.6 metres",
+    "Deals (28 - 177) to (42 - 265) Physical Damage",
+    "Deals Physical damage equal to (6.6 - 14.2) % of Corpse's maximum Life"
+  ],
+  "quality_bonus": [
+    "+(0 - 0.4) metres to explosion radius"
+  ],
+  "description": "Hit an enemy under the Culling Strike Threshold , causing them to violently explode, damaging surrounding enemies. Highlights enemies under the Culling Strike Threshold ."
+}

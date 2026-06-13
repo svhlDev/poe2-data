@@ -1,0 +1,38 @@
+{
+  "id": "lightning-warp",
+  "name": "Lightning Warp",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Lightning",
+    "Duration",
+    "Remnant",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Lightning_Warp",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 83.0,
+    "text": "(8 - 83) Mana"
+  },
+  "cast_time": 0.5,
+  "critical_chance": 11.0,
+  "base_stats": {
+    "Tier": "9"
+  },
+  "stats": [
+    "Deals (2 - 54) to (30 - 1032) Lightning Damage",
+    "Explosion and Shocked Ground radius are 3 metres",
+    "Shocked Ground duration is 8 seconds",
+    "Debuff duration is 4 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % more Cast Speed"
+  ],
+  "description": "Target an enemy to either teleport inside the target's body if they are under the Cull threshold, causing it to violently explode, or to apply a Debuff to them, which will cause the same effect if that enemy falls under the Cull threshold during its duration. Can also be used on Ball Lightning Projectiles . On teleport, the target is destroyed, and the explosion deals Lightning damage to surrounding enemies. If targeting an enemy, the explosion also creates Shocked Ground . Creates a Lightning Infusion on successful use. Highlights enemies that can be Culled ."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "scalpers-jacket",
+  "name": "Scalper's Jacket",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 39,
+  "requirements": {
+    "dex": 35,
+    "int": 35
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "154",
+    "Energy Shield": "51",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Scalper's_Jacket",
+  "patch": "0.5.2"
+}

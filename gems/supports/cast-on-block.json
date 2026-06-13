@@ -1,0 +1,23 @@
+{
+  "id": "cast-on-block",
+  "name": "Cast on Block",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Trigger",
+    "Meta"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Cast_on_Block",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gains 25 Energy when you Block",
+    "(0 - 57) % increased Energy gained",
+    "Triggers all Socketed Spells and loses all Energy on reaching maximum Energy",
+    "Supported Skills Cost nothing",
+    "Has 10 maximum Energy per 0.1 seconds of base cast time of Socketed Spells"
+  ],
+  "description": "While active, gains Energy when you Block and triggers socketed Spells on reaching maximum Energy ."
+}

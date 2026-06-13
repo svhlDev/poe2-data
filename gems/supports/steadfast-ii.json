@@ -1,0 +1,19 @@
+{
+  "id": "steadfast-ii",
+  "name": "Steadfast II",
+  "tags": [
+    "Support",
+    "Channelling"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Steadfast_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "You have 100 % more Ailment Threshold while Channelling Supported Skills",
+    "You have 50 % more Stun Threshold while Channelling Supported Skills"
+  ],
+  "description": "Supports Channelling Skills you use yourself, granting you higher Stun Threshold and Ailment Threshold while Channelling them."
+}

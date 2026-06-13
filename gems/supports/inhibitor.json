@@ -1,0 +1,19 @@
+{
+  "id": "inhibitor",
+  "name": "Inhibitor",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Inhibitor",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills cannot consume Infusions",
+    "Supported Skills cannot consume Charges",
+    "Supported Skills deal 4 % more Damage per different type of Charge or Infusion on you"
+  ],
+  "description": "Supports any Skill you use or Trigger yourself. Supported Skills cannot consume Charges or Infusion by any means. Cannot Support Skills which require Charges or Infusion to be used."
+}

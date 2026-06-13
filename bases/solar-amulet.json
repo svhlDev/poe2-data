@@ -1,0 +1,17 @@
+{
+  "id": "solar-amulet",
+  "name": "Solar Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": 30,
+  "requirements": {},
+  "implicit": [
+    "+(10 - 15) to Spirit"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Solar_Amulet",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fulmination",
+  "name": "Fulmination",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Aura",
+    "Lightning"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Fulmination",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Cannot inflict Shock",
+    "Hits up to 8 enemies",
+    "Additional Hits deal (71 - 90) % less damage Additional Hits convert 100% of Physical and Elemental damage to Lightning"
+  ],
+  "quality_bonus": [],
+  "description": "While active, the first time any Skill Hits a Shocked enemy in your Presence , that Skill also Hits other Shocked enemies in your Presence , up to a maximum."
+}

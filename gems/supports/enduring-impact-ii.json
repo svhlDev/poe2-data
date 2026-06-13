@@ -1,0 +1,17 @@
+{
+  "id": "enduring-impact-ii",
+  "name": "Enduring Impact II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Enduring_Impact_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "30 % chance to gain an Endurance Charge when Heavily Stunning a non-Unique Enemy with Supported Skills",
+    "Gain 3 Endurance Charges on Heavily Stunning a Unique Enemy with Supported Skill"
+  ],
+  "description": "Supports any skill that Hits enemies, giving it a chance to gain an Endurance Charge when causing a Heavy Stun ."
+}

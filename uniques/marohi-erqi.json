@@ -1,0 +1,23 @@
+{
+  "id": "marohi-erqi",
+  "name": "Marohi Erqi",
+  "base": "totemic-greatclub",
+  "base_name": "Totemic Greatclub",
+  "item_class": "Two Hand Maces",
+  "required_level": 60,
+  "implicit": [
+    "Warcries Empower an additional Attack"
+  ],
+  "explicit": [
+    "+150 Strength Requirement",
+    "(600 - 700) % increased Physical Damage",
+    "(-300 - -200) to Accuracy Rating",
+    "35 % reduced Attack Speed",
+    "Causes (40 - 60) % increased Stun Buildup",
+    "Heavy Stuns Enemies that are on Full Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Marohi_Erqi",
+  "patch": "0.5.2"
+}

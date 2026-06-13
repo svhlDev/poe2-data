@@ -1,0 +1,24 @@
+{
+  "id": "sanguine-revelry",
+  "name": "Sanguine Revelry",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Remnant"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Sanguine_Revelry",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Remnants last for 8 seconds",
+    "Spawn a Remnant on Hitting a Bleeding enemy, no more than once every 2 seconds",
+    "Spawn a Remnant on killing a Bleeding enemy",
+    "Each Remnant grants (5 - 9) Rage",
+    "Each Remnant causes you to recover (1 - 1.5) % of maximum Life per 5 Current Rage"
+  ],
+  "quality_bonus": [],
+  "description": "Conjure hateful energy to fuel your Rage and Life. While active, Bleeding enemies you kill have a chance to spawn a Hateful Remnant , and Hitting a Bleeding target spawns a Hateful Remnant every few seconds. Picking up a Hateful Remnant grants you Rage and recovers Life based on your current Rage."
+}

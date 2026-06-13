@@ -1,0 +1,19 @@
+{
+  "id": "runic-extraction",
+  "name": "Runic Extraction",
+  "tags": [
+    "Support",
+    "Remnant"
+  ],
+  "attribute": "none",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Runic_Extraction",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Remnants created by Supported Skills last for 8 seconds",
+    "Supported Skills Gain 20 % of Life and Mana Cost as Extra Runic Ward Cost",
+    "Supported Skills have 35 % chance create a Verisium Infusion Remnant on kill"
+  ],
+  "description": "Supports any Skill that deals damage. Enemies you kill with supported Skills have a chance to drop a Verisium Infusion Remnant ."
+}

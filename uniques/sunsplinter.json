@@ -1,0 +1,24 @@
+{
+  "id": "sunsplinter",
+  "name": "Sunsplinter",
+  "base": "array-buckler",
+  "base_name": "Array Buckler",
+  "item_class": "Bucklers",
+  "required_level": 55,
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "explicit": [
+    "(100 - 300) % increased Evasion Rating",
+    "+1 to Level of all Fire Skills",
+    "+2 to Level of all Cold Skills",
+    "+3 to Level of all Lightning Skills",
+    "+1 % to Maximum Fire Resistance",
+    "+2 % to Maximum Cold Resistance",
+    "+3 % to Maximum Lightning Resistance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Sunsplinter",
+  "patch": "0.5.2"
+}

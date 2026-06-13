@@ -1,0 +1,35 @@
+{
+  "id": "conductivity",
+  "name": "Conductivity",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Lightning",
+    "Duration",
+    "Curse",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Conductivity",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 41.0,
+    "amount_max": 178.0,
+    "text": "(41 - 178) Mana"
+  },
+  "cast_time": 0.7,
+  "base_stats": {},
+  "stats": [
+    "Curse applies after 1.5 seconds delay",
+    "Curse radius is (1.5 - 3.1) metres",
+    "Curse inflicts (-29 - -23) % to Lightning Resistance",
+    "Curse duration is (6 - 7.4) seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 50) % faster Curse Activation"
+  ],
+  "description": "Curse all targets in an area after a short delay, lowering their Lightning Resistance ."
+}

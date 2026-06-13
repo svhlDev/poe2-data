@@ -1,0 +1,19 @@
+{
+  "id": "gamblesprint",
+  "name": "Gamblesprint",
+  "base": "embossed-boots",
+  "base_name": "Embossed Boots",
+  "item_class": "Boots",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "(100 - 140) % increased Evasion Rating",
+    "+(10 - 15) to Dexterity",
+    "+(15 - 25) % to Lightning Resistance",
+    "Gain 0% to 40 % increased Movement Speed at random when Hit , until Hit again"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Gamblesprint",
+  "patch": "0.5.2"
+}

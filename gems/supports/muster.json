@@ -1,0 +1,17 @@
+{
+  "id": "muster",
+  "name": "Muster",
+  "tags": [
+    "Support",
+    "Minion"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Muster",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Minions deal 7 % more damage for each different type of Reviving Minion you have summoned"
+  ],
+  "description": "Supports Skills which summon Minions . Supported Minions deal more Damage the more different kinds of Reviving Minions you have summoned."
+}

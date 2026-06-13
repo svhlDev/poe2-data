@@ -1,0 +1,23 @@
+{
+  "id": "dusk-vigil",
+  "name": "Dusk Vigil",
+  "base": "ashen-staff",
+  "base_name": "Ashen Staff",
+  "item_class": "Ezomyte Staves",
+  "required_level": 1,
+  "implicit": [
+    "Grants Skill: Firebolt",
+    "Grants Skill: Level 1 Ember Fusillade"
+  ],
+  "explicit": [
+    "Gain (30 - 50) % of Damage as Extra Fire Damage",
+    "(80 - 120) % increased Spell Damage",
+    "Gain (5 - 10) Life per enemy killed",
+    "25 % increased Mana Regeneration Rate",
+    "Trigger Ember Fusillade Skill on casting a Spell"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Dusk_Vigil",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "siones-temper",
+  "name": "Sione's Temper",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Spell",
+    "Projectile"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Sione's_Temper",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gain 1 Wildshards on casting Supported Spells",
+    "Supported Skills have a 20 % chance to fire 8 additional Projectiles in a circle per Wildshard All Wildshards are lost when Supported Skills fire Projectiles in a circle"
+  ],
+  "description": "Supports Projectile Spells . Supported Spells have an increasingly higher chance to fire many additional Projectiles in a circle, resetting when they do."
+}

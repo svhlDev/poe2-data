@@ -1,0 +1,19 @@
+{
+  "id": "embroidered-gloves",
+  "name": "Embroidered Gloves",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 52,
+  "requirements": {
+    "int": 64
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "38"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Embroidered_Gloves",
+  "patch": "0.5.2"
+}

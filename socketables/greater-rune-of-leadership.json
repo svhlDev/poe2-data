@@ -1,0 +1,20 @@
+{
+  "id": "greater-rune-of-leadership",
+  "name": "Greater Rune of Leadership",
+  "type": "rune",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "Minions gain 10 % of their Physical Damage as Extra Lightning Damage",
+    "armour": "Minions take 10 % of Physical Damage as Lightning Damage"
+  },
+  "stats": [
+    "Minions gain 10 % of their Physical Damage as Extra Lightning Damage",
+    "Minions take 10 % of Physical Damage as Lightning Damage"
+  ],
+  "source": "https://poe2db.tw/us/Greater_Rune_of_Leadership",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "Minions deal 20 % increased Damage",
+    "armour": "Minions have +10 % to all Elemental Resistances"
+  }
+}

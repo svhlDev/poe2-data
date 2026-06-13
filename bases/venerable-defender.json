@@ -1,0 +1,25 @@
+{
+  "id": "venerable-defender",
+  "name": "Venerable Defender",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 62,
+  "requirements": {
+    "str": 64,
+    "dex": 64
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "28%",
+    "Armour": "107",
+    "Evasion Rating": "97",
+    "Base Movement Speed": "-0.015"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Venerable_Defender",
+  "patch": "0.5.2"
+}

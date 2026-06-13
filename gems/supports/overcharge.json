@@ -1,0 +1,18 @@
+{
+  "id": "overcharge",
+  "name": "Overcharge",
+  "tags": [
+    "Support",
+    "Lightning"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Overcharge",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "50 % increased Magnitude of Shocks inflicted with Supported Skills",
+    "Shocks caused by Supported Skills are reflected back to you"
+  ],
+  "description": "Supports any skill that Hits enemies, making its Shocks more effective but reflecting them back to you as well."
+}

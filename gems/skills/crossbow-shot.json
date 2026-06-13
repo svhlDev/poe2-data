@@ -1,0 +1,28 @@
+{
+  "id": "crossbow-shot",
+  "name": "Crossbow Shot",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Crossbow_Shot",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 0.0,
+    "text": "0 Mana"
+  },
+  "base_stats": {
+    "Projectile Speed": "60 metres per Second"
+  },
+  "stats": [
+    "+7 Bolts loaded per clip"
+  ],
+  "quality_bonus": [],
+  "description": "Fire a bolt from your crossbow."
+}

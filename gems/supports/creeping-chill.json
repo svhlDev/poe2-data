@@ -1,0 +1,22 @@
+{
+  "id": "creeping-chill",
+  "name": "Creeping Chill",
+  "tags": [
+    "Support",
+    "AoE",
+    "Trigger",
+    "Cold"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Creeping_Chill",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Consume a Power Charge to Trigger Creeping Chill on an Ice Crystal created by Supported Skills",
+    "Gains +50 % more Radius per second, up to a maximum of +300 %",
+    "Chilled Ground radius is 1.2 metres",
+    "Created Chilled Ground Chills as though dealing damage equal to 100 % of the Ice Crystal 's maximum Life"
+  ],
+  "description": "Supports any Skill that creates Ice Crystals , causing that Skill to Consume a Power Charge if possible to create Chilled Ground around the Crystal ."
+}

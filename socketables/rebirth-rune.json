@@ -1,0 +1,23 @@
+{
+  "id": "rebirth-rune",
+  "name": "Rebirth Rune",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "martial_weapon": "Gain 25 Life per enemy killed",
+    "wand_or_staff": "8 % increased Energy Shield Recharge Rate",
+    "armour": "Regenerate 0.4 % of maximum Life per second"
+  },
+  "stats": [
+    "Gain 25 Life per enemy killed",
+    "8 % increased Energy Shield Recharge Rate",
+    "Regenerate 0.4 % of maximum Life per second"
+  ],
+  "source": "https://poe2db.tw/us/Rebirth_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "Regenerate 0.4 % of maximum Life per second",
+    "wand_or_staff": "8 % of Damage taken Recouped as Life",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

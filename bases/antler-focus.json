@@ -1,0 +1,19 @@
+{
+  "id": "antler-focus",
+  "name": "Antler Focus",
+  "item_class": "Foci",
+  "subtype": "",
+  "required_level": 10,
+  "requirements": {
+    "int": 17
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "18"
+  },
+  "tags": [
+    "Foci"
+  ],
+  "source": "https://poe2db.tw/us/Antler_Focus",
+  "patch": "0.5.2"
+}

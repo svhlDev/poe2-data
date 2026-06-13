@@ -1,0 +1,23 @@
+{
+  "id": "desert-rune",
+  "name": "Desert Rune",
+  "type": "rune",
+  "required_level": 15,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 7 to 11 Fire Damage",
+    "wand_or_staff": "Gain 8 % of Damage as Extra Fire Damage",
+    "armour": "+14 % to Fire Resistance"
+  },
+  "stats": [
+    "Adds 7 to 11 Fire Damage",
+    "Gain 8 % of Damage as Extra Fire Damage",
+    "+14 % to Fire Resistance"
+  ],
+  "source": "https://poe2db.tw/us/Desert_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "30 % increased Ignite Magnitude",
+    "wand_or_staff": "30 % increased Ignite Magnitude",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

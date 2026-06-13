@@ -1,0 +1,17 @@
+{
+  "id": "flesh-crucible",
+  "name": "Flesh Crucible",
+  "base": "diamond",
+  "base_name": "Diamond",
+  "item_class": "Vaal Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "Random 1 Keystone Passive Skill [1,33]",
+    "(20-10)% less [random stat]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Flesh_Crucible",
+  "patch": "0.5.2"
+}

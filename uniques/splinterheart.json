@@ -1,0 +1,19 @@
+{
+  "id": "splinterheart",
+  "name": "Splinterheart",
+  "base": "recurve-bow",
+  "base_name": "Recurve Bow",
+  "item_class": "Bows",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "(120 - 160) % increased Physical Damage",
+    "+(50 - 70) to Accuracy Rating",
+    "(20 - 30) % increased Projectile Speed",
+    "Projectiles Split towards +2 targets"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Splinterheart",
+  "patch": "0.5.2"
+}

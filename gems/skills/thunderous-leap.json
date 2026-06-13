@@ -1,0 +1,37 @@
+{
+  "id": "thunderous-leap",
+  "name": "Thunderous Leap",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Lightning",
+    "Detonator",
+    "Travel"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Thunderous_Leap",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 11.0,
+    "amount_max": 76.0,
+    "text": "(11 - 76) Mana"
+  },
+  "base_stats": {
+    "Tier": "9"
+  },
+  "stats": [
+    "Converts 70 % of Physical damage to Lightning damage",
+    "+1.1 seconds to Total Attack Time",
+    "100 % more chance to Shock",
+    "Shockwave radius is 2.5 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % chance to cause an additional Aftershock"
+  ],
+  "description": "Leap into the air and plunge your Spear into the ground at the target location, emitting a Lightning -charged shockwave."
+}

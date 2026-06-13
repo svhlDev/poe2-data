@@ -1,0 +1,17 @@
+{
+  "id": "toxic-quiver",
+  "name": "Toxic Quiver",
+  "item_class": "Quivers",
+  "subtype": "",
+  "required_level": 39,
+  "requirements": {},
+  "implicit": [
+    "(20 - 30) % chance to Poison on Hit with Attacks"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Quivers"
+  ],
+  "source": "https://poe2db.tw/us/Toxic_Quiver",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "warding-rune-of-hollowing",
+  "name": "Warding Rune of Hollowing",
+  "type": "rune",
+  "required_level": 45,
+  "effects_by_slot": {
+    "caster_weapon": "Gain 15 % of maximum Life as Extra maximum Runic Ward , 15 % less maximum Life"
+  },
+  "stats": [
+    "Gain 15 % of maximum Life as Extra maximum Runic Ward , 15 % less maximum Life"
+  ],
+  "source": "https://poe2db.tw/us/Warding_Rune_of_Hollowing",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "caster_weapon": "+1 % to all Maximum Elemental Resistances while on full Runic Ward"
+  }
+}

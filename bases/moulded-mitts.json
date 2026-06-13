@@ -1,0 +1,19 @@
+{
+  "id": "moulded-mitts",
+  "name": "Moulded Mitts",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "str": 42
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "89"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Moulded_Mitts",
+  "patch": "0.5.2"
+}

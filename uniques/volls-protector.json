@@ -1,0 +1,19 @@
+{
+  "id": "volls-protector",
+  "name": "Voll's Protector",
+  "base": "plated-vestments",
+  "base_name": "Plated Vestments",
+  "item_class": "Body Armours",
+  "required_level": 59,
+  "implicit": [],
+  "explicit": [
+    "(150 - 200) % increased Armour and Energy Shield",
+    "25 % reduced maximum Mana",
+    "+(13 - 17) % to Chaos Resistance",
+    "25 % chance to gain a Power Charge on Critical Hit"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Volls_Protector",
+  "patch": "0.5.2"
+}

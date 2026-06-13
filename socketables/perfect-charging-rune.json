@@ -1,0 +1,17 @@
+{
+  "id": "perfect-charging-rune",
+  "name": "Perfect Charging Rune",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "armour": "20 % increased Runic Ward Regeneration Rate"
+  },
+  "stats": [
+    "20 % increased Runic Ward Regeneration Rate"
+  ],
+  "source": "https://poe2db.tw/us/Perfect_Charging_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "armour": "Regenerate 25 Runic Ward per second"
+  }
+}

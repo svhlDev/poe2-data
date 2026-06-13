@@ -1,0 +1,17 @@
+{
+  "id": "expedition-tablet",
+  "name": "Expedition Tablet",
+  "item_class": "Tablet",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [
+    "Adds a Kalguuran Expedition to a Map 10 uses remaining"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Tablet"
+  ],
+  "source": "https://poe2db.tw/us/Expedition_Tablet",
+  "patch": "0.5.2"
+}

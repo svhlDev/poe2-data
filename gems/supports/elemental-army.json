@@ -1,0 +1,17 @@
+{
+  "id": "elemental-army",
+  "name": "Elemental Army",
+  "tags": [
+    "Support",
+    "Minion"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Elemental_Army",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Minions from Supported Skills have +30 % to all Elemental Resistances"
+  ],
+  "description": "Supports skills which create Minions , bolstering the Elemental Resistances of those Minions . Cannot support skills which create undamageable Minions ."
+}

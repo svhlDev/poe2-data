@@ -1,0 +1,19 @@
+{
+  "id": "heart-of-the-well",
+  "name": "Heart of the Well",
+  "base": "diamond",
+  "base_name": "Diamond",
+  "item_class": "Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "[Custom Desecrated prefix]",
+    "[Custom Desecrated prefix]",
+    "[Custom Desecrated suffix]",
+    "[Custom Desecrated suffix]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Heart_of_the_Well",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "leap-slam",
+  "name": "Leap Slam",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Travel",
+    "Payoff"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Leap_Slam",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 97.0,
+    "text": "(14 - 97) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "+0.65 seconds to Total Attack Time, plus up to +0.5 seconds based on distance travelled",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "(50 - 88) % more Stun buildup",
+    "Impact radius is 2.5 metres",
+    "Consumes Fully Broken Armour on enemies to cause 500 % more Stun buildup"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Area of Effect"
+  ],
+  "description": "Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are pushed out of the way."
+}

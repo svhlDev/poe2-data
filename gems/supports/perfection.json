@@ -1,0 +1,16 @@
+{
+  "id": "perfection",
+  "name": "Perfection",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Perfection",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Successfully executing Perfect Timing with Supported Skills grants Perfection All Perfection is lost on failing to execute any Perfect Timing"
+  ],
+  "description": "Supports skills which have a benefit for Perfectly Timing their use. On successfully executing Perfect Timing with Supported Skills, gain Perfection , which is a powerful damage buff. However, failing to execute any Perfect Timing (even with skills not supported by Perfection) will remove all Perfection on you."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "mark-for-death",
+  "name": "Mark for Death",
+  "tags": [
+    "Support",
+    "Mark",
+    "Physical"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Mark_for_Death",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Hits against targets Marked by Supported Skills Break Armour equal to 10 % of Physical damage dealt"
+  ],
+  "description": "Supports Mark Skills. Enemies affected by Supported Marks will have their Armour Broken by Physical Damage they take."
+}

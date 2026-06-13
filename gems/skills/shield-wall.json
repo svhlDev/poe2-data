@@ -1,0 +1,41 @@
+{
+  "id": "shield-wall",
+  "name": "Shield Wall",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Shield_Wall",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 13.0,
+    "amount_max": 92.0,
+    "text": "(13 - 92) Mana"
+  },
+  "cast_time": 1.25,
+  "critical_chance": 5.0,
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "(4 - 103) to (6 - 155) Base Off Hand Physical Damage",
+    "5 to 7 Added Physical Damage per 15 Armour on Shield",
+    "80 % less damage if destroyed within 0.5 seconds by something other than you",
+    "100 % more Damage if destroyed by your Skills",
+    "Explosion length is 4 metres",
+    "Limit 2 active Shield Walls",
+    "Wall duration is 6 seconds",
+    "Wall Segments have (36 - 12714) maximum Life"
+  ],
+  "quality_bonus": [
+    "Gains (0 - 20) % of Physical damage as Fire damage"
+  ],
+  "description": "Ram your Shield into the ground, throwing up a wall of earth. Enemies can attack your wall segments, and your Slams , Warcries , and Shield Charge will instantly shatter them all. The segments explode when shattered, damaging enemies in front of and around them."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "twig-circlet",
+  "name": "Twig Circlet",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "19"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Twig_Circlet",
+  "patch": "0.5.2"
+}

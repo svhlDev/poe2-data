@@ -1,0 +1,23 @@
+{
+  "id": "perfect-storm-rune",
+  "name": "Perfect Storm Rune",
+  "type": "rune",
+  "required_level": 50,
+  "effects_by_slot": {
+    "martial_weapon": "Adds 1 to 40 Lightning Damage",
+    "wand_or_staff": "Gain 12 % of Damage as Extra Lightning Damage",
+    "armour": "+22 % to Lightning Resistance"
+  },
+  "stats": [
+    "Adds 1 to 40 Lightning Damage",
+    "Gain 12 % of Damage as Extra Lightning Damage",
+    "+22 % to Lightning Resistance"
+  ],
+  "source": "https://poe2db.tw/us/Perfect_Storm_Rune",
+  "patch": "0.5.2",
+  "bonded_effects_by_slot": {
+    "martial_weapon": "30 % increased Magnitude of Shock you inflict",
+    "wand_or_staff": "30 % increased Magnitude of Shock you inflict",
+    "armour": "+20 to maximum Life, +20 to maximum Mana"
+  }
+}

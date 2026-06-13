@@ -1,0 +1,19 @@
+{
+  "id": "dauntless",
+  "name": "Dauntless",
+  "tags": [
+    "Support",
+    "Conditional"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Dauntless",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "110%",
+  "stat_modifiers": [
+    "Supported Skills cannot be used unless you have been stationary for 1.5 seconds This timer resets when you move",
+    "Supported Skills deal 3 % more Damage with Hits for each quarter second you have been stationary, up to 45 % This Damage bonus resets when you move"
+  ],
+  "description": "Supports Skills you use yourself which can cause Damaging Hits . Supported Skills cannot be used unless you have been stationary for a certain duration, but deal increasingly more damage the longer you are stationary. Cannot support Skills which have a cooldown or another usage Condition ."
+}

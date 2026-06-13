@@ -1,0 +1,23 @@
+{
+  "id": "the-whispering-ice",
+  "name": "The Whispering Ice",
+  "base": "permafrost-staff",
+  "base_name": "Permafrost Staff",
+  "item_class": "Staves",
+  "required_level": 75,
+  "implicit": [
+    "Grants Skill: Heart of Ice",
+    "Grants Skill: Level 17 Icestorm"
+  ],
+  "explicit": [
+    "+(5 - 7) to Level of all Cold Spell Skills",
+    "(10 - 20) % reduced Cast Speed",
+    "(5 - 10) % increased Intelligence",
+    "2 % increased Spell Damage per 10 Intelligence",
+    "Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (50 - 60) %"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Whispering_Ice",
+  "patch": "0.5.2"
+}

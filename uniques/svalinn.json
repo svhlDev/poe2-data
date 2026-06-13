@@ -1,0 +1,22 @@
+{
+  "id": "svalinn",
+  "name": "Svalinn",
+  "base": "crucible-tower-shield",
+  "base_name": "Crucible Tower Shield",
+  "item_class": "Kalguuran Shields",
+  "required_level": 60,
+  "implicit": [
+    "Grants Skill: Raise Shield",
+    "Grants Skill: Level 14 Cast on Block"
+  ],
+  "explicit": [
+    "+(50 - 100) to maximum Runic Ward",
+    "(200 - 300) % increased Armour",
+    "You take (0 - 20) % of damage from Blocked Hits",
+    "Chance to Block Damage is Lucky"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Svalinn",
+  "patch": "0.5.2"
+}

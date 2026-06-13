@@ -1,0 +1,37 @@
+{
+  "id": "magnetic-salvo",
+  "name": "Magnetic Salvo",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Lightning"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Magnetic_Salvo",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 24.0,
+    "amount_max": 162.0,
+    "text": "(24 - 162) Mana"
+  },
+  "base_stats": {
+    "Tier": "13",
+    "Projectile Speed": "7.5 metres per Second",
+    "Attack Speed": "50% of base"
+  },
+  "stats": [
+    "Converts 80 % of Physical damage to Lightning damage",
+    "Impact radius is 1 metre",
+    "Fires up to 8 missiles",
+    "Converts 100 % of Physical damage to Lightning damage",
+    "Explosion radius is 2.4 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Lightning Damage"
+  ],
+  "description": "Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process."
+}

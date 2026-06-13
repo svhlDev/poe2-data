@@ -1,0 +1,21 @@
+{
+  "id": "impurity",
+  "name": "Impurity",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Aura",
+    "Chaos"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Impurity",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Aura grants +(10 - 29) % to Chaos Resistance"
+  ],
+  "quality_bonus": [],
+  "description": "Emit an Aura that boosts the Chaos Resistance of you and Allies in your Presence ."
+}

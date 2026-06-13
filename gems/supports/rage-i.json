@@ -1,0 +1,18 @@
+{
+  "id": "rage-i",
+  "name": "Rage I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Rage_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills grant 3 Rage on Melee Hit"
+  ],
+  "description": "Supports Melee Attacks , causing them to grant Rage on Hit ."
+}

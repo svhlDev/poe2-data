@@ -1,0 +1,22 @@
+{
+  "id": "ixchels-torment",
+  "name": "Ixchel's Torment",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Trigger"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Ixchel's_Torment",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Skills Triggered by Supported Skills have between 40 % less and 50 % more Area of Effect",
+    "Skills Triggered by Supported Skills have between 40 % less and 50 % more Projectile Speed",
+    "Skills Triggered by Supported Skills deal between 40 % less and 60 % more Damage",
+    "Skills Triggered by Supported Skills recover between % and 20 % of cost on use"
+  ],
+  "description": "Supports Skills which Trigger other Skills. Skills Triggered by Supported Skills have their Damage, Area of Effect, and Projectile Speed randomly raised or lowered when Triggered , as well as recovering a random amount of their cost when Triggered ."
+}

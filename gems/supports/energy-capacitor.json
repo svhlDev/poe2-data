@@ -1,0 +1,17 @@
+{
+  "id": "energy-capacitor",
+  "name": "Energy Capacitor",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Energy_Capacitor",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "130%",
+  "stat_modifiers": [
+    "Supported Meta Gems have 80 % increased Maximum Energy"
+  ],
+  "description": "Supports Invocation Skills which Trigger other Skills. Supported Skills have significantly higher Maximum Energy ."
+}

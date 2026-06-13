@@ -1,0 +1,18 @@
+{
+  "id": "tacatis-ire",
+  "name": "Tacati's Ire",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Chaos"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Tacati's_Ire",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Poisons from Supported Skills deal Damage 2 % faster per Rage"
+  ],
+  "description": "Supports Skills which can cause Damaging Hits . Poison inflicted with Supported Skills deals Damage faster the higher your Rage ."
+}

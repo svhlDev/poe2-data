@@ -1,0 +1,20 @@
+{
+  "id": "smuggler-coat",
+  "name": "Smuggler Coat",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 51,
+  "requirements": {
+    "dex": 82
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "359",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Smuggler_Coat",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "fire-penetration-ii",
+  "name": "Fire Penetration II",
+  "tags": [
+    "Support",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Fire_Penetration_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Hits from Supported Skills ignore enemy Fire Resistance"
+  ],
+  "description": "Supports any skill that Hits enemies, making those Hits ignore enemy Fire resistance."
+}

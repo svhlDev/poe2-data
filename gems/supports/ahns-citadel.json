@@ -1,0 +1,17 @@
+{
+  "id": "ahns-citadel",
+  "name": "Ahn's Citadel",
+  "tags": [
+    "Support",
+    "Lineage"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Ahn's_Citadel",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Walls from Supported Skills are created along a Fissure instead"
+  ],
+  "description": "Supports skills that create walls in a line, causing them to instead be created along a fissure."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "necromantle",
+  "name": "Necromantle",
+  "base": "bone-raiment",
+  "base_name": "Bone Raiment",
+  "item_class": "Body Armours",
+  "required_level": 16,
+  "implicit": [],
+  "explicit": [
+    "+(40 - 60) to maximum Life",
+    "+(30 - 50) to maximum Mana",
+    "Minions gain (20 - 30) % of their maximum Life as Extra maximum Energy Shield",
+    "Minions have +(17 - 23) % to Chaos Resistance",
+    "Minions Revive 50 % faster"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Necromantle",
+  "patch": "0.5.2"
+}

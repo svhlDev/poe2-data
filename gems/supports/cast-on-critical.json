@@ -1,0 +1,26 @@
+{
+  "id": "cast-on-critical",
+  "name": "Cast on Critical",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Trigger",
+    "Meta"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Cast_on_Critical",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Gains 1 Energy per Power of enemies you Critically Hit with Skills, modified by the percentage of the enemy's Ailment Threshold the Critical Hit will deal",
+    "(0 - 57) % increased Energy gained",
+    "Triggers all Socketed Spells and loses all Energy on reaching maximum Energy",
+    "Has 10 maximum Energy per 0.1 seconds of base cast time of Socketed Spells",
+    "Socketed Skills deal 20 % less Damage"
+  ],
+  "description": "While active, gains Energy when you Critically Hit enemies and triggers socketed Spells on reaching maximum Energy .",
+  "quality_bonus": [
+    "Buff grants (0 - 20) % increased Critical Hit chance"
+  ]
+}

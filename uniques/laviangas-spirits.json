@@ -1,0 +1,17 @@
+{
+  "id": "laviangas-spirits",
+  "name": "Lavianga's Spirits",
+  "base": "gargantuan-mana-flask",
+  "base_name": "Gargantuan Mana Flask",
+  "item_class": "Mana Flasks",
+  "required_level": 49,
+  "implicit": [],
+  "explicit": [
+    "This Flask cannot be Used but applies its Effect constantly",
+    "(70 - 80) % reduced Amount Recovered"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Laviangas_Spirits",
+  "patch": "0.5.2"
+}

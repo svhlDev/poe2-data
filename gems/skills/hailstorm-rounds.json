@@ -1,0 +1,42 @@
+{
+  "id": "hailstorm-rounds",
+  "name": "Hailstorm Rounds",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Ammunition",
+    "Projectile",
+    "Sustained",
+    "Cold"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Hailstorm_Rounds",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 28.0,
+    "amount_max": 193.0,
+    "text": "(28 - 193) Mana"
+  },
+  "base_stats": {
+    "Tier": "11"
+  },
+  "stats": [
+    "Supported Crossbow Ammunition Skills cannot reload",
+    "150 % more reload speed",
+    "Can store up to (32 - 50) Bolts",
+    "Converts 80 % of Physical damage to Cold damage",
+    "(100 - 157) % more Magnitude of Chill inflicted",
+    "(100 - 157) % more Freeze Buildup",
+    "Fires +1 Projectiles",
+    "Can Hit each enemy only once every 0.2 seconds",
+    "Impact radius is 1 metre",
+    "Rain radius is 4 metres"
+  ],
+  "quality_bonus": [
+    "Penetrates (0 - 60) % Cold Resistance"
+  ],
+  "description": "Passively generate bolts of ice at a frequency equal to reload time, up to a cap. Activate to Load the accumulated bolts into your Crossbow . All loaded bolts are fired at once, causing them to rain down over the target area."
+}

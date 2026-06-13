@@ -1,0 +1,21 @@
+{
+  "id": "silverthorne",
+  "name": "Silverthorne",
+  "base": "spiked-buckler",
+  "base_name": "Spiked Buckler",
+  "item_class": "Bucklers",
+  "required_level": 26,
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "explicit": [
+    "(60 - 100) % increased Evasion Rating",
+    "+(10 - 15) % to all Elemental Resistances",
+    "Parrying applies 10 Stacks of Critical Weakness",
+    "100 % increased Parry Damage"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Silverthorne",
+  "patch": "0.5.2"
+}

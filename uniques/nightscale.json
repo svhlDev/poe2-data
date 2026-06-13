@@ -1,0 +1,21 @@
+{
+  "id": "nightscale",
+  "name": "Nightscale",
+  "base": "pauascale-gloves",
+  "base_name": "Pauascale Gloves",
+  "item_class": "Gloves",
+  "required_level": 45,
+  "implicit": [],
+  "explicit": [
+    "(60 - 100) % increased Energy Shield",
+    "(30 - 50) % increased Critical Hit Chance",
+    "+(10 - 20) to Intelligence",
+    "+(20 - 30) % to Cold Resistance",
+    "150 % increased Mana Regeneration Rate if you've dealt a Critical Hit Recently",
+    "Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Nightscale",
+  "patch": "0.5.2"
+}

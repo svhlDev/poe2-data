@@ -1,0 +1,596 @@
+[
+  {
+    "id": "leech-of-physical-attack-damage-as-life-jewellery",
+    "name": "Leech #% of Physical Attack Damage as Life",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "group": "LeechOfPhysical",
+    "tags": [
+      "life",
+      "physical",
+      "attack"
+    ],
+    "internal_id": "CorruptionLifeLeech1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            3.0,
+            3.0
+          ]
+        ],
+        "text": "Leech #% of Physical Attack Damage as Life"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "leech-of-physical-attack-damage-as-mana-jewellery",
+    "name": "Leech #% of Physical Attack Damage as Mana",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "group": "LeechOfPhysical",
+    "tags": [
+      "mana",
+      "physical",
+      "attack"
+    ],
+    "internal_id": "CorruptionManaLeech1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            2.0,
+            2.0
+          ]
+        ],
+        "text": "Leech #% of Physical Attack Damage as Mana"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-all-maximum-elemental-resistances-jewellery",
+    "name": "+#% to all Maximum Elemental Resistances",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "group": "ToAllMaximum",
+    "tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "resistance"
+    ],
+    "internal_id": "CorruptionMaximumElementalResistance1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "text": "+#% to all Maximum Elemental Resistances"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-all-elemental-resistances-jewellery",
+    "name": "+#% to all Elemental Resistances",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "group": "AllElementalResistance",
+    "tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "resistance"
+    ],
+    "internal_id": "CorruptionAllResistances1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            5.0,
+            10.0
+          ]
+        ],
+        "text": "+#% to all Elemental Resistances"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-rarity-of-items-found-jewellery",
+    "name": "#% increased Rarity of Items found",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "group": "IncreasedRarityOf",
+    "tags": [
+      "generic"
+    ],
+    "internal_id": "CorruptionItemFoundRarityIncrease1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "#% increased Rarity of Items found"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-level-of-all-skills-jewellery",
+    "name": "+# to Level of all Skills",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "group": "ToLevelOf",
+    "tags": [
+      "gem"
+    ],
+    "internal_id": "CorruptionGlobalSkillGemLevel1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "text": "+# to Level of all Skills"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-strength-jewellery",
+    "name": "+# to Strength",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "group": "ToStrength",
+    "tags": [
+      "attribute"
+    ],
+    "internal_id": "CorruptionStrength1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "+# to Strength"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-dexterity-jewellery",
+    "name": "+# to Dexterity",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "group": "ToDexterity",
+    "tags": [
+      "attribute"
+    ],
+    "internal_id": "CorruptionDexterity1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "+# to Dexterity"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-intelligence-jewellery",
+    "name": "+# to Intelligence",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet",
+      "Ring"
+    ],
+    "group": "ToIntelligence",
+    "tags": [
+      "attribute"
+    ],
+    "internal_id": "CorruptionIntelligence1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "+# to Intelligence"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "life-flasks-gain-charges-per-second-mana-flasks-gain-charges-per-second-charms-g",
+    "name": "Life Flasks gain # charges per Second # Mana Flasks gain # charges per Second # Charms gain # charges per Second",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "group": "LifeFlasksGain",
+    "tags": [
+      "charm"
+    ],
+    "internal_id": "CorruptionLifeFlaskChargeGeneration1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            0.08,
+            0.17
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.08,
+            0.17
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.08,
+            0.17
+          ]
+        ],
+        "text": "Life Flasks gain # charges per Second # Mana Flasks gain # charges per Second # Charms gain # charges per Second"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "mana-flasks-gain-charges-per-second-charms-gain-charges-per-second-jewellery",
+    "name": "Mana Flasks gain # charges per Second # Charms gain # charges per Second",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "group": "ManaFlasksGain",
+    "tags": [
+      "charm"
+    ],
+    "internal_id": "CorruptionManaFlaskChargeGeneration1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            0.08,
+            0.17
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.08,
+            0.17
+          ]
+        ],
+        "text": "Mana Flasks gain # charges per Second # Charms gain # charges per Second"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "charms-gain-charges-per-second-jewellery",
+    "name": "Charms gain # charges per Second",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Amulet"
+    ],
+    "group": "CharmsGainCharges",
+    "tags": [
+      "charm"
+    ],
+    "internal_id": "CorruptionCharmChargeGeneration1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            0.08,
+            0.17
+          ]
+        ],
+        "text": "Charms gain # charges per Second"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Amulets",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-maximum-mana-jewellery",
+    "name": "+# to maximum Mana",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "group": "Mana",
+    "tags": [
+      "mana"
+    ],
+    "internal_id": "CorruptionIncreasedMana1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            25.0
+          ]
+        ],
+        "text": "+# to maximum Mana"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Rings",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-chaos-resistance-jewellery",
+    "name": "+#% to Chaos Resistance",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "group": "ChaosResistance",
+    "tags": [
+      "chaos",
+      "resistance"
+    ],
+    "internal_id": "CorruptionChaosResistance1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            13.0,
+            19.0
+          ]
+        ],
+        "text": "+#% to Chaos Resistance"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Rings",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-life-regeneration-rate-jewellery",
+    "name": "#% increased Life Regeneration rate",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "group": "IncreasedLifeRegeneration",
+    "tags": [
+      "life"
+    ],
+    "internal_id": "CorruptionLifeRegenerationRate1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            15.0,
+            25.0
+          ]
+        ],
+        "text": "#% increased Life Regeneration rate"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Rings",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-mana-regeneration-rate-jewellery",
+    "name": "#% increased Mana Regeneration Rate",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "group": "IncreasedManaRegeneration",
+    "tags": [
+      "mana"
+    ],
+    "internal_id": "CorruptionManaRegeneration1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased Mana Regeneration Rate"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Rings",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-damage-jewellery",
+    "name": "#% increased Damage",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "group": "IncreasedDamage",
+    "tags": [
+      "damage"
+    ],
+    "internal_id": "CorruptionAllDamage1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased Damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Rings",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-skill-speed-jewellery",
+    "name": "#% increased Skill Speed",
+    "affix": "prefix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "group": "IncreasedSkillSpeed",
+    "tags": [
+      "speed"
+    ],
+    "internal_id": "CorruptionIncreasedSkillSpeed1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            4.0,
+            6.0
+          ]
+        ],
+        "text": "#% increased Skill Speed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Rings",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-critical-damage-bonus-jewellery",
+    "name": "#% increased Critical Damage Bonus",
+    "affix": "suffix",
+    "domain": "jewellery",
+    "applies_to": [
+      "Ring"
+    ],
+    "group": "Critical",
+    "tags": [
+      "damage",
+      "critical"
+    ],
+    "internal_id": "CorruptionCriticalStrikeMultiplier1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            15.0,
+            20.0
+          ]
+        ],
+        "text": "#% increased Critical Damage Bonus"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Rings",
+    "patch": "0.5.2"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "id": "the-ravens-flock",
+  "name": "The Raven's Flock",
+  "base": "perching-staff",
+  "base_name": "Perching Staff",
+  "item_class": "Staves",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Spiraling Conspiracy"
+  ],
+  "explicit": [
+    "(8 - 16) % increased Cast Speed",
+    "+(20 - 30) to Intelligence",
+    "Minions deal (80 - 120) % increased Damage",
+    "Minions have (10 - 20) % chance to inflict Gruelling Madness on Hit",
+    "(30 - 50) % increased Spirit Reservation Efficiency of Skills"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Ravens_Flock",
+  "patch": "0.5.2"
+}

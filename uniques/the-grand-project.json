@@ -1,0 +1,18 @@
+{
+  "id": "the-grand-project",
+  "name": "The Grand Project",
+  "base": "irradiated-tablet",
+  "base_name": "Irradiated Tablet",
+  "item_class": "Tablet",
+  "required_level": 65,
+  "implicit": [
+    "Adds Irradiated to a Map 1 uses remaining"
+  ],
+  "explicit": [
+    "Can only be applied to Precursor Tower Maps Completing the Tower makes all nearby Maps accessible"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Grand_Project",
+  "patch": "0.5.2"
+}

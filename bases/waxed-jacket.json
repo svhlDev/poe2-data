@@ -1,0 +1,22 @@
+{
+  "id": "waxed-jacket",
+  "name": "Waxed Jacket",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 11,
+  "requirements": {
+    "dex": 13,
+    "int": 13
+  },
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "53",
+    "Energy Shield": "25",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Waxed_Jacket",
+  "patch": "0.5.2"
+}

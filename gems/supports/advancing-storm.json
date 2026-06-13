@@ -1,0 +1,17 @@
+{
+  "id": "advancing-storm",
+  "name": "Advancing Storm",
+  "tags": [
+    "Support",
+    "Storm"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Advancing_Storm",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills originate from the player and move towards the target location"
+  ],
+  "description": "Supports Storm skills, causing them to appear at the user's location and move towards the target location."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lattice-sandals",
+  "name": "Lattice Sandals",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "int": 23
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "27"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Lattice_Sandals",
+  "patch": "0.5.2"
+}

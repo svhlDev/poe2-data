@@ -1,0 +1,33 @@
+{
+  "id": "arctic-armour",
+  "name": "Arctic Armour",
+  "tags": [
+    "Buff",
+    "Spell",
+    "Persistent",
+    "Sustained",
+    "Cold",
+    "Staged"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Arctic_Armour",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cast_time": null,
+  "critical_chance": 11.0,
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Deals (3 - 101) to (5 - 152) Cold Damage per Stage",
+    "100 % more Magnitude of Chill inflicted",
+    "100 % more Freeze Buildup",
+    "Gains a Stage every (0.73 - 1.25) seconds, up to a maximum of (2 - 5) Stages"
+  ],
+  "quality_bonus": [
+    "Buff grants (0 - 20) % increased Armour per Stage"
+  ],
+  "description": "While active, conjures an icy barrier that gains stages over time. While the barrier has stages, Melee Attacks that hit you will remove a stage to cause a burst of ice that deals Cold Spell damage to the attacker."
+}

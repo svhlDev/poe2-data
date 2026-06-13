@@ -1,0 +1,39 @@
+{
+  "id": "frostbolt",
+  "name": "Frostbolt",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Projectile",
+    "Cold",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Frostbolt",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 59.0,
+    "text": "(5 - 59) Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 12.0,
+  "base_stats": {
+    "Tier": "5",
+    "Projectile Speed": "2.8 metres per Second"
+  },
+  "stats": [
+    "Deals (5 - 144) to (8 - 216) Cold Damage",
+    "(100 - 195) % more Magnitude of Chill inflicted",
+    "Pierces all Targets",
+    "Explosion radius is 2.4 metres",
+    "Deals (9 - 230) to (13 - 344) Cold Damage"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % more Projectile Speed"
+  ],
+  "description": "Fire a slow-moving Piercing Projectile that is effective at Chilling enemies and explodes on colliding with terrain."
+}

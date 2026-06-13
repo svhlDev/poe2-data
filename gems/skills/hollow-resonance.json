@@ -1,0 +1,21 @@
+{
+  "id": "hollow-resonance",
+  "name": "Hollow Resonance",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Trigger"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Hollow_Resonance",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "150 % more Stun buildup",
+    "Shockwave radius is 2 metres"
+  ],
+  "quality_bonus": [],
+  "description": "Attaches an ethereal bell to your back. Critical Hits with other Skills will cause the bell to ring out, damaging nearby enemies."
+}

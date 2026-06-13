@@ -1,0 +1,39 @@
+{
+  "id": "shattering-palm",
+  "name": "Shattering Palm",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Strike",
+    "Trigger",
+    "Cold"
+  ],
+  "attribute": "dex/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Shattering_Palm",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 40.0,
+    "text": "(5 - 40) Mana"
+  },
+  "base_stats": {
+    "Tier": "11",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Converts 60 % of Physical damage to Cold damage",
+    "Can't be Evaded",
+    "Attaches Shards to enemies within a 3.8 metre radius",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Explosion radius is 1.6 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Area of Effect",
+    "(0 - 20) % more Area of Effect"
+  ],
+  "description": "Dash to an enemy and Strike them with an Attack that manifests a wave of cold, coating nearby enemies in shards of ice. Dealing enough damage to these enemies will shatter the shards, causing an icy explosion that deals Attack damage."
+}

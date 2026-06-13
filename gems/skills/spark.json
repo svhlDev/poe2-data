@@ -1,0 +1,44 @@
+{
+  "id": "spark",
+  "name": "Spark",
+  "tags": [
+    "Spell",
+    "Projectile",
+    "Lightning",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Spark",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 5.0,
+    "amount_max": 56.0,
+    "text": "(5 - 56) Mana"
+  },
+  "cast_time": 0.7,
+  "critical_chance": 9.0,
+  "base_stats": {
+    "Tier": "1",
+    "Projectile Speed": "10 metres per Second"
+  },
+  "stats": [
+    "Deals (1 - 11) to (10 - 216) Lightning Damage",
+    "Fires (4 - 9) Projectiles",
+    "Projectile duration is 2 seconds",
+    "Projectiles fired at the same time can Hit the same target no more than once every 0.66 seconds",
+    "Projectile duration is 2 seconds",
+    "+0.5 seconds to Cast Time",
+    "Projectiles fired at the same time can Hit the same target no more than once every 0.66 seconds",
+    "Deals (7 - 207) to (11 - 310) Cold Damage",
+    "Deals (1 - 13) to (10 - 245) Lightning Damage",
+    "Fires (12 - 16) Projectiles in a circle"
+  ],
+  "quality_bonus": [
+    "Fires +(0 - 4) Projectiles"
+  ],
+  "description": "Launch a spray of sparking Projectiles that travel erratically along the ground until they hit an enemy or expire. Consumes a Cold Infusion if possible to fire many sparks in a circle."
+}

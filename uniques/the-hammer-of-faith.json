@@ -1,0 +1,20 @@
+{
+  "id": "the-hammer-of-faith",
+  "name": "The Hammer of Faith",
+  "base": "giant-maul",
+  "base_name": "Giant Maul",
+  "item_class": "Two Hand Maces",
+  "required_level": 65,
+  "implicit": [],
+  "explicit": [
+    "(300 - 350) % increased Physical Damage",
+    "10 % reduced Attack Speed",
+    "+10 % to all Elemental Resistances",
+    "50 % increased Mana Regeneration Rate",
+    "Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Hammer_of_Faith",
+  "patch": "0.5.2"
+}

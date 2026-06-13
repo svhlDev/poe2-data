@@ -1,0 +1,32 @@
+{
+  "id": "armour-piercing-rounds",
+  "name": "Armour Piercing Rounds",
+  "tags": [
+    "Attack",
+    "Ammunition",
+    "Projectile",
+    "Physical"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Armour_Piercing_Rounds",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 55.0,
+    "text": "(8 - 55) Mana"
+  },
+  "base_stats": {
+    "Tier": "1"
+  },
+  "stats": [
+    "+(12 - 21) Bolts loaded per clip",
+    "Hits Break (1 - 845) Armour"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Attack Speed"
+  ],
+  "description": "Load your Crossbow with a clip of bolts that can be fired rapidly and Break enemy Armour . Using this Skill again reloads the clip."
+}

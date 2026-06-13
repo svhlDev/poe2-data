@@ -1,0 +1,19 @@
+{
+  "id": "enfolding-dawn",
+  "name": "Enfolding Dawn",
+  "base": "pilgrim-vestments",
+  "base_name": "Pilgrim Vestments",
+  "item_class": "Body Armours",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "(50 - 100) % increased Armour and Energy Shield",
+    "+100 to Spirit",
+    "+(5 - 15) % to all Elemental Resistances",
+    "Gain no inherent bonus from Intelligence"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Enfolding_Dawn",
+  "patch": "0.5.2"
+}

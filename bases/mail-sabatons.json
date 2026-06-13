@@ -1,0 +1,21 @@
+{
+  "id": "mail-sabatons",
+  "name": "Mail Sabatons",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 6,
+  "requirements": {
+    "str": 7,
+    "dex": 7
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "22",
+    "Evasion Rating": "17"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Mail_Sabatons",
+  "patch": "0.5.2"
+}

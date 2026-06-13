@@ -1,0 +1,28 @@
+{
+  "id": "withering-presence",
+  "name": "Withering Presence",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Aura",
+    "Chaos",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Withering_Presence",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Withered duration is 6 seconds",
+    "Withers enemies in your Presence every (1.42 - 1.8) seconds"
+  ],
+  "quality_bonus": [
+    "Withers enemies in your Presence every (-0.5 - 0) seconds"
+  ],
+  "description": "While active, emits an Aura that periodically Withers enemies in your Presence ."
+}

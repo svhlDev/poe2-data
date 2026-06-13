@@ -1,0 +1,19 @@
+{
+  "id": "ngamahus-chosen",
+  "name": "Ngamahu's Chosen",
+  "base": "ruby-charm",
+  "base_name": "Ruby Charm",
+  "item_class": "Charms",
+  "required_level": 5,
+  "implicit": [
+    "Used when you take Fire damage from a Hit"
+  ],
+  "explicit": [
+    "(30 - 40) % increased Charges",
+    "Grants up to your maximum Rage on use"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Ngamahus_Chosen",
+  "patch": "0.5.2"
+}

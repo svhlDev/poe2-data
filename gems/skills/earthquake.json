@@ -1,0 +1,42 @@
+{
+  "id": "earthquake",
+  "name": "Earthquake",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Duration"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Earthquake",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 8.0,
+    "amount_max": 56.0,
+    "text": "(8 - 56) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "100 % increased Magnitude of Jagged Ground you create",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Impact radius is 1.8 metres",
+    "Jagged Ground radius is 1.8 metres",
+    "Limit (2 - 4) Jagged Ground patches",
+    "Jagged Ground duration is 4 seconds",
+    "100 % increased Magnitude of Jagged Ground you create",
+    "While Dual Wielding , both weapons hit with 30 % less damage",
+    "Aftershock radius is 1.8 metres",
+    "Aftershock radius is (0.6 - 1.2) metres"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % more Magnitude of Damaging Ailments inflicted"
+  ],
+  "description": "Smash the ground, dealing damage in an area and leaving behind Jagged Ground that slows enemies. The Jagged Ground erupts in a powerful Aftershock after a duration. Cannot create Jagged Ground on top of an existing patch, or if you already have the maximum number of active patches."
+}

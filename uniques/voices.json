@@ -1,0 +1,16 @@
+{
+  "id": "voices",
+  "name": "Voices",
+  "base": "sapphire",
+  "base_name": "Sapphire",
+  "item_class": "Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "Allocates 2 Sinister Jewel sockets"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Voices",
+  "patch": "0.5.2"
+}

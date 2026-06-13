@@ -1,0 +1,45 @@
+{
+  "id": "whirlwind-lance",
+  "name": "Whirlwind Lance",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Duration",
+    "Repeatable",
+    "Wind"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Whirlwind_Lance",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 46.0,
+    "text": "(6 - 46) Mana"
+  },
+  "base_stats": {
+    "Tier": "11",
+    "Projectile Speed": "30 metres per Second",
+    "Attack Speed": "60% of base"
+  },
+  "stats": [
+    "Knocks Back Enemies",
+    "Slows enemy movement speed by 30 %",
+    "Maximum 3 stages",
+    "Collapse deals 150 % more damage per additional stage",
+    "10 % more Knockback distance per stage",
+    "Collapse deals Melee damage",
+    "Whirlwind radius is 1.8 metres",
+    "Whirlwind duration is 15 seconds",
+    "+0.3 m to Radius per additional stage",
+    "Limit 6 Whirlwinds",
+    "Elemental Whirlwinds Gain 50 % of damage as damage of the corresponding Type"
+  ],
+  "quality_bonus": [
+    "Elemental Whirlwinds Gain + (0 - 50) % of damage as damage of the corresponding Type"
+  ],
+  "description": "Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback . Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages."
+}

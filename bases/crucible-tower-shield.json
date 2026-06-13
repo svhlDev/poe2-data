@@ -1,0 +1,23 @@
+{
+  "id": "crucible-tower-shield",
+  "name": "Crucible Tower Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 45,
+  "requirements": {
+    "str": 64
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "26%",
+    "Armour": "145",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Crucible_Tower_Shield",
+  "patch": "0.5.2"
+}

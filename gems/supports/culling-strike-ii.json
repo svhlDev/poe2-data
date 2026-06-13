@@ -1,0 +1,18 @@
+{
+  "id": "culling-strike-ii",
+  "name": "Culling Strike II",
+  "tags": [
+    "Support",
+    "Attack"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Culling_Strike_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have Culling Strike against Rare or Unique Enemies",
+    "Gain 20 % increased Culling Strike Threshold for 20 seconds on Culling with Supported Skills"
+  ],
+  "description": "Supports Attack Skills, causing them to Cull Rare and Unique Enemies on Hit , and increasing the threshold at which they will Cull Enemies."
+}

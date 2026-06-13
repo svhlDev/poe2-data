@@ -1,0 +1,20 @@
+{
+  "id": "perandus-seal",
+  "name": "Perandus Seal",
+  "base": "gold-ring",
+  "base_name": "Gold Ring",
+  "item_class": "Rings",
+  "required_level": 40,
+  "implicit": [
+    "(6 - 15) % increased Rarity of Items found"
+  ],
+  "explicit": [
+    "+(30 - 50) to maximum Mana",
+    "+(5 - 10) to all Attributes",
+    "(10 - 15) % increased Quantity of Gold Dropped by Slain Enemies"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Perandus_Seal",
+  "patch": "0.5.2"
+}

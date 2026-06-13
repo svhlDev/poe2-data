@@ -1,0 +1,45 @@
+{
+  "id": "pounce",
+  "name": "Pounce",
+  "tags": [
+    "Attack",
+    "Minion",
+    "Shapeshift",
+    "Werewolf",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Trigger",
+    "Mark",
+    "Duration",
+    "Travel",
+    "Meta"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Pounce",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 15.0,
+    "amount_max": 102.0,
+    "text": "(15 - 102) Mana"
+  },
+  "base_stats": {
+    "Tier": "3"
+  },
+  "stats": [
+    "+0.2 seconds to Total Attack Time",
+    "Impact radius is 2 metres",
+    "Limit 1 Marked targets",
+    "Mark duration is 8 seconds",
+    "Marked target takes 3 % increased damage for each of its enemies within 6 metres of it, up to 45 %",
+    "Limit (4 - 6) Summoned Wolves",
+    "Summons -1 Wolves if Marked target is Unique"
+  ],
+  "quality_bonus": [
+    "Limit (0 - 4) Summoned Wolves"
+  ],
+  "description": "Shapeshift into a Werewolf and leap to a target location, damaging enemies in an area around where you land. Predator's Mark will be Triggered targeting the highest Rarity enemy Hit , or if a Mark gem is socketed into this Skill, that Mark will be Triggered instead. Using this Skill allows any Wolf Minions you have to leap immediately."
+}

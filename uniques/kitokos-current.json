@@ -1,0 +1,19 @@
+{
+  "id": "kitokos-current",
+  "name": "Kitoko's Current",
+  "base": "jewelled-gloves",
+  "base_name": "Jewelled Gloves",
+  "item_class": "Gloves",
+  "required_level": 26,
+  "implicit": [],
+  "explicit": [
+    "(30 - 50) % increased Energy Shield",
+    "+(10 - 20) to Dexterity",
+    "(10 - 15) % reduced Attack and Cast Speed",
+    "Lightning damage from Hits Contributes to Electrocution Buildup"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Kitokos_Current",
+  "patch": "0.5.2"
+}

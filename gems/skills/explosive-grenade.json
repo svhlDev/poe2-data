@@ -1,0 +1,40 @@
+{
+  "id": "explosive-grenade",
+  "name": "Explosive Grenade",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Grenade",
+    "Fire",
+    "Detonator"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Explosive_Grenade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 10.0,
+    "amount_max": 68.0,
+    "text": "(10 - 68) Mana"
+  },
+  "base_stats": {
+    "Tier": "1",
+    "Projectile Speed": "8 metres per Second",
+    "Attack Speed": "75% of base"
+  },
+  "stats": [
+    "Detonation Time is 3 seconds",
+    "Converts 80 % of Physical damage to Fire damage",
+    "Fires +1 Projectiles",
+    "Consumes 15 Heat if possible to Gain 50 % of damage as Fire damage",
+    "Projectiles cannot Fork",
+    "Explosion radius is (2 - 2.4) metres"
+  ],
+  "quality_bonus": [
+    "Fires +(0 - 2) Projectiles"
+  ],
+  "description": "Fire a bouncing Grenade that unleashes a devastating fiery blast when its fuse expires."
+}

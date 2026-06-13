@@ -1,0 +1,23 @@
+{
+  "id": "vigilant-view",
+  "name": "Vigilant View",
+  "base": "emerald-ring",
+  "base_name": "Emerald Ring",
+  "item_class": "Rings",
+  "required_level": 26,
+  "implicit": [
+    "+(120 - 160) to Accuracy Rating"
+  ],
+  "explicit": [
+    "+(100 - 150) to Accuracy Rating",
+    "+(100 - 150) to Evasion Rating",
+    "(10 - 20) % increased Rarity of Items found",
+    "+(20 - 30) to Dexterity",
+    "Enemies have an Accuracy Penalty against you based on Distance",
+    "Maximum Chance to Evade is 50%"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Vigilant_View",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "surefooted-sigil",
+  "name": "Surefooted Sigil",
+  "base": "jade-amulet",
+  "base_name": "Jade Amulet",
+  "item_class": "Amulets",
+  "required_level": 8,
+  "implicit": [
+    "+(10 - 15) to Dexterity"
+  ],
+  "explicit": [
+    "+(40 - 60) to maximum Life",
+    "+(5 - 15) to Dexterity",
+    "+1 metre to Dodge Roll distance",
+    "50 % increased Evasion Rating if you've Dodge Rolled Recently"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Surefooted_Sigil",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "kaoms-madness",
+  "name": "Kaom's Madness",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Attack",
+    "Melee"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Kaom's_Madness",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills create 3 additional fissures",
+    "Supported Skills deal 20 % less Damage",
+    "Supported Skills have 20 % less Skill Speed",
+    "Supported Skills have 30 % less Area of Effect"
+  ],
+  "description": "Supports Skills which create fissures in the ground, causing them to create many additional fissures at the cost of damage, speed, and area of effect."
+}

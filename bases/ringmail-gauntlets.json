@@ -1,0 +1,21 @@
+{
+  "id": "ringmail-gauntlets",
+  "name": "Ringmail Gauntlets",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": 6,
+  "requirements": {
+    "str": 6,
+    "dex": 6
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "14",
+    "Evasion Rating": "11"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Ringmail_Gauntlets",
+  "patch": "0.5.2"
+}

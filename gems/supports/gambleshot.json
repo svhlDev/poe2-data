@@ -1,0 +1,18 @@
+{
+  "id": "gambleshot",
+  "name": "Gambleshot",
+  "tags": [
+    "Support",
+    "Projectile"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Gambleshot",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Projectiles fired by Supported Skills Fork , Chain an additional time, or Pierce an additional time at random",
+    "Projectiles from Supported Skills deal 15 % less Damage"
+  ],
+  "description": "Supports Skills which fire Projectiles that are not ground targeted. Projectiles from Supported Skills randomly Fork , Chain or Pierce ."
+}

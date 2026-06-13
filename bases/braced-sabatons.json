@@ -1,0 +1,21 @@
+{
+  "id": "braced-sabatons",
+  "name": "Braced Sabatons",
+  "item_class": "Boots",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 14,
+    "dex": 14
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "41",
+    "Evasion Rating": "35"
+  },
+  "tags": [
+    "Boots"
+  ],
+  "source": "https://poe2db.tw/us/Braced_Sabatons",
+  "patch": "0.5.2"
+}

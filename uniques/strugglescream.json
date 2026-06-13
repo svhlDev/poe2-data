@@ -1,0 +1,18 @@
+{
+  "id": "strugglescream",
+  "name": "Strugglescream",
+  "base": "stellar-amulet",
+  "base_name": "Stellar Amulet",
+  "item_class": "Amulets",
+  "required_level": 52,
+  "implicit": [
+    "+(5 - 7) to all Attributes"
+  ],
+  "explicit": [
+    "Can have 3 additional Instilled Modifiers"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Strugglescream",
+  "patch": "0.5.2"
+}

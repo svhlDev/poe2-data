@@ -1,0 +1,19 @@
+{
+  "id": "myris-uxor",
+  "name": "Myris Uxor",
+  "base": "covert-hood",
+  "base_name": "Covert Hood",
+  "item_class": "Helmets",
+  "required_level": 56,
+  "implicit": [],
+  "explicit": [
+    "(40 - 60) % increased Evasion Rating",
+    "+(100 - 150) to Accuracy Rating",
+    "+(40 - 60) to maximum Mana",
+    "100 % increased Culling Strike Threshold"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Myris_Uxor",
+  "patch": "0.5.2"
+}

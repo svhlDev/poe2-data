@@ -1,0 +1,22 @@
+{
+  "id": "eternal-march",
+  "name": "Eternal March",
+  "tags": [
+    "Spell",
+    "Minion"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Eternal_March",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cast_time": null,
+  "base_stats": {},
+  "stats": [
+    "Spends up to (19 - 853) Runic Ward to Revive Minions with total maximum Life equal to (3 - 20) times the Runic Ward spent"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % increased Cooldown Recovery Rate"
+  ],
+  "description": "Spend Runic Ward to instantly Revive your Minions . Prioritises the most powerful minions first."
+}

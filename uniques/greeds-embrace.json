@@ -1,0 +1,20 @@
+{
+  "id": "greeds-embrace",
+  "name": "Greed's Embrace",
+  "base": "vaal-cuirass",
+  "base_name": "Vaal Cuirass",
+  "item_class": "Vaal Body Armours",
+  "required_level": 37,
+  "implicit": [],
+  "explicit": [
+    "50 % increased Strength Requirement",
+    "20 % reduced Movement Speed",
+    "(100 - 150) % increased Armour",
+    "(30 - 50) % increased Rarity of Items found",
+    "+(20 - 30) % to Fire Resistance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Greeds_Embrace",
+  "patch": "0.5.2"
+}

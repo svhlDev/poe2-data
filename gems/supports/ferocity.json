@@ -1,0 +1,17 @@
+{
+  "id": "ferocity",
+  "name": "Ferocity",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "dex",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Ferocity",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills cannot generate Frenzy Charges",
+    "Supported Skills will consume a Frenzy Charge on use if possible Supported Skills have 40 % more Skill Speed when consuming Frenzy Charges"
+  ],
+  "description": "Supports Skills that you use yourself. Supported Skills will consume a Frenzy Charge on use if possible, and will gain significant Skill Speed if they do, but cannot generate Frenzy Charges . Cannot Support Skills which consume Frenzy Charges ."
+}

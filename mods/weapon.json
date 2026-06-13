@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "reduced-attribute-requirements-weapon",
+    "name": "#% reduced Attribute Requirements",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Wand",
+      "Sceptre",
+      "Staff",
+      "Flail"
+    ],
+    "group": "AttributeRequirements",
+    "tags": [
+      "generic"
+    ],
+    "internal_id": "CorruptionReducedLocalAttributeRequirements1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            20.0
+          ]
+        ],
+        "text": "#% reduced Attribute Requirements"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-physical-damage-weapon",
+    "name": "#% increased Physical Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "group": "PhysicalDamage",
+    "tags": [
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "internal_id": "CorruptionLocalIncreasedPhysicalDamagePercent1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            15.0,
+            25.0
+          ]
+        ],
+        "text": "#% increased Physical Damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "adds-to-fire-damage-weapon",
+    "name": "Adds # to # Fire Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "group": "FireDamageAdded",
+    "tags": [
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "internal_id": "CorruptionLocalAddedFireDamage1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            9.0,
+            14.0
+          ],
+          [
+            15.0,
+            22.0
+          ]
+        ],
+        "text": "Adds # to # Fire Damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "adds-to-cold-damage-weapon",
+    "name": "Adds # to # Cold Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "group": "ColdDamageAdded",
+    "tags": [
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "internal_id": "CorruptionLocalAddedColdDamage1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            8.0,
+            12.0
+          ],
+          [
+            13.0,
+            19.0
+          ]
+        ],
+        "text": "Adds # to # Cold Damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "adds-to-lightning-damage-weapon",
+    "name": "Adds # to # Lightning Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "group": "LightningDamageAdded",
+    "tags": [
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "internal_id": "CorruptionLocalAddedLightningDamage1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            2.0
+          ],
+          [
+            29.0,
+            43.0
+          ]
+        ],
+        "text": "Adds # to # Lightning Damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "adds-to-chaos-damage-weapon",
+    "name": "Adds # to # Chaos damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "group": "AddsToChaos",
+    "tags": [
+      "damage",
+      "chaos",
+      "attack"
+    ],
+    "internal_id": "CorruptionLocalAddedChaosDamage1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            7.0,
+            11.0
+          ],
+          [
+            12.0,
+            18.0
+          ]
+        ],
+        "text": "Adds # to # Chaos damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-attack-speed-weapon",
+    "name": "#% increased Attack Speed",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "group": "AttackSpeed",
+    "tags": [
+      "attack",
+      "speed"
+    ],
+    "internal_id": "CorruptionLocalIncreasedAttackSpeed1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            6.0,
+            8.0
+          ]
+        ],
+        "text": "#% increased Attack Speed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-critical-damage-bonus-weapon",
+    "name": "+#% to Critical Damage Bonus",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "group": "Critical",
+    "tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "internal_id": "CorruptionLocalCriticalStrikeMultiplier1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            5.0,
+            10.0
+          ]
+        ],
+        "text": "+#% to Critical Damage Bonus"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "causes-increased-stun-buildup-weapon",
+    "name": "Causes #% increased Stun Buildup",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Flail"
+    ],
+    "group": "CausesIncreasedStun",
+    "tags": [
+      "generic"
+    ],
+    "internal_id": "CorruptionLocalStunDamageIncrease1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "Causes #% increased Stun Buildup"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-melee-strike-range-with-this-weapon-weapon",
+    "name": "#% increased Melee Strike Range with this weapon",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Flail"
+    ],
+    "group": "IncreasedMeleeStrike",
+    "tags": [
+      "attack"
+    ],
+    "internal_id": "CorruptionLocalWeaponRangeIncrease1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            20.0
+          ]
+        ],
+        "text": "#% increased Melee Strike Range with this weapon"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "chance-to-poison-on-hit-with-this-weapon-weapon",
+    "name": "#% chance to Poison on Hit with this weapon",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff"
+    ],
+    "group": "ChanceToPoison",
+    "tags": [
+      "chaos",
+      "attack",
+      "ailment"
+    ],
+    "internal_id": "CorruptionLocalChanceToPoison1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "#% chance to Poison on Hit with this weapon"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "grants-rage-on-hit-weapon",
+    "name": "Grants # Rage on Hit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Flail"
+    ],
+    "group": "GrantsRageOn",
+    "tags": [
+      "generic"
+    ],
+    "internal_id": "CorruptionLocalRageOnHit1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "text": "Grants # Rage on Hit"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-elemental-damage-with-attacks-weapon",
+    "name": "#% increased Elemental Damage with Attacks",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Spear",
+      "Quarterstaff",
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Bow",
+      "Crossbow",
+      "Flail"
+    ],
+    "group": "IncreasedElementalDamage",
+    "tags": [
+      "damage",
+      "elemental",
+      "fire",
+      "cold",
+      "lightning"
+    ],
+    "internal_id": "CorruptionWeaponElementalDamage1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased Elemental Damage with Attacks"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Spears",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "chance-to-cause-bleeding-on-hit-weapon",
+    "name": "#% chance to cause Bleeding on Hit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "One Hand Mace",
+      "Two Hand Mace",
+      "Flail"
+    ],
+    "group": "ChanceToCause",
+    "tags": [
+      "physical",
+      "attack",
+      "ailment"
+    ],
+    "internal_id": "CorruptionLocalChanceToBleed1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "#% chance to cause Bleeding on Hit"
+      }
+    ],
+    "source": "https://poe2db.tw/us/One_Hand_Maces",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "chance-to-maim-on-hit-weapon",
+    "name": "#% chance to Maim on Hit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Bow",
+      "Crossbow"
+    ],
+    "group": "ChanceToMaim",
+    "tags": [
+      "attack"
+    ],
+    "internal_id": "CorruptionLocalChanceToMaim1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "#% chance to Maim on Hit"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Bows",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "chance-to-blind-enemies-on-hit-weapon",
+    "name": "#% chance to Blind Enemies on hit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Bow",
+      "Crossbow"
+    ],
+    "group": "ChanceToBlind",
+    "tags": [
+      "generic"
+    ],
+    "internal_id": "CorruptionLocalChanceToBlind1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            5.0,
+            10.0
+          ]
+        ],
+        "text": "#% chance to Blind Enemies on hit"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Bows",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "bow-attacks-fire-additional-arrows-weapon",
+    "name": "Bow Attacks fire # additional Arrows",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Bow"
+    ],
+    "group": "BowAttacksFire",
+    "tags": [
+      "attack"
+    ],
+    "internal_id": "CorruptionAdditionalArrows1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "text": "Bow Attacks fire # additional Arrows"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Bows",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "loads-an-additional-bolt-weapon",
+    "name": "Loads an additional bolt",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Crossbow"
+    ],
+    "group": "LoadsAnAdditional",
+    "tags": [
+      "attack"
+    ],
+    "internal_id": "CorruptionAdditionalAmmo1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [],
+        "text": "Loads an additional bolt"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Crossbows",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-level-of-all-fire-spell-skills-to-level-of-all-cold-spell-skills-to-level-of-",
+    "name": "+# to Level of all Fire Spell Skills # +# to Level of all Cold Spell Skills # +# to Level of all Lightning Spell Skills # +# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "ToLevelOf",
+    "tags": [
+      "elemental",
+      "fire",
+      "caster",
+      "gem",
+      "elemental",
+      "cold",
+      "caster",
+      "gem",
+      "elemental",
+      "lightning",
+      "caster",
+      "gem",
+      "chaos",
+      "caster",
+      "gem",
+      "physical",
+      "caster",
+      "gem"
+    ],
+    "internal_id": "CorruptionGlobalFireSpellGemsLevel1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "text": "+# to Level of all Fire Spell Skills # +# to Level of all Cold Spell Skills # +# to Level of all Lightning Spell Skills # +# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-level-of-all-cold-spell-skills-to-level-of-all-lightning-spell-skills-to-leve",
+    "name": "+# to Level of all Cold Spell Skills # +# to Level of all Lightning Spell Skills # +# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "ToLevelOf",
+    "tags": [
+      "elemental",
+      "cold",
+      "caster",
+      "gem",
+      "elemental",
+      "lightning",
+      "caster",
+      "gem",
+      "chaos",
+      "caster",
+      "gem",
+      "physical",
+      "caster",
+      "gem"
+    ],
+    "internal_id": "CorruptionGlobalColdSpellGemsLevel1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "text": "+# to Level of all Cold Spell Skills # +# to Level of all Lightning Spell Skills # +# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-level-of-all-lightning-spell-skills-to-level-of-all-chaos-spell-skills-to-lev",
+    "name": "+# to Level of all Lightning Spell Skills # +# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "ToLevelOf",
+    "tags": [
+      "elemental",
+      "lightning",
+      "caster",
+      "gem",
+      "chaos",
+      "caster",
+      "gem",
+      "physical",
+      "caster",
+      "gem"
+    ],
+    "internal_id": "CorruptionGlobalLightningSpellGemsLevel1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "text": "+# to Level of all Lightning Spell Skills # +# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-level-of-all-chaos-spell-skills-to-level-of-all-physical-spell-skills-weapon",
+    "name": "+# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "ToLevelOf",
+    "tags": [
+      "chaos",
+      "caster",
+      "gem",
+      "physical",
+      "caster",
+      "gem"
+    ],
+    "internal_id": "CorruptionGlobalChaosSpellGemsLevel1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "text": "+# to Level of all Chaos Spell Skills # +# to Level of all Physical Spell Skills"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "to-level-of-all-physical-spell-skills-weapon",
+    "name": "+# to Level of all Physical Spell Skills",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "ToLevelOf",
+    "tags": [
+      "physical",
+      "caster",
+      "gem"
+    ],
+    "internal_id": "CorruptionGlobalPhysicalSpellGemsLevel1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "text": "+# to Level of all Physical Spell Skills"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-spell-damage-weapon",
+    "name": "#% increased Spell Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "IncreasedSpellDamage",
+    "tags": [
+      "damage",
+      "caster"
+    ],
+    "internal_id": "CorruptionSpellDamageOnWeapon1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased Spell Damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-flammability-magnitude-weapon",
+    "name": "#% increased Flammability Magnitude",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "IncreasedFlammabilityMagnitude",
+    "tags": [
+      "elemental",
+      "fire",
+      "ailment"
+    ],
+    "internal_id": "CorruptionIgniteChanceIncrease1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased Flammability Magnitude"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-freeze-buildup-weapon",
+    "name": "#% increased Freeze Buildup",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "IncreasedFreezeBuildup",
+    "tags": [
+      "elemental",
+      "cold",
+      "ailment"
+    ],
+    "internal_id": "CorruptionFreezeDamageIncrease1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased Freeze Buildup"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-chance-to-shock-weapon",
+    "name": "#% increased chance to Shock",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "IncreasedChanceTo",
+    "tags": [
+      "elemental",
+      "lightning",
+      "ailment"
+    ],
+    "internal_id": "CorruptionShockChanceIncrease1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased chance to Shock"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-critical-hit-chance-for-spells-weapon",
+    "name": "#% increased Critical Hit Chance for Spells",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "Critical",
+    "tags": [
+      "caster",
+      "critical"
+    ],
+    "internal_id": "CorruptionSpellCriticalStrikeChance1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "#% increased Critical Hit Chance for Spells"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "gain-life-per-enemy-killed-weapon",
+    "name": "Gain # Life per enemy killed",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "GainLifePer",
+    "tags": [
+      "life"
+    ],
+    "internal_id": "CorruptionLifeGainedFromEnemyDeath1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            25.0
+          ]
+        ],
+        "text": "Gain # Life per enemy killed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "gain-mana-per-enemy-killed-weapon",
+    "name": "Gain # Mana per enemy killed",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "GainManaPer",
+    "tags": [
+      "mana"
+    ],
+    "internal_id": "CorruptionManaGainedFromEnemyDeath1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "Gain # Mana per enemy killed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-cast-speed-weapon",
+    "name": "#% increased Cast Speed",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Wand",
+      "Staff"
+    ],
+    "group": "CastSpeed",
+    "tags": [
+      "caster",
+      "speed"
+    ],
+    "internal_id": "CorruptionIncreasedCastSpeed1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "#% increased Cast Speed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Wands",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "increased-spirit-weapon",
+    "name": "#% increased Spirit",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "group": "IncreasedSpirit",
+    "tags": [
+      "generic"
+    ],
+    "internal_id": "CorruptionLocalIncreasedSpiritPercent1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            15.0,
+            25.0
+          ]
+        ],
+        "text": "#% increased Spirit"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Sceptres",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "allies-in-your-presence-deal-increased-damage-weapon",
+    "name": "Allies in your Presence deal #% increased Damage",
+    "affix": "prefix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "group": "AlliesInYour",
+    "tags": [
+      "damage"
+    ],
+    "internal_id": "CorruptionAlliesInPresenceAllDamage1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            20.0,
+            30.0
+          ]
+        ],
+        "text": "Allies in your Presence deal #% increased Damage"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Sceptres",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "allies-in-your-presence-have-increased-attack-speed-weapon",
+    "name": "Allies in your Presence have #% increased Attack Speed",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "group": "AttackSpeed",
+    "tags": [
+      "attack",
+      "speed"
+    ],
+    "internal_id": "CorruptionAlliesInPresenceIncreasedAttackSpeed1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            5.0,
+            10.0
+          ]
+        ],
+        "text": "Allies in your Presence have #% increased Attack Speed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Sceptres",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "allies-in-your-presence-have-increased-cast-speed-weapon",
+    "name": "Allies in your Presence have #% increased Cast Speed",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "group": "CastSpeed",
+    "tags": [
+      "caster",
+      "speed"
+    ],
+    "internal_id": "CorruptionAlliesInPresenceIncreasedCastSpeed1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            5.0,
+            10.0
+          ]
+        ],
+        "text": "Allies in your Presence have #% increased Cast Speed"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Sceptres",
+    "patch": "0.5.2"
+  },
+  {
+    "id": "allies-in-your-presence-have-increased-critical-damage-bonus-weapon",
+    "name": "Allies in your Presence have #% increased Critical Damage Bonus",
+    "affix": "suffix",
+    "domain": "weapon",
+    "applies_to": [
+      "Sceptre"
+    ],
+    "group": "Critical",
+    "tags": [
+      "damage",
+      "critical"
+    ],
+    "internal_id": "CorruptionAlliesInPresenceCriticalStrikeMultiplier1",
+    "tiers": [
+      {
+        "tier": 1,
+        "ilvl": 0,
+        "values": [
+          [
+            10.0,
+            15.0
+          ]
+        ],
+        "text": "Allies in your Presence have #% increased Critical Damage Bonus"
+      }
+    ],
+    "source": "https://poe2db.tw/us/Sceptres",
+    "patch": "0.5.2"
+  }
+]

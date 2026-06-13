@@ -1,0 +1,38 @@
+{
+  "id": "phantasmal-arrow",
+  "name": "Phantasmal Arrow",
+  "tags": [
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Fire",
+    "Duration",
+    "Repeatable"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Phantasmal_Arrow",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 40.0,
+    "text": "(6 - 40) Mana"
+  },
+  "base_stats": {
+    "Projectile Speed": "54 metres per Second",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "Converts 20 % of Physical damage to Fire damage",
+    "Arrow duration is 1.5 seconds",
+    "Converts 100 % of Physical damage to Fire damage",
+    "Inflicts 200 % more Flammability Magnitude",
+    "Ignites inflicted by this Skill Spread to other enemies that stay within 1.8 metres for 1 second",
+    "Arrow duration is 1.5 seconds",
+    "Explosion radius is (1.5 - 2.4) metres"
+  ],
+  "quality_bonus": [],
+  "description": "Fires an arrow that embeds where it lands for a short duration. At the end of the duration, the arrow explodes in spectral flame, turning it to ashes and damaging enemies, with a high chance to Ignite . Igniting any enemy with the Explosion also applies Ignite to enemies within range."
+}

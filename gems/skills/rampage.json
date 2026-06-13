@@ -1,0 +1,41 @@
+{
+  "id": "rampage",
+  "name": "Rampage",
+  "tags": [
+    "Attack",
+    "Shapeshift",
+    "Bear",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Sustained",
+    "Channelling",
+    "Travel"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Rampage",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 5.0,
+    "text": "(14 - 97) Mana 5 Rage per second"
+  },
+  "base_stats": {
+    "Tier": "11",
+    "Attack Speed": "70% of base"
+  },
+  "stats": [
+    "+ 0.5 seconds to base attack time if not standing",
+    "Rage cost is ignored for first 2.5 seconds of Channelling",
+    "Run speed is affected by movement speed modifiers instead of Attack speed modifiers",
+    "Cannot gain Rage while using this Skill",
+    "Impact radius is 2.2 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Area of Effect"
+  ],
+  "description": "Shapeshift into a Bear and charge forward, Slamming the ground as you run. Channelling ends after a short amount of time but can be prolonged by spending Rage ."
+}

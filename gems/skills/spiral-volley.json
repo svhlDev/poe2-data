@@ -1,0 +1,35 @@
+{
+  "id": "spiral-volley",
+  "name": "Spiral Volley",
+  "tags": [
+    "Attack",
+    "Projectile",
+    "Sustained"
+  ],
+  "attribute": "dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Spiral_Volley",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 6.0,
+    "amount_max": 64.0,
+    "text": "(6 - 64) Mana"
+  },
+  "base_stats": {
+    "Tier": "13",
+    "Projectile Speed": "32.6 metres per Second"
+  },
+  "stats": [
+    "+0.4 seconds to Total Attack Time",
+    "Fires 25 Arrows",
+    "Chains 1 times per Frenzy Charge Consumed",
+    "30 % more Damage per Frenzy Charge Consumed",
+    "100 % more Damage if a Frenzy Charge was Consumed"
+  ],
+  "quality_bonus": [
+    "Benefits from consuming Charges have (0 - 30) % chance to be doubled"
+  ],
+  "description": "Load your Bow with a volley of enchanted arrows and fire them in a circle as you spin forward, firing directly at targets if possible. Consumes Frenzy Charges to cause the arrows to deal more damage and Chain to other targets. Each target can only be Hit once."
+}

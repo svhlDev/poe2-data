@@ -1,0 +1,18 @@
+{
+  "id": "leather-vest",
+  "name": "Leather Vest",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "30",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Leather_Vest",
+  "patch": "0.5.2"
+}

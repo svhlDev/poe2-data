@@ -1,0 +1,20 @@
+{
+  "id": "maraketh-cuirass",
+  "name": "Maraketh Cuirass",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 20,
+  "requirements": {
+    "str": 34
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "178",
+    "Base Movement Speed": "-0.05"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Maraketh_Cuirass",
+  "patch": "0.5.2"
+}

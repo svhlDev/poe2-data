@@ -1,0 +1,22 @@
+{
+  "id": "prism-guardian",
+  "name": "Prism Guardian",
+  "base": "intricate-crest-shield",
+  "base_name": "Intricate Crest Shield",
+  "item_class": "Shields",
+  "required_level": 65,
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "explicit": [
+    "(150 - 200) % increased Armour and Energy Shield",
+    "+50 to Spirit",
+    "+(20 - 30) to Dexterity",
+    "+(10 - 20) % to all Elemental Resistances",
+    "1 % increased Spirit Reservation Efficiency of Buff Skills per 100 Maximum Life"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Prism_Guardian",
+  "patch": "0.5.2"
+}

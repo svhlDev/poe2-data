@@ -1,0 +1,26 @@
+{
+  "id": "barkskin",
+  "name": "Barkskin",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "Duration"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Barkskin",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "When Hit by an enemy, gain Armour equal to (43 - 62) % of Energy Shield lost",
+    "Buff duration is 6 seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Skill Effect Duration"
+  ],
+  "description": "While active, taking Hit damage from enemies to your Energy Shield causes you to gain Armour for a short duration. Armour gained from multiple Hits can stack. The total Armour gained from this Skill cannot exceed the Item Armour on your Equipped Armour Items ."
+}

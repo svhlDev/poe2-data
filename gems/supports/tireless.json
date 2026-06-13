@@ -1,0 +1,18 @@
+{
+  "id": "tireless",
+  "name": "Tireless",
+  "tags": [
+    "Support",
+    "Warcry"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Tireless",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills have 25 % chance to not count Attacks they Empower"
+  ],
+  "description": "Supports Warcry Skills. Attacks Empowered by Supported Skills have a chance not to lower the Empowerment count of Supported Skills when they are used."
+}

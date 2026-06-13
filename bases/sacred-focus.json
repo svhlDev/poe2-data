@@ -1,0 +1,19 @@
+{
+  "id": "sacred-focus",
+  "name": "Sacred Focus",
+  "item_class": "Foci",
+  "subtype": "",
+  "required_level": 75,
+  "requirements": {
+    "int": 107
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "81"
+  },
+  "tags": [
+    "Foci"
+  ],
+  "source": "https://poe2db.tw/us/Sacred_Focus",
+  "patch": "0.5.2"
+}

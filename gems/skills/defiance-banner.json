@@ -1,0 +1,34 @@
+{
+  "id": "defiance-banner",
+  "name": "Defiance Banner",
+  "tags": [
+    "Banner",
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Aura",
+    "Duration",
+    "Conditional"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Defiance_Banner",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "8",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Generates 100 % of Monster Power as Glory for this Skill on Hitting with an Attack",
+    "Requires 200 Glory to use",
+    "Banner Aura radius is 6 metres",
+    "Aura grants 30 % more Armour and Evasion Rating",
+    "Aura grants 30 % increased movement speed",
+    "Banner duration is (6 - 9.8) seconds"
+  ],
+  "quality_bonus": [
+    "(0 - 30) % more Area of Effect"
+  ],
+  "description": "While active, Attacking enemies builds Glory . When you have maximum Glory , you can place an inspiring Banner for a duration with an Aura that grants you and nearby Allies Armour , Evasion and movement speed."
+}

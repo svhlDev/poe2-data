@@ -1,0 +1,23 @@
+{
+  "id": "vaal-tower-shield",
+  "name": "Vaal Tower Shield",
+  "item_class": "Shields",
+  "subtype": "",
+  "required_level": 75,
+  "requirements": {
+    "str": 107
+  },
+  "implicit": [
+    "Grants Skill: Raise Shield"
+  ],
+  "base_stats": {
+    "Block chance": "26%",
+    "Armour": "244",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Shields"
+  ],
+  "source": "https://poe2db.tw/us/Vaal_Tower_Shield",
+  "patch": "0.5.2"
+}

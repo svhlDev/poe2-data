@@ -1,0 +1,19 @@
+{
+  "id": "crystal-focus",
+  "name": "Crystal Focus",
+  "item_class": "Foci",
+  "subtype": "",
+  "required_level": 26,
+  "requirements": {
+    "int": 38
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "29"
+  },
+  "tags": [
+    "Foci"
+  ],
+  "source": "https://poe2db.tw/us/Crystal_Focus",
+  "patch": "0.5.2"
+}

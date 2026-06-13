@@ -1,0 +1,31 @@
+{
+  "id": "runic-reprieve",
+  "name": "Runic Reprieve",
+  "tags": [
+    "Spell",
+    "Channelling"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Runic_Reprieve",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 3.0,
+    "amount_max": 13.0,
+    "text": "(3 - 13) Ward per second"
+  },
+  "cast_time": 0.12,
+  "base_stats": {},
+  "stats": [
+    "(5 - 100) % increased Stun Threshold while using Skill",
+    "You take (21 - 25) % of damage from Blocked Hits",
+    "Lose Runic Ward on Block equal to the damage you took from that Hit",
+    "Requires at least 20 % of maximum Runic Ward to be able to use this Skill"
+  ],
+  "quality_bonus": [
+    "You take (0 - 10) % of damage from Blocked Hits"
+  ],
+  "description": "Channel to create a protective bubble all around you, Blocking Hits against you. While Channelling this Skill, you cannot be Light Stunned by Hits you Block , and damage you take from Hits is also removed from Runic Ward . Blocking Hits this way causes you to accumulate Heavy Stun buildup. You cannot recover Runic Ward while this Skill is active."
+}

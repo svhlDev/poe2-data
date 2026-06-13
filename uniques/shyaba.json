@@ -1,0 +1,21 @@
+{
+  "id": "shyaba",
+  "name": "Shyaba",
+  "base": "temple-maul",
+  "base_name": "Temple Maul",
+  "item_class": "Two Hand Maces",
+  "required_level": 28,
+  "implicit": [],
+  "explicit": [
+    "+50 Dexterity Requirement",
+    "-15 Strength Requirement",
+    "(80 - 120) % increased Physical Damage",
+    "50 % increased Attack Speed",
+    "(15 - 25) % increased Light Radius",
+    "Always Hits"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Shyaba",
+  "patch": "0.5.2"
+}

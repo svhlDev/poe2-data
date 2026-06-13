@@ -1,0 +1,44 @@
+{
+  "id": "fortifying-cry",
+  "name": "Fortifying Cry",
+  "tags": [
+    "Warcry",
+    "Attack",
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Physical",
+    "Duration",
+    "Nova"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Fortifying_Cry",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 19.0,
+    "amount_max": 85.0,
+    "text": "(19 - 85) Mana"
+  },
+  "base_stats": {
+    "Tier": "9"
+  },
+  "stats": [
+    "Warcry radius is 4 metres",
+    "Guard duration is 4 seconds",
+    "Can Trigger Shield Wave once per 5 enemy Power in range, counting up to 50 Power",
+    "Grants (2 - 92) Guard for every 5 enemy Power in range, counting up to 20 Power",
+    "(3 - 85) to (5 - 128) Base Off Hand Physical Damage",
+    "5 to 7 Added Physical Damage per 15 Armour on Shield",
+    "This Attack is Triggered by Fortifying Cry and counts as Empowered by it",
+    "Shockwave radius is 2 metres",
+    "Modifiers to Damage with Warcries affect this Skill"
+  ],
+  "quality_bonus": [
+    "(0 - 20) % more Guard gained",
+    "base secondary skill effect duration [0,40]"
+  ],
+  "description": "Perform a Warcry that grants Guard and Triggers Shield Wave when subsequent Shield Attacks deal damage. This Skill's cooldown can be bypassed by expending an Endurance Charge ."
+}

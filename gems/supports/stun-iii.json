@@ -1,0 +1,18 @@
+{
+  "id": "stun-iii",
+  "name": "Stun III",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Stun_III",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Supported Skills deal 50 % less Damage",
+    "Hits with Supported Skills cause 300 % more Stun buildup"
+  ],
+  "description": "Supports any skill that Hits Enemies, causing it to build up Stun significantly more quickly, at the cost of Damage."
+}

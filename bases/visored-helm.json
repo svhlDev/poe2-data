@@ -1,0 +1,21 @@
+{
+  "id": "visored-helm",
+  "name": "Visored Helm",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 16,
+  "requirements": {
+    "str": 15,
+    "dex": 15
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "54",
+    "Evasion Rating": "46"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Visored_Helm",
+  "patch": "0.5.2"
+}

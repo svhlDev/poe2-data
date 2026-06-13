@@ -1,0 +1,32 @@
+{
+  "id": "triskelion-cascade",
+  "name": "Triskelion Cascade",
+  "tags": [
+    "Spell",
+    "Buff",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Triskelion_Cascade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 20.0,
+    "amount_max": 155.0,
+    "text": "(20 - 155) Ward"
+  },
+  "cast_time": 0.45,
+  "base_stats": {},
+  "stats": [
+    "Maximum Buff duration is 4 seconds",
+    "(300 - 800) % of Empowered Skill's cast time is added to this Skill's cooldown",
+    "Empowered Skill has (31 - 40) % less area of effect",
+    "Empowered Skill deals (11 - 30) % less damage"
+  ],
+  "quality_bonus": [
+    "Empowered Skill has (0 - 5) % more area of effect"
+  ],
+  "description": "Tap into the power of the Triskelion Flame to Empower the next Cascadable Spell you cast. The Empowered Spell becomes centred on your location, and Cascades to six areas around you in a Triskelion pattern."
+}

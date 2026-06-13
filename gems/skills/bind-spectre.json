@@ -1,0 +1,27 @@
+{
+  "id": "bind-spectre",
+  "name": "Bind Spectre",
+  "tags": [
+    "Minion",
+    "Persistent"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Bind_Spectre",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 22.0,
+    "amount_max": 99.0,
+    "text": "(22 - 99) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [],
+  "quality_bonus": [
+    "(0 - 20) % increased Reservation Efficiency"
+  ],
+  "description": "Capture the spirit of a defeated monster, transforming this gem to instead allow you to summon the monster's ghost as a Reviving Minion ."
+}

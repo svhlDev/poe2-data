@@ -1,0 +1,40 @@
+{
+  "id": "artillery-ballista",
+  "name": "Artillery Ballista",
+  "tags": [
+    "Attack",
+    "Totem",
+    "AoE",
+    "Projectile",
+    "Sustained",
+    "Duration"
+  ],
+  "attribute": "str/dex",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Artillery_Ballista",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 14.0,
+    "amount_max": 95.0,
+    "text": "(14 - 95) Mana"
+  },
+  "base_stats": {
+    "Tier": "7"
+  },
+  "stats": [
+    "Totem duration is 12 seconds",
+    "Limit 1 Totems",
+    "Totem gains +(0 - 75) % to all Elemental Resistances",
+    "Totem gains + (0 - 35) % to Chaos Resistance",
+    "Hits are Pinning",
+    "Pins Enemies as though dealing 600 % more Damage",
+    "Maim on Hit",
+    "Bolt impact radius is 2.5 metres"
+  ],
+  "quality_bonus": [
+    "Limit (0 - 1) Totems"
+  ],
+  "description": "Deploy a Ballista Totem that rains down a salvo of Pinning , Maiming bolts."
+}

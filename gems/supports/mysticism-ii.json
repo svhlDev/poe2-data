@@ -1,0 +1,18 @@
+{
+  "id": "mysticism-ii",
+  "name": "Mysticism II",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Mysticism_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Deal 40 % increased Spell Damage while on full Energy Shield while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing you to deal increased Spell Damage while on full Energy Shield while the Supported Skill is active."
+}

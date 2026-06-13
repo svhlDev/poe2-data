@@ -1,0 +1,23 @@
+{
+  "id": "thiefs-torment",
+  "name": "Thief's Torment",
+  "base": "emerald-ring",
+  "base_name": "Emerald Ring",
+  "item_class": "Rings",
+  "required_level": 26,
+  "implicit": [
+    "+(120 - 160) to Accuracy Rating"
+  ],
+  "explicit": [
+    "(30 - 40) % increased Rarity of Items found",
+    "+(10 - 15) % to all Elemental Resistances",
+    "Gain 25 Life per Enemy Hit with Attacks",
+    "Can't use other Rings",
+    "Gain 15 Mana per Enemy Hit with Attacks",
+    "50 % reduced Duration of Curses on you"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Thiefs_Torment",
+  "patch": "0.5.2"
+}

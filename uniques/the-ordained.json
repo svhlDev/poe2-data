@@ -1,0 +1,24 @@
+{
+  "id": "the-ordained",
+  "name": "The Ordained",
+  "base": "grand-spear",
+  "base_name": "Grand Spear",
+  "item_class": "Spears",
+  "required_level": 79,
+  "implicit": [
+    "Grants Skill: Spear Throw",
+    "Grants Skill: Level 18 Righteous Descent",
+    "25 % increased Melee Strike Range with this weapon"
+  ],
+  "explicit": [
+    "(150 - 250) % increased Physical Damage",
+    "Adds 1 to (200 - 300) Lightning Damage",
+    "+(5 - 8) % to Critical Hit Chance",
+    "Life Leech recovers based on your Lightning damage as well as Physical damage",
+    "Create a Fragment of Divinity in your Presence every 4 seconds"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/The_Ordained",
+  "patch": "0.5.2"
+}

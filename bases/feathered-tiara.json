@@ -1,0 +1,19 @@
+{
+  "id": "feathered-tiara",
+  "name": "Feathered Tiara",
+  "item_class": "Helmets",
+  "subtype": "",
+  "required_level": 33,
+  "requirements": {
+    "int": 48
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "54"
+  },
+  "tags": [
+    "Helmets"
+  ],
+  "source": "https://poe2db.tw/us/Feathered_Tiara",
+  "patch": "0.5.2"
+}

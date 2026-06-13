@@ -1,0 +1,17 @@
+{
+  "id": "grand-spectrum",
+  "name": "Grand Spectrum",
+  "base": "ruby",
+  "base_name": "Ruby",
+  "item_class": "Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "2 % increased Maximum Life per socketed Grand Spectrum",
+    "number of stackable unique jewels [1]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Grand_Spectrum",
+  "patch": "0.5.2"
+}

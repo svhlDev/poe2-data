@@ -1,0 +1,16 @@
+{
+  "id": "tabula-rasa",
+  "name": "Tabula Rasa",
+  "base": "garment",
+  "base_name": "Garment",
+  "item_class": "Body Armours",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "Has 6 Jewel Sockets"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Tabula_Rasa",
+  "patch": "0.5.2"
+}

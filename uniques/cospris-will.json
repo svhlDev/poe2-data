@@ -1,0 +1,23 @@
+{
+  "id": "cospris-will",
+  "name": "Cospri's Will",
+  "base": "assassin-garb",
+  "base_name": "Assassin Garb",
+  "item_class": "Body Armours",
+  "required_level": 73,
+  "implicit": [
+    "Grants Skill: Level 17 Withering Presence",
+    "5 % increased Movement Speed"
+  ],
+  "explicit": [
+    "(150 - 200) % increased Evasion and Energy Shield",
+    "+(23 - 29) % to Chaos Resistance",
+    "Curses you inflict have infinite Duration",
+    "Curses you inflict can affect Hexproof Enemies",
+    "Withered you inflict has infinite Duration"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Cospris_Will",
+  "patch": "0.5.2"
+}

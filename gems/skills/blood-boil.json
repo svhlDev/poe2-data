@@ -1,0 +1,26 @@
+{
+  "id": "blood-boil",
+  "name": "Blood Boil",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Blood_Boil",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {},
+  "stats": [
+    "Corrupted Blood deals 2 % of slain Enemy's maximum Life as Physical damage per second",
+    "Blood Boil applies to non-Unique enemies in your Presence every (1.53 - 2) seconds",
+    "20 % more Corrupted Blood infliction Area of Effect per Blood Boil on slain Enemy",
+    "Inflicts a stack of Corrupted Blood on targets within 1.5 metres per Blood Boil on slain Enemy",
+    "Corrupted Blood duration is 5 seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Enemies in your Presence accumulate blood boils periodically. When they die, the boils pop applying Corrupted Blood to enemies near them."
+}

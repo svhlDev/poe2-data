@@ -1,0 +1,17 @@
+{
+  "id": "amber-amulet",
+  "name": "Amber Amulet",
+  "item_class": "Amulets",
+  "subtype": "",
+  "required_level": 8,
+  "requirements": {},
+  "implicit": [
+    "+(10 - 15) to Strength"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Amulets"
+  ],
+  "source": "https://poe2db.tw/us/Amber_Amulet",
+  "patch": "0.5.2"
+}

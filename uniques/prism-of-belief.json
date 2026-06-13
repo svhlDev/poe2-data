@@ -1,0 +1,16 @@
+{
+  "id": "prism-of-belief",
+  "name": "Prism of Belief",
+  "base": "diamond",
+  "base_name": "Diamond",
+  "item_class": "Jewels",
+  "required_level": 20,
+  "implicit": [],
+  "explicit": [
+    "+ (1 - 3) to Level of all Specific Skill Skills"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Prism_of_Belief",
+  "patch": "0.5.2"
+}

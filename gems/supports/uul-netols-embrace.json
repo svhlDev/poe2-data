@@ -1,0 +1,21 @@
+{
+  "id": "uul-netols-embrace",
+  "name": "Uul-Netol's Embrace",
+  "tags": [
+    "Support",
+    "Lineage",
+    "Physical",
+    "Chaos"
+  ],
+  "attribute": "none",
+  "required_level": 65,
+  "source": "https://poe2db.tw/us/Uul-Netol's_Embrace",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Break Armour equal to 20 % of Chaos Damage dealt by Supported Skills",
+    "Supported Skills Gain 40 % of Physical Damage as Extra Chaos Damage"
+  ],
+  "description": "Supports Skills that can cause Damaging Hits , granting extra Chaos damage and causing Chaos damage to Break Armour ."
+}

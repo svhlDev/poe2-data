@@ -1,0 +1,18 @@
+{
+  "id": "herbalism-i",
+  "name": "Herbalism I",
+  "tags": [
+    "Support",
+    "Buff",
+    "Persistent"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Herbalism_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "30 % Increased Recovery from Life Flasks while a Supported Skill is active"
+  ],
+  "description": "Supports Persistent Buff Skills, causing you to gain increased Life recovery from Flasks while the Skill is active."
+}

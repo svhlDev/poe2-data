@@ -1,0 +1,19 @@
+{
+  "id": "considered-casting",
+  "name": "Considered Casting",
+  "tags": [
+    "Support",
+    "Spell"
+  ],
+  "attribute": "int",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Considered_Casting",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "115%",
+  "stat_modifiers": [
+    "Supported Spell Skills have 15 % less Cast Speed",
+    "Supported Spells deal 35 % more Damage"
+  ],
+  "description": "Supports Spell Skills that Hit Enemies and you cast yourself, boosting Damage at the cost of Cast Speed."
+}

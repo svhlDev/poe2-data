@@ -1,0 +1,31 @@
+{
+  "id": "herald-of-ash",
+  "name": "Herald of Ash",
+  "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Fire",
+    "Duration",
+    "Herald"
+  ],
+  "attribute": "str",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Herald_of_Ash",
+  "patch": "0.5.2",
+  "type": "skill",
+  "base_stats": {
+    "Tier": "4",
+    "Reservation": "30 Spirit"
+  },
+  "stats": [
+    "Ignite surrounding enemies if Overkill damage is at least 20 % of enemy's maximum Life",
+    "Explosion radius is 1.2 metres",
+    "Ignite duration is 3 seconds",
+    "An additional +(16.67 - 23) % of Overkill damage contributes to base Ignite damage"
+  ],
+  "quality_bonus": [
+    "Buff grants (0 - 20) % increased Fire damage"
+  ],
+  "description": "While active, enemies you sufficiently Overkill with non- Herald Attacks will cause an explosion that Ignites nearby enemies based on the Overkill damage dealt."
+}

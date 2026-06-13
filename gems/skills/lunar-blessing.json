@@ -1,0 +1,42 @@
+{
+  "id": "lunar-blessing",
+  "name": "Lunar Blessing",
+  "tags": [
+    "Warcry",
+    "Attack",
+    "Shapeshift",
+    "Buff",
+    "Werewolf",
+    "AoE",
+    "Trigger",
+    "Cold",
+    "Duration"
+  ],
+  "attribute": "str/int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Lunar_Blessing",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 24.0,
+    "amount_max": 166.0,
+    "text": "(24 - 166) Mana"
+  },
+  "base_stats": {
+    "Tier": "13"
+  },
+  "stats": [
+    "Can Hit each enemy only once every seconds",
+    "Knocks back enemies in a 4 metre radius",
+    "Buff duration is 5 seconds, plus 0.2 seconds per Rage spent",
+    "Buff grants (40 - 59) % of damage Gained as Cold damage",
+    "Converts 100 % of Physical damage to Cold damage",
+    "Impact radius is 1.6 metres",
+    "Calls down a Moonbeam on the target Hit and up to (4 - 5) other targets within 6 metres"
+  ],
+  "quality_bonus": [
+    "(0 - 40) % increased Cooldown Recovery Rate"
+  ],
+  "description": "Shapeshift into a Werewolf and offer your Rage to the moon to receive a blessing, gaining bonus Cold damage for yourself and any Wolf Minions you have from Wolf Pack or Predator's Mark. Spends all Rage to extend the Buff 's duration. While the Buff is active, your Werewolf Melee Attacks call down Moonbeams on Hit ."
+}

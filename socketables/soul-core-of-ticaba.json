@@ -1,0 +1,14 @@
+{
+  "id": "soul-core-of-ticaba",
+  "name": "Soul Core of Ticaba",
+  "type": "soul-core",
+  "required_level": null,
+  "effects_by_slot": {
+    "martial_weapon": "+5 % to Critical Damage Bonus Body Armours : Hits against you have 20 % reduced Critical Damage Bonus Shields and Bucklers: Hits against you have 20 % reduced Critical Damage Bonus"
+  },
+  "stats": [
+    "+5 % to Critical Damage Bonus Body Armours : Hits against you have 20 % reduced Critical Damage Bonus Shields and Bucklers: Hits against you have 20 % reduced Critical Damage Bonus"
+  ],
+  "source": "https://poe2db.tw/us/Soul_Core_of_Ticaba",
+  "patch": "0.5.2"
+}

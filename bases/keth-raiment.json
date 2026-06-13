@@ -1,0 +1,20 @@
+{
+  "id": "keth-raiment",
+  "name": "Keth Raiment",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 28,
+  "requirements": {
+    "int": 47
+  },
+  "implicit": [],
+  "base_stats": {
+    "Energy Shield": "74",
+    "Base Movement Speed": "-0.03"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Keth_Raiment",
+  "patch": "0.5.2"
+}

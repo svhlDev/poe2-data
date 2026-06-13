@@ -1,0 +1,17 @@
+{
+  "id": "ruby-charm",
+  "name": "Ruby Charm",
+  "item_class": "Charms",
+  "subtype": "",
+  "required_level": 5,
+  "requirements": {},
+  "implicit": [
+    "Used when you take Fire damage from a Hit"
+  ],
+  "base_stats": {},
+  "tags": [
+    "Charms"
+  ],
+  "source": "https://poe2db.tw/us/Ruby_Charm",
+  "patch": "0.5.2"
+}

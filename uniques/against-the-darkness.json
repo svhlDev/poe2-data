@@ -1,0 +1,19 @@
+{
+  "id": "against-the-darkness",
+  "name": "Against the Darkness",
+  "base": "time-lost-diamond",
+  "base_name": "Time-Lost Diamond",
+  "item_class": "Jewels",
+  "required_level": 20,
+  "implicit": [
+    "local jewel effect base radius [1000]"
+  ],
+  "explicit": [
+    "[2 Random Jewel Modifiers]"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Against_the_Darkness",
+  "patch": "0.5.2",
+  "base_absent": true
+}

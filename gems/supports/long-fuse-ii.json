@@ -1,0 +1,18 @@
+{
+  "id": "long-fuse-ii",
+  "name": "Long Fuse II",
+  "tags": [
+    "Support"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Long_Fuse_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills have 70 % increased Detonation Time",
+    "Grenades from Supported Skills cannot explode before the end of their Detonation Time",
+    "Detonations from supported Skills deal 35 % more Damage"
+  ],
+  "description": "Supports Skills which have a Detonation Time , causing those Skills to have much higher Detonation Time and detonation damage."
+}

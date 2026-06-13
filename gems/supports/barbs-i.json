@@ -1,0 +1,20 @@
+{
+  "id": "barbs-i",
+  "name": "Barbs I",
+  "tags": [
+    "Support",
+    "Attack",
+    "Melee",
+    "Strike"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Barbs_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "cost_multiplier_or_spirit": "120%",
+  "stat_modifiers": [
+    "Deal your Thorns damage to the next 4 enemies Hit by Supported Skills after you Retaliate with Thorns"
+  ],
+  "description": "Supports Melee Strike Skills. After you Retaliate with Thorns Damage, you also deal your Thorns damage to enemies you Hit with Supported Skills."
+}

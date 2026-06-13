@@ -1,0 +1,20 @@
+{
+  "id": "champion-cuirass",
+  "name": "Champion Cuirass",
+  "item_class": "Body Armours",
+  "subtype": "",
+  "required_level": 58,
+  "requirements": {
+    "str": 92
+  },
+  "implicit": [],
+  "base_stats": {
+    "Armour": "446",
+    "Base Movement Speed": "-0.05"
+  },
+  "tags": [
+    "Body Armours"
+  ],
+  "source": "https://poe2db.tw/us/Champion_Cuirass",
+  "patch": "0.5.2"
+}

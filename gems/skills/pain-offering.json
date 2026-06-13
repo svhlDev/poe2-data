@@ -1,0 +1,35 @@
+{
+  "id": "pain-offering",
+  "name": "Pain Offering",
+  "tags": [
+    "Minion",
+    "Buff",
+    "AoE",
+    "Duration"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Pain_Offering",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 25.0,
+    "amount_max": 110.0,
+    "text": "(25 - 110) Mana"
+  },
+  "base_stats": {
+    "Tier": "5"
+  },
+  "stats": [
+    "Limit 1 Pain Offering Spikes",
+    "Minion Aura radius is 6 metres",
+    "Spike duration is 6 seconds",
+    "Aura grants Minions (20 - 29) % increased Attack and Cast Speed",
+    "Aura grants Minions (20 - 58) % increased damage"
+  ],
+  "quality_bonus": [
+    "Aura grants Minions (0 - 20) % increased Attack and Cast Speed"
+  ],
+  "description": "Skewer a Skeleton on a bone spike to send nearby Minions into a frenzy as long as the spike remains, making their skills faster and harder hitting. The bone spike is itself a Minion . If it dies, the effect ends immediately."
+}

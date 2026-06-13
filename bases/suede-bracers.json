@@ -1,0 +1,17 @@
+{
+  "id": "suede-bracers",
+  "name": "Suede Bracers",
+  "item_class": "Gloves",
+  "subtype": "",
+  "required_level": null,
+  "requirements": {},
+  "implicit": [],
+  "base_stats": {
+    "Evasion Rating": "10"
+  },
+  "tags": [
+    "Gloves"
+  ],
+  "source": "https://poe2db.tw/us/Suede_Bracers",
+  "patch": "0.5.2"
+}

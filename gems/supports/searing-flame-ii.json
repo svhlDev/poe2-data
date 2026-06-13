@@ -1,0 +1,18 @@
+{
+  "id": "searing-flame-ii",
+  "name": "Searing Flame II",
+  "tags": [
+    "Support",
+    "Fire"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Searing_Flame_II",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Supported Skills deal 30 % less Damage with Hits",
+    "100 % more Magnitude of Ignite inflicted with Supported Skills"
+  ],
+  "description": "Supports any skill that Hits enemies, causing inflicted Ignites to deal more damage but its Hits to deal less damage."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rondel-de-ezo",
+  "name": "Rondel de Ezo",
+  "base": "plated-buckler",
+  "base_name": "Plated Buckler",
+  "item_class": "Ezomyte Bucklers",
+  "required_level": 11,
+  "implicit": [
+    "Grants Skill: Parry"
+  ],
+  "explicit": [
+    "(50 - 150) % increased Evasion Rating",
+    "+(10 - 20) to Dexterity",
+    "5 Life Regeneration per second",
+    "100 % increased Block chance against Projectiles",
+    "Curse Enemies with Enfeeble on Block"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Rondel_de_Ezo",
+  "patch": "0.5.2"
+}

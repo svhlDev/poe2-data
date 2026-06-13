@@ -1,0 +1,22 @@
+{
+  "id": "periphery",
+  "name": "Periphery",
+  "base": "heartwood-shortbow",
+  "base_name": "Heartwood Shortbow",
+  "item_class": "Bows",
+  "required_level": 67,
+  "implicit": [
+    "Grants Skill: Level 16 Azmerian Swarms"
+  ],
+  "explicit": [
+    "Adds (48 - 59) to (75 - 97) Fire Damage",
+    "Adds (35 - 53) to (65 - 80) Cold Damage",
+    "Adds (1 - 8) to (123 - 152) Lightning Damage",
+    "(8 - 14) % increased Attack Speed",
+    "Elemental Damage from Hits Contributes to Flammability , Ignite , and Chill Magnitudes , Freeze Buildup, and Shock Chance"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Periphery",
+  "patch": "0.5.2"
+}

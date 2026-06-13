@@ -1,0 +1,20 @@
+{
+  "id": "bramblejack",
+  "name": "Bramblejack",
+  "base": "rusted-cuirass",
+  "base_name": "Rusted Cuirass",
+  "item_class": "Ezomyte Body Armours",
+  "required_level": 1,
+  "implicit": [],
+  "explicit": [
+    "+(60 - 100) to maximum Life",
+    "+(60 - 100) to Stun Threshold",
+    "Cannot Evade Enemy Attacks",
+    "250 % of Melee Physical Damage taken reflected to Attacker",
+    "Regenerate 5 % of maximum Life per second while Surrounded"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Bramblejack",
+  "patch": "0.5.2"
+}

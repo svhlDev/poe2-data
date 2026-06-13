@@ -1,0 +1,19 @@
+{
+  "id": "veil-of-the-night",
+  "name": "Veil of the Night",
+  "base": "martyr-crown",
+  "base_name": "Martyr Crown",
+  "item_class": "Helmets",
+  "required_level": 28,
+  "implicit": [],
+  "explicit": [
+    "50 % increased maximum Life",
+    "+(10 - 20) to all Attributes",
+    "40 % reduced Light Radius",
+    "You have no Elemental Resistances"
+  ],
+  "notable_interactions": "",
+  "flavour": "",
+  "source": "https://poe2db.tw/us/Veil_of_the_Night",
+  "patch": "0.5.2"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "frost-bomb",
+  "name": "Frost Bomb",
+  "tags": [
+    "Spell",
+    "AoE",
+    "Cold",
+    "Duration",
+    "Orb",
+    "Remnant"
+  ],
+  "attribute": "int",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Frost_Bomb",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 9.0,
+    "amount_max": 99.0,
+    "text": "(9 - 99) Mana"
+  },
+  "cast_time": 0.8,
+  "critical_chance": 13.0,
+  "base_stats": {
+    "Tier": "1"
+  },
+  "stats": [
+    "Deals (7 - 238) to (11 - 358) Cold Damage",
+    "Detonation Time is 4 seconds",
+    "Chills Enemies as though dealing 300 % more damage",
+    "Initially applies 20 % Elemental Exposure and 2 % Exposure per pulse, up to a maximum of 50 %",
+    "Pulse and explosion radius are (2.4 - 3.1) metres",
+    "Limit 1 Frost Bomb",
+    "Exposure duration is 8 seconds",
+    "Cannot apply Exposure to enemies of level higher than (20 - 100)"
+  ],
+  "quality_bonus": [
+    "Limit (0 - 3) Frost Bomb"
+  ],
+  "description": "Create a pulsing Orb of frost. Each pulse inflicts Elemental Exposure on nearby enemies. When the Orb 's duration ends, it Detonates , dealing Cold damage to surrounding enemies and leaving behind a Cold Infusion ."
+}

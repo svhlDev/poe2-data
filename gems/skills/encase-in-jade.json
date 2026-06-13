@@ -1,0 +1,28 @@
+{
+  "id": "encase-in-jade",
+  "name": "Encase in Jade",
+  "tags": [
+    "Spell",
+    "Buff",
+    "Physical",
+    "Duration"
+  ],
+  "attribute": "none",
+  "required_level": 1,
+  "source": "https://poe2db.tw/us/Encase_in_Jade",
+  "patch": "0.5.2",
+  "type": "skill",
+  "cost": {
+    "resource": "mana",
+    "amount": 15.0,
+    "text": "15 Mana"
+  },
+  "cast_time": 0.3,
+  "base_stats": {},
+  "stats": [
+    "Gain Guard equal to 6 % of your maximum life per Jade consumed",
+    "Guard duration is (4 - 4.95) seconds"
+  ],
+  "quality_bonus": [],
+  "description": "Consume all stacks of Jade to grant Guard based off your maximum Life for each Jade consumed. You cannot gain Jade stacks while you have Guard ."
+}

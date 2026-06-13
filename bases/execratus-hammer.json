@@ -1,0 +1,22 @@
+{
+  "id": "execratus-hammer",
+  "name": "Execratus Hammer",
+  "item_class": "One Hand Maces",
+  "subtype": "",
+  "required_level": 55,
+  "requirements": {
+    "str": 97
+  },
+  "implicit": [],
+  "base_stats": {
+    "Physical Damage": "40-60",
+    "Critical Hit Chance": "5%",
+    "Attacks per Second": "1.45",
+    "Weapon Range": "1.3"
+  },
+  "tags": [
+    "One Hand Maces"
+  ],
+  "source": "https://poe2db.tw/us/Execratus_Hammer",
+  "patch": "0.5.2"
+}

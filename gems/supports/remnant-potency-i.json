@@ -1,0 +1,17 @@
+{
+  "id": "remnant-potency-i",
+  "name": "Remnant Potency I",
+  "tags": [
+    "Support",
+    "Remnant"
+  ],
+  "attribute": "str",
+  "required_level": null,
+  "source": "https://poe2db.tw/us/Remnant_Potency_I",
+  "patch": "0.5.2",
+  "type": "support",
+  "stat_modifiers": [
+    "Remnants from Supported Skills have 20 % increased effect"
+  ],
+  "description": "Supports Skills which create Remnants , making those Remnants more powerful."
+}
